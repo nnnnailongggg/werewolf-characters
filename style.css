@@ -117,3 +117,70 @@
  .role-summary{font-size:11px;min-height:52px}
  .card-foot>span:first-child{font-size:9px}
 }
+
+
+/* M1.2 visual polish: keep favorite control clear of the faction label */
+.role-card{--card-star-top:140px;position:relative}
+.role-card .card-head{padding-right:34px;min-width:0}
+.role-card .faction-chip{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.role-card .card-star{
+  top:var(--card-star-top);
+  right:9px;
+  width:24px;
+  height:24px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:0;
+  line-height:1;
+  border:1px solid #e0d8c7;
+  border-radius:50%;
+  background:rgba(248,246,239,.94);
+  box-shadow:0 1px 3px rgba(40,45,35,.06);
+  font-size:17px;
+}
+.role-card .card-star:hover{background:#eee8d9;border-color:#b8a57c}
+.role-card .card-star.is-saved{color:#9b7040;background:#eee7d8}
+.role-card .card-art.missing{
+  box-sizing:border-box;
+  padding:9px;
+  text-align:center;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+}
+.role-card .card-art.missing span{
+  display:block;
+  width:100%;
+  white-space:nowrap;
+  text-align:center;
+  line-height:1.45;
+}
+.role-card .card-art.missing small{
+  display:block;
+  width:100%;
+  max-width:100%;
+  text-align:center;
+  line-height:1.5;
+  white-space:normal;
+  word-break:keep-all;
+  overflow-wrap:normal;
+  letter-spacing:.04em;
+}
+.role-card .card-foot{min-width:0;gap:7px}
+.role-card .card-foot>span:first-child{flex:1;min-width:0}
+.role-card .status-text{flex:0 0 auto;padding-left:5px}
+.detail-art.missing{
+  box-sizing:border-box;
+  padding:22px;
+  text-align:center;
+}
+.detail-art.missing strong{display:block;line-height:1.6}
+.detail-art.missing small{display:block;max-width:100%;text-align:center;line-height:1.7;white-space:normal}
+.detail-image-note{max-width:380px;margin:11px auto 0;text-align:center}
+@media(max-width:760px){
+  .role-card{--card-star-top:117px}
+}
+@media(max-width:420px){
+  .role-card{--card-star-top:131px}
+}

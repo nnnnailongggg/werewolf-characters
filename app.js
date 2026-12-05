@@ -38,9 +38,12 @@ function persistSaved() {
 }
 
 function imageMarkup(role) {
-  const art = (roleDetails[role.id] || {}).cardImage;
+  const detail = roleDetails[role.id] || {};
+  const art = detail.cardImage;
+  const hasReferences = (detail.imageSourceIds || []).length > 0 || Boolean(detail.communityImagePage);
   if (!art || !art.src) {
-    return '<div class="card-art missing" aria-label="原版卡图尚未收录"><span>原版卡图</span><small>尚未收录</small></div>';
+    return '<div class="card-art missing" aria-label="' + escapeHTML(hasReferences ? '已找到非官方原版卡图来源线索' : '原版卡图尚未收录') + '">' +
+      '<span>原版卡图</span><small>' + (hasReferences ? '已找到非官方图源<br>点击详情查看' : '尚未收录') + '</small></div>';
   }
   if (!["licensed", "permission-granted", "user-provided-authorized"].includes(art.rightsStatus)) {
     return '<div class="card-art missing" aria-label="原版卡图来源已找到，公开展示授权待确认"><span>原版卡图</span><small>来源已找到<br>授权待确认</small></div>';

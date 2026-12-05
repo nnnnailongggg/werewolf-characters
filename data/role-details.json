@@ -826,7 +826,7 @@
     "mechanism": "夜间被叫醒时，可以选择一座建筑并放置火焰标记。次日清晨建筑被永久移出桌面，原住户不会出局，而是转为流浪汉。若所选建筑正是当晚狼人袭击目标所在建筑，受害者右侧最近的一名狼人被烧死；其他狼人受惊，当晚不再产生受害者。",
     "timing": "夜间纵火狂行动阶段；次日清晨结算建筑火灾、住户变更和狼队袭击结果。",
     "limits": "整局只能发动一次；必须使用《村庄》建筑系统。建筑被移除后不再分配，原住户转为流浪汉。烧中狼队目标建筑时，按规则书处理目标右侧第一名狼人并取消当夜受害者。",
-    "winCondition": "2009版规则书未单列独立胜利条件；本档按村民侧特殊角色归档，其他版本以对应规则为准。",
+    "winCondition": "《The Pact》规则书将纵火狂列入村民角色；其胜利目标是与村民阵营共同消灭狼人。",
     "versionNotes": "2009年规则书第8页列有纵火狂；Asmodee法国现行商品页也将纵火狂列为新增特殊角色。技能按2009版规则书记录。",
     "sourceIds": [
       "jeuxavolonte-village-rulebook",
@@ -850,7 +850,18 @@
       "note": "Asmodee官方《Le Pacte》规则书第18页中的《村庄》角色卡与对应标记插图。该合集收录图像用于核对角色外观，不改变其《村庄》首次归属。"
     },
     "imageResearchStatus": "已接入官方《Le Pacte》规则书中的《村庄》角色插图",
-    "imageNote": "展示的是官方《Le Pacte》规则书中的《村庄》角色卡与标记插图，不是单张独立高清扫描；角色首次归属仍为《村庄》。"
+    "imageNote": "展示的是官方《Le Pacte》规则书中的《村庄》角色卡与标记插图，不是单张独立高清扫描；角色首次归属仍为《村庄》。",
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        18
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "纵火狂每局一次选择一栋建筑放置火焰标记；次日建筑永久移除，原住户转为流浪汉。若该建筑正是当晚狼人袭击目标所在建筑，目标右侧最近的狼人被烧死，且当晚没有狼队受害者。该角色必须与建筑系统一起使用。"
+    }
   },
   "role16-16": {
     "overview": "乌鸦每夜结束时秘密指认一名玩家，将匿名告示贴在其住宅上，使该玩家下一次投票多承受两票。",
@@ -881,7 +892,18 @@
       "note": "Asmodee官方《Le Pacte》规则书第19页中的《村庄》角色卡与对应标记插图。该合集收录图像用于核对角色外观，不改变其《村庄》首次归属。"
     },
     "imageResearchStatus": "已接入官方《Le Pacte》规则书中的《村庄》角色插图",
-    "imageNote": "展示的是官方《Le Pacte》规则书中的《村庄》角色卡与标记插图，不是单张独立高清扫描；角色首次归属仍为《村庄》。"
+    "imageNote": "展示的是官方《Le Pacte》规则书中的《村庄》角色卡与标记插图，不是单张独立高清扫描；角色首次归属仍为《村庄》。",
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        19
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "乌鸦在狼人入睡后的夜晚末尾可指定一名非流浪汉玩家；其建筑前放置乌鸦标记，该玩家下一次投票自动多承受两票。"
+    }
   },
   "role17-17": {
     "overview": "白狼表面上与普通狼人协作，实际拥有独立的唯一幸存者目标。",
@@ -1170,13 +1192,24 @@
       "label": "官方《Characters》原版角色插图",
       "note": "Asmodee官方2021英文规则书第5页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
     },
-    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开；另有Best Of官方28枚角色牌块组件合照"
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开；另有Best Of官方28枚角色牌块组件合照",
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        11
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "两姐妹第一夜同时醒来互认；进阶玩法中可每隔一轮或按主持人安排再次短暂醒来协商。"
+    }
   },
   "role27-27": {
     "overview": "三兄弟是村民阵营的协作身份。三名玩家在第一夜互相确认，获得可靠的队友信息。",
     "mechanism": "第一夜三兄弟同时醒来并互相确认。进阶玩法中，可按主持人约定隔一轮再次短暂醒来，秘密协商如何帮助村庄。",
     "timing": "第一夜确认；进阶玩法中按约定周期再次行动。",
-    "limits": "角色本身不提供查验或攻击能力；规则书建议主要用于人数较多的村庄。",
+    "limits": "角色本身不提供查验或攻击能力；规则书建议主要用于人数较多的村庄，主持人也可在很大的村庄中将两姐妹一并加入协商玩法。",
     "winCondition": "与村民阵营共同消灭狼人。",
     "versionNotes": "三兄弟与国内“狼兄弟”完全不同：三兄弟属于村民协作身份，狼兄弟是狼人组合。",
     "sourceIds": [
@@ -1208,7 +1241,18 @@
       "label": "官方《Characters》原版角色插图",
       "note": "Asmodee官方2021英文规则书第6页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
     },
-    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开"
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开",
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        11
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "三兄弟第一夜同时醒来互认；进阶玩法中可每隔一轮或按主持人安排再次短暂醒来协商，规则书建议只用于较大的村庄。"
+    }
   },
   "role28-28": {
     "overview": "天使拥有独立的快速胜利目标。若它在游戏第一个淘汰节点被村民投票、狼人袭击或女巫毒药淘汰，就立即赢得本局。",
@@ -1310,6 +1354,17 @@
       "sourceId": "zygomatic-25-rulebook",
       "page": 7,
       "label": "25周年版角色徽章插图（第7页）"
+    },
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        12
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "法官第一夜向主持人展示特殊手势；之后某次白天投票时可用该手势要求进行第二次投票。第二次投票紧接第一次淘汰后进行，不再讨论。"
     }
   },
   "role30-30": {
@@ -1354,13 +1409,24 @@
       "label": "官方《Characters》原版角色插图",
       "note": "Asmodee官方2021英文规则书第9页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
     },
-    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开；另有Best Of官方28枚角色牌块组件合照"
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开；另有Best Of官方28枚角色牌块组件合照",
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        12
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "骑士被狼人吞噬后，在参与此次袭击的狼人中，位于骑士左侧最近的一名狼人感染锈病，并于下一夜开始时出局；病亡在之后的清晨向村庄揭示。"
+    }
   },
   "role31-31": {
     "overview": "狐狸通过检查相邻三名玩家的组合来寻找狼人。只要组合中存在狼人，它就可以在后续夜晚继续使用能力。",
     "mechanism": "夜间选择一个由三名相邻玩家组成的小组，并指向中间玩家；主持人只告知这三人中是否至少有一名狼人，不展示具体身份。",
     "timing": "每个夜晚的狐狸行动阶段。",
-    "limits": "若三人中没有狼人，狐狸永久失去该能力，但获得三名玩家均不属于狼人的信息；出局玩家不计入相邻组合。狐狸可以选择某夜不发动。",
+    "limits": "若三人中没有狼人，狐狸永久失去该能力；若有狼人则可在后续夜晚继续使用。出局玩家不计入相邻组合；狐狸可以被叫醒但选择不发动。主持人只反馈组合中是否有狼人，不展示具体身份。",
     "winCondition": "与村民阵营共同消灭狼人。",
     "versionNotes": "原版规则是“三人组是否含狼人”的是非反馈，不是逐一查验三张身份牌。",
     "sourceIds": [
@@ -1399,7 +1465,18 @@
       "label": "官方《Characters》原版角色插图",
       "note": "Asmodee官方2021英文规则书第13页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
     },
-    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开；另有Best Of官方28枚角色牌块组件合照"
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开；另有Best Of官方28枚角色牌块组件合照",
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        11
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "狐狸每夜可选择三名相邻且仍在游戏中的玩家，以中间玩家为指示；主持人只反馈三人中是否至少有一名狼人。若有狼人可后续继续使用；若没有则永久失去能力。"
+    }
   },
   "role32-32": {
     "overview": "驯熊人通过熊的反应向村庄提供邻座信息。只要其仍在场的两名邻居中至少有一名狼人，清晨主持人就会发出熊吼提示。",
@@ -1453,6 +1530,17 @@
       "sourceId": "zygomatic-25-rulebook",
       "page": 6,
       "label": "25周年版角色徽章插图（第6页）"
+    },
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        12
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "每天清晨公布夜间受害者后，若驯熊人仍在场的左右邻居中至少有一名狼人（或变为狼人），主持人发出熊吼；只计算仍在游戏中的邻居。"
     }
   },
   "role33-33": {
@@ -1878,6 +1966,17 @@
       "credit": "Playin第三方零售商商品图中的Gitane角色插画拼图（《新月》奖励卡）；不是完整独立卡牌扫描，本站只提供外链。",
       "rightsStatus": "link-only",
       "displayPolicy": "source-link-only"
+    },
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        23
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "吉普赛人使用《新月》5张灵媒卡：每夜可选一张卡上的一个问题并指定提问者；次日被指定者成为灵媒，向第一名出局玩家提问，死者必须如实回答是或否，使用后的卡弃置。"
     }
   },
   "role41-41": {
@@ -1926,6 +2025,17 @@
       "page": 32,
       "label": "法文《新月》规则书公告员徽章",
       "note": "第三方收藏者托管的法文规则书PDF第32页（印刷页23）展示Garde Champêtre徽章与职位说明。"
+    },
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        23
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "公告员是由队长公开授予的额外荣誉职位，不是秘密身份。队长不能任命自己；公告员从任命次日清晨开始可公开发布一张非灵媒事件卡，队长可在投票前撤换；公告员出局由队长指定继任者，若其当选队长须把公告员职位交给他人。"
     }
   },
   "role42-42": {

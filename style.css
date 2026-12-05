@@ -253,3 +253,24 @@
 .image-source-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:3px}
 .image-source-actions a{color:#8b7045;font-size:10px;text-decoration:none;border-bottom:1px solid #c8b48c}
 .image-source-actions a:hover{color:var(--green,#31483c);border-color:var(--green,#31483c)}
+
+.role-timeline{margin:30px 0 0;padding:24px 0;border-top:1px solid #ded9cc}
+.role-timeline-heading{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px}
+.role-timeline-heading h2{font:600 17px var(--serif);color:var(--ink);margin:0}
+.role-timeline-heading h2 small{font:9px var(--mono);letter-spacing:.12em;color:#a18d68;margin-left:8px}
+.role-timeline-heading p{font:11px/1.7 var(--sans);color:#888273;margin:0}
+.role-timeline-heading p strong{color:var(--green);font-weight:600}
+.role-timeline-list{list-style:none;padding:8px 0 0;margin:0 0 0 5px;position:relative}
+.role-timeline-list:before{content:"";position:absolute;left:5px;top:16px;bottom:14px;width:1px;background:#d8d0bd}
+.role-timeline-list li{display:grid;grid-template-columns:12px 1fr;gap:13px;position:relative;padding:9px 0}
+.timeline-marker{width:9px;height:9px;border:1px solid #9a845d;border-radius:50%;background:#f7f4ec;z-index:1;margin-top:5px}
+.timeline-entry{padding:0 0 10px;border-bottom:1px solid #eee9df}
+.timeline-entry-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.timeline-entry-top strong{font:600 13px var(--serif);color:var(--ink)}
+.timeline-entry-top>span{font:10px var(--mono);color:#9a917f}
+.timeline-entry-top .timeline-count{font:10px var(--mono);color:#987749;margin-left:auto}
+.timeline-entry>p{font:10px/1.6 var(--sans);color:#827b6e;margin:4px 0}
+.timeline-entry>small{display:block;font:10px/1.7 var(--sans);color:#9a907d;margin-top:3px}
+.timeline-sources{display:flex;flex-wrap:wrap;gap:5px 12px;margin-top:6px}
+.timeline-sources a{font:9px var(--sans);color:#987749;text-decoration:none;border-bottom:1px solid #d8c8a6}
+@media(max-width:760px){.role-timeline{margin-top:22px;padding-top:19px}.role-timeline-heading{display:block}.role-timeline-heading p{margin-top:5px}.timeline-entry-top strong{font-size:12px}}

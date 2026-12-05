@@ -147,6 +147,10 @@ async function init() {
     const sources = await responses[1].json();
     const details = await responses[2].json();
     const role = roles.find((item) => item.id === id);
+    if (role && role.canonicalId) {
+      location.replace("role.html?id=" + encodeURIComponent(role.canonicalId));
+      return;
+    }
     if (!role) {
       root.innerHTML = '<div class="detail-empty"><h2>没有找到这张角色档案</h2><p>可能是角色编号已更新。</p><a class="detail-back" href="./#catalog">返回角色图鉴 ↗</a></div>';
       return;

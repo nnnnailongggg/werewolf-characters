@@ -4,19 +4,19 @@ const escapeHTML = (value = "") => String(value).replace(/[&<>"']/g, (char) => (
 }[char]));
 const nodeTypeLabels = {
  "secret-role":"秘密身份","public-profession":"公开建筑职业","honorific-position":"荣誉职位",
- "player-state":"公开状态","building":"建筑组件","game-mechanic":"游戏机制","expansion-module":"扩展模块"
+ "player-state":"公开状态","building":"建筑组件","game-mechanic":"游戏机制","expansion-module":"扩展模块","edition":"版本 / 盒装"
 };
 const groupLabels = {
  identity:"身份叠加",building:"职业与建筑",office:"公共职位",state:"流浪汉与建筑流转",
- ability:"特殊能力互动",protection:"保护与免疫",module:"扩展依赖"
+ ability:"特殊能力互动",protection:"保护与免疫",module:"扩展依赖",edition:"版本收录"
 };
 const statusLabels = {
  verified:"规则已核验",example:"官方组合示例",conditional:"条件限制",blocked:"明确禁止/不能作用",
- transition:"状态转换",special:"特殊结算"
+ transition:"状态转换",special:"特殊结算",catalogued:"版本收录已核验"
 };
 const typeColors = {
  "secret-role":"#b58b63","public-profession":"#71856d","honorific-position":"#9b8358",
- "player-state":"#7f8d9a","building":"#b19c76","game-mechanic":"#8b8376","expansion-module":"#9b7c8d"
+ "player-state":"#7f8d9a","building":"#b19c76","game-mechanic":"#8b8376","expansion-module":"#9b7c8d","edition":"#667f88"
 };
 let graphData, roles=[], details={}, sources=[], buildings=[];
 let selectedNodeId="role24-24";
@@ -25,11 +25,18 @@ let nodeMap=new Map(), roleMap=new Map(), sourceMap=new Map(), buildingMap=new M
 
 function nodeHref(node){
  if(node.type==="building") return "buildings.html#buildings";
+ if(node.type==="edition") return "editions.html#edition-"+encodeURIComponent(node.editionId);
  if(node.roleId) return "role.html?id="+encodeURIComponent(node.roleId);
  if(node.type==="expansion-module") return "editions.html#edition-comparisons";
  return "relations.html?node="+encodeURIComponent(node.id);
 }
 function nodeDescription(node){
+ if(node.type==="edition"){
+  const count=graphData.edges.filter(edge=>edge.target===node.id).length;
+  const year=node.year?node.year+"年":"年份未单列";
+  const category=({base:"基础版",expansion:"扩展",compilation:"合集/精选",special:"纪念特别版"})[node.category]||"版本";
+  return year+"的"+category+"节点；当前图谱关联"+count+"条角色收录记录。合集、再版、奖励卡与新增角色分别保留原始收录类型。";
+ }
  if(node.type==="building"&&node.buildingId){
   const building=buildingMap.get(node.buildingId);
   return building ? building.summary+" "+building.mechanism : node.subtitle||"";

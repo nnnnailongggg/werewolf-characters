@@ -392,32 +392,55 @@
       "sourceId": "tabletopfinder-pact-card-spread",
       "title": "《The Pact》多卡实拍与组件图组（TableTopFinder）",
       "category": "physical-card-photo",
-      "categoryLabel": "第三方多卡实拍／图组",
+      "categoryLabel": "第三方商品页图组／组件与卡面预览",
       "status": "reference-only",
-      "statusLabel": "图组线索已发现 · 仅来源外链",
+      "statusLabel": "5张外部缩略预览已定位 · 仅外链",
       "statusTone": "reference",
       "uploader": "页面未注明",
       "uploadedAt": "未注明",
-      "originalResolution": "原图规格未核验",
-      "mappingStatus": "页面展示多卡排列照片与整套组件照片；尚未逐张映射33种角色，语言与印次待核验",
+      "originalResolution": "目前只检查到128px高页面缩略预览；原图规格待核验",
+      "mappingStatus": "页面可见1张整套组件总览及4张卡牌相关图像；缩略图能确认图组存在，但不足以逐张辨认33种角色。卡牌语言、印次、原始分辨率和角色映射待核验。",
       "rightsStatus": "unknown",
-      "nextAction": "逐张对照《The Pact》角色目录核验卡面；查明摄影者及卡面插画权利。完成前只保留来源链接。"
+      "nextAction": "取得可核验的原尺寸文件或清晰页面图，逐项对照《The Pact》33种角色与47张卡牌；同时查明摄影者/上传者、语言、印次及图像权利。",
+      "imageReferenceNote": "以下均为页面加载的128px高外部缩略预览，只用于确认页面存在这些图像；不是原始文件，也不代表角色映射已核实。链接仅站外打开，未下载、热链或托管。",
+      "imageReferences": [
+        {
+          "label": "组件总览缩略图",
+          "url": "https://cdn.anyfinder.eu/assets/MA5H7DKGjyv15dfr3kVHh6Ap7sHvl7UrkOgu7HNgjPwha0xQq6gKFiUe7Vvut4QR?height=128"
+        },
+        {
+          "label": "卡面排列图 A",
+          "url": "https://cdn.anyfinder.eu/assets/hb4611uun0KRHEEIEvn6SflaCvAUKUqm8AvKhHdlb9skBwbxGa9aqnOy3KjS9I4M?height=128"
+        },
+        {
+          "label": "卡面排列图 B",
+          "url": "https://cdn.anyfinder.eu/assets/0NpC9aDNtKLnBqLpc5UTotE8JpOJ2sfHWoqDcyz7Wdb7UVESPDmUv0FU2mQJaVAt?height=128"
+        },
+        {
+          "label": "三张竖版图像缩略图（类型待核）",
+          "url": "https://cdn.anyfinder.eu/assets/yK24aHIv6ezfqalEuRksGWnG02V4psK1uCIf3jdm2tjJD4oI6S12TH0UQgd3DWvP?height=128"
+        },
+        {
+          "label": "徽章／标记组件缩略图（类型待核）",
+          "url": "https://cdn.anyfinder.eu/assets/Ah4G4fobI8eF18maCjgIKAe1RbnWehhnIDKxxOPWtHiP8nN5MHISCJR69vfnpV2e?height=128"
+        }
+      ]
     },
     {
       "id": "bestof-fandom-card-comparison",
       "sourceId": "fandom-bestof-card-comparison",
       "title": "《Best Of》实体卡面与基础版对照图（社区百科线索）",
       "category": "physical-card-photo",
-      "categoryLabel": "社区卡面比较图线索",
+      "categoryLabel": "社区卡面比较图线索（图片文件待核）",
       "status": "reference-only",
-      "statusLabel": "社区图片线索 · 权利待核验",
+      "statusLabel": "19种角色文本清单已索引 · 图片权利待核验",
       "statusTone": "reference",
-      "uploader": "原上传者／摄影者未核验",
+      "uploader": "未注明（图片文件页不可访问）",
       "uploadedAt": "未注明",
-      "originalResolution": "原图规格未核验",
-      "mappingStatus": "页面索引显示Best Of卡面展示与基础版对照图段落；具体图片文件、19种角色对应关系及印次尚未逐项核验",
+      "originalResolution": "图片文件页未能访问；规格待核验",
+      "mappingStatus": "搜索索引确认页面列出19种角色，并有“Différentes cartes dans le Best of”及基础版／Best Of卡面对照说明；无法访问媒体文件页，故未核验图片内容、上传者、印次或许可。",
       "rightsStatus": "unverified-nontext",
-      "nextAction": "逐张检查Fandom文件说明页、原始上传者和图片许可，再与Best Of规则书19种角色映射核对。完成前只保留来源链接。"
+      "nextAction": "待能访问Fandom图片文件页后，逐张记录文件名、上传者、许可、印次与对应角色；社区文本许可不自动覆盖图片。"
     }
   ]
 }

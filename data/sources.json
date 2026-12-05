@@ -53,7 +53,7 @@
     "name": "维基学院：狼人杀游戏角色",
     "type": "社区百科",
     "url": "https://zh.wikiversity.org/zh-hans/狼人殺/遊戲角色",
-    "note": "按米勒山谷狼人基础、新月、村落、角色扩展及现行常见身份整理；属于社区编辑资料。"
+    "note": "社区编辑资料，用于补充角色名称与技能线索；页面文字采用知识共享署名-相同方式共享许可协议，使用时需署名并遵守相同方式共享要求。仍需与对应版本规则书交叉核验。"
   },
   {
     "id": "bilibili-roles",
@@ -95,7 +95,7 @@
     "name": "狼兄弟角色资料",
     "type": "社区资料",
     "url": "https://zh.wikiversity.org/zh-cn/狼人殺/遊戲角色/狼兄弟",
-    "note": "狼兄与狼弟的配合规则；注意与三兄弟、两姐妹区分。"
+    "note": "记载狼兄、狼弟首夜互认、狼弟觉醒击杀、查验变化及常见板型；页面标明凹呜狼人杀、Panda Kill、GodLie等来源。与三兄弟严格区分。"
   },
   {
     "id": "icv2-25",
@@ -124,7 +124,7 @@
     "type": "原版卡图来源（零售商产品图）",
     "url": "https://www.play-in.com/produit/202736-les_loups-garous_de_thiercelieux_-_Edition_2019",
     "imageUrl": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
-    "note": "页面展示基础版角色卡拼图；网站仅以外链方式显示原版卡面局部，保留来源，卡牌插画版权归原出版方及插画师。"
+    "note": "已找到对应版本的原版卡牌拼图来源。当前仅登记来源链接，公开站点暂不直接嵌入图片；待确认权利人许可后再展示卡图。卡牌插画版权归原权利人。"
   },
   {
     "id": "playin-characters-montage-1",
@@ -132,7 +132,7 @@
     "type": "原版卡图来源（零售商产品图）",
     "url": "https://www.play-in.com/en/produit/298465/les-loups-garous-de-thiercelieux-extension-personnages-2019",
     "imageUrl": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
-    "note": "展示特殊身份扩展第一组原版卡面拼图；网站通过外链裁切展示，不重绘或改造原画。"
+    "note": "已找到对应版本的原版卡牌拼图来源。当前仅登记来源链接，公开站点暂不直接嵌入图片；待确认权利人许可后再展示卡图。卡牌插画版权归原权利人。"
   },
   {
     "id": "playin-characters-montage-2",
@@ -140,7 +140,7 @@
     "type": "原版卡图来源（零售商产品图）",
     "url": "https://www.play-in.com/fr/produit/298465/les-loups-garous-de-thiercelieux-extension-personnages-2019",
     "imageUrl": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
-    "note": "展示特殊身份扩展第二组原版卡面拼图；网站通过外链裁切展示，不重绘或改造原画。"
+    "note": "已找到对应版本的原版卡牌拼图来源。当前仅登记来源链接，公开站点暂不直接嵌入图片；待确认权利人许可后再展示卡图。卡牌插画版权归原权利人。"
   },
   {
     "id": "tabletopgaming-25",

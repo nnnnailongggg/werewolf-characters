@@ -160,8 +160,8 @@ function renderComparison(item) {
   escapeHTML(title) + '</h4><span>' + escapeHTML(eyebrow || "") + '</span></header>' + body + '</section>' : "";
  const rolesSection = section(item.newRolesTitle || "新月新增的五种角色",item.newRolesEyebrow || "NEW CHARACTERS",
   '<div class="edition-comparison-role-grid">' + newRoles + '</div>');
- const variantsSection = section(item.variantsTitle || "九种玩法变体","OPTIONAL VARIANTS",
-  '<div class="edition-variant-grid">' + variants + '</div>');
+ const variantsSection = variants ? section(item.variantsTitle || "九种玩法变体","OPTIONAL VARIANTS",
+  '<div class="edition-variant-grid">' + variants + '</div>') : "";
  const eventSection = event.totalCards ? section(item.eventSystemTitle || "36张事件卡如何运行","EVENT CARD SYSTEM",
   '<div class="edition-event-system"><div><strong>触发时机</strong><p>' + escapeHTML(event.startTiming) +
   '</p></div><div><strong>宣读者</strong><p>' + escapeHTML(event.reader) + '</p></div>' +

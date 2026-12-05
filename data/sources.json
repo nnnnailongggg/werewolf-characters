@@ -855,5 +855,16 @@
     "displayPolicy": "external-pdf-embed-and-link",
     "verifiedAt": "2026-12-05",
     "verifiedPages": "1-2,6-21,22-27"
+  },
+  {
+    "id": "asmodee-pact-rulebook-en",
+    "name": "Asmodee 官方《The Pact》英文规则书（2020整合版）",
+    "type": "官方出版方原始规则书 PDF",
+    "url": "https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2023/07/WerewolvesThePact_EN_Rules.pdf",
+    "note": "Asmodee官方英文《The Pact》整合规则书。第4页回顾2001基础版、2006《New Moon》、2009《The Village》与2012《Characters》的历史发行及组件；第6—7页说明秘密身份、可选建筑、公开职业、荣誉职位和身份叠加示例；第16—19页说明29枚可见角色标记、14栋建筑、九类建筑职业、流浪汉、纵火狂和乌鸦/Scandalmonger；第24页给出完整主持人行动顺序。与当前产品页和2009历史规则书并列使用，不覆盖旧版物料差异。",
+    "rightsStatus": "official-publisher-pdf-embed",
+    "displayPolicy": "external-pdf-embed-and-link",
+    "verifiedAt": "2026-12-05",
+    "verifiedPages": "4,6-7,16-19,24"
   }
 ]

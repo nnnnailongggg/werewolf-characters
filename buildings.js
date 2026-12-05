@@ -18,6 +18,44 @@ function sourceLinks(ids = []) {
   }).join("");
 }
 
+function renderIdentitySystem() {
+ const model = data.identityModel || {};
+ const layers = model.layers || [];
+ $("#identity-layer-list").innerHTML = layers.map((layer) =>
+  '<article class="identity-layer"><div class="identity-layer-number">' + escapeHTML(layer.number) +
+  '</div><div class="identity-layer-copy"><div class="identity-layer-top"><strong>' + escapeHTML(layer.title) +
+  '</strong><span>' + escapeHTML(layer.visibility) + '</span></div><p>' + escapeHTML(layer.function) +
+  '</p><small>组件：' + escapeHTML(layer.component) + '</small><div class="identity-layer-examples">' +
+  escapeHTML(layer.examples) + '</div></div></article>'
+ ).join("");
+ $("#identity-examples").innerHTML = (model.examples || []).map((example) =>
+  '<article class="identity-example"><span>' + escapeHTML(example.player) + '</span><div class="identity-example-stack">' +
+  '<b>' + escapeHTML(example.secret) + '</b><i>+</i><b>' + escapeHTML(example.building) + '</b><i>+</i><b>' +
+  escapeHTML(example.honorific) + '</b></div><p>' + escapeHTML(example.result) + '</p></article>'
+ ).join("");
+ $("#honorific-grid").innerHTML = (data.honorificPositions || []).map((position) => {
+  const role = roles.find((item) => item.id === position.roleId);
+  return '<article class="honorific-card"><div class="honorific-card-top"><strong>' +
+   escapeHTML(role?.name || position.name) + '</strong><span>' + escapeHTML(position.englishName) +
+   '</span></div><small>' + escapeHTML(position.origin) + '</small><p>' + escapeHTML(position.mechanism) +
+   '</p><div class="honorific-village-interaction"><b>与《村庄》的关系</b><p>' +
+   escapeHTML(position.villageInteraction) + '</p></div><div class="honorific-component">' +
+   escapeHTML(position.component) + '</div>' +
+   (role ? '<a href="role.html?id=' + encodeURIComponent(role.id) + '">角色档案 ↗</a>' : '') +
+   '<div class="honorific-sources">' + (position.sourceIds || []).map(id => sources.find(s=>s.id===id)).filter(Boolean).map(s =>
+    '<a href="' + escapeHTML(s.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHTML(s.name) + ' ↗</a>'
+   ).join("") + '</div></article>';
+ }).join("");
+ const lifecycle = data.buildingLifecycle || {};
+ $("#building-lifecycle").innerHTML =
+  '<div class="lifecycle-power-grid">' + (lifecycle.powerTypes || []).map((item,index) =>
+   '<article><span>POWER / ' + String(index+1).padStart(2,"0") + '</span><strong>' + escapeHTML(item.name) +
+   '</strong><p>' + escapeHTML(item.description) + '</p></article>'
+  ).join("") + '</div><div class="lifecycle-transition-grid">' + (lifecycle.transitions || []).map((item,index) =>
+   '<article><span>STAGE / ' + String(index+1).padStart(2,"0") + '</span><strong>' + escapeHTML(item.name) +
+   '</strong><p>' + escapeHTML(item.description) + '</p></article>'
+  ).join("") + '</div>';
+}
 function renderBuildingCard(item) {
   const role = roles.find((entry) => entry.id === item.roleId);
   const tokenText = item.tokenCount + "枚 · " + item.tokenName;
@@ -105,7 +143,7 @@ async function init() {
     $("#stat-building-types").textContent=data.counts.buildingTypes;
     $("#stat-visible-tokens").textContent=data.counts.visibleRoleTokens;
     $("#stat-special-roles").textContent=data.counts.specialCharactersIn2009Rulebook;
-    renderBuildings();renderVagabond();renderTokens();renderSpecialRoles();renderImageSources();renderEditionNotes();
+    renderIdentitySystem();renderBuildings();renderVagabond();renderTokens();renderSpecialRoles();renderImageSources();renderEditionNotes();
     $("#building-search").addEventListener("input",renderBuildings);
     $("#building-power").addEventListener("change",renderBuildings);
   } catch(error) {

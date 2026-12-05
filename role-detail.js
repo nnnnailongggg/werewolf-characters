@@ -38,6 +38,7 @@ function imageMediaTypeLabel(source) {
     "role-detail-image-and-text": "第三方角色详情页图片与文字索引",
     "community-wiki-index": "玩家维护百科索引",
     "tournament-video-index": "赛事视频索引",
+    "jcms-role-card-gallery": "京城大师赛社区身份牌图像库（42张）",
     "academic-card-sheet": "学术论文中的原版卡图拼图",
     "player-photo-sticker-sheet": "玩家实拍·圆形贴纸",
     "role-icons-overview": "角色图标总览",

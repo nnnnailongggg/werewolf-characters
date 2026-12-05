@@ -30,7 +30,9 @@ function imageReferencePanel(detail, sources) {
   const links = refs.map((source) => {
     const rights = source.rightsStatus === "cc-by-sa-4.0"
       ? "CC BY-SA 4.0 · 按署名与相同方式共享"
-      : "第三方来源 · 展示许可未核验";
+      : (source.rightsStatus === "all-rights-reserved" || source.rightsStatus === "unverified-default-all-rights-reserved")
+        ? "保留所有权利 · 仅来源链接"
+        : "第三方来源 · 展示许可未核验";
     return '<div class="image-source-item">' +
       '<span>' + escapeHTML(source.name) + '</span>' +
       '<small>' + escapeHTML(rights) + '</small>' +

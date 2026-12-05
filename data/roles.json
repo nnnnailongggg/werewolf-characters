@@ -2392,15 +2392,16 @@
     "faction": "狼人",
     "kind": "角色",
     "summary": "出局或满足触发条件时可发动狼枪。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；同名角色/平台版本差异待核验",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "downjoy-lrsgf-database"
+      "downjoy-lrsgf-database",
+      "wikiversity-wolf-king"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "狼王、黑狼王、狼枪等称谓可能指向不同版本；自爆/决斗能否开枪存在变体。",
+    "confidence": "中低"
   },
   {
     "id": "role89-89",
@@ -2414,15 +2415,18 @@
     "faction": "狼人",
     "kind": "角色",
     "summary": "通常可在白天自爆并指定带走一名玩家。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；同名角色/平台版本差异待核验",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "downjoy-lrsgf-database"
+      "downjoy-lrsgf-database",
+      "wikiversity-white-wolf-king",
+      "langrensha-roles-2021",
+      "lanke-classic-templates"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "白狼王以白天自爆带人为核心；最后一狼与前夜中毒后的特殊时点限制按来源版本记录。",
+    "confidence": "中低"
   },
   {
     "id": "role90-90",
@@ -2436,15 +2440,17 @@
     "faction": "狼人",
     "kind": "角色",
     "summary": "可魅惑一名玩家；自身出局时可能触发殉情。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；同名角色/平台版本差异待核验",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "downjoy-lrsgf-database"
+      "downjoy-lrsgf-database",
+      "wikiversity-wolf-beauty",
+      "2113-role-catalog"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "狼美人夜间魅惑与出局殉情；毒杀、决斗、最后一狼等结算存在板型差异。",
+    "confidence": "中低"
   },
   {
     "id": "role91-91",
@@ -2455,17 +2461,20 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "狼人/特殊",
+    "faction": "村民/神职",
     "kind": "角色",
     "summary": "根据白天投票结果触发夜间追击。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；同名角色/平台版本差异待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "langrensha-roles-2021",
+      "2113-role-catalog",
+      "wikiversity-roles"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "PandaKill版本与投票阶段单票触发版本存在细节差异。",
+    "confidence": "中低"
   },
   {
     "id": "role92-92",
@@ -2476,18 +2485,21 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "狼人/特殊",
+    "faction": "村民/神职",
     "kind": "角色",
     "summary": "夜间指定玩家，使其次日无法发言。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；同名角色/平台版本差异待核验",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "downjoy-lrsgf-database"
+      "downjoy-lrsgf-database",
+      "wikiversity-mute-elder",
+      "2113-role-catalog",
+      "langrensha-roles-2021"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "禁言长老只限制发言；勿与禁票长老混淆。",
+    "confidence": "中低"
   },
   {
     "id": "role93-93",
@@ -2501,15 +2513,17 @@
     "faction": "狼人",
     "kind": "角色",
     "summary": "通常不参与狼队夜间沟通，可能隐藏在验人结果中。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；同名角色/平台版本差异待核验",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "downjoy-lrsgf-database"
+      "downjoy-lrsgf-database",
+      "wikiversity-hidden-wolf",
+      "2113-role-catalog"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "隐狼各版本在是否参与狼队行动、是否有刀权及狼队出局后的结算不同。",
+    "confidence": "中低"
   },
   {
     "id": "role94-94",
@@ -2523,14 +2537,16 @@
     "faction": "可变",
     "kind": "角色",
     "summary": "开局选择支持对象，胜利条件随其变化。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；同名角色/平台版本差异待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "langrensha-roles-2021",
+      "lanke-classic-templates"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "支持胜利条件与认父判定阵营为不同版本。",
+    "confidence": "中低"
   },
   {
     "id": "role95-95",
@@ -2544,14 +2560,16 @@
     "faction": "第三方",
     "kind": "角色",
     "summary": "对狼刀具有特殊抗性，但可能被特定查验击杀。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；同名角色/平台版本差异待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "langrensha-roles-2021",
+      "wikiversity-roles"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "仓鼠/仓鼠人是第三方角色；具体伤害免疫范围以来源为准。",
+    "confidence": "中低"
   },
   {
     "id": "role96-96",
@@ -2565,14 +2583,18 @@
     "faction": "狼人",
     "kind": "角色",
     "summary": "与狼队行动，并拥有额外查验或夜间防护能力。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；同名角色/平台版本差异待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "langrensha-roles-2021",
+      "2113-role-catalog",
+      "wikiversity-demon",
+      "lrs-fandom-wolf-faction"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "恶魔有狼阵营PandaKill版本和独立第三方版本，必须区分。",
+    "confidence": "中低"
   },
   {
     "id": "role97-97",
@@ -2586,14 +2608,15 @@
     "faction": "狼人",
     "kind": "角色",
     "summary": "具有特殊查验或夜间行动规则，平台版本差异较大。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；同名角色/平台版本差异待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "lrs-fandom-wolf-faction"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "凹呜雪狼是隐狼变体，但不等于所有隐狼版本。",
+    "confidence": "中低"
   },
   {
     "id": "role98-98",
@@ -2604,17 +2627,18 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "村民/特殊",
+    "faction": "村民/神职",
     "kind": "角色",
     "summary": "向玩家提供一次额外技能交易。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；同名角色/平台版本差异待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "wikiversity-black-market-merchant"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "黑市商人与奇迹商人技能礼物和幸运儿可用时间不同。",
+    "confidence": "中低"
   },
   {
     "id": "role99-99",
@@ -2625,38 +2649,42 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "第三方",
+    "faction": "村民/神职",
     "kind": "角色",
     "summary": "依据好人阵营死亡数量或尾巴状态触发胜负。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；同名角色/平台版本差异待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "lanke-classic-templates",
+      "233leyuan-nine-tailed-fox"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "九尾妖狐是尾巴计数型好人神职；与妖狐、咒狐分别建档。",
+    "confidence": "中低"
   },
   {
     "id": "role100-100",
     "name": "名媛",
     "aliases": [
-      "Socialite"
+      "Socialite",
+      "摄梦人"
     ],
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "特殊",
+    "faction": "村民/神职",
     "kind": "角色",
     "summary": "通过指定目标形成特殊保护或死亡联动。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；同名角色/平台版本差异待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "wikiversity-dreamwalker"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "名媛在部分资料中是摄梦人的别称；与网易手游摄梦人保留独立来源记录。",
+    "confidence": "中低"
   },
   {
     "id": "role101-101",

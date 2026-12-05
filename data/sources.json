@@ -892,5 +892,71 @@
     "authorityLevel": "community-article",
     "publishedAt": "2021-03-30",
     "verifiedAt": "2026-12-06"
+  },
+  {
+    "id": "wikiversity-wolf-king",
+    "name": "维基学院：狼人杀角色·狼王",
+    "url": "https://zh.wikiversity.org/wiki/狼人殺/遊戲角色/狼王",
+    "type": "社区百科"
+  },
+  {
+    "id": "wikiversity-white-wolf-king",
+    "name": "维基学院：狼人杀角色·白狼王",
+    "url": "https://zh.wikiversity.org/wiki/狼人殺/遊戲角色/白狼王",
+    "type": "社区百科"
+  },
+  {
+    "id": "wikiversity-wolf-beauty",
+    "name": "维基学院：狼人杀角色·狼美人",
+    "url": "https://zh.wikiversity.org/wiki/狼人殺/遊戲角色/狼美人",
+    "type": "社区百科"
+  },
+  {
+    "id": "wikiversity-hidden-wolf",
+    "name": "维基学院：狼人杀角色·隐狼",
+    "url": "https://zh.wikiversity.org/wiki/狼人殺/遊戲角色/隱狼",
+    "type": "社区百科"
+  },
+  {
+    "id": "wikiversity-mute-elder",
+    "name": "维基学院：狼人杀角色·禁言长老",
+    "url": "https://zh.wikiversity.org/wiki/狼人殺/遊戲角色/禁言長老",
+    "type": "社区百科"
+  },
+  {
+    "id": "wikiversity-black-market-merchant",
+    "name": "维基学院：狼人杀角色·黑市商人",
+    "url": "https://zh.wikiversity.org/wiki/狼人殺/遊戲角色/黑市商人",
+    "type": "社区百科"
+  },
+  {
+    "id": "wikiversity-dreamwalker",
+    "name": "维基学院：狼人杀角色·摄梦人（又称名媛）",
+    "url": "https://zh.wikiversity.org/zh-cn/狼人殺/遊戲角色/攝夢人",
+    "type": "社区百科"
+  },
+  {
+    "id": "wikiversity-demon",
+    "name": "维基学院：狼人杀角色·恶魔",
+    "url": "https://zh.wikiversity.org/wiki/狼人殺/遊戲角色/惡魔",
+    "type": "社区百科"
+  },
+  {
+    "id": "lrs-fandom-wolf-faction",
+    "name": "狼人杀百科 Fandom：狼人阵营角色与雪狼变体",
+    "url": "https://lrs.fandom.com/zh/wiki/狼人陣營?variant=zh-my",
+    "type": "玩家维护百科"
+  },
+  {
+    "id": "lanke-classic-templates",
+    "name": "烂柯游艺社：《狼人杀角色全册》经典版型（v2.0.1）",
+    "url": "https://lanke.fun/classic-templates/",
+    "type": "社区规则全册"
+  },
+  {
+    "id": "233leyuan-nine-tailed-fox",
+    "name": "233乐园：九尾妖狐尾巴机制与技能说明",
+    "url": "https://www.233leyuan.com/post-detail/1961468585311720420",
+    "type": "社区转载与玩法说明"
   }
 ]

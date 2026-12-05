@@ -1127,7 +1127,7 @@
         "asmodee-pact",
         "asmodee-pact-rulebook"
       ],
-      "notes": "《Le Pacte》是基础版、《Nouvelle Lune》、《Le Village》和《Personnages》的整合合集，不作为新增角色扩展。官方产品页统计33种不同角色、47张角色卡、29枚可见角色标记、36张事件卡和14栋建筑。角色首次来源沿用各扩展；白狼去重；公开职业标记另列，不并入33种不同角色。 逐角色卡面索引：33种角色对应47张角色卡，规则书页码与重复卡数量已逐项登记。规则书另列1枚警长标记（公开职位标记，不计入33种角色或47张角色卡）；公告员虽为公开职位，仍有1张奖励职位卡并列入33种组件角色映射。",
+      "notes": "《Le Pacte》是基础版、《Nouvelle Lune》、《Le Village》和《Personnages》的整合合集，不作为新增角色扩展。官方产品页统计33种不同角色、47张角色卡、29枚可见角色标记、36张事件卡和14栋建筑。角色首次来源沿用各扩展；白狼去重；公开职业标记另列，不并入33种不同角色。 逐角色卡面索引：已按规则书原始分类拆分为7组，33种角色对应47张角色卡；每项登记法文名称、对应角色ID、实体卡张数和角色规则页码。规则书另列1枚队长（Capitaine）牌块（不计入33种不同角色或47张角色卡）；公告员虽为公开职位，仍有1张奖励职位卡并列入33种组件角色映射。",
       "displayOrder": 5,
       "secretRoleIds": [
         "role1-1",
@@ -1191,7 +1191,8 @@
             "role6-6",
             "role7-7",
             "role8-8"
-          ]
+          ],
+          "cardCount": 19
         },
         {
           "label": "《新月》五个新增角色",
@@ -1201,7 +1202,8 @@
             "role12-12",
             "role13-13",
             "role14-14"
-          ]
+          ],
+          "cardCount": 5
         },
         {
           "label": "《村庄》历史规则书角色",
@@ -1209,7 +1211,8 @@
             "role15-15",
             "role16-16",
             "role17-17"
-          ]
+          ],
+          "cardCount": 3
         },
         {
           "label": "《Personnages》首次引入的15个主角色",
@@ -1229,14 +1232,16 @@
             "role37-37",
             "role38-38",
             "role39-39"
-          ]
+          ],
+          "cardCount": 18
         },
         {
           "label": "《新月》奖励角色/公开职位",
           "ids": [
             "role40-40",
             "role41-41"
-          ]
+          ],
+          "cardCount": 2
         }
       ],
       "roleAppearances": [
@@ -1801,7 +1806,305 @@
           ]
         }
       ],
-      "componentCountUnit": "张"
+      "componentCountUnit": "张",
+      "cardInventoryGroups": [
+        {
+          "id": "werewolves",
+          "label": "狼人阵营",
+          "originalLabel": "Les Loups-Garous",
+          "listPage": 4,
+          "cards": [
+            {
+              "roleId": "role2-2",
+              "originalName": "Simples Loups-Garous",
+              "count": 4,
+              "page": 8
+            },
+            {
+              "roleId": "role38-38",
+              "originalName": "Grand-Méchant-Loup",
+              "count": 1,
+              "page": 8
+            },
+            {
+              "roleId": "role39-39",
+              "originalName": "L’Infect Père des Loups",
+              "count": 1,
+              "page": 8
+            }
+          ],
+          "roleCount": 3,
+          "cardCount": 6
+        },
+        {
+          "id": "ambiguous",
+          "label": "模糊阵营／可改变身份",
+          "originalLabel": "Les ambigus",
+          "listPage": 4,
+          "cards": [
+            {
+              "roleId": "role7-7",
+              "originalName": "Voleur",
+              "count": 1,
+              "page": 13
+            },
+            {
+              "roleId": "role34-34",
+              "originalName": "Servante Dévouée",
+              "count": 1,
+              "page": 13
+            },
+            {
+              "roleId": "role33-33",
+              "originalName": "Comédien",
+              "count": 1,
+              "page": 13
+            },
+            {
+              "roleId": "role36-36",
+              "originalName": "Enfant Sauvage",
+              "count": 1,
+              "page": 14
+            },
+            {
+              "roleId": "role37-37",
+              "originalName": "Chien-Loup",
+              "count": 1,
+              "page": 14
+            }
+          ],
+          "roleCount": 5,
+          "cardCount": 5
+        },
+        {
+          "id": "villagers",
+          "label": "村民阵营",
+          "originalLabel": "Les villageois",
+          "listPage": 4,
+          "cards": [
+            {
+              "roleId": "role1-1",
+              "originalName": "Simples Villageois",
+              "count": 9,
+              "page": 9
+            },
+            {
+              "roleId": "role25-25",
+              "originalName": "Villageois - Villageois",
+              "count": 1,
+              "page": 9,
+              "note": "一张卡的正反两面均采用普通村民图案，不是两张卡。"
+            },
+            {
+              "roleId": "role3-3",
+              "originalName": "Voyante",
+              "count": 1,
+              "page": 9
+            },
+            {
+              "roleId": "role6-6",
+              "originalName": "Cupidon",
+              "count": 1,
+              "page": 9
+            },
+            {
+              "roleId": "role4-4",
+              "originalName": "Sorcière",
+              "count": 1,
+              "page": 9
+            },
+            {
+              "roleId": "role5-5",
+              "originalName": "Chasseur",
+              "count": 1,
+              "page": 10
+            },
+            {
+              "roleId": "role8-8",
+              "originalName": "Petite Fille",
+              "count": 1,
+              "page": 10
+            },
+            {
+              "roleId": "role12-12",
+              "originalName": "Salvateur",
+              "count": 1,
+              "page": 10
+            },
+            {
+              "roleId": "role13-13",
+              "originalName": "Ancien",
+              "count": 1,
+              "page": 10
+            },
+            {
+              "roleId": "role11-11",
+              "originalName": "Bouc Émissaire",
+              "count": 1,
+              "page": 10
+            },
+            {
+              "roleId": "role10-10",
+              "originalName": "Idiot du Village",
+              "count": 1,
+              "page": 11
+            }
+          ],
+          "roleCount": 11,
+          "cardCount": 19
+        },
+        {
+          "id": "solitaires",
+          "label": "独立胜利目标角色",
+          "originalLabel": "Les solitaires",
+          "listPage": 4,
+          "cards": [
+            {
+              "roleId": "role17-17",
+              "originalName": "Loup-Garou Blanc",
+              "count": 1,
+              "page": 15
+            },
+            {
+              "roleId": "role14-14",
+              "originalName": "Joueur de Flûte",
+              "count": 1,
+              "page": 15
+            },
+            {
+              "roleId": "role28-28",
+              "originalName": "Ange",
+              "count": 1,
+              "page": 15
+            },
+            {
+              "roleId": "role35-35",
+              "originalName": "Abominable Sectaire",
+              "count": 1,
+              "page": 15
+            }
+          ],
+          "roleCount": 4,
+          "cardCount": 4
+        },
+        {
+          "id": "personnages",
+          "label": "《Personnages》扩展角色",
+          "originalLabel": "Personnages",
+          "listPage": 5,
+          "cards": [
+            {
+              "roleId": "role26-26",
+              "originalName": "Deux Sœurs",
+              "count": 2,
+              "page": 11
+            },
+            {
+              "roleId": "role27-27",
+              "originalName": "Trois Frères",
+              "count": 3,
+              "page": 11
+            },
+            {
+              "roleId": "role31-31",
+              "originalName": "Renard",
+              "count": 1,
+              "page": 11
+            },
+            {
+              "roleId": "role32-32",
+              "originalName": "Montreur d’Ours",
+              "count": 1,
+              "page": 12
+            },
+            {
+              "roleId": "role29-29",
+              "originalName": "Juge Bègue",
+              "count": 1,
+              "page": 12
+            },
+            {
+              "roleId": "role30-30",
+              "originalName": "Chevalier à l’Épée Rouillée",
+              "count": 1,
+              "page": 12
+            }
+          ],
+          "roleCount": 6,
+          "cardCount": 9
+        },
+        {
+          "id": "village",
+          "label": "《村庄》扩展角色",
+          "originalLabel": "Les personnages du Village",
+          "listPage": 5,
+          "cards": [
+            {
+              "roleId": "role15-15",
+              "originalName": "Pyromane",
+              "count": 1,
+              "page": 18
+            },
+            {
+              "roleId": "role16-16",
+              "originalName": "Corbeau",
+              "count": 1,
+              "page": 19
+            }
+          ],
+          "roleCount": 2,
+          "cardCount": 2
+        },
+        {
+          "id": "new-moon",
+          "label": "《新月》奖励角色与职位",
+          "originalLabel": "Les personnages de Nouvelle Lune",
+          "listPage": 5,
+          "cards": [
+            {
+              "roleId": "role40-40",
+              "originalName": "Gitane (sans Philtre)",
+              "count": 1,
+              "page": 23,
+              "note": "奖励角色，依赖《新月》事件卡系统。"
+            },
+            {
+              "roleId": "role41-41",
+              "originalName": "Garde Champêtre",
+              "count": 1,
+              "page": 23,
+              "note": "公开荣誉职位卡，不是秘密身份；仍计入47张角色卡。"
+            }
+          ],
+          "roleCount": 2,
+          "cardCount": 2
+        }
+      ],
+      "cardInventorySummary": {
+        "uniqueRoleCount": 33,
+        "totalCards": 47,
+        "groupCount": 7,
+        "sourceIds": [
+          "asmodee-pact-rulebook",
+          "asmodee-fr-pact"
+        ],
+        "verifiedPages": "4-5; individual role pages 8-23"
+      },
+      "excludedComponents": [
+        {
+          "id": "captain-tile",
+          "name": "队长标记",
+          "originalName": "Capitaine",
+          "componentType": "honorary-position-tile",
+          "count": 1,
+          "unit": "枚",
+          "rulebookPage": 12,
+          "sourceIds": [
+            "asmodee-pact-rulebook"
+          ],
+          "note": "规则书清单明确写作1 tuile（牌块/标记），不属于47张角色卡，也不计入33种不同角色。"
+        }
+      ]
     },
     {
       "id": "miller-best-of",

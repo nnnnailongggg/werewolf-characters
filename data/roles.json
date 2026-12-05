@@ -369,7 +369,7 @@
     "related": [
       "role42-42"
     ],
-    "notes": "白狼与国内狼人杀“白狼王”不是同一身份。2009版规则书列有白狼角色牌；Asmodee法国现行商品页仅列乌鸦和纵火狂两张新增特殊角色，白狼可能涉及旧版或大盒套装差异。",
+    "notes": "白狼与国内狼人杀“白狼王”不是同一身份。2009版规则书列有白狼角色牌；Asmodee法国现行商品页仅列乌鸦和纵火狂两张新增特殊角色，白狼可能涉及旧版或大盒套装差异。 2009版《村庄》规则书将其列为村庄角色；2021版官方《Characters》规则书也收录白狼角色，属于跨盒装再收录，不应重复计为新角色。",
     "confidence": "高"
   },
   {
@@ -548,15 +548,18 @@
     "faction": "村民阵营",
     "kind": "普通身份",
     "summary": "身份牌正反面均为村民标识，用于表达其无可争议的村民身份。",
-    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "status": "2021版官方《Characters》规则书已核验；中文译名与其他地区变体另行标注",
     "sourceIds": [
       "asmodee-characters",
       "wikiversity-roles",
-      "pact-rulebook"
+      "pact-rulebook",
+      "asmodee-fr-personnages",
+      "asmodee-characters-rulebook-en",
+      "asmodee-pact-rulebook"
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "中低"
+    "confidence": "高"
   },
   {
     "id": "role26-26",
@@ -570,15 +573,18 @@
     "faction": "村民阵营",
     "kind": "特殊",
     "summary": "两名角色在首夜互相确认；部分规则允许夜间协商投票对象。",
-    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "status": "2021版官方《Characters》规则书已核验；中文译名与其他地区变体另行标注",
     "sourceIds": [
       "asmodee-characters",
       "wikiversity-roles",
-      "pact-rulebook"
+      "pact-rulebook",
+      "asmodee-fr-personnages",
+      "asmodee-characters-rulebook-en",
+      "asmodee-pact-rulebook"
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "中低"
+    "confidence": "高"
   },
   {
     "id": "role27-27",
@@ -592,15 +598,18 @@
     "faction": "村民阵营",
     "kind": "特殊",
     "summary": "三名角色在首夜互相确认；后续可能共同决定投票对象。",
-    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "status": "2021版官方《Characters》规则书已核验；中文译名与其他地区变体另行标注",
     "sourceIds": [
       "asmodee-characters",
       "wikiversity-roles",
-      "pact-rulebook"
+      "pact-rulebook",
+      "asmodee-fr-personnages",
+      "asmodee-characters-rulebook-en",
+      "asmodee-pact-rulebook"
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "中低"
+    "confidence": "高"
   },
   {
     "id": "role28-28",
@@ -614,15 +623,18 @@
     "faction": "独立/第三方",
     "kind": "第三方",
     "summary": "若在首个白天或首夜被淘汰，可能达成独立胜利条件。",
-    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "status": "2021版官方《Characters》规则书已核验；中文译名与其他地区变体另行标注",
     "sourceIds": [
       "asmodee-characters",
       "wikiversity-roles",
-      "pact-rulebook"
+      "pact-rulebook",
+      "asmodee-fr-personnages",
+      "asmodee-characters-rulebook-en",
+      "asmodee-pact-rulebook"
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "中低"
+    "confidence": "高"
   },
   {
     "id": "role29-29",
@@ -636,15 +648,18 @@
     "faction": "村民阵营",
     "kind": "神职",
     "summary": "可在满足条件时触发额外一轮投票。",
-    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "status": "2021版官方《Characters》规则书已核验；中文译名与其他地区变体另行标注",
     "sourceIds": [
       "asmodee-characters",
       "wikiversity-roles",
-      "pact-rulebook"
+      "pact-rulebook",
+      "asmodee-fr-personnages",
+      "asmodee-characters-rulebook-en",
+      "asmodee-pact-rulebook"
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "中低"
+    "confidence": "高"
   },
   {
     "id": "role30-30",
@@ -658,15 +673,18 @@
     "faction": "村民阵营",
     "kind": "神职",
     "summary": "被狼人袭击后，可能使相邻狼人延迟死亡。",
-    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "status": "2021版官方《Characters》规则书已核验；中文译名与其他地区变体另行标注",
     "sourceIds": [
       "asmodee-characters",
       "wikiversity-roles",
-      "pact-rulebook"
+      "pact-rulebook",
+      "asmodee-fr-personnages",
+      "asmodee-characters-rulebook-en",
+      "asmodee-pact-rulebook"
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "中低"
+    "confidence": "高"
   },
   {
     "id": "role31-31",
@@ -680,15 +698,18 @@
     "faction": "村民阵营",
     "kind": "神职",
     "summary": "夜间检查相邻座位组合中是否存在狼人；失败后可能失去能力。",
-    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "status": "2021版官方《Characters》规则书已核验；中文译名与其他地区变体另行标注",
     "sourceIds": [
       "asmodee-characters",
       "wikiversity-roles",
-      "pact-rulebook"
+      "pact-rulebook",
+      "asmodee-fr-personnages",
+      "asmodee-characters-rulebook-en",
+      "asmodee-pact-rulebook"
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "中低"
+    "confidence": "高"
   },
   {
     "id": "role32-32",
@@ -702,15 +723,18 @@
     "faction": "村民阵营",
     "kind": "神职",
     "summary": "根据相邻玩家的阵营状态向村庄提供提示。",
-    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "status": "2021版官方《Characters》规则书已核验；中文译名与其他地区变体另行标注",
     "sourceIds": [
       "asmodee-characters",
       "wikiversity-roles",
-      "pact-rulebook"
+      "pact-rulebook",
+      "asmodee-fr-personnages",
+      "asmodee-characters-rulebook-en",
+      "asmodee-pact-rulebook"
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "中低"
+    "confidence": "高"
   },
   {
     "id": "role33-33",
@@ -724,15 +748,18 @@
     "faction": "可变阵营",
     "kind": "特殊",
     "summary": "从预先准备的角色能力中临时获得一种能力。",
-    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "status": "2021版官方《Characters》规则书已核验；中文译名与其他地区变体另行标注",
     "sourceIds": [
       "asmodee-characters",
       "wikiversity-roles",
-      "pact-rulebook"
+      "pact-rulebook",
+      "asmodee-fr-personnages",
+      "asmodee-characters-rulebook-en",
+      "asmodee-pact-rulebook"
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "中低"
+    "confidence": "高"
   },
   {
     "id": "role34-34",
@@ -746,15 +773,18 @@
     "faction": "村民阵营",
     "kind": "特殊",
     "summary": "在特定投票结算节点可继承被处决者的身份或能力。",
-    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "status": "2021版官方《Characters》规则书已核验；中文译名与其他地区变体另行标注",
     "sourceIds": [
       "asmodee-characters",
       "wikiversity-roles",
-      "pact-rulebook"
+      "pact-rulebook",
+      "asmodee-fr-personnages",
+      "asmodee-characters-rulebook-en",
+      "asmodee-pact-rulebook"
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "中低"
+    "confidence": "高"
   },
   {
     "id": "role35-35",
@@ -768,15 +798,18 @@
     "faction": "独立/第三方",
     "kind": "第三方",
     "summary": "依据开局划分的群体完成独立胜利目标。",
-    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "status": "2021版官方《Characters》规则书已核验；中文译名与其他地区变体另行标注",
     "sourceIds": [
       "asmodee-characters",
       "wikiversity-roles",
-      "pact-rulebook"
+      "pact-rulebook",
+      "asmodee-fr-personnages",
+      "asmodee-characters-rulebook-en",
+      "asmodee-pact-rulebook"
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "中低"
+    "confidence": "高"
   },
   {
     "id": "role36-36",
@@ -790,15 +823,18 @@
     "faction": "可变阵营",
     "kind": "特殊",
     "summary": "开局选择榜样；榜样死亡后可能转变为狼人阵营。",
-    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "status": "2021版官方《Characters》规则书已核验；中文译名与其他地区变体另行标注",
     "sourceIds": [
       "asmodee-characters",
       "wikiversity-roles",
-      "pact-rulebook"
+      "pact-rulebook",
+      "asmodee-fr-personnages",
+      "asmodee-characters-rulebook-en",
+      "asmodee-pact-rulebook"
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "中低"
+    "confidence": "高"
   },
   {
     "id": "role37-37",
@@ -812,15 +848,18 @@
     "faction": "可变阵营",
     "kind": "特殊",
     "summary": "开局选择加入村民一侧或狼人一侧。",
-    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "status": "2021版官方《Characters》规则书已核验；中文译名与其他地区变体另行标注",
     "sourceIds": [
       "asmodee-characters",
       "wikiversity-roles",
-      "pact-rulebook"
+      "pact-rulebook",
+      "asmodee-fr-personnages",
+      "asmodee-characters-rulebook-en",
+      "asmodee-pact-rulebook"
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "中低"
+    "confidence": "高"
   },
   {
     "id": "role38-38",
@@ -834,15 +873,18 @@
     "faction": "狼人阵营",
     "kind": "狼人",
     "summary": "在普通狼刀之外拥有额外袭击能力，发动条件受狼队存活情况限制。",
-    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "status": "2021版官方《Characters》规则书已核验；中文译名与其他地区变体另行标注",
     "sourceIds": [
       "asmodee-characters",
       "wikiversity-roles",
-      "pact-rulebook"
+      "pact-rulebook",
+      "asmodee-fr-personnages",
+      "asmodee-characters-rulebook-en",
+      "asmodee-pact-rulebook"
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "中低"
+    "confidence": "高"
   },
   {
     "id": "role39-39",
@@ -856,59 +898,71 @@
     "faction": "狼人阵营",
     "kind": "狼人",
     "summary": "可在特定夜晚感染或转化袭击目标。",
-    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "status": "2021版官方《Characters》规则书已核验；中文译名与其他地区变体另行标注",
     "sourceIds": [
       "asmodee-characters",
       "wikiversity-roles",
-      "pact-rulebook"
+      "pact-rulebook",
+      "asmodee-fr-personnages",
+      "asmodee-characters-rulebook-en",
+      "asmodee-pact-rulebook"
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "中低"
+    "confidence": "高"
   },
   {
     "id": "role40-40",
     "name": "吉普赛人",
     "aliases": [
-      "Gypsy"
+      "Gypsy",
+      "The Gypsy",
+      "La Gitane (sans Philtre)",
+      "吉普赛女郎"
     ],
     "sourceGroup": "米勒山谷狼人",
-    "sourcePack": "特殊身份扩展/角色扩展",
-    "version": "特殊身份扩展/角色扩展",
+    "sourcePack": "新月扩展/奖励角色",
+    "version": "《新月》事件卡配套奖励角色；《Personnages》盒装附赠卡",
     "faction": "村民阵营",
     "kind": "特殊",
     "summary": "与灵媒/新月事件机制有关，具体行动依版本。",
-    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "status": "2021版官方《Characters》规则书已核验；《新月》奖励角色，依赖灵媒卡",
     "sourceIds": [
-      "asmodee-characters",
-      "wikiversity-roles",
-      "pact-rulebook"
+      "asmodee-newmoon",
+      "asmodee-fr-newmoon",
+      "asmodee-characters-rulebook-en",
+      "asmodee-pact-rulebook",
+      "wikiversity-roles"
     ],
     "related": [],
-    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "中低"
+    "notes": "这是《新月》配套的奖励角色，不计入《Personnages》16个主角色；《Personnages》盒装为新月持有者附赠此角色卡。不得与国内同名变体混用。",
+    "confidence": "高"
   },
   {
     "id": "role41-41",
     "name": "公告员",
     "aliases": [
-      "Town Crier"
+      "Town Crier",
+      "Garde Champêtre",
+      "乡村公告员"
     ],
     "sourceGroup": "米勒山谷狼人",
-    "sourcePack": "新月扩展/奖励角色",
-    "version": "特殊身份扩展/角色扩展",
-    "faction": "村民阵营",
-    "kind": "特殊",
-    "summary": "与警长及事件公告机制有关，需配合新月事件。",
-    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "sourcePack": "新月扩展/奖励职位",
+    "version": "《新月》事件卡配套奖励职位；《Personnages》盒装附赠卡",
+    "faction": "公共职位（叠加于秘密身份）",
+    "kind": "公开职位",
+    "summary": "警长可公开任命另一名玩家担任公告员；公告员在清晨宣读一张事件卡并执行其效果。",
+    "status": "2021版官方《Characters》规则书已核验；公开职位，不是独立秘密身份",
     "sourceIds": [
-      "asmodee-characters",
-      "wikiversity-roles",
-      "pact-rulebook"
+      "asmodee-newmoon",
+      "asmodee-fr-newmoon",
+      "asmodee-characters-rulebook-en",
+      "asmodee-pact-rulebook",
+      "wikiversity-roles"
     ],
     "related": [],
-    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "中低"
+    "notes": "公告员是警长授予的公开附加职位，不是独立秘密身份牌；不能与警长由同一玩家兼任。需要《新月》事件卡。",
+    "confidence": "高"
   },
   {
     "id": "role42-42",

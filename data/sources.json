@@ -518,5 +518,37 @@
     "url": "https://www.zygomatic-games.com/fr/game/les-loups-garous-de-thiercelieux-personnages/",
     "note": "官方当前产品页列出24张角色牌和1本规则书；角色归属仍以对应规则书及奖励卡说明区分。",
     "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "zygomatic-base-rulebook",
+    "name": "Zygomatic 官方：基础版法文规则书 PDF",
+    "type": "官方出版方原始规则书",
+    "url": "https://cdn.svc.asmodee.net/production-zygomatic/uploads/2025/03/Loups-Garous-de-Thiercelieux-Regles-du-jeu.pdf",
+    "note": "从Zygomatic官方基础版产品页“Les règles”下载入口链接。第2页为基础版角色卡图像总览，可用于核对原版角色插画；预览由出版方PDF在线提供，本站不下载或托管。",
+    "rightsStatus": "official-publisher-pdf-embed",
+    "displayPolicy": "external-pdf-embed-and-link",
+    "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "asmodee-newmoon-rulebook-2020",
+    "name": "Asmodee 官方：《Nouvelle Lune》法文规则书 PDF（角色插图页）",
+    "type": "官方出版方原始规则书",
+    "url": "https://cdn.svc.asmodee.net/staging-asmodeeca/uploads/2023/07/WerewolvesNewMoon_FR_Rules.pdf",
+    "note": "官方规则书第23页列出五个新月角色图标；第24—28页分别展示白痴、长老、替罪羊、守卫和吹笛者的角色插图。此处嵌入的是出版方在线PDF页面，不复制或托管图片。",
+    "rightsStatus": "official-publisher-pdf-embed",
+    "displayPolicy": "external-pdf-embed-and-link",
+    "verifiedAt": "2026-12-05",
+    "verifiedPages": "23-28"
+  },
+  {
+    "id": "zygomatic-newmoon-components-image",
+    "name": "Zygomatic 官方：《Nouvelle Lune》盒装组件图（五枚圆形贴纸）",
+    "type": "官方出版方商品组件图",
+    "url": "https://www.zygomatic-games.com/fr/game/les-loups-garous-de-thiercelieux-nouvelle-lune/",
+    "imageUrl": "https://cdn.svc.asmodee.net/production-zygomatic/uploads/image-converter/2026/05/Loups-Garous-de-Thiercelieux-Nouvelle-Lune-contenu-du-jeu.webp",
+    "note": "官方商品组件照片，展示五枚圆形角色贴纸、事件卡与其他组件；用于确认新月角色是贴纸组件，不是五张独立长方形角色卡。本站只链接出版方原图，不复制或托管。",
+    "rightsStatus": "official-source-link-only",
+    "displayPolicy": "source-link-only",
+    "verifiedAt": "2026-12-05"
   }
 ]

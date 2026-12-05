@@ -319,6 +319,50 @@ function renderPersonnagesCardReference(reference, roles, sources) {
     '<p class="base-card-reference-foot">映射原则：Playin两张拼图只用于定位插画格，不代表完整卡牌扫描；白狼按《村庄》首次归属保留；吉普赛人与公告员作为《新月》奖励卡/职位分列。所有未获明确许可的图片只提供站外链接。</p>';
 }
 
+
+function renderSpecialRoleImageReference(reference, roles, sources) {
+  const container = $("#special-role-image-reference-content");
+  if (!container) return;
+  const roleById = new Map(roles.map(role => [role.id,role]));
+  const sourceById = new Map(sources.map(source => [source.id,source]));
+  const renderReference = item => {
+    const source = sourceById.get(item.sourceId);
+    if (!source) return "";
+    const rawUrl = safeUrl(source.url);
+    const pageUrl = rawUrl && Number.isInteger(Number(item.page))
+      ? rawUrl.split("#")[0] + "#page=" + Number(item.page)
+      : rawUrl;
+    const meta = [
+      item.referenceType || "资料线索",
+      Number.isInteger(Number(item.page)) ? "PDF第" + Number(item.page) + "页" : "",
+      imageRightsLabel(source)
+    ].filter(Boolean).join(" · ");
+    return '<article class="special-role-reference-item">' +
+      '<div class="special-role-reference-top"><strong>' + escapeHTML(item.label || source.name) + '</strong><small>' + escapeHTML(meta) + '</small></div>' +
+      '<p>' + escapeHTML(item.note || source.note || "") + '</p>' +
+      '<div class="special-role-reference-links">' +
+        (pageUrl ? '<a href="' + escapeHTML(pageUrl) + '" target="_blank" rel="noopener noreferrer">打开来源页 ↗</a>' : '') +
+        (source.imageUrl && safeUrl(source.imageUrl) ? '<a href="' + escapeHTML(safeUrl(source.imageUrl)) + '" target="_blank" rel="noopener noreferrer">站外查看原图 ↗</a>' : '') +
+      '</div></article>';
+  };
+  const cards = (reference.roles || []).map(item => {
+    const role = roleById.get(item.roleId);
+    const refs = (item.references || []).map(renderReference).join("");
+    return '<article class="special-role-reference-card">' +
+      '<div class="special-role-reference-heading"><div><span>' + escapeHTML(item.componentType || "角色") + '</span><h3>' + escapeHTML(role ? role.name : item.name || item.roleId) + '<small>' + escapeHTML(role ? (role.english || "") : "") + '</small></h3></div>' +
+      '<span class="special-role-reference-status">' + escapeHTML(item.statusLabel || item.imageStatus || "") + '</span></div>' +
+      '<p class="special-role-reference-history">' + escapeHTML(item.historyNote || "") + '</p>' +
+      '<p class="special-role-reference-photo-note">' + escapeHTML(item.physicalPhotoNote || "") + '</p>' +
+      '<div class="special-role-reference-list">' + refs + '</div>' +
+      (role ? '<a class="special-role-open" href="role.html?id=' + encodeURIComponent(role.id) + '">打开角色档案 ↗</a>' : '') +
+    '</article>';
+  }).join("");
+  container.innerHTML =
+    '<div class="special-role-reference-policy">' + escapeHTML(reference.summary || "") + '</div>' +
+    '<div class="special-role-reference-grid">' + cards + '</div>' +
+    '<p class="special-role-reference-foot">' + escapeHTML(reference.policy || "") + '</p>';
+}
+
 async function init() {
   try {
     const responses = await Promise.all([
@@ -328,10 +372,11 @@ async function init() {
       fetch("data/image-intake.json"),
       fetch("data/base-card-reference.json"),
       fetch("data/new-moon-card-reference.json"),
-      fetch("data/personnages-card-reference.json")
+      fetch("data/personnages-card-reference.json"),
+      fetch("data/special-role-image-reference.json")
     ]);
     if (responses.some(response => !response.ok)) throw new Error("图片资源数据读取失败");
-    const [roles,sources,details,intake,baseCardReference,newMoonCardReference,personnagesCardReference] = await Promise.all(responses.map(response => response.json()));
+    const [roles,sources,details,intake,baseCardReference,newMoonCardReference,personnagesCardReference,specialRoleImageReference] = await Promise.all(responses.map(response => response.json()));
     inventory = buildInventory(roles,details,sources);
     renderStats(inventory,roles,details);
     render();
@@ -339,6 +384,7 @@ async function init() {
     renderBaseCardReference(baseCardReference,roles,sources);
     renderNewMoonCardReference(newMoonCardReference,roles,sources);
     renderPersonnagesCardReference(personnagesCardReference,roles,sources);
+    renderSpecialRoleImageReference(specialRoleImageReference,roles,sources);
   } catch (error) {
     $("#image-result-count").textContent = "图片来源数据加载失败，请刷新页面重试。";
     $("#image-source-grid").innerHTML = "";

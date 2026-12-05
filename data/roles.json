@@ -1325,7 +1325,8 @@
     "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
     "sourceIds": [
       "bilibili-roles",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "downjoy-lrsgf-database"
     ],
     "related": [],
     "notes": "",
@@ -1464,7 +1465,8 @@
     "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
     "sourceIds": [
       "bilibili-roles",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "downjoy-lrsgf-database"
     ],
     "related": [],
     "notes": "",
@@ -1681,7 +1683,8 @@
     "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
     "sourceIds": [
       "bilibili-roles",
-      "wolfbrothers"
+      "wolfbrothers",
+      "downjoy-lrsgf-database"
     ],
     "related": [],
     "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
@@ -2059,7 +2062,8 @@
     "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "downjoy-lrsgf-database"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -2080,7 +2084,8 @@
     "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "downjoy-lrsgf-database"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -2101,7 +2106,8 @@
     "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "downjoy-lrsgf-database"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -2143,7 +2149,8 @@
     "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "downjoy-lrsgf-database"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -2164,7 +2171,8 @@
     "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "downjoy-lrsgf-database"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -2500,7 +2508,8 @@
     "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "downjoy-lrsgf-database"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -2584,7 +2593,8 @@
     "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "downjoy-lrsgf-database"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -2899,7 +2909,8 @@
     "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "jingcheng-bilibili-20261127"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -2920,7 +2931,8 @@
     "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "jingcheng-bilibili-20261127"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -3490,7 +3502,8 @@
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "jingcheng-guide"
+      "jingcheng-guide",
+      "jingcheng-bilibili-20261127"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
@@ -4089,5 +4102,820 @@
       "firstAppearanceEditionId": "miller-village-2009",
       "recordType": "public-profession-or-marker"
     }
+  },
+  {
+    "id": "role184-184",
+    "name": "觉醒隐狼",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "狼人阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role185-185",
+    "name": "觉醒狼王",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "狼人阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role186-186",
+    "name": "蚀日侍女",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "狼人阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role187-187",
+    "name": "寂夜导师",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "狼人阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role188-188",
+    "name": "狼鸦之爪",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "狼人阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role189-189",
+    "name": "狼巫",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "狼人阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role190-190",
+    "name": "蚀时狼妃",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "狼人阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role191-191",
+    "name": "噩梦之影",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "狼人阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role192-192",
+    "name": "狼人",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "狼人阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role193-193",
+    "name": "狼美人",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "狼人阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
+      "downjoy-lrsgf-database"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role194-194",
+    "name": "隐狼",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "狼人阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
+      "downjoy-lrsgf-database"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role195-195",
+    "name": "狼王",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "狼人阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
+      "downjoy-lrsgf-database"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role196-196",
+    "name": "白狼王",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "狼人阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
+      "downjoy-lrsgf-database"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role197-197",
+    "name": "石像鬼",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "狼人阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role198-198",
+    "name": "恶夜骑士",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "狼人阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role199-199",
+    "name": "赤月使徒",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "狼人阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role200-200",
+    "name": "魔镜少女",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role201-201",
+    "name": "流光伯爵",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role202-202",
+    "name": "白昼学者",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role203-203",
+    "name": "熊",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role204-204",
+    "name": "子狐",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role205-205",
+    "name": "河豚",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role206-206",
+    "name": "白猫",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role207-207",
+    "name": "炼金魔女",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role208-208",
+    "name": "纯白之女",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role209-209",
+    "name": "定序王子",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role210-210",
+    "name": "奇迹商人",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role211-211",
+    "name": "预言家",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role212-212",
+    "name": "女巫",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role213-213",
+    "name": "魔术师",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role214-214",
+    "name": "摄梦人",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role215-215",
+    "name": "猎人",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role216-216",
+    "name": "愚者",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role217-217",
+    "name": "羊驼",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role218-218",
+    "name": "守卫",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role219-219",
+    "name": "骑士",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
+      "downjoy-lrsgf-database"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role220-220",
+    "name": "平民",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role221-221",
+    "name": "乌鸦",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role222-222",
+    "name": "守墓人",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role223-223",
+    "name": "猎魔人",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role224-224",
+    "name": "咒狐",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "第三方阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role225-225",
+    "name": "孤独少女",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "第三方阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role226-226",
+    "name": "丘比特",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "第三方阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role227-227",
+    "name": "千面人",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "第三方阵营",
+    "kind": "角色",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role228-228",
+    "name": "警长",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "网易狼人杀手游",
+    "version": "网易狼人杀手游",
+    "faction": "特殊/附加身份",
+    "kind": "附加身份",
+    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+    "status": "社区图鉴收录；技能与图片版本待核验",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "related": [],
+    "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+    "confidence": "中低"
   }
 ]

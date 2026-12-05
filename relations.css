@@ -84,3 +84,5 @@
 @media(max-width:720px){.relations-main{padding:20px 5vw 55px}.relations-hero{grid-template-columns:1fr;padding-top:10px}.relations-hero-stats{max-width:420px}.relation-controls{grid-template-columns:1fr 1fr;gap:9px}.relation-controls .relation-search{grid-column:1/-1}.relation-graph-panel{padding:13px 11px}.relation-list{grid-template-columns:1fr}.relation-method{grid-template-columns:1fr;gap:5px}.relation-list-heading h2{font-size:21px}.graph-indicator{display:none}}
 
 .focus-secondary-link{display:block;align-self:flex-start;color:#8d8069;font:9px var(--sans);text-decoration:none;border-bottom:1px solid #d7c9ad;padding-bottom:2px}
+
+.relation-status.status-catalogued{border-color:#ccd8d9;background:#eef2f1;color:#5e7880}

@@ -1543,7 +1543,8 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-personnages-2012"
+          "originEditionId": "miller-personnages-2012",
+          "mechanicOriginEditionId": "miller-new-moon-2006"
         },
         {
           "roleId": "role41-41",
@@ -1553,7 +1554,8 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-personnages-2012"
+          "originEditionId": "miller-personnages-2012",
+          "mechanicOriginEditionId": "miller-new-moon-2006"
         }
       ],
       "publicRoleAppearances": [

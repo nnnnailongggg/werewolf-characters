@@ -28,11 +28,15 @@ function imageReferencePanel(detail, sources) {
     .map((id) => sources.find((item) => item.id === id))
     .filter(Boolean);
   const links = refs.map((source) => {
-    const rights = source.rightsStatus === "cc-by-sa-4.0"
-      ? "CC BY-SA 4.0 · 按署名与相同方式共享"
-      : (source.rightsStatus === "all-rights-reserved" || source.rightsStatus === "unverified-default-all-rights-reserved")
-        ? "保留所有权利 · 仅来源链接"
-        : "第三方来源 · 展示许可未核验";
+    const rights = source.rightsStatus === "official-source-link-only"
+      ? "官方出版方素材 · 仅来源链接，不托管"
+      : source.rightsStatus === "third-party-hosted-official-rulebook"
+        ? "官方规则书的第三方托管镜像"
+        : source.rightsStatus === "cc-by-sa-4.0"
+          ? "CC BY-SA 4.0 · 按署名与相同方式共享"
+          : (source.rightsStatus === "all-rights-reserved" || source.rightsStatus === "unverified-default-all-rights-reserved")
+            ? "保留所有权利 · 仅来源链接"
+            : "第三方来源 · 展示许可未核验";
     return '<div class="image-source-item">' +
       '<span>' + escapeHTML(source.name) + '</span>' +
       '<small>' + escapeHTML(rights) + '</small>' +
@@ -44,10 +48,17 @@ function imageReferencePanel(detail, sources) {
   const rolePage = detail.communityImagePage
     ? '<a class="image-source-item" href="' + escapeHTML(detail.communityImagePage) + '" target="_blank" rel="noopener noreferrer"><span>查看该角色的非官方社区参考页</span><small>页面内图片许可需单独核对 ↗</small></a>'
     : "";
-  if (!links && !rolePage) return "";
+  const bestOfRulebook = Number.isInteger(detail.bestOfRulebookPage)
+    ? sources.find((item) => item.id === "playin-bestof-rulebook-mirror")
+    : null;
+  const bestOfPdfPage = bestOfRulebook ? 3 + Math.floor((detail.bestOfRulebookPage - 6) / 2) : null;
+  const bestOfRulebookLink = bestOfRulebook
+    ? '<div class="image-source-item"><span>Best Of规则书原版角色插图</span><small>印刷页码：第' + detail.bestOfRulebookPage + '页；不是独立角色卡正面</small><div class="image-source-actions"><a href="' + escapeHTML(bestOfRulebook.url + '#page=' + bestOfPdfPage) + '" target="_blank" rel="noopener noreferrer">直接打开对应页插图 ↗</a></div></div>'
+    : "";
+  if (!links && !rolePage && !bestOfRulebookLink) return "";
   return '<section class="image-reference-panel"><h3>原版图片来源 <small>IMAGE REFERENCES</small></h3>' +
-    '<p>以下是非官方社区、玩家实拍或第三方零售商的原版图像线索。本站只提供站外来源页和原图链接，不下载、不托管未获许可的图片。</p>' +
-    '<div class="image-source-list">' + links + rolePage + '</div></section>';
+    '<p>以下包括出版方官方组件图、规则书插图及非官方社区/玩家实拍线索。规则书插图不等于实体角色牌正面；本站只提供来源链接，不下载或托管未获许可的图片。</p>' +
+    '<div class="image-source-list">' + links + bestOfRulebookLink + rolePage + '</div></section>';
 }
 
 function imageView(role, detail, sources) {

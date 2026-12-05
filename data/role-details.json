@@ -17,7 +17,15 @@
       "sourceId": "playin-base-cards",
       "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。",
       "rightsStatus": "link-only"
-    }
+    },
+    "imageSourceIds": [
+      "bgg-base-all-cards-user",
+      "ludum-base-card-grid",
+      "jeux2colo-base-card-grid",
+      "fandom-role-image-reference"
+    ],
+    "communityImagePage": "https://werewolves-of-millers-hollow.fandom.com/wiki/Villager",
+    "imageResearchStatus": "已找到非官方原版卡图线索；逐张公开展示许可未确认"
   },
   "role2-2": {
     "overview": "基础版狼人阵营的普通狼人。夜晚与其他狼人共同确认目标并袭击，白天则隐藏真实身份，努力避免被村民投票淘汰。",
@@ -38,7 +46,15 @@
       "sourceId": "playin-base-cards",
       "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。",
       "rightsStatus": "link-only"
-    }
+    },
+    "imageSourceIds": [
+      "bgg-base-all-cards-user",
+      "ludum-base-card-grid",
+      "jeux2colo-base-card-grid",
+      "fandom-role-image-reference"
+    ],
+    "communityImagePage": "https://werewolves-of-millers-hollow.fandom.com/wiki/Werewolf",
+    "imageResearchStatus": "已找到非官方原版卡图线索；逐张公开展示许可未确认"
   },
   "role3-3": {
     "overview": "村民阵营的信息角色。预言家每夜可以查看一名玩家的身份牌，利用获得的信息帮助村庄判断谁是狼人。",
@@ -59,7 +75,15 @@
       "sourceId": "playin-base-cards",
       "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。",
       "rightsStatus": "link-only"
-    }
+    },
+    "imageSourceIds": [
+      "bgg-base-all-cards-user",
+      "ludum-base-card-grid",
+      "jeux2colo-base-card-grid",
+      "fandom-role-image-reference"
+    ],
+    "communityImagePage": "https://werewolves-of-millers-hollow.fandom.com/wiki/Fortune_Teller",
+    "imageResearchStatus": "已找到非官方原版卡图线索；逐张公开展示许可未确认"
   },
   "role4-4": {
     "overview": "村民阵营的药剂角色，拥有一瓶治疗药剂和一瓶毒药。她可以救回狼人当夜袭击的玩家，也可以在夜间毒杀自己怀疑的玩家。",
@@ -80,7 +104,15 @@
       "sourceId": "playin-base-cards",
       "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。",
       "rightsStatus": "link-only"
-    }
+    },
+    "imageSourceIds": [
+      "bgg-base-all-cards-user",
+      "ludum-base-card-grid",
+      "jeux2colo-base-card-grid",
+      "fandom-role-image-reference"
+    ],
+    "communityImagePage": "https://werewolves-of-millers-hollow.fandom.com/wiki/Witch",
+    "imageResearchStatus": "已找到非官方原版卡图线索；逐张公开展示许可未确认"
   },
   "role5-5": {
     "overview": "村民阵营的反击角色。猎人被狼人袭击或被村民投票淘汰时，可以在离场前选择一名玩家一同淘汰。",
@@ -101,7 +133,15 @@
       "sourceId": "playin-base-cards",
       "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。",
       "rightsStatus": "link-only"
-    }
+    },
+    "imageSourceIds": [
+      "bgg-base-all-cards-user",
+      "ludum-base-card-grid",
+      "jeux2colo-base-card-grid",
+      "fandom-role-image-reference"
+    ],
+    "communityImagePage": "https://werewolves-of-millers-hollow.fandom.com/wiki/Hunter",
+    "imageResearchStatus": "已找到非官方原版卡图线索；逐张公开展示许可未确认"
   },
   "role6-6": {
     "overview": "丘比特在准备阶段建立一对情侣关系。情侣会相互牵连：其中一人出局，另一人立即殉情；若情侣跨越阵营，胜利目标也会改变。",
@@ -122,7 +162,15 @@
       "sourceId": "playin-base-cards",
       "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。",
       "rightsStatus": "link-only"
-    }
+    },
+    "imageSourceIds": [
+      "bgg-base-all-cards-user",
+      "ludum-base-card-grid",
+      "jeux2colo-base-card-grid",
+      "fandom-role-image-reference"
+    ],
+    "communityImagePage": "https://werewolves-of-millers-hollow.fandom.com/wiki/Cupid",
+    "imageResearchStatus": "已找到非官方原版卡图线索；逐张公开展示许可未确认"
   },
   "role7-7": {
     "overview": "盗贼是开局可改变身份的特殊角色。主持人需要额外准备两张普通村民牌，分发后把剩余两张牌背面朝上放在桌面中央。",
@@ -143,7 +191,15 @@
       "sourceId": "playin-base-cards",
       "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。",
       "rightsStatus": "link-only"
-    }
+    },
+    "imageSourceIds": [
+      "bgg-base-all-cards-user",
+      "ludum-base-card-grid",
+      "jeux2colo-base-card-grid",
+      "fandom-role-image-reference"
+    ],
+    "communityImagePage": "https://werewolves-of-millers-hollow.fandom.com/wiki/Thief",
+    "imageResearchStatus": "已找到非官方原版卡图线索；逐张公开展示许可未确认"
   },
   "role8-8": {
     "overview": "小女孩可以在狼人夜间行动时冒险偷看，以获取狼队信息。她若被狼人发现，可能直接成为当晚的牺牲者。",
@@ -164,7 +220,15 @@
       "sourceId": "playin-base-cards",
       "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。",
       "rightsStatus": "link-only"
-    }
+    },
+    "imageSourceIds": [
+      "bgg-base-all-cards-user",
+      "ludum-base-card-grid",
+      "jeux2colo-base-card-grid",
+      "fandom-role-image-reference"
+    ],
+    "communityImagePage": "https://werewolves-of-millers-hollow.fandom.com/wiki/Little_Girl",
+    "imageResearchStatus": "已找到非官方原版卡图线索；逐张公开展示许可未确认"
   },
   "role10-10": {
     "overview": "村庄白痴在被村庄投票淘汰时可以公开身份，村民会立即赦免他，让他继续留在游戏中。",

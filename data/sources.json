@@ -828,8 +828,8 @@
     "name": "TableTopFinder：《The Pact》多卡实拍图组",
     "type": "第三方桌游资料聚合页／商品图片线索",
     "url": "https://www.tabletopfinder.eu/nl/boardgame/1155/de-weerwolven-van-wakkerdam-het-pact",
-    "note": "TableTopFinder产品页展示多张《The Pact》图片，其中包含多卡桌面排列照片和整套组件照片，可作为角色卡外观与组件识别线索。页面未注明原摄影者/上传者；图中卡牌语言、具体印次与每张卡的角色对应关系尚未逐项核验。图片权利及卡面插画权利均未确认，本站仅链接来源页，不热链、下载、复制或托管。",
-    "mediaType": "player-photo-card-spread",
+    "note": "已核对TableTopFinder商品页：页面标注《The Pact》，发行年份2014，并展示1张整套组件总览和4张卡牌相关图像。当前可检查到的仅为128px高缩略预览，无法可靠识别33种角色的逐张对应关系；页面未注明上传者/摄影者，卡牌语言、印次、原图分辨率与图像权利均未确认。本站仅提供商品来源页及独立缩略预览外链，不热链、下载、复制或托管。",
+    "mediaType": "unclassified-component-photo",
     "rightsStatus": "unknown",
     "displayPolicy": "source-link-only",
     "verifiedAt": "2026-12-05"
@@ -839,8 +839,8 @@
     "name": "Wiki Loup-Garou：Best Of实体卡面与基础版对照图线索",
     "type": "非官方玩家百科／社区卡面比较线索",
     "url": "https://loupgarou.fandom.com/fr/wiki/Loups-Garous_de_Thiercelieux_%3A_le_Best_of",
-    "note": "该社区条目包含“Différentes cartes dans le Best of”及基础版卡面与Best Of卡面对照的图片段落，可作为寻找Best Of实物卡面照片的线索。当前未能逐张核验图片文件页、原上传者、摄影者、具体印次或卡面插画权利；Fandom文本许可不自动覆盖嵌入图片。本站只保留来源页链接。",
-    "mediaType": "player-photo-card-spread",
+    "note": "Fandom搜索索引可核对该条目列出19种Best Of角色，并包含“Différentes cartes dans le Best of”及基础版与Best Of卡面对照图说明。页面媒体文件因访问限制未能逐张检查，上传者、文件许可、卡面版本和角色映射仍待核验。Fandom社区文本的CC BY-SA声明不自动覆盖嵌入图片；本站只保留来源页链接。",
+    "mediaType": "unclassified-component-photo",
     "rightsStatus": "unverified-nontext",
     "displayPolicy": "source-link-only",
     "verifiedAt": "2026-12-05"

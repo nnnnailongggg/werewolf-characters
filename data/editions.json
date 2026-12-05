@@ -763,7 +763,7 @@
         "playin-characters-montage-1",
         "playin-characters-montage-2"
       ],
-      "notes": "《Personnages》角色关系分为15个首次引入的主角色、白狼跨盒装再收录，以及吉普赛人与公告员两张《新月》奖励卡/职位。公告员是公开职位，不是秘密身份。组件口径按官方来源并列：Zygomatic当前页面列24张角色牌；Asmodee France页面列22张角色卡并另说明2张《新月》奖励卡。白狼首次归属仍记为2009版《村庄》，不重复计为新角色。",
+      "notes": "《Personnages》角色关系分为15个首次引入的主角色、白狼跨盒装再收录，以及吉普赛人与公告员两张《新月》奖励卡/职位。公告员是公开职位，不是秘密身份。组件口径按官方来源并列：Zygomatic当前页面列24张角色牌；Asmodee France页面列22张角色卡并另说明2张《新月》奖励卡。白狼首次归属仍记为2009版《村庄》，不重复计为新角色。 另需保留一个未解决的计数差异：Asmodee France当前产品页使用“16个新增隐藏身份”的表述；本项目按角色ID和2009版《村庄》白狼记录映射为15个首次引入角色+1个白狼跨盒装再收录。没有足够证据解释该差异，故不把白狼重新标成首次新增，也不擅自统一官方表述。",
       "displayOrder": 4,
       "secretRoleIds": [
         "role17-17",
@@ -1032,7 +1032,15 @@
           ]
         }
       ],
-      "componentCountUnit": "张"
+      "componentCountUnit": "张",
+      "lineageCountDiscrepancy": {
+        "projectMappedFirstIntroductions": 15,
+        "crossEditionReprints": 1,
+        "bonusRoleOrPositionRecords": 2,
+        "asmodeeFranceClaimedNewHiddenRoles": 16,
+        "status": "unresolved",
+        "note": "Asmodee France当前产品页称16个新增隐藏身份；本项目按角色ID与既有《村庄》白狼记录映射为15个首次引入角色+白狼再收录。官方用语/计数口径差异暂不解释。"
+      }
     },
     {
       "id": "miller-pact-2014",

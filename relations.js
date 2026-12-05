@@ -8,11 +8,11 @@ const nodeTypeLabels = {
 };
 const groupLabels = {
  identity:"身份叠加",building:"职业与建筑",office:"公共职位",state:"流浪汉与建筑流转",
- ability:"特殊能力互动",protection:"保护与免疫",module:"扩展依赖",edition:"版本收录",provenance:"角色资料归档","provenance-hierarchy":"资料体系分类"
+ ability:"特殊能力互动",protection:"保护与免疫",module:"扩展依赖",edition:"版本收录",provenance:"角色资料归档","provenance-hierarchy":"资料体系分类","role-origin":"角色来源与对应线索"
 };
 const statusLabels = {
  verified:"规则已核验",example:"官方组合示例",conditional:"条件限制",blocked:"明确禁止/不能作用",
- transition:"状态转换",special:"特殊结算",catalogued:"版本收录已核验"
+ transition:"状态转换",special:"特殊结算",catalogued:"版本收录已核验",candidate:"疑似对应，待核验","different-mechanism":"同名但机制不同","community-record":"社区资料记载"
 };
 const typeColors = {
  "secret-role":"#b58b63","public-profession":"#71856d","honorific-position":"#9b8358",
@@ -127,7 +127,8 @@ function renderGraph(){
   const tx=target.x;
   const sy=source.y+source.h/2,ty=target.y+target.h/2;
   const blocked=edge.status==="blocked",example=edge.status==="example",transition=edge.status==="transition"||edge.status==="special";
-  const klass=blocked?"edge-blocked":example?"edge-example":transition?"edge-transition":"";
+  const candidate=edge.status==="candidate",different=edge.status==="different-mechanism",community=edge.status==="community-record";
+  const klass=blocked?"edge-blocked":example?"edge-example":transition?"edge-transition":candidate?"edge-candidate":different?"edge-different":community?"edge-community":"";
   const marker=edge.direction==="both"?"":" marker-end=\"url(#relation-arrow)\"";
   const midX=(sx+tx)/2,midY=(sy+ty)/2;
   return '<g><path class="graph-edge '+klass+'" d="M '+sx+' '+sy+' L '+tx+' '+ty+'"'+marker+'/>' +

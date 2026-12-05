@@ -72,6 +72,8 @@
   "cardArt": [
     {
       "imageId": "art-example-001",
+      "roleId": "对应角色ID",
+      "imageType": "role-card-front",
       "edition": "对应产品/扩展及再版",
       "language": "fr",
       "side": "front",
@@ -85,7 +87,7 @@
 }
 ```
 
-说明：以上仅为字段示例，`example.com` 不是实际图片来源，不得作为真实素材使用。`localPath` 只有在图片文件真实存在且权利状态允许托管时填写。
+说明：以上仅为字段示例，`example.com` 不是实际图片来源，不得作为真实素材使用。只有在图片文件真实存在且权利状态允许托管时填写 `localPath`。运行时展示还要求来源记录与图片记录双方均为明确许可状态，角色ID、图像类型、版本、语言、署名和核验日期齐全，并且图片已存入本站 `assets/cards/`。
 
 ## 5. 来源与核验状态
 

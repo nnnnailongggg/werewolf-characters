@@ -135,7 +135,7 @@
     "type": "非官方零售商商品图（原版卡面拼图）",
     "url": "https://www.play-in.com/fr/produit/298465/les-loups-garous-de-thiercelieux-extension-personnages-2019",
     "imageUrl": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
-    "note": "Playin第三方零售商商品图，展示《Personnages》扩展原版角色卡插画。可直接打开图片核对卡面；图片许可未明确，本站只提供来源页和原图外链，不复制或托管。",
+    "note": "Playin法文商品页角色插画拼图A，共9格，按从左至右、从上至下为：Abominable Sectaire（心怀偏见的阴谋家）、Ange（天使）、Chevalier à l'Épée Rouillée（锈剑骑士）、Chien-loup（狼犬）、Comédien（演员）、Deux Sœurs（两姐妹）、Enfant Sauvage（野孩子）、Grand méchant loup（大野狼）、Gitane（吉普赛人，《新月》奖励卡）。这是角色插画拼图，不是九张完整独立卡牌扫描；仅提供来源页和原图外链。",
     "mediaType": "3x3-role-art-montage",
     "rightsStatus": "unverified",
     "displayPolicy": "source-link-only"
@@ -146,7 +146,7 @@
     "type": "非官方零售商商品图（原版卡面拼图）",
     "url": "https://www.play-in.com/fr/produit/298465/les-loups-garous-de-thiercelieux-extension-personnages-2019",
     "imageUrl": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
-    "note": "Playin第三方零售商商品图，展示《Personnages》扩展原版角色卡插画。可直接打开图片核对卡面；图片许可未明确，本站只提供来源页和原图外链，不复制或托管。",
+    "note": "Playin法文商品页角色插画拼图B，共7格，按从左至右、从上至下为：Infect Père des Loups（狼教父）、Juge Bègue（口吃法官）、Montreur d'Ours（驯熊人）、Renard（狐狸）、Servante Dévouée（忠诚的仆人）、Trois Frères（三兄弟）、Villageois-Villageoise（高级村民）。这是角色插画拼图，不是七张完整独立卡牌扫描；仅提供来源页和原图外链。",
     "mediaType": "3x3-role-art-montage",
     "rightsStatus": "unverified",
     "displayPolicy": "source-link-only"
@@ -726,5 +726,49 @@
     "rightsStatus": "unverified",
     "displayPolicy": "source-link-only",
     "uploader": "页面上传者/拍摄者待核验"
+  },
+  {
+    "id": "ludotek-personnages-player-photo",
+    "name": "Ludotek 玩家实拍：《Personnages》部分角色卡",
+    "type": "非官方桌游博客/玩家实拍",
+    "url": "https://ludotek.net/2023/04/01/loup-garou-de-thiercelieux/",
+    "imageUrl": "https://ludoteknet.files.wordpress.com/2023/04/loup-garou-personnage-site.jpg?w=1200",
+    "note": "桌面实拍展示《Personnages》盒装、规则书及若干实体角色卡，可辨认狐狸、狼犬、驯熊人、野孩子和高级村民等卡面。并非全套卡牌扫描；摄影者/图片公开展示许可未明确，本站只提供来源页与原图外链。",
+    "mediaType": "player-component-photo",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only"
+  },
+  {
+    "id": "idealo-characters-card-spread",
+    "name": "Idealo 商品图：《Personnages》多张角色卡桌面展示",
+    "type": "非官方零售商商品图",
+    "url": "https://www.idealo.fr/prix/3718099/lui-meme-les-loups-garous-de-thiercelieux-extension-personnages.html",
+    "imageUrl": "https://cdn.idealo.com/folder/Product/3718/0/3718099/s4_produktbild_max_5/les-loups-garous-de-thiercelieux-extension-personnages.jpg",
+    "note": "商品图展示盒装与多张方形角色卡的桌面组合，可用于卡牌外观和组件形态交叉核对；不是逐张独立扫描，具体卡片对应关系需逐项确认。图片使用权未明确，只提供来源页与原图外链。",
+    "mediaType": "seller-component-photo",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only"
+  },
+  {
+    "id": "ubuy-characters-card-grid",
+    "name": "Ubuy 商品页：《Personnages》多张角色卡图组",
+    "type": "非官方零售商商品图",
+    "url": "https://www.nepal.ubuy.com/en/product/81LAAK52U-zygomatic-the-werewolves-of-miller-x27-s-hollow-characters-expansion-party-game-bluffing-deduction-strategy-game-for-kids-and-adults-ages",
+    "imageUrl": "https://m.media-amazon.com/images/I/71pAj1rkXIL._AC_SL1500_.jpg",
+    "note": "商品页展示多张角色卡正面缩略图，包含白狼等卡面线索；图片并非玩家实拍，卡牌版本与每张卡的精确位置仍需人工复核。图片权利未确认，只提供来源页与原图外链。",
+    "mediaType": "product-component-image",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only"
+  },
+  {
+    "id": "asmodee-ca-personnages-sample-grid",
+    "name": "Asmodee Canada 官方：《Personnages》九张样卡图",
+    "type": "官方出版方商品组件图",
+    "url": "https://www.asmodee.ca/product/loups-garous-de-thiercelieux-les-personnages/",
+    "imageUrl": "https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2023/07/LMELG03FREN-WEREWOLVES_OF_MILLER_HOLLOW-CHARACTERS-ML-COMPONENTS_2.png",
+    "note": "出版方产品图库展示九张角色卡插画的3×3组合图，可交叉核对两姐妹、锈剑骑士、狼犬、野孩子、演员、口吃法官、驯熊人、狐狸和心怀偏见的阴谋家。不是全套16种角色卡，也不是单张扫描；本站只链接出版方来源。",
+    "mediaType": "3x3-role-art-montage",
+    "rightsStatus": "official-source-link-only",
+    "displayPolicy": "source-link-only"
   }
 ]

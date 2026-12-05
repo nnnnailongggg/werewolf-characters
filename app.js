@@ -42,6 +42,10 @@ function imageMarkup(role) {
   const detail = roleDetails[role.id] || {};
   const art = detail.cardImage;
   const hasReferences = (detail.imageSourceIds || []).length > 0 || Boolean(detail.communityImagePage);
+  if (detail.imagePreview) {
+    return '<div class="card-art reference-ready" aria-label="官方原版插图已接入详情页">' +
+      '<span>原版插图</span><small>官方规则书 · 第' + Number(detail.imagePreview.page) + '页<br>点击查看在线预览</small><b>OFFICIAL PDF ↗</b></div>';
+  }
   if (!art || !art.src) {
     const label = detail.imageLabel || (hasReferences ? "已找到非官方图源<br>点击详情查看" : "尚未收录");
     return '<div class="card-art missing" aria-label="' + escapeHTML(label.replace(/<br>/g, " ")) + '">' +

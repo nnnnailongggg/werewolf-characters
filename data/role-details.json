@@ -8,7 +8,8 @@
     "versionNotes": "此处按米勒山谷狼人基础版／《盟约》规则书整理。国内竞技玩法中的“平民”可能另有板型规则。",
     "sourceIds": [
       "asmodee-pact-rulebook",
-      "bgg-base-all-cards-user"
+      "bgg-base-all-cards-user",
+      "playin-bestof-rulebook-mirror"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -40,7 +41,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "wikiversity-roles",
-      "bgg-base-all-cards-user"
+      "bgg-base-all-cards-user",
+      "playin-bestof-rulebook-mirror"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -72,7 +74,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "wikiversity-roles",
-      "bgg-base-all-cards-user"
+      "bgg-base-all-cards-user",
+      "playin-bestof-rulebook-mirror"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -104,7 +107,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "wikiversity-roles",
-      "bgg-base-all-cards-user"
+      "bgg-base-all-cards-user",
+      "playin-bestof-rulebook-mirror"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -136,7 +140,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "wikiversity-roles",
-      "bgg-base-all-cards-user"
+      "bgg-base-all-cards-user",
+      "playin-bestof-rulebook-mirror"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -168,7 +173,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "wikiversity-roles",
-      "bgg-base-all-cards-user"
+      "bgg-base-all-cards-user",
+      "playin-bestof-rulebook-mirror"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -229,7 +235,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "wikiversity-roles",
-      "bgg-base-all-cards-user"
+      "bgg-base-all-cards-user",
+      "playin-bestof-rulebook-mirror"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -353,7 +360,8 @@
     "versionNotes": "不同版本对长老失去生命、村民技能惩罚及感染效果有细节差异；本页依据《盟约》规则书。",
     "sourceIds": [
       "asmodee-pact-rulebook",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "playin-bestof-rulebook-mirror"
     ],
     "imageSourceIds": [
       "newmoon-okkazeo-player-photo",
@@ -386,7 +394,8 @@
     "versionNotes": "吹笛者在不同扩展中的称呼、魅惑人数及胜利条件可能存在差异。",
     "sourceIds": [
       "asmodee-pact-rulebook",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "playin-bestof-rulebook-mirror"
     ],
     "imageSourceIds": [
       "newmoon-okkazeo-player-photo",
@@ -460,7 +469,8 @@
       "asmodee-fr-village",
       "asmodee-village",
       "asmodee-characters-rulebook-en",
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "playin-bestof-rulebook-mirror"
     ],
     "imageSourceIds": [
       "yumpu-village-role-page",
@@ -639,7 +649,8 @@
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
       "toycenter-characters-gallery",
-      "asmodee-characters-rulebook-en"
+      "asmodee-characters-rulebook-en",
+      "playin-bestof-rulebook-mirror"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -697,7 +708,8 @@
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
       "toycenter-characters-gallery",
-      "asmodee-characters-rulebook-en"
+      "asmodee-characters-rulebook-en",
+      "playin-bestof-rulebook-mirror"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -755,7 +767,8 @@
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
       "toycenter-characters-gallery",
-      "asmodee-characters-rulebook-en"
+      "asmodee-characters-rulebook-en",
+      "playin-bestof-rulebook-mirror"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -785,7 +798,8 @@
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
       "toycenter-characters-gallery",
-      "asmodee-characters-rulebook-en"
+      "asmodee-characters-rulebook-en",
+      "playin-bestof-rulebook-mirror"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -815,7 +829,8 @@
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
       "toycenter-characters-gallery",
-      "asmodee-characters-rulebook-en"
+      "asmodee-characters-rulebook-en",
+      "playin-bestof-rulebook-mirror"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -929,7 +944,8 @@
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
       "toycenter-characters-gallery",
-      "asmodee-characters-rulebook-en"
+      "asmodee-characters-rulebook-en",
+      "playin-bestof-rulebook-mirror"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -959,7 +975,8 @@
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
       "toycenter-characters-gallery",
-      "asmodee-characters-rulebook-en"
+      "asmodee-characters-rulebook-en",
+      "playin-bestof-rulebook-mirror"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -989,7 +1006,8 @@
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
       "toycenter-characters-gallery",
-      "asmodee-characters-rulebook-en"
+      "asmodee-characters-rulebook-en",
+      "playin-bestof-rulebook-mirror"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -1019,7 +1037,8 @@
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
       "toycenter-characters-gallery",
-      "asmodee-characters-rulebook-en"
+      "asmodee-characters-rulebook-en",
+      "playin-bestof-rulebook-mirror"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",

@@ -101,7 +101,7 @@ function imageView(role, detail, sources) {
     }) || Boolean(detail.communityImagePage);
     const title = hasCommunityLead ? "已找到非官方图片线索" : "原版卡图待补";
     return '<div class="detail-art missing"><strong>' + escapeHTML(title) + '</strong><small>ORIGINAL CARD IMAGE</small></div>' +
-      '<p class="detail-image-note">本项目按要求优先寻找非官方渠道的原版图片。当前图片尚未全部取得明确展示许可，因此只提供来源页或原图外链，不直接嵌入、下载或托管；不重绘、不 AI 重制，也不改变原卡面。</p>' +
+      '<p class="detail-image-note">当前线索可能是角色立绘、图标或展示图，并非完整实体卡面。未取得明确公开展示许可的图片只提供来源页或原图外链，不直接嵌入、下载或托管；本站不重绘、不 AI 重制，也不改变原卡面。</p>' +
       referencePanel;
   }
   return '<a class="detail-art" href="' + escapeHTML(art.src) + '" target="_blank" rel="noopener noreferrer" aria-label="打开原图">' +

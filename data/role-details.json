@@ -1,0 +1,748 @@
+{
+  "role1-1": {
+    "overview": "基础版的普通村民，没有夜间特殊技能。其价值来自白天的信息交流、逻辑判断和投票，是村民阵营最基础的组成。",
+    "mechanism": "夜晚保持闭眼；白天参与讨论、判断其他玩家的发言与行为，并投票淘汰可疑对象。",
+    "timing": "白天讨论与投票阶段。",
+    "limits": "没有主动夜间技能，也没有额外查验或保护能力。",
+    "winCondition": "按米勒山谷狼人基础规则，与村民阵营共同消灭所有狼人。",
+    "versionNotes": "此处按米勒山谷狼人基础版／《盟约》规则书整理。国内竞技玩法中的“平民”可能另有板型规则。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
+      "cropX": 0,
+      "cropY": 0,
+      "sourceId": "playin-base-cards",
+      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role2-2": {
+    "overview": "基础版狼人阵营的普通狼人。夜晚与其他狼人共同确认目标并袭击，白天则隐藏真实身份，努力避免被村民投票淘汰。",
+    "mechanism": "每夜被主持人叫醒，与狼人队友秘密协商并共同指定一名村民作为袭击目标。被选中的狼人不能成为狼队的袭击对象。",
+    "timing": "夜间狼人行动阶段；白天参与讨论和投票。",
+    "limits": "普通狼人不能袭击狼人队友；具体是否允许空刀、自刀等属于不同玩法或房规，不应自动套用到所有原版规则。",
+    "winCondition": "按《盟约》规则书，狼人阵营的目标是消灭村庄中的其他居民。",
+    "versionNotes": "国内平台常见的自爆、自刀、屠边等规则并非所有米勒山谷狼人原版版本的通用规则。",
+    "sourceIds": [
+      "asmodee-pact-rulebook",
+      "wikiversity-roles"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
+      "cropX": 1,
+      "cropY": 0,
+      "sourceId": "playin-base-cards",
+      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role3-3": {
+    "overview": "村民阵营的信息角色。预言家每夜可以查看一名玩家的身份牌，利用获得的信息帮助村庄判断谁是狼人。",
+    "mechanism": "主持人叫醒预言家后，预言家指向一名玩家；主持人向其展示该玩家的角色卡，预言家随后入睡。",
+    "timing": "每个夜晚的预言家行动阶段。",
+    "limits": "查验对象由预言家选择；规则书描述的是查看角色卡，不应把其他平台的“只显示阵营”查验方式直接当作原版规则。",
+    "winCondition": "与村民阵营共同消灭狼人。",
+    "versionNotes": "不同平台可能把查验结果改为阵营、身份类别或特殊结果，需按具体规则版本区分。",
+    "sourceIds": [
+      "asmodee-pact-rulebook",
+      "wikiversity-roles"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
+      "cropX": 2,
+      "cropY": 0,
+      "sourceId": "playin-base-cards",
+      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role4-4": {
+    "overview": "村民阵营的药剂角色，拥有一瓶治疗药剂和一瓶毒药。她可以救回狼人当夜袭击的玩家，也可以在夜间毒杀自己怀疑的玩家。",
+    "mechanism": "主持人夜间叫醒女巫并告知狼人袭击目标；女巫可选择使用治疗药剂，也可使用毒药指定一名玩家。两种药剂各只能使用一次。",
+    "timing": "夜间女巫行动阶段。",
+    "limits": "《盟约》规则书允许两瓶药剂在同一夜使用，也允许女巫用治疗药剂自救；治疗药剂不能解除感染。具体房规可能不同。",
+    "winCondition": "通常与村民阵营共同消灭狼人；若另有身份效果或感染转化，则按对应规则结算。",
+    "versionNotes": "女巫自救、同夜双药、毒杀是否能触发其他角色技能等问题，常因版本或房规不同而变化。本页优先记录《盟约》规则书。",
+    "sourceIds": [
+      "asmodee-pact-rulebook",
+      "wikiversity-roles"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
+      "cropX": 1,
+      "cropY": 2,
+      "sourceId": "playin-base-cards",
+      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role5-5": {
+    "overview": "村民阵营的反击角色。猎人被狼人袭击或被村民投票淘汰时，可以在离场前选择一名玩家一同淘汰。",
+    "mechanism": "当猎人因规则允许的原因出局并翻开角色牌后，立即指定另一名玩家出局。",
+    "timing": "猎人被淘汰并公开身份后立即触发。",
+    "limits": "《盟约》规则书描述了被狼人吞噬或被村民投票淘汰时的反击；殉情、毒杀等特殊出局情形应按具体规则书或房规核对。",
+    "winCondition": "正常情况下与村民阵营共同消灭狼人；若反击导致无人存活，规则书说明此时没有阵营获胜。",
+    "versionNotes": "国内部分板型对猎人被毒、殉情、感染后的开枪条件有额外规定，不可直接套用。",
+    "sourceIds": [
+      "asmodee-pact-rulebook",
+      "wikiversity-roles"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
+      "cropX": 1,
+      "cropY": 1,
+      "sourceId": "playin-base-cards",
+      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role6-6": {
+    "overview": "丘比特在准备阶段建立一对情侣关系。情侣会相互牵连：其中一人出局，另一人立即殉情；若情侣跨越阵营，胜利目标也会改变。",
+    "mechanism": "第一夜指定两名玩家成为情侣，可以指定自己。主持人随后叫醒情侣，让双方互相确认。",
+    "timing": "第一夜的准备阶段。",
+    "limits": "情侣不得互相淘汰或伤害。若一名情侣是村民、另一名是狼人（或按规则书所列的特殊情况），情侣需共同面对其他所有玩家。",
+    "winCondition": "若情侣分属村民与狼人阵营，二人需存活到最后、淘汰其他所有玩家；其他情侣组合按对应阵营目标结算。",
+    "versionNotes": "丘比特在不同国内平台可能被归为神职、第三方或不占坑位；本页按米勒山谷狼人《盟约》规则描述。",
+    "sourceIds": [
+      "asmodee-pact-rulebook",
+      "wikiversity-roles"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
+      "cropX": 2,
+      "cropY": 1,
+      "sourceId": "playin-base-cards",
+      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role7-7": {
+    "overview": "盗贼是开局可改变身份的特殊角色。主持人需要额外准备两张普通村民牌，分发后把剩余两张牌背面朝上放在桌面中央。",
+    "mechanism": "第一夜盗贼查看两张未分配身份牌，并可用自己的身份牌交换其中一张；交换后以新身份继续游戏。",
+    "timing": "第一夜，其他夜间角色行动之前。",
+    "limits": "若桌面两张备用牌都是狼人，盗贼必须选择其中一张狼人牌。需要额外加入两张普通村民牌来保证配置。",
+    "winCondition": "交换后按所获得的角色所属阵营及其胜利条件结算。",
+    "versionNotes": "不同版本对盗贼可选牌、是否必须交换以及额外牌组数量可能有差异。",
+    "sourceIds": [
+      "asmodee-pact-rulebook",
+      "wikiversity-roles"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
+      "cropX": 0,
+      "cropY": 2,
+      "sourceId": "playin-base-cards",
+      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role8-8": {
+    "overview": "小女孩可以在狼人夜间行动时冒险偷看，以获取狼队信息。她若被狼人发现，可能直接成为当晚的牺牲者。",
+    "mechanism": "狼人被主持人叫醒期间，小女孩可以选择微微睁眼观察狼人行动。",
+    "timing": "仅限狼人睁眼行动阶段。",
+    "limits": "不能完全睁开眼睛，也不能假装自己是狼人；若被狼人发现，按规则由她代替原定袭击目标被淘汰。",
+    "winCondition": "与村民阵营共同消灭狼人。",
+    "versionNotes": "小女孩的规则与线下主持人执行方式有关；线上平台通常需要另行设计实现方式。",
+    "sourceIds": [
+      "asmodee-pact-rulebook",
+      "wikiversity-roles"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
+      "cropX": 0,
+      "cropY": 1,
+      "sourceId": "playin-base-cards",
+      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role10-10": {
+    "overview": "村庄白痴在被村庄投票淘汰时可以公开身份，村民会立即赦免他，让他继续留在游戏中。",
+    "mechanism": "当村庄投票结果指向白痴时，白痴翻开角色牌并留场，不执行本次淘汰。",
+    "timing": "白天投票结算阶段。",
+    "limits": "公开身份后失去投票权；若被狼人袭击或被猎人射杀，仍会正常出局。",
+    "winCondition": "与村民阵营共同消灭狼人。",
+    "versionNotes": "国内平台常将其简化为“被投票出局可免死”，但后续投票权和其他出局方式需要分开说明。",
+    "sourceIds": [
+      "asmodee-pact-rulebook",
+      "wikiversity-roles"
+    ]
+  },
+  "role11-11": {
+    "overview": "替罪羊在村庄投票出现平局时承担代价，代替平票玩家被淘汰；出局前还可以决定下一天谁有投票权。",
+    "mechanism": "当村庄投票平局时，替罪羊被淘汰；随后指定下一轮可以投票或不能投票的玩家。",
+    "timing": "白天投票平局结算后。",
+    "limits": "指定投票资格时需要考虑被指定者可能在下一夜被狼人袭击，导致次日无人能投票。",
+    "winCondition": "与村民阵营共同消灭狼人。",
+    "versionNotes": "不同扩展、翻译和平台可能使用“替罪羊”“替死鬼”等名称；具体触发条件以对应规则书为准。",
+    "sourceIds": [
+      "asmodee-pact-rulebook",
+      "wikiversity-roles"
+    ]
+  },
+  "role12-12": {
+    "overview": "守卫在夜间保护一名玩家，使其免受当夜狼人袭击。守卫的保护是短暂的，并有连续保护限制。",
+    "mechanism": "每夜在狼人行动前被叫醒，指定一名玩家获得当夜保护。",
+    "timing": "每个夜晚，狼人行动之前。",
+    "limits": "可以守护自己；不能连续两夜守护同一玩家。规则书还指出，守护不能阻止小女孩被发现、笛声魅惑或狼教父感染。",
+    "winCondition": "与村民阵营共同消灭狼人。",
+    "versionNotes": "此处按《盟约》规则书的 Salvateur（守护者）规则整理；国内“守卫”常见规则可能有不同的守护限制。",
+    "sourceIds": [
+      "asmodee-pact-rulebook",
+      "wikiversity-roles"
+    ]
+  },
+  "role13-13": {
+    "overview": "长老拥有额外生命，第一次被狼人袭击时不会出局，第二次遭到狼人袭击才会被淘汰。",
+    "mechanism": "第一次狼袭后不翻开身份牌；再次被狼人袭击时才出局。",
+    "timing": "夜间狼人袭击结算；其他淘汰方式另行结算。",
+    "limits": "村庄投票、女巫毒药、猎人射击等方式可以一次淘汰长老；若因此失去长老，村民阵营的特殊能力可能受到惩罚。被女巫救回时只恢复一条额外生命。",
+    "winCondition": "与村民阵营共同消灭狼人。",
+    "versionNotes": "不同版本对长老失去生命、村民技能惩罚及感染效果有细节差异；本页依据《盟约》规则书。",
+    "sourceIds": [
+      "asmodee-pact-rulebook",
+      "wikiversity-roles"
+    ]
+  },
+  "role14-14": {
+    "overview": "吹笛者是拥有独立目标的角色，通过夜间魅惑逐步控制其他玩家。被魅惑者会互相认识，但仍保留各自的角色能力。",
+    "mechanism": "每夜指定两名新玩家被魅惑；主持人随后叫醒所有已被魅惑者，让他们彼此确认。",
+    "timing": "每个夜晚的笛手行动阶段。",
+    "limits": "不能魅惑自己；女巫不能解除魅惑；狼人也可能被魅惑。若被狼教父感染，吹笛者会转为普通狼人并放弃原目标。",
+    "winCondition": "当场上只剩被魅惑的玩家时，吹笛者获胜。",
+    "versionNotes": "吹笛者在不同扩展中的称呼、魅惑人数及胜利条件可能存在差异。",
+    "sourceIds": [
+      "asmodee-pact-rulebook",
+      "wikiversity-roles"
+    ]
+  },
+  "role15-15": {
+    "overview": "纵火狂是《村庄》扩展中的角色，技能依赖建筑组件。它可以在一局中一次性点燃一座建筑，并改变建筑住户的身份或狼队袭击结算。",
+    "mechanism": "夜间被叫醒后，可选择一座建筑放置火焰标记。次日该建筑被移出游戏，原住户转为流浪汉。",
+    "timing": "夜间纵火狂行动阶段；效果在次日清晨结算。",
+    "limits": "必须使用《村庄》扩展的建筑组件；每局只能使用一次。若所选建筑正是当晚狼人袭击目标所在建筑，规则书规定还会影响狼队袭击结果。",
+    "winCondition": "保留其村民阵营目标，与村民共同消灭狼人。",
+    "versionNotes": "这不是单纯对某个玩家施加标记的通用技能，而是与《村庄》建筑系统绑定。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ]
+  },
+  "role16-16": {
+    "overview": "乌鸦在夜间匿名张贴指控，使指定玩家在下一次村庄投票中承受额外票数。",
+    "mechanism": "每夜在狼人入睡后选择一名玩家；主持人将乌鸦标记放在该玩家的建筑前。该玩家在下一轮投票中额外承受两票。",
+    "timing": "夜间，狼人行动结束之后；效果在下一次白天投票结算。",
+    "limits": "不能指定流浪汉；需要使用《村庄》扩展中的乌鸦标记和相关组件。",
+    "winCondition": "与村民阵营共同消灭狼人。",
+    "versionNotes": "此处记录《村庄》扩展规则；国内平台可能存在不同的“乌鸦”技能版本。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ]
+  },
+  "role17-17": {
+    "overview": "白狼在普通狼人行动之外拥有针对狼人的独立袭击能力，并以成为最后幸存者为目标。",
+    "mechanism": "每夜与狼人一起参与普通袭击；隔一夜可被单独叫醒，选择淘汰一名狼人。",
+    "timing": "普通狼人行动阶段，以及隔夜单独行动阶段。",
+    "limits": "单独行动的目标是狼人；不能把其他平台的“白狼王”技能套用到此角色。",
+    "winCondition": "成为村庄中唯一的幸存者。",
+    "versionNotes": "《米勒山谷狼人》系列中的白狼与国内狼人杀“白狼王”不是同一个身份。",
+    "sourceIds": [
+      "asmodee-pact-rulebook",
+      "wikiversity-roles"
+    ]
+  },
+  "role18-18": {
+    "overview": "农夫属于《村庄》扩展的公开职业／建筑系统，不是普通的秘密身份牌。农夫群体拥有选举队长的权利。",
+    "mechanism": "从第二轮开始，农夫们讨论并投票选出队长；若队长出局，由其从存活农夫中指定继任者。",
+    "timing": "白天的农夫群体讨论与投票阶段。",
+    "limits": "该机制需要《村庄》扩展的公开职业标记与建筑系统；若最后一名农夫出局，队长职位不再存在。",
+    "winCondition": "仍按玩家的秘密角色所属阵营获胜，公开职业不替代秘密角色的胜利目标。",
+    "versionNotes": "公开职业与秘密身份可以叠加，不能把农夫当作普通神职牌。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ]
+  },
+  "role19-19": {
+    "overview": "教师（规则书中的女教师／Institutr ice）是《村庄》扩展的公开职业。她能在每天投票前限制部分玩家的投票权。",
+    "mechanism": "每天投票开始前，可以指定最多两名玩家本轮不得投票；教师本人不参与投票。",
+    "timing": "白天，投票开始之前。",
+    "limits": "教师本人不投票；不能禁止流浪汉投票。被禁投者仍可以参加白天讨论。",
+    "winCondition": "仍按秘密角色所属阵营获胜。",
+    "versionNotes": "该身份依赖《村庄》公开职业与建筑组件。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ]
+  },
+  "role20-20": {
+    "overview": "执达吏／Bailli 是《村庄》扩展的公开职位，负责把空置建筑分配给流浪汉。",
+    "mechanism": "建筑住户出局、建筑空置后，执达吏可以指定一名流浪汉接管空置建筑及其相关能力标记。",
+    "timing": "白天建筑状态发生变化后。",
+    "limits": "执达吏出局后，后续不再分配空置建筑；流浪汉可以拒绝接收指定建筑。",
+    "winCondition": "仍按秘密角色所属阵营获胜。",
+    "versionNotes": "这是公开职位，不是独立的夜间秘密角色。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ]
+  },
+  "role21-21": {
+    "overview": "酒馆老板是《村庄》扩展的公开职业。规则赋予其相对免受狼人袭击和村庄投票的保护，但行为会影响保护是否持续。",
+    "mechanism": "在规则允许的条件下，狼人不能袭击酒馆老板，村民也不能投票淘汰他；若他投票指向最终出局的玩家（即使该玩家后来被赦免），会失去免疫标记。",
+    "timing": "夜间袭击与白天投票结算。",
+    "limits": "保护并非绝对免疫，其他特殊能力仍可能对其生效；规则书要求酒馆老板通常先于其他人投票。",
+    "winCondition": "仍按秘密角色所属阵营获胜。",
+    "versionNotes": "这是建筑／公开职业系统中的能力，不应与其他平台同名角色混用。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ]
+  },
+  "role22-22": {
+    "overview": "面包师是《村庄》扩展的公开职业，拥有特殊的夜间睁眼时机。",
+    "mechanism": "主持人宣布狼人入睡后，面包师短暂睁眼，随后按主持人指示重新闭眼。",
+    "timing": "夜间狼人行动结束之后。",
+    "limits": "规则书对该职业的描述主要是特殊睁眼时机；不要把它擅自扩写成查验或攻击技能。",
+    "winCondition": "仍按秘密角色所属阵营获胜。",
+    "versionNotes": "属于《村庄》公开职业／建筑机制。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ]
+  },
+  "role23-23": {
+    "overview": "理发师是《村庄》扩展的公开职业，拥有一次性的白天处决能力。",
+    "mechanism": "白天可以选择淘汰一名玩家；若目标是狼人，理发师得到村庄认可并存活；若目标不是狼人，理发师会立即出局。",
+    "timing": "白天，玩家讨论或投票阶段中按规则发动。",
+    "limits": "不能选择流浪汉；使用后失去能力标记。规则书明确列出的狼人目标包括普通狼人、大野狼、狼教父和白狼。",
+    "winCondition": "仍按秘密角色所属阵营获胜。",
+    "versionNotes": "必须区分理发师公开职业能力与其他平台可能存在的同名秘密角色。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ]
+  },
+  "role24-24": {
+    "overview": "流浪汉是《村庄》扩展的公开身份标记，没有自己的建筑。建筑空置后，执达吏可以邀请流浪汉接管。",
+    "mechanism": "当建筑空置时，执达吏可以指定流浪汉迁入该建筑，并领取对应的能力标记。",
+    "timing": "白天建筑分配阶段。",
+    "limits": "流浪汉可以拒绝接收建筑；某些公开职业能力（如教师、理发师、乌鸦和纵火狂）不对流浪汉生效。",
+    "winCondition": "仍按秘密角色所属阵营获胜。",
+    "versionNotes": "流浪汉不是独立阵营，也不是普通的秘密身份牌。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ]
+  },
+  "role25-25": {
+    "overview": "村民中的村民是一张特殊的村民身份牌。它的正反两面都显示普通村民图案，其他玩家在发牌后可以确定其持有者确实是普通村民。",
+    "mechanism": "游戏开始发牌后，村庄能够确认该玩家是普通村民；角色本身没有额外夜间能力。",
+    "timing": "开局身份牌分发时产生公开确认效果。",
+    "limits": "不提供查验、保护或攻击技能；其价值在于公开可信度。",
+    "winCondition": "与村民阵营共同消灭狼人。",
+    "versionNotes": "官方规则书称 Villageois-Villageois；不要与国内其他平台的“村民”变体混为一谈。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
+      "cropX": 1,
+      "cropY": 2,
+      "sourceId": "playin-characters-montage-2",
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role26-26": {
+    "overview": "两姐妹是村民阵营的协作身份。她们在第一夜互相确认，建立一条可信的信息联系。",
+    "mechanism": "第一夜被主持人叫醒，两人同时睁眼确认彼此。进阶玩法中，可按主持人安排隔一轮再次短暂醒来，秘密商量救村决策。",
+    "timing": "第一夜确认；进阶玩法中按约定周期再次行动。",
+    "limits": "角色本身不查验其他玩家，也不直接攻击；协商次数和方式应在开局前约定。",
+    "winCondition": "与村民阵营共同消灭狼人。",
+    "versionNotes": "《盟约》规则书给出首夜互认及进阶协商玩法；国内两姐妹变体可能有不同技能。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
+      "cropX": 2,
+      "cropY": 1,
+      "sourceId": "playin-characters-montage-1",
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role27-27": {
+    "overview": "三兄弟是村民阵营的协作身份。三名玩家在第一夜互相确认，获得可靠的队友信息。",
+    "mechanism": "第一夜三兄弟同时醒来并互相确认。进阶玩法中，可按主持人约定隔一轮再次短暂醒来，秘密协商如何帮助村庄。",
+    "timing": "第一夜确认；进阶玩法中按约定周期再次行动。",
+    "limits": "角色本身不提供查验或攻击能力；规则书建议主要用于人数较多的村庄。",
+    "winCondition": "与村民阵营共同消灭狼人。",
+    "versionNotes": "三兄弟与国内“狼兄弟”完全不同：三兄弟属于村民协作身份，狼兄弟是狼人组合。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
+      "cropX": 2,
+      "cropY": 1,
+      "sourceId": "playin-characters-montage-2",
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role28-28": {
+    "overview": "天使拥有独立的快速胜利目标。若它在游戏第一个淘汰节点被村民投票、狼人袭击或女巫毒药淘汰，就立即赢得本局。",
+    "mechanism": "有天使在场时，游戏先进行白天讨论和第一次投票，再进入第一夜。天使若在第一轮被淘汰，立即获胜；否则转为普通村民继续游戏。",
+    "timing": "游戏第一个白天投票及其后的首轮淘汰结算。",
+    "limits": "只有第一次淘汰节点满足条件才可获胜；若未达成，之后不再保留独立胜利目标。若成为情侣，目标按情侣规则改变。",
+    "winCondition": "在首轮淘汰时成功出局；失败后按普通村民目标继续。",
+    "versionNotes": "不同平台可能把首轮的定义写成首日、首夜或首轮；本页按《盟约》规则书。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
+      "cropX": 1,
+      "cropY": 0,
+      "sourceId": "playin-characters-montage-1",
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role29-29": {
+    "overview": "口吃法官可以在一次白天投票中启动第二轮连续投票，从而让村庄在同一天淘汰两名玩家。",
+    "mechanism": "第一夜向主持人展示自己的特殊手势。之后在某次白天投票中，通过约定手势通知主持人启动第二次投票。",
+    "timing": "第一夜登记手势；白天投票阶段触发。",
+    "limits": "第二次投票紧接第一次淘汰后进行，不再重新讨论；主持人必须准确识别手势。",
+    "winCondition": "与村民阵营共同消灭狼人。",
+    "versionNotes": "国内“口吃法官”版本可能将额外投票次数或触发方式改写，需按具体规则。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
+      "cropX": 1,
+      "cropY": 0,
+      "sourceId": "playin-characters-montage-2",
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role30-30": {
+    "overview": "锈剑骑士被狼人袭击时，会让参与袭击的狼人感染锈病。距离骑士左侧最近的袭击狼人会在下一夜开始时因病出局。",
+    "mechanism": "骑士被狼人袭击并淘汰后，主持人记录参与袭击的狼人；其中位于骑士左侧最近的一名狼人会在下一夜开始时被淘汰。",
+    "timing": "骑士被狼队袭击后登记；下一夜开始时结算狼人病亡。",
+    "limits": "该效果针对袭击骑士的狼人，而不是任意一名狼人；病亡会在之后的清晨向村庄揭示。",
+    "winCondition": "与村民阵营共同消灭狼人。",
+    "versionNotes": "原版描述有座位方向和“下一夜开始”这一具体结算时点，不能简化成骑士一死就立刻带走狼人。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
+      "cropX": 2,
+      "cropY": 0,
+      "sourceId": "playin-characters-montage-1",
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role31-31": {
+    "overview": "狐狸通过检查相邻三名玩家的组合来寻找狼人。只要组合中存在狼人，它就可以在后续夜晚继续使用能力。",
+    "mechanism": "夜间选择一个由三名相邻玩家组成的小组，并指向中间玩家；主持人只告知这三人中是否至少有一名狼人，不展示具体身份。",
+    "timing": "每个夜晚的狐狸行动阶段。",
+    "limits": "若三人中没有狼人，狐狸永久失去该能力，但获得三名玩家均不属于狼人的信息；出局玩家不计入相邻组合。狐狸可以选择某夜不发动。",
+    "winCondition": "与村民阵营共同消灭狼人。",
+    "versionNotes": "原版规则是“三人组是否含狼人”的是非反馈，不是逐一查验三张身份牌。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
+      "cropX": 0,
+      "cropY": 1,
+      "sourceId": "playin-characters-montage-2",
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role32-32": {
+    "overview": "驯熊人通过熊的反应向村庄提供邻座信息。只要其仍在场的两名邻居中至少有一名狼人，清晨主持人就会发出熊吼提示。",
+    "mechanism": "每天清晨、公布夜间受害者之后，主持人检查驯熊人左右两侧仍在场的邻居；若其中有狼人，主持人发出熊吼。",
+    "timing": "每天清晨公布夜间受害者之后。",
+    "limits": "只检查仍在游戏中的左右邻居；驯熊人若被感染，在未出局前可能每轮持续触发熊吼。",
+    "winCondition": "与村民阵营共同消灭狼人。",
+    "versionNotes": "原版检查的是驯熊人两侧仍存活的邻居，不是任意座位范围。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
+      "cropX": 2,
+      "cropY": 0,
+      "sourceId": "playin-characters-montage-2",
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role33-33": {
+    "overview": "演员在开局前由主持人准备三张具有特殊能力的角色牌。每夜演员可以选择其中一张，临时使用该角色的能力。",
+    "mechanism": "主持人预先选出三张特殊角色牌并正面放在桌面中央。每夜演员指定其中一张，使用该能力至下一夜；用过的牌移出游戏。",
+    "timing": "开局前准备三张可选牌；每夜演员行动阶段。",
+    "limits": "可供演员选择的牌不能是狼人角色牌；若盗贼也在场，需先放置盗贼的两张备用牌，再放置演员的三张牌。",
+    "winCondition": "按演员在该规则版本中的所属阵营及其后续身份效果结算；本规则书将其列为可变身份。",
+    "versionNotes": "“演员”与国内平台的“变脸者”可能不是同一套技能，必须保留版本差异。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
+      "cropX": 1,
+      "cropY": 1,
+      "sourceId": "playin-characters-montage-1",
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role34-34": {
+    "overview": "忠诚的仆人可以在村庄投票淘汰玩家、但其身份牌尚未公开的短暂窗口中，放弃自己的角色并接管被淘汰者的角色。",
+    "mechanism": "在被淘汰者身份牌翻开之前，忠诚的仆人可以亮明自己，收走自己的身份牌，并秘密拿走被淘汰者的身份牌，之后按新角色继续游戏。",
+    "timing": "白天村庄投票淘汰后、被淘汰者身份公开之前。",
+    "limits": "若忠诚的仆人是情侣，不能发动。新角色的能力通常重置为可用状态；感染、情侣、队长、魅惑等状态不会简单地全部继承，须按规则书逐项处理。",
+    "winCondition": "接管新角色后，按新角色的阵营和胜利目标结算。",
+    "versionNotes": "原版规则包含多项状态继承例外，不能简单概括为“女仆继承死者全部身份和状态”。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
+      "cropX": 1,
+      "cropY": 1,
+      "sourceId": "playin-characters-montage-2",
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role35-35": {
+    "overview": "心怀偏见的阴谋家是独立目标角色。开局前主持人按一个所有人都能理解的明显标准把村民分成两组，该角色需要消灭自己不属于的那一组。",
+    "mechanism": "游戏开始前按性别、眼镜、身高、年龄等可见标准划分两组；角色的目标组是与自己不同的那一组。",
+    "timing": "开局确定分组；白天讨论与投票阶段持续追求目标。",
+    "limits": "没有额外主动技能，主要依靠操纵讨论与投票完成目标。若被狼教父感染，则按规则转为狼人。",
+    "winCondition": "消灭自己不属于的那一组玩家，且仅在达成该条件时独立获胜。",
+    "versionNotes": "原版角色名称为 Abominable Sectaire；不同中文译名可能有差异。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
+      "cropX": 0,
+      "cropY": 0,
+      "sourceId": "playin-characters-montage-1",
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role36-36": {
+    "overview": "野孩子开局选择一名玩家作为自己的榜样。只要榜样存活，野孩子属于村民；榜样一旦出局，野孩子从下一夜开始转为狼人。",
+    "mechanism": "第一夜指定一名榜样。若榜样在游戏过程中被淘汰，野孩子从下一夜起与狼人一起行动并袭击村民。",
+    "timing": "第一夜选择榜样；榜样出局后下一夜转阵营。",
+    "limits": "榜样是否为狼人不影响野孩子最初的村民身份；关键条件是榜样是否仍存活。野孩子甚至可以参与淘汰自己的榜样。",
+    "winCondition": "榜样仍存活时与村民阵营获胜；榜样出局后与狼人阵营获胜。",
+    "versionNotes": "原版规则按榜样存活状态决定野孩子最终跟随的阵营，不是简单的“榜样是狼就变狼”。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
+      "cropX": 0,
+      "cropY": 2,
+      "sourceId": "playin-characters-montage-1",
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role37-37": {
+    "overview": "狼犬在第一夜作出一次性选择：成为普通村民，或加入狼人阵营。选择之后不能改变。",
+    "mechanism": "第一夜选择普通村民或狼人。若选择狼人，之后每夜与狼人一起醒来并参与袭击；若选择村民，则夜间保持闭眼，白天参与讨论和投票。",
+    "timing": "第一夜作出阵营选择；后续按所选阵营行动。",
+    "limits": "选择是永久的，不能在后续夜晚再次改变。",
+    "winCondition": "按第一夜所选阵营的目标获胜。",
+    "versionNotes": "原版 Chien-Loup 是“狼犬”；国内扩展可能有其他狼狗变体，技能应分别建档。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
+      "cropX": 0,
+      "cropY": 1,
+      "sourceId": "playin-characters-montage-1",
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role38-38": {
+    "overview": "大野狼除了参与普通狼队袭击，还可能在同一夜单独发动第二次袭击。额外袭击能力取决于其他狼人阵营角色是否已经出局。",
+    "mechanism": "先与狼人共同袭击一名村民；若仍满足条件，大野狼随后单独醒来，再选择一名村民袭击。",
+    "timing": "每夜狼人行动后，满足条件时单独行动。",
+    "limits": "当狼人、野孩子或狼犬等指定角色已被淘汰后，额外袭击条件不再成立；不能袭击狼人队友。",
+    "winCondition": "与狼人阵营共同消灭其他居民。",
+    "versionNotes": "不同规则版本对“任何狼人是否出局”及野孩子、狼犬的计入方式存在差异，本页按《盟约》规则书。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
+      "cropX": 1,
+      "cropY": 2,
+      "sourceId": "playin-characters-montage-1",
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role39-39": {
+    "overview": "狼教父除了参与普通狼队袭击，还拥有一次感染能力。感染目标不会在当夜直接出局，而是秘密转化为普通狼人。",
+    "mechanism": "每夜与狼人共同袭击；在一局中一次，狼队入睡后可示意主持人把当晚目标改为感染。主持人秘密告知目标已被感染。",
+    "timing": "普通狼队袭击之后；特殊能力整局只能使用一次。",
+    "limits": "感染不是普通狼刀；被感染玩家从此每夜加入狼人行动。若其原本有夜间能力，规则书要求主持人之后仍按原能力叫醒。",
+    "winCondition": "与狼人阵营共同消灭其他居民。",
+    "versionNotes": "“感染狼教父”“种狼”等国内角色名称和感染时机可能不同，不能合并为一个技能版本。",
+    "sourceIds": [
+      "asmodee-pact-rulebook"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
+      "cropX": 0,
+      "cropY": 0,
+      "sourceId": "playin-characters-montage-2",
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role40-40": {
+    "overview": "吉普赛人属于《新月》事件卡配套机制中的角色。规则书将其列为需要配合事件卡与灵媒流程使用的角色。",
+    "mechanism": "现有可核验资料确认其与“灵媒／Spirit”流程有关，但尚未取得足以完整复述其全部发动步骤的原始角色说明。",
+    "timing": "规则书行动顺序将吉普赛人列在夜间角色阶段，并可指定灵媒；具体流程待逐页核验。",
+    "limits": "不要将国内平台“吉普赛娘”“灵媒师”等同名或近名身份的技能直接套用。",
+    "winCondition": "规则书将其列入村民侧的新月配套角色；详细条件待原始规则核验。",
+    "versionNotes": "当前先保留角色与扩展关联，不把社区简述当成完整规则。",
+    "sourceIds": [
+      "asmodee-pact-rulebook",
+      "wikiversity-roles"
+    ],
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
+      "cropX": 2,
+      "cropY": 2,
+      "sourceId": "playin-characters-montage-1",
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+    }
+  },
+  "role41-41": {
+    "overview": "公告员属于与警长及《新月》事件卡配合的公开职位／主持流程，不应简单视为一张普通秘密身份牌。",
+    "mechanism": "目前资料显示其与警长选择公告员、由公告员持有事件卡并在清晨选择是否宣读有关。",
+    "timing": "清晨公告及白天讨论开始前。",
+    "limits": "该职位依赖《新月》事件卡与警长机制；其任命、继任和是否可兼任警长需按具体规则书执行。",
+    "winCondition": "不独立改变玩家秘密角色的胜利条件。",
+    "versionNotes": "当前档案把它保留为附加职位，后续需补齐新月规则书中的原始流程。",
+    "sourceIds": [
+      "asmodee-pact-rulebook",
+      "wikiversity-roles"
+    ]
+  },
+  "role42-42": {
+    "overview": "白狼人（White Werewolf）与普通狼人共同参与夜间袭击，但隔一夜可以单独袭击一名狼人。它的目标不是帮助狼队获胜，而是成为唯一幸存者。",
+    "mechanism": "每夜加入狼队袭击；隔一夜被主持人单独叫醒，可以选择淘汰一名狼人。",
+    "timing": "每夜普通狼人阶段；隔夜单独行动。",
+    "limits": "单独袭击针对狼人；胜利条件独立于普通狼人阵营。",
+    "winCondition": "成为村庄唯一幸存者。",
+    "versionNotes": "白狼人／白狼与国内“白狼王”不是同一角色，必须按来源和规则版本分开。",
+    "sourceIds": [
+      "asmodee-pact-rulebook",
+      "wikiversity-roles"
+    ]
+  },
+  "role43-43": {
+    "overview": "木偶师是米勒山谷狼人25周年纪念版新增的四个角色之一。官方资料确认其属于周年版28个角色体系。",
+    "mechanism": "官方公开介绍尚不足以完整核验其发动步骤和作用对象。",
+    "timing": "待周年版原始规则书核验。",
+    "limits": "不根据英文名称推测具体操纵效果。",
+    "winCondition": "待周年版角色规则确认。",
+    "versionNotes": "当前只确认角色名称及其周年版来源；技能未核验前不作推断。",
+    "sourceIds": [
+      "asmodee-25",
+      "icv2-25"
+    ]
+  },
+  "role44-44": {
+    "overview": "智慧猴是米勒山谷狼人25周年纪念版新增角色之一。官方资料确认其为周年版四个新角色之一。",
+    "mechanism": "官方宣传资料将其描述为擅长窥探与收集信息，但接近真相可能带来风险；具体规则尚待原始规则书。",
+    "timing": "待周年版原始规则书核验。",
+    "limits": "不将宣传描述扩写成具体查验次数或查验对象规则。",
+    "winCondition": "待周年版角色规则确认。",
+    "versionNotes": "保留官方宣传层面的概述，完整技能待核验。",
+    "sourceIds": [
+      "asmodee-25",
+      "tabletopgaming-25"
+    ]
+  },
+  "role45-45": {
+    "overview": "巨人是米勒山谷狼人25周年纪念版新增角色之一。官方资料将其描述为能够正面抵抗狼人的强力角色。",
+    "mechanism": "官方公开资料不足以确定其防御、反击或行动时机的具体规则。",
+    "timing": "待周年版原始规则书核验。",
+    "limits": "不把宣传文案中的“强大”直接解释为免疫、护盾或反击次数。",
+    "winCondition": "待周年版角色规则确认。",
+    "versionNotes": "当前仅收录官方确认的角色身份和简短定位。",
+    "sourceIds": [
+      "asmodee-25",
+      "tabletopgaming-25"
+    ]
+  },
+  "role46-46": {
+    "overview": "强大的狼母是米勒山谷狼人25周年纪念版新增的狼人阵营角色之一。",
+    "mechanism": "官方宣传资料将其描述为阻止敌方使用能力的强力威胁；具体限制对象、次数和结算时点尚待规则书核验。",
+    "timing": "待周年版原始规则书核验。",
+    "limits": "不把宣传文案推断成封锁技能的完整规则。",
+    "winCondition": "待周年版角色规则确认。",
+    "versionNotes": "当前只确认角色名称及周年版来源；详细技能待补。",
+    "sourceIds": [
+      "asmodee-25",
+      "tabletopgaming-25"
+    ]
+  },
+  "role48-48": {
+    "overview": "国内扩展目录中的大野狼条目，与法国原版《特殊身份》体系中的大野狼可能存在同源或同名关系，但不能仅凭名称认定技能完全一致。",
+    "mechanism": "当前目录摘要称其在普通狼刀之外可额外袭击。",
+    "timing": "通常描述为夜间狼队行动后，具体时机待对应国内卡牌核验。",
+    "limits": "必须核对额外袭击是否受其他狼人存活条件限制。",
+    "winCondition": "按具体国内扩展板型的狼人阵营目标结算。",
+    "versionNotes": "与米勒山谷原版大野狼分开建档，待国内三扩原始卡牌确认。",
+    "sourceIds": [
+      "bilibili-roles",
+      "wikiversity-roles"
+    ]
+  },
+  "role69-69": {
+    "overview": "狼兄是国内“狼兄弟”组合中的年长角色。它与狼弟在首夜互认，之后正常加入其他狼人行动。",
+    "mechanism": "首夜狼兄与狼弟优先睁眼确认彼此；狼弟闭眼后，狼兄再与其他狼人一起睁眼参与狼刀。",
+    "timing": "首夜确认；之后每夜参加狼队行动。狼兄出局后会触发狼弟的觉醒流程。",
+    "limits": "在维基学院所整理的凹呜狼人杀／Panda Kill／GodLie版本中，狼兄通常不能自爆但可以自刀；具体规则应以对应板型为准。",
+    "winCondition": "属于狼人阵营，通常与狼队共同获胜。",
+    "versionNotes": "该技能来源记录了节目与赛事板型，不足以证明它属于所有资料所称的“国内四扩”统一规则。",
+    "sourceIds": [
+      "wolfbrothers",
+      "wikiversity-roles",
+      "bilibili-roles"
+    ],
+    "relatedRoleIds": [
+      "role70-70",
+      "role74-74"
+    ]
+  },
+  "role70-70": {
+    "overview": "狼弟是国内“狼兄弟”组合中的年幼角色。首夜与狼兄互认，初期不加入狼队行动；狼兄出局后会觉醒，获得额外袭击能力。",
+    "mechanism": "首夜与狼兄互认后闭眼。狼兄被淘汰后的第一个夜晚，狼弟单独醒来并必须发动一次觉醒击杀；从觉醒夜之后的下一夜起，才加入其他狼人行动。",
+    "timing": "首夜互认；狼兄出局后的首个夜晚发动觉醒刀；再下一夜起加入狼队。",
+    "limits": "在该资料所述版本中，觉醒刀不能空刀；觉醒夜可能误杀其他狼人，因为狼弟尚不知道狼队身份。若狼队刀与狼弟觉醒刀选中同一人，女巫解药和守卫保护不能救下该目标。",
+    "winCondition": "属于狼人阵营，通常与狼队共同获胜。",
+    "versionNotes": "狼弟在狼兄出局前被预言家查验为好人，觉醒后查验为狼人；这属于特定节目／赛事规则版本，不代表所有民间玩法。",
+    "sourceIds": [
+      "wolfbrothers",
+      "wikiversity-roles",
+      "bilibili-roles"
+    ],
+    "relatedRoleIds": [
+      "role69-69",
+      "role74-74"
+    ]
+  },
+  "role74-74": {
+    "overview": "狼兄弟是狼兄与狼弟的组合关系记录，不是第三张独立身份牌。两名角色的行动状态会随狼兄是否存活而改变。",
+    "mechanism": "首夜狼兄、狼弟互认；狼兄参与普通狼队行动，狼弟暂不入狼队。狼兄出局后，狼弟先单独发动觉醒刀，再从后续夜晚加入狼队。",
+    "timing": "首夜互认；狼兄出局后的首夜觉醒；之后加入狼队行动。",
+    "limits": "狼兄与狼弟的技能必须按具体板型分别记录；觉醒刀可能误伤狼队友，且狼兄与狼弟的自爆、自刀规则不同。",
+    "winCondition": "狼人阵营。",
+    "versionNotes": "维基学院资料列出凹呜狼人杀、Panda Kill、GodLie等不同节目／赛事板型。当前数据库把它作为组合关系，不能把“三兄弟”合并进来；“国内四扩”归属仍待原始卡牌核实。",
+    "sourceIds": [
+      "wolfbrothers",
+      "wikiversity-roles",
+      "bilibili-roles"
+    ],
+    "relatedRoleIds": [
+      "role69-69",
+      "role70-70"
+    ]
+  }
+}

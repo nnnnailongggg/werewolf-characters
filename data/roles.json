@@ -1321,14 +1321,20 @@
     "faction": "狼人/可变",
     "kind": "角色",
     "summary": "首夜选择狼或村民形态。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称三扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "三扩",
+    "originNote": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。"
   },
   {
     "id": "role48-48",
@@ -1340,14 +1346,20 @@
     "faction": "狼人",
     "kind": "角色",
     "summary": "普通狼刀之外可额外袭击，通常受狼人死亡条件限制。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称三扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "三扩",
+    "originNote": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。"
   },
   {
     "id": "role49-49",
@@ -1359,14 +1371,20 @@
     "faction": "狼人",
     "kind": "角色",
     "summary": "可在特定条件下感染被袭击目标，使其转为狼人。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称三扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "三扩",
+    "originNote": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。"
   },
   {
     "id": "role50-50",
@@ -1378,15 +1396,21 @@
     "faction": "可变",
     "kind": "角色",
     "summary": "选择榜样；榜样死亡后可能转入狼人阵营。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
       "wikiversity-roles",
-      "downjoy-lrsgf-database"
+      "downjoy-lrsgf-database",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称三扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "三扩",
+    "originNote": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。"
   },
   {
     "id": "role51-51",
@@ -1400,14 +1424,20 @@
     "faction": "村民",
     "kind": "角色",
     "summary": "身份牌正反面均为村民。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称三扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "三扩",
+    "originNote": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。"
   },
   {
     "id": "role52-52",
@@ -1419,14 +1449,20 @@
     "faction": "村民",
     "kind": "角色",
     "summary": "两名玩家首夜互认，夜间协商投票目标。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称三扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "三扩",
+    "originNote": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。"
   },
   {
     "id": "role53-53",
@@ -1438,14 +1474,20 @@
     "faction": "村民",
     "kind": "角色",
     "summary": "三名玩家首夜互认，夜间协商投票目标。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称三扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "三扩",
+    "originNote": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。"
   },
   {
     "id": "role54-54",
@@ -1457,14 +1499,20 @@
     "faction": "村民",
     "kind": "角色",
     "summary": "检查相邻座位范围是否存在狼人。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称三扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "三扩",
+    "originNote": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。"
   },
   {
     "id": "role55-55",
@@ -1476,14 +1524,20 @@
     "faction": "村民",
     "kind": "角色",
     "summary": "可触发一次额外投票。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称三扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "三扩",
+    "originNote": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。"
   },
   {
     "id": "role56-56",
@@ -1497,14 +1551,20 @@
     "faction": "村民/特殊",
     "kind": "角色",
     "summary": "与新月事件或召灵机制有关。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称三扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "三扩",
+    "originNote": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。"
   },
   {
     "id": "role57-57",
@@ -1518,15 +1578,21 @@
     "faction": "村民",
     "kind": "角色",
     "summary": "通过相邻玩家情况提供狼人提示。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
       "wikiversity-roles",
-      "downjoy-lrsgf-database"
+      "downjoy-lrsgf-database",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称三扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "三扩",
+    "originNote": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。"
   },
   {
     "id": "role58-58",
@@ -1538,14 +1604,20 @@
     "faction": "村民",
     "kind": "角色",
     "summary": "死亡后可能使相邻狼人延迟死亡。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称三扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "三扩",
+    "originNote": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。"
   },
   {
     "id": "role59-59",
@@ -1559,14 +1631,20 @@
     "faction": "村民",
     "kind": "角色",
     "summary": "可在特定投票结算节点继承出局角色。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称三扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "三扩",
+    "originNote": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。"
   },
   {
     "id": "role60-60",
@@ -1578,14 +1656,20 @@
     "faction": "第三方",
     "kind": "角色",
     "summary": "首日/首夜被淘汰时可能独立获胜。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称三扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "三扩",
+    "originNote": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。"
   },
   {
     "id": "role61-61",
@@ -1599,14 +1683,20 @@
     "faction": "第三方",
     "kind": "角色",
     "summary": "依据开局划分的两组玩家完成独立胜利条件。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称三扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "三扩",
+    "originNote": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。"
   },
   {
     "id": "role62-62",
@@ -1620,14 +1710,20 @@
     "faction": "可变",
     "kind": "角色",
     "summary": "临时获得预先准备的角色能力。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称三扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "三扩",
+    "originNote": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。"
   },
   {
     "id": "role63-63",
@@ -1641,14 +1737,20 @@
     "faction": "村民/职位",
     "kind": "角色",
     "summary": "由警长任命，协助触发新月事件。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称三扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "三扩",
+    "originNote": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。"
   },
   {
     "id": "role64-64",
@@ -1660,14 +1762,19 @@
     "faction": "村民",
     "kind": "角色",
     "summary": "持有特殊药剂，可影响玩家能力或药剂资源。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称四扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wolfbrothers"
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称四扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "四扩",
+    "originNote": "“四扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
   },
   {
     "id": "role65-65",
@@ -1679,14 +1786,19 @@
     "faction": "狼人/特殊",
     "kind": "角色",
     "summary": "根据累计投票或触发条件获得夜间击杀机会。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称四扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wolfbrothers"
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称四扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "四扩",
+    "originNote": "“四扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
   },
   {
     "id": "role66-66",
@@ -1698,14 +1810,19 @@
     "faction": "第三方/特殊",
     "kind": "角色",
     "summary": "为指定目标承担死亡替代或转移效果。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称四扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wolfbrothers"
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称四扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "四扩",
+    "originNote": "“四扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
   },
   {
     "id": "role67-67",
@@ -1717,14 +1834,19 @@
     "faction": "村民/特殊",
     "kind": "角色",
     "summary": "指定玩家，使其当夜能力失效。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称四扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wolfbrothers"
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称四扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "四扩",
+    "originNote": "“四扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
   },
   {
     "id": "role68-68",
@@ -1736,57 +1858,72 @@
     "faction": "村民",
     "kind": "角色",
     "summary": "白天可亮身份挑战一名玩家，结果决定后续流程。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称四扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wolfbrothers",
-      "downjoy-lrsgf-database"
+      "downjoy-lrsgf-database",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称四扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "四扩",
+    "originNote": "“四扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
   },
   {
     "id": "role69-69",
     "name": "狼兄",
-    "aliases": [
-      "狼兄弟"
-    ],
+    "aliases": [],
     "sourceGroup": "国内狼人杀",
     "sourcePack": "四扩",
     "version": "四扩",
     "faction": "狼人",
     "kind": "角色",
     "summary": "首夜与狼弟互认；通常随狼队行动。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "节目/赛事板型资料已收录；不归入米勒山谷官方扩展，技能以对应板型为准",
     "sourceIds": [
       "bilibili-roles",
-      "wolfbrothers"
+      "wolfbrothers",
+      "wikiversity-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "节目/赛事板型",
+    "originClassification": "program-format-role",
+    "originStatus": "program-format-evidence",
+    "sourcePackClaim": "四扩（旧归档称谓）",
+    "originNote": "独立角色条目记录凹呜狼人杀、Panda Kill、GodLie等节目/赛事板型及狼兄、狼弟的具体行动规则。该证据支持其作为特定板型角色收录，不支持把它认定为米勒山谷官方四扩。"
   },
   {
     "id": "role70-70",
     "name": "狼弟",
-    "aliases": [
-      "狼兄弟"
-    ],
+    "aliases": [],
     "sourceGroup": "国内狼人杀",
     "sourcePack": "四扩",
     "version": "四扩",
     "faction": "狼人",
     "kind": "角色",
     "summary": "首夜与狼兄互认；狼兄死亡后触发觉醒或额外袭击。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "节目/赛事板型资料已收录；不归入米勒山谷官方扩展，技能以对应板型为准",
     "sourceIds": [
       "bilibili-roles",
-      "wolfbrothers"
+      "wolfbrothers",
+      "wikiversity-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "节目/赛事板型",
+    "originClassification": "program-format-role",
+    "originStatus": "program-format-evidence",
+    "sourcePackClaim": "四扩（旧归档称谓）",
+    "originNote": "独立角色条目记录凹呜狼人杀、Panda Kill、GodLie等节目/赛事板型及狼兄、狼弟的具体行动规则。该证据支持其作为特定板型角色收录，不支持把它认定为米勒山谷官方四扩。"
   },
   {
     "id": "role71-71",
@@ -1798,14 +1935,19 @@
     "faction": "狼人",
     "kind": "角色",
     "summary": "狼人死亡时可使一名玩家永久失去能力。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称四扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wolfbrothers"
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称四扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "四扩",
+    "originNote": "“四扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
   },
   {
     "id": "role72-72",
@@ -1817,14 +1959,19 @@
     "faction": "可变",
     "kind": "角色",
     "summary": "开局选择阵营；死亡时依阵营选择触发反击。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称四扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wolfbrothers"
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称四扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "四扩",
+    "originNote": "“四扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
   },
   {
     "id": "role73-73",
@@ -1836,14 +1983,19 @@
     "faction": "可变",
     "kind": "角色",
     "summary": "指定目标，目标死亡后可能继承其身份。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称四扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "wolfbrothers"
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称四扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "四扩",
+    "originNote": "“四扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
   },
   {
     "id": "role74-74",
@@ -1857,17 +2009,24 @@
     "faction": "狼人阵营",
     "kind": "组合关系",
     "summary": "狼兄与狼弟首夜互认；狼兄参与狼队行动，狼弟通常暂不进入狼队行动；狼兄死亡后狼弟触发觉醒或额外袭击，具体版本存在差异。",
-    "status": "社区资料有记载；不同版本技能细节待核验",
+    "status": "社区资料记载组合关系；非独立身份卡",
     "sourceIds": [
       "bilibili-roles",
-      "wolfbrothers"
+      "wolfbrothers",
+      "wikiversity-roles",
+      "langrensha-roles-2021"
     ],
     "related": [
       "狼兄",
       "狼弟"
     ],
     "notes": "另有玩家资料描述为“狼兄与狼姐/狼妹”变体，暂列规则异版，不与本条强行合并。",
-    "confidence": "中低"
+    "confidence": "中低",
+    "originLabel": "组合关系（非独立身份卡）",
+    "originClassification": "composite-record",
+    "originStatus": "community-record",
+    "sourcePackClaim": "四扩/组合角色（旧归档称谓）",
+    "originNote": "狼兄弟是狼兄（role69）与狼弟（role70）的组合关系记录，不是第三张独立身份卡；也不能与三兄弟（role53）混淆。"
   },
   {
     "id": "role75-75",
@@ -1879,13 +2038,19 @@
     "faction": "村民/特殊",
     "kind": "角色",
     "summary": "在满足多人死亡等条件后，可能继承其中一名出局者的身份。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称五扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
-      "bilibili-roles"
+      "bilibili-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "警长可能是职位而非秘密身份牌。",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称五扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "五扩",
+    "originNote": "“五扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
   },
   {
     "id": "role76-76",
@@ -1897,13 +2062,19 @@
     "faction": "村民/特殊",
     "kind": "角色",
     "summary": "可在投票结算时调整票数或转移票数。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称五扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
-      "bilibili-roles"
+      "bilibili-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "警长可能是职位而非秘密身份牌。",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称五扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "五扩",
+    "originNote": "“五扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
   },
   {
     "id": "role77-77",
@@ -1915,13 +2086,19 @@
     "faction": "村民",
     "kind": "角色",
     "summary": "首夜受到袭击时可能获得邻近狼人信息或免死效果。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称五扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
-      "bilibili-roles"
+      "bilibili-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "警长可能是职位而非秘密身份牌。",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称五扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "五扩",
+    "originNote": "“五扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
   },
   {
     "id": "role78-78",
@@ -1933,13 +2110,18 @@
     "faction": "公共职位/特殊",
     "kind": "公共职位",
     "summary": "部分扩展目录将其列作角色；与基础版竞选警长职位分开记录。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "单一玩家整理来源；职位/身份牌性质与版本归属待核验",
     "sourceIds": [
       "bilibili-roles"
     ],
     "related": [],
     "notes": "警长可能是职位而非秘密身份牌。",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称五扩（单一来源）",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "single-source-unverified",
+    "sourcePackClaim": "五扩",
+    "originNote": "目前只找到一份个人整理目录将其列为五扩身份；其记录类型为公共职位，是否存在独立身份牌、是否与基础版警长职位重复，尚未找到第二来源或原始卡牌证据。"
   },
   {
     "id": "role79-79",
@@ -1951,13 +2133,19 @@
     "faction": "村民",
     "kind": "角色",
     "summary": "可净化一名玩家，使其失去夜间主动能力。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称六扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
-      "bilibili-roles"
+      "bilibili-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称六扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "六扩",
+    "originNote": "“六扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
   },
   {
     "id": "role80-80",
@@ -1969,13 +2157,19 @@
     "faction": "村民/特殊",
     "kind": "角色",
     "summary": "可将面包标记交给玩家，影响狼人袭击目标选择。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称六扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
-      "bilibili-roles"
+      "bilibili-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称六扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "六扩",
+    "originNote": "“六扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
   },
   {
     "id": "role81-81",
@@ -1987,13 +2181,19 @@
     "faction": "村民",
     "kind": "角色",
     "summary": "女巫出局后继承有限药剂能力，使用可能存在失败风险。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称六扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
-      "bilibili-roles"
+      "bilibili-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称六扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "六扩",
+    "originNote": "“六扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
   },
   {
     "id": "role82-82",
@@ -2005,13 +2205,19 @@
     "faction": "村民",
     "kind": "角色",
     "summary": "标记目标；目标死亡后可触发反击。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称六扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
-      "bilibili-roles"
+      "bilibili-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称六扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "六扩",
+    "originNote": "“六扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
   },
   {
     "id": "role83-83",
@@ -2023,13 +2229,19 @@
     "faction": "村民",
     "kind": "角色",
     "summary": "被狼人袭击时触发后续回合的限制效果。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称六扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
-      "bilibili-roles"
+      "bilibili-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称六扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "六扩",
+    "originNote": "“六扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
   },
   {
     "id": "role84-84",
@@ -2041,13 +2253,19 @@
     "faction": "特殊",
     "kind": "角色",
     "summary": "出局时触发额外白天。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称六扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
-      "bilibili-roles"
+      "bilibili-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称六扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "六扩",
+    "originNote": "“六扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
   },
   {
     "id": "role85-85",
@@ -2059,13 +2277,19 @@
     "faction": "特殊",
     "kind": "角色",
     "summary": "出局时触发额外夜晚。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称六扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
-      "bilibili-roles"
+      "bilibili-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称六扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "六扩",
+    "originNote": "“六扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
   },
   {
     "id": "role86-86",
@@ -2077,13 +2301,19 @@
     "faction": "村民/特殊",
     "kind": "角色",
     "summary": "标记玩家并在其死亡时获得伤害来源信息。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称六扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
-      "bilibili-roles"
+      "bilibili-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称六扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "六扩",
+    "originNote": "“六扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
   },
   {
     "id": "role87-87",
@@ -2095,13 +2325,19 @@
     "faction": "特殊/第三方",
     "kind": "角色",
     "summary": "两个分身同生共死，按特定投票结果达成独立目标。",
-    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "status": "社区资料收录；原资料称六扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
-      "bilibili-roles"
+      "bilibili-roles",
+      "langrensha-roles-2021"
     ],
     "related": [],
     "notes": "",
-    "confidence": "待核验"
+    "confidence": "待核验",
+    "originLabel": "社区资料所称六扩",
+    "originClassification": "community-claimed-expansion",
+    "originStatus": "community-claim",
+    "sourcePackClaim": "六扩",
+    "originNote": "“六扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
   },
   {
     "id": "role88-88",

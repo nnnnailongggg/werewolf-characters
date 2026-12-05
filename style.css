@@ -444,3 +444,7 @@
 .role-origin-wolf-note strong{color:#716348;font:600 10px var(--serif)}
 .role-origin-wolf-note p{margin:4px 0 7px;color:#7d7b70;font:9px/1.8 var(--sans)}
 @media(max-width:760px){.role-origin-audit-panel{padding:12px}.role-origin-audit-top{align-items:flex-start;flex-direction:column;gap:6px}}
+
+.role-relation-status.status-candidate{border-color:#ded3bd;background:#f4f0e5;color:#90794f}
+.role-relation-status.status-different-mechanism{border-color:#e1cfc8;background:#f5eeea;color:#986e61}
+.role-relation-status.status-community-record{border-color:#ced9d4;background:#eff3f0;color:#647d73}

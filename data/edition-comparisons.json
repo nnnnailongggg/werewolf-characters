@@ -421,19 +421,22 @@
           "roleId": "role17-17",
           "originalName": "White Werewolf / Loup-Garou blanc",
           "page": 8,
-          "roleType": "2009历史规则书列为新增；独立胜利目标"
+          "roleType": "2009历史规则书列为新增；独立胜利目标",
+          "reprintPage": 15
         },
         {
           "roleId": "role15-15",
           "originalName": "Pyromaniac / Le Pyromane",
-          "page": 18,
-          "roleType": "村民阵营；必须使用建筑系统"
+          "page": 8,
+          "roleType": "村民阵营；必须使用建筑系统",
+          "reprintPage": 18
         },
         {
           "roleId": "role16-16",
           "originalName": "Raven / Le Corbeau / Scandalmonger",
-          "page": 19,
-          "roleType": "村民阵营；必须使用建筑系统"
+          "page": 8,
+          "roleType": "村民阵营；必须使用建筑系统",
+          "reprintPage": 19
         }
       ],
       "newRolesTitle": "《村庄》历史规则书列出的三种新增特殊角色",

@@ -1,0 +1,116 @@
+const $ = (selector) => document.querySelector(selector);
+const escapeHTML = (value = "") => String(value).replace(/[&<>"]/g, (char) => ({
+  "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"
+}[char]));
+let data = null;
+let sources = [];
+let roles = [];
+
+function sourceLinks(ids = []) {
+  return ids.map((id) => sources.find((item) => item.id === id)).filter(Boolean).map((source) => {
+    const rights = source.rightsStatus === "all-rights-reserved"
+      ? "保留所有权利 · 仅来源链接"
+      : "第三方来源 · 展示许可未核验";
+    return '<span class="building-source-link"><small>' + escapeHTML(rights) + '</small><span>' +
+      '<a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">来源页 ↗</a>' +
+      (source.imageUrl ? ' <a href="' + escapeHTML(source.imageUrl) + '" target="_blank" rel="noopener noreferrer">直接打开原图 ↗</a>' : '') +
+      '</span></span>';
+  }).join("");
+}
+
+function renderBuildingCard(item) {
+  const role = roles.find((entry) => entry.id === item.roleId);
+  const tokenText = item.tokenCount + "枚 · " + item.tokenName;
+  return '<article class="building-card">' +
+    '<div class="building-card-top"><span class="building-index">BUILDING / ' + String(data.buildings.indexOf(item)+1).padStart(2,"0") + '</span><span class="building-power">' + escapeHTML(item.powerType) + '</span></div>' +
+    '<div class="building-emblem">' + escapeHTML(item.tokenName) + '</div>' +
+    '<div class="building-card-title"><h3>' + escapeHTML(item.name) + '</h3><span>' + escapeHTML(item.frenchName) + '</span></div>' +
+    '<p class="building-name">建筑：' + escapeHTML(item.buildingName) + ' · ' + item.buildingCards + '张</p>' +
+    '<p class="building-summary">' + escapeHTML(item.summary) + '</p>' +
+    '<div class="building-mechanism"><strong>能力说明</strong><p>' + escapeHTML(item.mechanism) + '</p></div>' +
+    '<div class="building-limits"><strong>限制</strong><p>' + escapeHTML(item.limits) + '</p></div>' +
+    '<div class="building-card-footer"><span>' + escapeHTML(tokenText) + '</span>' +
+      (role ? '<a href="role.html?id=' + encodeURIComponent(role.id) + '">完整职业档案 ↗</a>' : '') +
+    '</div>' +
+    (item.imageSourceIds?.length ? '<div class="building-image-links"><strong>非官方图片参考</strong>' + sourceLinks(item.imageSourceIds) + '</div>' : '') +
+  '</article>';
+}
+
+function renderBuildings() {
+  const query = $("#building-search").value.trim().toLowerCase();
+  const power = $("#building-power").value;
+  const filtered = data.buildings.filter((item) => {
+    if (power !== "all" && item.powerType !== power) return false;
+    const haystack = [item.name,item.frenchName,item.buildingName,item.tokenName,item.summary,item.mechanism,item.limits].join(" ").toLowerCase();
+    return !query || haystack.includes(query);
+  });
+  $("#building-grid").innerHTML = filtered.length
+    ? filtered.map(renderBuildingCard).join("")
+    : '<div class="building-empty">没有找到对应建筑或职业，请更换关键词。</div>';
+}
+
+function renderVagabond() {
+  const item = data.vagabond;
+  const role = roles.find((entry) => entry.id === item.roleId);
+  $("#vagabond-panel").innerHTML =
+    '<div class="vagabond-icon">15</div><div class="vagabond-copy"><div class="eyebrow dark">NO HOUSE / VAGABOND</div>' +
+    '<h3>' + escapeHTML(item.name) + ' <small>' + escapeHTML(item.frenchName) + '</small></h3>' +
+    '<p>' + escapeHTML(item.summary) + '</p><p class="vagabond-limit">' + escapeHTML(item.limits) + '</p>' +
+    (role ? '<a href="role.html?id=' + encodeURIComponent(role.id) + '">查看流浪汉档案 ↗</a>' : '') +
+    '</div><div class="vagabond-token"><strong>' + item.tokenCount + '</strong><span>' + escapeHTML(item.tokenName) + '</span></div>';
+}
+
+function renderTokens() {
+  $("#token-grid").innerHTML = data.visibleTokens.map((item) =>
+    '<div class="token-item"><span class="token-quantity">' + item.quantity + '×</span><div><strong>' + escapeHTML(item.name) + '</strong><small>' + escapeHTML(item.token) + '</small></div></div>'
+  ).join("");
+  $("#marker-strip").innerHTML = '<div class="marker-title">额外能力标记 / POWER MARKERS</div>' +
+    data.powerMarkers.map((item) => '<div class="marker-item"><strong>' + escapeHTML(item.name) + '</strong><span>' + item.quantity + '枚</span><small>' + escapeHTML(item.note) + '</small></div>').join("");
+}
+
+function renderSpecialRoles() {
+  $("#special-role-grid").innerHTML = data.specialRoleIds.map((id) => {
+    const role = roles.find((item) => item.id === id);
+    if (!role) return "";
+    return '<a class="special-role-card" href="role.html?id=' + encodeURIComponent(id) + '">' +
+      '<span class="special-role-kicker">SPECIAL CHARACTER / ' + escapeHTML(id) + '</span>' +
+      '<strong>' + escapeHTML(role.name) + '</strong><span>' + escapeHTML((role.aliases || []).slice(0,2).join(" / ")) + '</span>' +
+      '<p>' + escapeHTML(role.summary) + '</p><small>查看完整档案 ↗</small></a>';
+  }).join("");
+}
+
+function renderImageSources() {
+  $("#village-image-sources").innerHTML = data.commonImageSourceIds.map((id) => sources.find((item) => item.id === id)).filter(Boolean).map((source) =>
+    '<div class="village-image-source"><strong>' + escapeHTML(source.name) + '</strong><p>' + escapeHTML(source.note || "") + '</p><div>' +
+    '<a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">来源页面 ↗</a>' +
+    (source.imageUrl ? '<a href="' + escapeHTML(source.imageUrl) + '" target="_blank" rel="noopener noreferrer">直接打开原图 ↗</a>' : '') +
+    '</div><small>未获展示许可 · 只提供外链</small></div>'
+  ).join("");
+}
+
+function renderEditionNotes() {
+  $("#edition-notes").innerHTML = data.editionNotes.map((note,index) =>
+    '<div class="edition-note"><span>' + String(index+1).padStart(2,"0") + '</span><p>' + escapeHTML(note) + '</p></div>'
+  ).join("");
+}
+
+async function init() {
+  try {
+    const [dataResponse,sourceResponse,roleResponse] = await Promise.all([
+      fetch("data/buildings.json"),fetch("data/sources.json"),fetch("data/roles.json")
+    ]);
+    if (![dataResponse,sourceResponse,roleResponse].every((response)=>response.ok)) throw new Error("村庄扩展资料加载失败");
+    data=await dataResponse.json(); sources=await sourceResponse.json(); roles=await roleResponse.json();
+    $("#stat-building-cards").textContent=data.counts.buildingCards;
+    $("#stat-building-types").textContent=data.counts.buildingTypes;
+    $("#stat-visible-tokens").textContent=data.counts.visibleRoleTokens;
+    $("#stat-special-roles").textContent=data.counts.specialCharactersIn2009Rulebook;
+    renderBuildings();renderVagabond();renderTokens();renderSpecialRoles();renderImageSources();renderEditionNotes();
+    $("#building-search").addEventListener("input",renderBuildings);
+    $("#building-power").addEventListener("change",renderBuildings);
+  } catch(error) {
+    $("#building-grid").innerHTML='<div class="building-empty">建筑档案加载失败，请刷新页面重试。</div>';
+    console.error(error);
+  }
+}
+init();

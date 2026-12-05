@@ -211,5 +211,48 @@
     "type": "非官方桌游零售商图片线索",
     "url": "https://bghut.com/goods-12349.html",
     "note": "第三方桌游商店商品页，含角色扩充相关商品图片及版本信息。图片内容和分辨率需人工核验；该页部分自动生成的角色介绍有明显错误，不作为规则依据。图片使用权未确认，仅作图片发现线索。"
+  },
+  {
+    "id": "ludum-base-card-grid",
+    "name": "Ludum 玩家/零售商页面：基础版角色卡合照",
+    "type": "非官方零售商图片线索",
+    "url": "https://www.ludum.fr/jeux-d-ambiance-en-famille/les-loups-garous-de-thiercelieux-1288",
+    "note": "商品页图片展示基础版多张原版角色卡正面，可用于核对角色插画与卡面外观。该图片未发现明确的开放许可或转载授权，当前仅链接至来源页，不直接嵌入或托管。",
+    "mediaType": "group-photo",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only"
+  },
+  {
+    "id": "jeux2colo-base-card-grid",
+    "name": "Jeux2colo 玩家教学页：基础版角色卡分布图",
+    "type": "非官方玩家教学图片线索",
+    "url": "https://jeux2colo.fr/veilleeloupsgarousdethiercelieux.php",
+    "note": "页面展示基础版角色卡正面及数量，适合辅助识别角色和卡面。图片公开展示许可未明确，当前仅链接至来源页，不直接嵌入或托管。",
+    "mediaType": "group-photo",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only"
+  },
+  {
+    "id": "fandom-role-image-reference",
+    "name": "Werewolves of Miller's Hollow Wiki：角色页图片索引",
+    "type": "非官方玩家百科图片线索",
+    "url": "https://werewolves-of-millers-hollow.fandom.com/wiki/Category:Roles",
+    "note": "部分角色页显示原版卡面或角色图像，可用于角色识别。Fandom明确说明图片/视频不自动适用文本CC BY-SA许可，需逐个检查文件描述页；当前仅保留角色页链接，不下载、不嵌入。",
+    "mediaType": "role-page-image",
+    "rightsStatus": "unverified-nontext",
+    "displayPolicy": "source-link-only"
+  },
+  {
+    "id": "commons-game-cards-photo",
+    "name": "Wikimedia Commons：玩家实拍游戏卡牌（Paterm）",
+    "type": "非官方玩家实拍照片",
+    "url": "https://commons.wikimedia.org/wiki/File:Les_Loups-garous_1.JPG",
+    "note": "Paterm于2011年拍摄并上传，文件页列出CC BY-SA 4.0等许可。照片展示玩家手持卡牌，主要可见卡背，不是各角色正面卡图；不作为角色卡正面素材。",
+    "mediaType": "gameplay-photo-card-backs",
+    "rightsStatus": "cc-by-sa-4.0",
+    "displayPolicy": "attributed-photo-only",
+    "author": "Paterm",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]

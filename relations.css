@@ -86,3 +86,11 @@
 .focus-secondary-link{display:block;align-self:flex-start;color:#8d8069;font:9px var(--sans);text-decoration:none;border-bottom:1px solid #d7c9ad;padding-bottom:2px}
 
 .relation-status.status-catalogued{border-color:#ccd8d9;background:#eef2f1;color:#5e7880}
+
+/* M1.22.7 — origin and identity-match graph semantics */
+.graph-edge.edge-candidate{stroke:#9b895f;stroke-dasharray:5 4}
+.graph-edge.edge-different{stroke:#b77d6d;stroke-dasharray:2 4}
+.graph-edge.edge-community{stroke:#80918a;stroke-dasharray:5 3}
+.relation-status.status-candidate,.role-relation-status.status-candidate{border-color:#ded3bd;background:#f4f0e5;color:#90794f}
+.relation-status.status-different-mechanism,.role-relation-status.status-different-mechanism{border-color:#e1cfc8;background:#f5eeea;color:#986e61}
+.relation-status.status-community-record,.role-relation-status.status-community-record{border-color:#ced9d4;background:#eff3f0;color:#647d73}

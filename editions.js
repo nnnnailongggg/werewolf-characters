@@ -6,6 +6,7 @@ let editions = [];
 let roles = [];
 let sources = [];
 let comparisons = [];
+let originAudit = null;
 
 const appearanceLabels = {
  "first-introduction":"首次引入","historical-rulebook-entry":"历史规则书收录",
@@ -190,6 +191,81 @@ function renderComparison(item) {
   '<div class="edition-comparison-footer">' + (item.sourceIds || []).map(sourceLink).join("") + '</div>' +
  '</article>';
 }
+function originRoleLink(id) {
+ const role = roles.find((item) => item.id === id);
+ if (!role) return "";
+ const label = role.originLabel || role.sourcePack || role.sourceGroup || "角色档案";
+ return '<a class="origin-role-link" href="role.html?id=' + encodeURIComponent(id) + '">' +
+  '<span>' + escapeHTML(role.name) + '</span><small>' + escapeHTML(label) + '</small></a>';
+}
+function renderOriginAudit(data) {
+ const root = $("#edition-origin-audit-content");
+ if (!root || !data) return;
+ const official = data.officialLine || {};
+ const expansionCards = (official.expansionEditionIds || []).map((id,index) => {
+  const edition = editions.find((item) => item.id === id);
+  if (!edition) return "";
+  return '<a class="origin-official-item" href="#edition-' + encodeURIComponent(id) + '">' +
+   '<span>0' + (index+1) + ' / OFFICIAL EXPANSION</span><strong>' + escapeHTML(edition.name) +
+   '</strong><small>' + escapeHTML(edition.originalName || "") + ' · ' + escapeHTML(edition.year || "") +
+   '</small></a>';
+ }).join("");
+ const p = official.personnages || {};
+ const groupCards = (data.communityClaims || []).map((group) => {
+  const links = (group.roleIds || []).map(originRoleLink).join("");
+  const refs = (group.sourceIds || []).map(sourceLink).join("");
+  return '<article class="origin-community-card"><div class="origin-community-top"><span>COMMUNITY LABEL / ' +
+   escapeHTML(group.claimedLabel || "") + '</span><em>' + (group.roleIds || []).length + '条档案</em></div>' +
+   '<h3>' + escapeHTML(group.label) + '</h3><p class="origin-community-status">' + escapeHTML(group.status || "") +
+   '</p><p>' + escapeHTML(group.note || "") + '</p><div class="origin-role-list">' + links +
+   '</div><div class="origin-source-links">' + refs + '</div></article>';
+ }).join("");
+ const mappings = (data.identityMappings || []).map((mapping) => {
+  const from = roles.find((item) => item.id === mapping.fromRoleId);
+  const to = roles.find((item) => item.id === mapping.toRoleId);
+  const status = mapping.status === "different-mechanism" ? "同名但机制不同" : "疑似对应，暂不合并";
+  return '<article class="origin-mapping-row"><div class="origin-mapping-roles">' +
+   (from ? originRoleLink(from.id) : "") + '<span>' + (mapping.status === "different-mechanism" ? "≠" : "≈") +
+   '</span>' + (to ? originRoleLink(to.id) : "") + '</div><div class="origin-mapping-copy"><strong>' +
+   escapeHTML(mapping.label) + '<small>' + status + '</small></strong><p>' + escapeHTML(mapping.note) +
+   '</p><div class="origin-source-links">' + (mapping.sourceIds || []).map(sourceLink).join("") +
+   '</div></div></article>';
+ }).join("");
+ const wolf = data.wolfBrothers || {};
+ const components = (wolf.componentRoleIds || []).map(originRoleLink).join("");
+ const composite = originRoleLink(wolf.compositeRoleId);
+ const products = (official.productTypes || []).map((item) => {
+  const edition = editions.find((entry) => entry.id === item.editionId);
+  return '<div class="origin-product-type"><strong>' + escapeHTML(item.label) + '</strong><span>' +
+   escapeHTML(edition?.name || item.editionId) + '</span><p>' + escapeHTML(item.note) + '</p></div>';
+ }).join("");
+ root.innerHTML =
+  '<div class="origin-official-panel"><div class="origin-official-copy"><span class="origin-kicker">PUBLISHER CATALOG / OFFICIAL</span>' +
+  '<h3>' + escapeHTML(official.title || "官方扩展目录") + '</h3><p>' + escapeHTML(official.note || "") +
+  '</p><div class="origin-source-links">' + (official.sourceIds || []).map(sourceLink).join("") + '</div></div>' +
+  '<div class="origin-official-stat"><strong>' + escapeHTML(official.officialExpansionCount || 0) +
+  '</strong><span>当前官方目录列出的独立扩展</span></div><div class="origin-official-list">' + expansionCards +
+  '</div><div class="origin-personnages-note"><strong>《特殊身份》产品页口径</strong><span>' +
+  escapeHTML(p.newHiddenRoleCount || "—") + ' 个新增秘密身份 · ' + escapeHTML(p.characterCardCount || "—") +
+  ' 张角色卡 · ' + escapeHTML(p.bonusCharacterCardCount || "—") + ' 张《新月》奖励卡</span><p>' +
+  escapeHTML(p.note || "") + '</p><div class="origin-source-links">' + (p.sourceIds || []).map(sourceLink).join("") +
+  '</div></div></div>' +
+  '<div class="origin-product-types">' + products + '</div>' +
+  '<div class="origin-section-heading"><div><span>01 / COMMUNITY ARCHIVE</span><h3>国内社区所称的三扩至六扩</h3></div>' +
+  '<p>以下保留社区资料原有称谓，但不把它们当成官方盒装编号。</p></div>' +
+  '<div class="origin-community-grid">' + groupCards + '</div>' +
+  '<div class="origin-section-heading"><div><span>02 / IDENTITY MATCH AUDIT</span><h3>同名与疑似对应角色</h3></div>' +
+  '<p>疑似对应不等于合并；同名但技能不同的记录明确保持分开。</p></div>' +
+  '<div class="origin-mapping-list">' + mappings + '</div>' +
+  '<div class="origin-wolf-panel"><div><span class="origin-kicker">SPECIAL CASE / WOLF BROTHERS</span>' +
+  '<h3>狼兄、狼弟与狼兄弟</h3><p>' + escapeHTML(wolf.summary || "") + '</p><p>' +
+  escapeHTML(wolf.distinction || "") + '</p><div class="origin-appearance-tags">' +
+  (wolf.appearanceLabels || []).map(label => '<span>' + escapeHTML(label) + '</span>').join("") +
+  '</div><div class="origin-source-links">' + (wolf.sourceIds || []).map(sourceLink).join("") +
+  '</div></div><div class="origin-wolf-roles"><strong>两个独立角色</strong>' + components +
+  '<strong>一个组合关系记录</strong>' + composite + '</div></div>';
+}
+
 function renderComparisons() {
  const root = $("#edition-comparison-list");
  if (!root) return;
@@ -234,17 +310,19 @@ function render() {
 }
 async function init() {
  try {
-  const [editionResponse,roleResponse,sourceResponse,comparisonResponse] = await Promise.all([
-   fetch("data/editions.json"),fetch("data/roles.json"),fetch("data/sources.json"),fetch("data/edition-comparisons.json")
+  const [editionResponse,roleResponse,sourceResponse,comparisonResponse,originAuditResponse] = await Promise.all([
+   fetch("data/editions.json"),fetch("data/roles.json"),fetch("data/sources.json"),fetch("data/edition-comparisons.json"),fetch("data/role-origin-audit.json")
   ]);
-  if (![editionResponse,roleResponse,sourceResponse,comparisonResponse].every((response)=>response.ok)) throw new Error("版本档案加载失败");
+  if (![editionResponse,roleResponse,sourceResponse,comparisonResponse,originAuditResponse].every((response)=>response.ok)) throw new Error("版本档案加载失败");
   const data = await editionResponse.json();
   editions = data.editions || [];
   roles = await roleResponse.json();
   sources = await sourceResponse.json();
   const comparisonData = await comparisonResponse.json();
   comparisons = comparisonData.comparisons || [];
+  originAudit = await originAuditResponse.json();
   renderComparisons();
+  renderOriginAudit(originAudit);
   $("#stat-editions").textContent = editions.length;
   $("#stat-expansions").textContent = editions.filter(x=>x.category==="expansion").length;
   $("#stat-compilations").textContent = editions.filter(x=>x.category==="compilation").length;

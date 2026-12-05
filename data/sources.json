@@ -534,11 +534,11 @@
     "name": "Asmodee 官方：《Nouvelle Lune》法文规则书 PDF（角色插图页）",
     "type": "官方出版方原始规则书",
     "url": "https://cdn.svc.asmodee.net/staging-asmodeeca/uploads/2023/07/WerewolvesNewMoon_FR_Rules.pdf",
-    "note": "官方规则书第23页列出五个新月角色图标；第24—28页分别展示白痴、长老、替罪羊、守卫和吹笛者的角色插图。此处嵌入的是出版方在线PDF页面，不复制或托管图片。",
+    "note": "官方规则书第23页起列出五个新月角色图标；第23—27页分别展示白痴、长老、替罪羊、守卫和吹笛者的角色插图。此处嵌入的是出版方在线PDF页面，不复制或托管图片。",
     "rightsStatus": "official-publisher-pdf-embed",
     "displayPolicy": "external-pdf-embed-and-link",
     "verifiedAt": "2026-12-05",
-    "verifiedPages": "23-28"
+    "verifiedPages": "23-27"
   },
   {
     "id": "zygomatic-newmoon-components-image",

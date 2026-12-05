@@ -34,6 +34,7 @@ function imageMediaTypeLabel(source) {
     "group-photo": "多张角色卡合照",
     "3x3-role-art-montage": "3×3角色插画拼图",
     "role-page-image": "社区角色页图片",
+    "academic-card-sheet": "学术论文中的原版卡图拼图",
     "player-photo-sticker-sheet": "玩家实拍·圆形贴纸",
     "role-icons-overview": "角色图标总览",
     "community-photo": "社区玩家实拍",

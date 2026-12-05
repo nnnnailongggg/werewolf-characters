@@ -184,3 +184,5 @@
 @media(max-width:420px){
   .role-card{--card-star-top:131px}
 }
+
+.detail-art.missing small{font:12px/1.7 var(--sans);letter-spacing:.06em;color:#a18b63}

@@ -29,6 +29,21 @@ function isOfficialImageSource(source = {}) {
     /官方|出版方|规则书|rulebook/i.test(combined);
 }
 
+function canDisplayCardImage(role, art, source) {
+  const permitted = ["licensed", "permission-granted", "user-provided-authorized"];
+  const localPath = String(art && art.localPath || "");
+  return Boolean(role && art && source &&
+    permitted.includes(art.rightsStatus) &&
+    permitted.includes(source.rightsStatus) &&
+    art.roleId === role.id &&
+    art.imageType === "role-card-front" &&
+    art.edition && art.language && art.credit &&
+    art.verifiedAt && !Number.isNaN(Date.parse(art.verifiedAt)) &&
+    localPath.startsWith("assets/cards/") &&
+    !localPath.split("/").includes("..") &&
+    !isOfficialImageSource(source));
+}
+
 function imageMediaTypeLabel(source) {
   const labels = {
     "group-photo": "多张角色卡合照",
@@ -91,9 +106,7 @@ function imageReferencePanel(detail, sources) {
 function imageView(role, detail, sources) {
   const art = detail.cardImage || null;
   const source = art && art.sourceId ? sources.find((item) => item.id === art.sourceId) : null;
-  const canDisplay = art && source &&
-    ["licensed", "permission-granted", "user-provided-authorized"].includes(art.rightsStatus) &&
-    !isOfficialImageSource(source);
+  const canDisplay = canDisplayCardImage(role, art, source);
   const referencePanel = imageReferencePanel(detail, sources);
   if (!canDisplay) {
     const hasCommunityLead = (detail.imageSourceIds || []).some((id) => {
@@ -105,8 +118,8 @@ function imageView(role, detail, sources) {
       '<p class="detail-image-note">当前线索可能是角色立绘、图标或展示图，并非完整实体卡面。未取得明确公开展示许可的图片只提供来源页或原图外链，不直接嵌入、下载或托管；本站不重绘、不 AI 重制，也不改变原卡面。</p>' +
       referencePanel;
   }
-  return '<a class="detail-art" href="' + escapeHTML(art.src) + '" target="_blank" rel="noopener noreferrer" aria-label="打开原图">' +
-    '<img src="' + escapeHTML(art.src) + '" alt="' + escapeHTML(role.name) + '原版卡面" referrerpolicy="no-referrer"></a>' +
+  return '<a class="detail-art" href="' + escapeHTML(art.localPath) + '" target="_blank" rel="noopener noreferrer" aria-label="打开原图">' +
+    '<img src="' + escapeHTML(art.localPath) + '" alt="' + escapeHTML(role.name) + '原版卡面"></a>' +
     '<p class="detail-image-note">' + escapeHTML(art.credit || "原版卡面图，版权与署名信息见来源记录。") +
     (source ? ' <a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">查看图片来源 ↗</a>' : "") + '</p>' +
     referencePanel;

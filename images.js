@@ -32,6 +32,7 @@ function rightsInfo(source) {
   if (status.startsWith("official-")) return {key:"official",label:"官方规则与产品资料",detail:"用于核对角色、版本或规则；官方来源不等于图片素材可自由转载。"};
   if (status === "third-party-hosted-official-rulebook") return {key:"official",label:"第三方托管官方规则书",detail:"内容仍属于官方规则书素材，不因第三方托管而变成开放素材。"};
   if (status.startsWith("cc-")) return {key:"open-license",label:"开放许可待逐项核验",detail:"需核对许可是否覆盖该图像、署名信息及相同方式共享等条件。"};
+  if (status.startsWith("unverified") && status.includes("all-rights-reserved")) return {key:"unverified",label:"授权待核验 · 默认保留权利",detail:"页面标注保留所有权利；在取得明确许可前只提供来源链接。"};
   if (status.startsWith("unverified")) return {key:"unverified",label:"授权待核验",detail:"来源页面可访问，但图片的权利人或公开展示许可尚未确认。"};
   if (status === "unknown") return {key:"unverified",label:"使用许可未知",detail:"没有足够资料判断是否可以公开展示。"};
   if (status === "all-rights-reserved") return {key:"link-only",label:"保留所有权利 · 仅外链",detail:"来源明确保留权利，本站不复制或托管。"};

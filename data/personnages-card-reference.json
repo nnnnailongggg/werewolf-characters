@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "editionId": "miller-personnages-2012",
+  "editionLabel": "米勒山谷狼人 · 《Personnages》特殊身份扩展",
+  "officialClaims": [
+    {
+      "sourceId": "asmodee-fr-personnages",
+      "claim": "官方法国商品页称16个新增隐藏身份；组件列22张角色卡、1本规则书，并另说明《新月》持有者有2张奖励角色卡。"
+    },
+    {
+      "sourceId": "asmodee-characters",
+      "claim": "Asmodee美国商品页称24张卡、16个新角色。"
+    },
+    {
+      "sourceId": "asmodee-pact-rulebook",
+      "claim": "《盟约》历史组件/规则资料列出跨版本收录与角色数量；不同版本统计口径并不完全一致。"
+    }
+  ],
+  "countingPolicy": "本项目按首次归属和实体角色关系分开记录：现有角色谱系为15个首次引入主角色 + 白狼跨盒装再收录 + 2张《新月》奖励角色/职位。出版方商品页“16个新增角色”口径与该谱系分类存在差异，暂不擅自统一；公告员始终作为公开职位，不计入秘密身份。",
+  "componentNotes": [
+    "本映射包含16条主角色档案，其中15条在Playin两张拼图中找到对应插画格；白狼为《村庄》跨盒装再收录，未在这两张拼图中找到可独立定位的卡图。",
+    "另有2张《新月》奖励卡：吉普赛人和公告员。吉普赛人出现在Playin拼图A；公告员目前只有官方规则书第26页插图线索。",
+    "Playin拼图A有9格、拼图B有7格；两图共16格，其中15格对应首次引入的主角色，另1格为吉普赛人奖励卡。不能把这16格直接理解为16张完整独立主角色卡。",
+    "Playin图片展示的是角色插画拼图，不是完整卡牌扫描；卡牌完整边框、背面、印刷文字与具体批次仍待实物高清照片核验。"
+  ],
+  "sourceGrids": [
+    {
+      "sourceId": "playin-characters-montage-1",
+      "label": "Playin法文角色插画拼图A",
+      "rows": 3,
+      "columns": 3,
+      "tileCount": 9,
+      "role": "第三方零售商图；15个首次引入主角色之一组 + 吉普赛人奖励卡"
+    },
+    {
+      "sourceId": "playin-characters-montage-2",
+      "label": "Playin法文角色插画拼图B",
+      "rows": 3,
+      "columns": 3,
+      "tileCount": 7,
+      "role": "第三方零售商图；7个首次引入主角色插画"
+    },
+    {
+      "sourceId": "asmodee-ca-personnages-sample-grid",
+      "label": "Asmodee Canada官方九张样卡图",
+      "rows": 3,
+      "columns": 3,
+      "tileCount": 9,
+      "role": "官方样卡图；用于9个角色的交叉核对，不代表全套"
+    },
+    {
+      "sourceId": "ludotek-personnages-player-photo",
+      "label": "Ludotek玩家实拍",
+      "tileCount": null,
+      "role": "玩家桌面实拍，能辨认约5张实体角色卡"
+    },
+    {
+      "sourceId": "idealo-characters-card-spread",
+      "label": "Idealo零售商多卡桌面展示",
+      "tileCount": null,
+      "role": "商品图，展示盒装和多张方形角色卡"
+    },
+    {
+      "sourceId": "ubuy-characters-card-grid",
+      "label": "Ubuy零售商多卡图组",
+      "tileCount": null,
+      "role": "商品图，提供白狼卡面候选线索"
+    }
+  ],
+  "mainRoleCards": [
+    {
+      "sequence": 1,
+      "roleId": "role25-25",
+      "englishName": "Trusted Villager",
+      "frenchName": "Villageois-Villageoise",
+      "rulebookPage": 4,
+      "relation": "first-introduction",
+      "imageRefs": [
+        {
+          "sourceId": "playin-characters-montage-2",
+          "row": 2,
+          "column": 0,
+          "type": "third-party-retailer-montage"
+        }
+      ],
+      "secondaryImageRefs": [
+        {
+          "sourceId": "asmodee-ca-personnages-sample-grid",
+          "row": 2,
+          "column": 2,
+          "type": "official-sample-grid"
+        }
+      ],
+      "imageStatus": "mapped-to-role-art-tile",
+      "note": "第三方拼图B第7格；官方样卡图也出现该角色相近的村民卡面。"
+    },
+    {
+      "sequence": 2,
+      "roleId": "role26-26",
+      "englishName": "Two Sisters",
+      "frenchName": "Deux Sœurs",
+      "rulebookPage": 5,
+      "relation": "first-introduction",
+      "imageRefs": [
+        {
+          "sourceId": "playin-characters-montage-1",
+          "row": 1,
+          "column": 2,
+          "type": "third-party-retailer-montage"
+        }
+      ],
+      "secondaryImageRefs": [
+        {
+          "sourceId": "asmodee-ca-personnages-sample-grid",
+          "row": 0,
+          "column": 0,
+          "type": "official-sample-grid"
+        }
+      ],
+      "imageStatus": "mapped-to-role-art-tile",
+      "note": "两姐妹，两个角色人物同框。"
+    },
+    {
+      "sequence": 3,
+      "roleId": "role27-27",
+      "englishName": "Three Brothers",
+      "frenchName": "Trois Frères",
+      "rulebookPage": 6,
+      "relation": "first-introduction",
+      "imageRefs": [
+        {
+          "sourceId": "playin-characters-montage-2",
+          "row": 1,
+          "column": 2,
+          "type": "third-party-retailer-montage"
+        }
+      ],
+      "secondaryImageRefs": [],
+      "imageStatus": "mapped-to-role-art-tile",
+      "note": "三兄弟，三个人物同框。"
+    },
+    {
+      "sequence": 4,
+      "roleId": "role28-28",
+      "englishName": "Angel",
+      "frenchName": "Ange",
+      "rulebookPage": 7,
+      "relation": "first-introduction",
+      "imageRefs": [
+        {
+          "sourceId": "playin-characters-montage-1",
+          "row": 0,
+          "column": 1,
+          "type": "third-party-retailer-montage"
+        }
+      ],
+      "secondaryImageRefs": [],
+      "imageStatus": "mapped-to-role-art-tile",
+      "note": "天使。"
+    },
+    {
+      "sequence": 5,
+      "roleId": "role29-29",
+      "englishName": "Stuttering Judge / Wandering Judge",
+      "frenchName": "Juge Bègue",
+      "rulebookPage": 8,
+      "relation": "first-introduction",
+      "imageRefs": [
+        {
+          "sourceId": "playin-characters-montage-2",
+          "row": 0,
+          "column": 1,
+          "type": "third-party-retailer-montage"
+        }
+      ],
+      "secondaryImageRefs": [
+        {
+          "sourceId": "asmodee-ca-personnages-sample-grid",
+          "row": 1,
+          "column": 2,
+          "type": "official-sample-grid"
+        }
+      ],
+      "imageStatus": "mapped-to-role-art-tile",
+      "note": "法文拼图标为Juge Bègue；英文规则书也使用Wandering Judge。"
+    },
+    {
+      "sequence": 6,
+      "roleId": "role30-30",
+      "englishName": "Knight with the Rusty Sword",
+      "frenchName": "Chevalier à l'Épée Rouillée",
+      "rulebookPage": 9,
+      "relation": "first-introduction",
+      "imageRefs": [
+        {
+          "sourceId": "playin-characters-montage-1",
+          "row": 0,
+          "column": 2,
+          "type": "third-party-retailer-montage"
+        }
+      ],
+      "secondaryImageRefs": [
+        {
+          "sourceId": "asmodee-ca-personnages-sample-grid",
+          "row": 0,
+          "column": 1,
+          "type": "official-sample-grid"
+        }
+      ],
+      "imageStatus": "mapped-to-role-art-tile",
+      "note": "锈剑骑士。"
+    },
+    {
+      "sequence": 7,
+      "roleId": "role33-33",
+      "englishName": "Actor",
+      "frenchName": "Comédien",
+      "rulebookPage": 10,
+      "relation": "first-introduction",
+      "imageRefs": [
+        {
+          "sourceId": "playin-characters-montage-1",
+          "row": 1,
+          "column": 1,
+          "type": "third-party-retailer-montage"
+        }
+      ],
+      "secondaryImageRefs": [
+        {
+          "sourceId": "asmodee-ca-personnages-sample-grid",
+          "row": 1,
+          "column": 1,
+          "type": "official-sample-grid"
+        }
+      ],
+      "imageStatus": "mapped-to-role-art-tile",
+      "note": "演员。"
+    },
+    {
+      "sequence": 8,
+      "roleId": "role34-34",
+      "englishName": "Devoted Servant",
+      "frenchName": "Servante Dévouée",
+      "rulebookPage": 11,
+      "relation": "first-introduction",
+      "imageRefs": [
+        {
+          "sourceId": "playin-characters-montage-2",
+          "row": 1,
+          "column": 1,
+          "type": "third-party-retailer-montage"
+        }
+      ],
+      "secondaryImageRefs": [],
+      "imageStatus": "mapped-to-role-art-tile",
+      "note": "忠诚的仆人。"
+    },
+    {
+      "sequence": 9,
+      "roleId": "role31-31",
+      "englishName": "Fox",
+      "frenchName": "Renard",
+      "rulebookPage": 13,
+      "relation": "first-introduction",
+      "imageRefs": [
+        {
+          "sourceId": "playin-characters-montage-2",
+          "row": 1,
+          "column": 0,
+          "type": "third-party-retailer-montage"
+        }
+      ],
+      "secondaryImageRefs": [
+        {
+          "sourceId": "asmodee-ca-personnages-sample-grid",
+          "row": 2,
+          "column": 1,
+          "type": "official-sample-grid"
+        }
+      ],
+      "imageStatus": "mapped-to-role-art-tile",
+      "note": "狐狸。"
+    },
+    {
+      "sequence": 10,
+      "roleId": "role32-32",
+      "englishName": "Bear Tamer",
+      "frenchName": "Montreur d'Ours",
+      "rulebookPage": 14,
+      "relation": "first-introduction",
+      "imageRefs": [
+        {
+          "sourceId": "playin-characters-montage-2",
+          "row": 0,
+          "column": 2,
+          "type": "third-party-retailer-montage"
+        }
+      ],
+      "secondaryImageRefs": [
+        {
+          "sourceId": "asmodee-ca-personnages-sample-grid",
+          "row": 2,
+          "column": 0,
+          "type": "official-sample-grid"
+        }
+      ],
+      "imageStatus": "mapped-to-role-art-tile",
+      "note": "驯熊人。"
+    },
+    {
+      "sequence": 11,
+      "roleId": "role35-35",
+      "englishName": "Prejudiced Manipulator",
+      "frenchName": "Abominable Sectaire",
+      "rulebookPage": 15,
+      "relation": "first-introduction",
+      "imageRefs": [
+        {
+          "sourceId": "playin-characters-montage-1",
+          "row": 0,
+          "column": 0,
+          "type": "third-party-retailer-montage"
+        }
+      ],
+      "secondaryImageRefs": [
+        {
+          "sourceId": "asmodee-ca-personnages-sample-grid",
+          "row": 2,
+          "column": 2,
+          "type": "official-sample-grid"
+        }
+      ],
+      "imageStatus": "mapped-to-role-art-tile",
+      "note": "法国版名称Abominable Sectaire，与英文规则书Prejudiced Manipulator对应同一分组/胜利机制，站内作为同一角色的语言别名。"
+    },
+    {
+      "sequence": 12,
+      "roleId": "role36-36",
+      "englishName": "Wild Child",
+      "frenchName": "Enfant Sauvage",
+      "rulebookPage": 16,
+      "relation": "first-introduction",
+      "imageRefs": [
+        {
+          "sourceId": "playin-characters-montage-1",
+          "row": 2,
+          "column": 0,
+          "type": "third-party-retailer-montage"
+        }
+      ],
+      "secondaryImageRefs": [
+        {
+          "sourceId": "asmodee-ca-personnages-sample-grid",
+          "row": 1,
+          "column": 0,
+          "type": "official-sample-grid"
+        }
+      ],
+      "imageStatus": "mapped-to-role-art-tile",
+      "note": "野孩子。"
+    },
+    {
+      "sequence": 13,
+      "roleId": "role37-37",
+      "englishName": "Wolf-Hound",
+      "frenchName": "Chien-loup",
+      "rulebookPage": 18,
+      "relation": "first-introduction",
+      "imageRefs": [
+        {
+          "sourceId": "playin-characters-montage-1",
+          "row": 1,
+          "column": 0,
+          "type": "third-party-retailer-montage"
+        }
+      ],
+      "secondaryImageRefs": [
+        {
+          "sourceId": "asmodee-ca-personnages-sample-grid",
+          "row": 0,
+          "column": 2,
+          "type": "official-sample-grid"
+        }
+      ],
+      "imageStatus": "mapped-to-role-art-tile",
+      "note": "狼犬。"
+    },
+    {
+      "sequence": 14,
+      "roleId": "role17-17",
+      "englishName": "White Werewolf",
+      "frenchName": "Loup-Garou blanc",
+      "rulebookPage": 19,
+      "relation": "cross-edition-reprint",
+      "imageRefs": [
+        {
+          "sourceId": "idealo-characters-card-spread",
+          "type": "multi-card-product-photo",
+          "positionStatus": "not-isolated"
+        },
+        {
+          "sourceId": "ubuy-characters-card-grid",
+          "type": "multi-card-product-image",
+          "positionStatus": "not-verified"
+        }
+      ],
+      "secondaryImageRefs": [],
+      "imageStatus": "cross-edition-role-no-isolated-scan",
+      "note": "跨盒装再收录：该角色先见于《村庄》2009规则书；Playin两张插画拼图未见独立卡图。零售商多卡图组只能作为候选线索，暂不标定裁切位置。"
+    },
+    {
+      "sequence": 15,
+      "roleId": "role38-38",
+      "englishName": "Big Bad Wolf",
+      "frenchName": "Grand-Méchant-Loup",
+      "rulebookPage": 19,
+      "relation": "first-introduction",
+      "imageRefs": [
+        {
+          "sourceId": "playin-characters-montage-1",
+          "row": 2,
+          "column": 1,
+          "type": "third-party-retailer-montage"
+        }
+      ],
+      "secondaryImageRefs": [],
+      "imageStatus": "mapped-to-role-art-tile",
+      "note": "大野狼。"
+    },
+    {
+      "sequence": 16,
+      "roleId": "role39-39",
+      "englishName": "Cursed Wolf-Father",
+      "frenchName": "Infect Père des Loups",
+      "rulebookPage": 20,
+      "relation": "first-introduction",
+      "imageRefs": [
+        {
+          "sourceId": "playin-characters-montage-2",
+          "row": 0,
+          "column": 0,
+          "type": "third-party-retailer-montage"
+        }
+      ],
+      "secondaryImageRefs": [],
+      "imageStatus": "mapped-to-role-art-tile",
+      "note": "狼教父。"
+    }
+  ],
+  "bonusCards": [
+    {
+      "sequence": 1,
+      "roleId": "role40-40",
+      "englishName": "Gypsy",
+      "frenchName": "Gitane (sans Philtre)",
+      "rulebookPage": 25,
+      "relation": "New Moon bonus role card",
+      "imageRefs": [
+        {
+          "sourceId": "playin-characters-montage-1",
+          "row": 2,
+          "column": 2,
+          "type": "third-party-retailer-montage"
+        }
+      ],
+      "imageStatus": "mapped-to-role-art-tile",
+      "note": "该格出现在Playin拼图A，但它是《新月》奖励角色，不计入16个主角色。"
+    },
+    {
+      "sequence": 2,
+      "roleId": "role41-41",
+      "englishName": "Town Crier",
+      "frenchName": "Garde Champêtre",
+      "rulebookPage": 26,
+      "relation": "New Moon bonus public-position card",
+      "imageRefs": [
+        {
+          "sourceId": "asmodee-characters-rulebook-en",
+          "page": 26,
+          "type": "official-rulebook-illustration"
+        }
+      ],
+      "imageStatus": "rulebook-illustration-only",
+      "note": "公告员是公开附加职位，不是秘密身份；目前未找到可独立核验的非官方实体卡面扫描。"
+    }
+  ],
+  "unresolved": [
+    "白狼在《Personnages》规则书第19页再次收录，但其首次归属仍为《村庄》；本阶段没有将它重复标记为首次引入。",
+    "官方商品页“16个新增隐藏身份”与现有角色谱系15个首次引入+白狼再收录的口径差异尚未解释。",
+    "白狼卡面在零售商多卡图中有候选线索，但没有可靠的单张裁切定位、语言/印刷版次或高清实物照片。",
+    "公告员奖励卡目前只有官方规则书插图与第三方规则书镜像，缺少可独立核验的实体卡正面照片。",
+    "所有第三方图像均未确认公开展示许可，继续仅提供站外链接。"
+  ]
+}

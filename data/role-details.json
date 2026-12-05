@@ -9,7 +9,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "bgg-base-all-cards-user",
-      "playin-bestof-rulebook-mirror"
+      "playin-bestof-rulebook-mirror",
+      "zygomatic-base-rulebook"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -25,12 +26,20 @@
       "jeux2colo-base-card-grid",
       "fandom-role-image-reference",
       "asmodee-bestof-components",
-      "asmodee-bestof-box-back"
+      "asmodee-bestof-box-back",
+      "zygomatic-base-rulebook",
+      "playin-base-cards"
     ],
     "communityImagePage": "https://werewolves-of-millers-hollow.fandom.com/wiki/Villager",
-    "imageResearchStatus": "已找到非官方原版卡图线索；逐张公开展示许可未确认",
-    "imageNote": "另有Asmodee官方Best Of整套角色徽章组件图，可核对该角色在精选版中的组件外形；该图为整套合照，不是单张独立卡面，本站仅提供来源链接。",
-    "bestOfRulebookPage": 9
+    "imageResearchStatus": "已接入Zygomatic官方基础版规则书第2页在线预览；独立高清卡面扫描与授权状态仍待核验",
+    "imageNote": "当前展示的是出版方官方规则书中的基础版角色卡图像总览，保留原版插画与卡面外观；它不是每张卡单独扫描。第三方商品拼图和社区照片仍只提供来源链接，不复制或托管。",
+    "bestOfRulebookPage": 9,
+    "imagePreview": {
+      "sourceId": "zygomatic-base-rulebook",
+      "page": 2,
+      "label": "基础版原版角色卡图像总览",
+      "note": "官方规则书第2页展示基础版角色卡原版插画。此页为整套图像总览，不是单张独立扫描。"
+    }
   },
   "role2-2": {
     "overview": "基础版狼人阵营的普通狼人。夜晚与其他狼人共同确认目标并袭击，白天则隐藏真实身份，努力避免被村民投票淘汰。",
@@ -43,7 +52,8 @@
       "asmodee-pact-rulebook",
       "wikiversity-roles",
       "bgg-base-all-cards-user",
-      "playin-bestof-rulebook-mirror"
+      "playin-bestof-rulebook-mirror",
+      "zygomatic-base-rulebook"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -59,12 +69,20 @@
       "jeux2colo-base-card-grid",
       "fandom-role-image-reference",
       "asmodee-bestof-components",
-      "asmodee-bestof-box-back"
+      "asmodee-bestof-box-back",
+      "zygomatic-base-rulebook",
+      "playin-base-cards"
     ],
     "communityImagePage": "https://werewolves-of-millers-hollow.fandom.com/wiki/Werewolf",
-    "imageResearchStatus": "已找到非官方原版卡图线索；逐张公开展示许可未确认",
-    "imageNote": "另有Asmodee官方Best Of整套角色徽章组件图，可核对该角色在精选版中的组件外形；该图为整套合照，不是单张独立卡面，本站仅提供来源链接。",
-    "bestOfRulebookPage": 7
+    "imageResearchStatus": "已接入Zygomatic官方基础版规则书第2页在线预览；独立高清卡面扫描与授权状态仍待核验",
+    "imageNote": "当前展示的是出版方官方规则书中的基础版角色卡图像总览，保留原版插画与卡面外观；它不是每张卡单独扫描。第三方商品拼图和社区照片仍只提供来源链接，不复制或托管。",
+    "bestOfRulebookPage": 7,
+    "imagePreview": {
+      "sourceId": "zygomatic-base-rulebook",
+      "page": 2,
+      "label": "基础版原版角色卡图像总览",
+      "note": "官方规则书第2页展示基础版角色卡原版插画。此页为整套图像总览，不是单张独立扫描。"
+    }
   },
   "role3-3": {
     "overview": "村民阵营的信息角色。预言家每夜可以查看一名玩家的身份牌，利用获得的信息帮助村庄判断谁是狼人。",
@@ -77,7 +95,8 @@
       "asmodee-pact-rulebook",
       "wikiversity-roles",
       "bgg-base-all-cards-user",
-      "playin-bestof-rulebook-mirror"
+      "playin-bestof-rulebook-mirror",
+      "zygomatic-base-rulebook"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -93,12 +112,20 @@
       "jeux2colo-base-card-grid",
       "fandom-role-image-reference",
       "asmodee-bestof-components",
-      "asmodee-bestof-box-back"
+      "asmodee-bestof-box-back",
+      "zygomatic-base-rulebook",
+      "playin-base-cards"
     ],
     "communityImagePage": "https://werewolves-of-millers-hollow.fandom.com/wiki/Fortune_Teller",
-    "imageResearchStatus": "已找到非官方原版卡图线索；逐张公开展示许可未确认",
-    "imageNote": "另有Asmodee官方Best Of整套角色徽章组件图，可核对该角色在精选版中的组件外形；该图为整套合照，不是单张独立卡面，本站仅提供来源链接。",
-    "bestOfRulebookPage": 10
+    "imageResearchStatus": "已接入Zygomatic官方基础版规则书第2页在线预览；独立高清卡面扫描与授权状态仍待核验",
+    "imageNote": "当前展示的是出版方官方规则书中的基础版角色卡图像总览，保留原版插画与卡面外观；它不是每张卡单独扫描。第三方商品拼图和社区照片仍只提供来源链接，不复制或托管。",
+    "bestOfRulebookPage": 10,
+    "imagePreview": {
+      "sourceId": "zygomatic-base-rulebook",
+      "page": 2,
+      "label": "基础版原版角色卡图像总览",
+      "note": "官方规则书第2页展示基础版角色卡原版插画。此页为整套图像总览，不是单张独立扫描。"
+    }
   },
   "role4-4": {
     "overview": "村民阵营的药剂角色，拥有一瓶治疗药剂和一瓶毒药。她可以救回狼人当夜袭击的玩家，也可以在夜间毒杀自己怀疑的玩家。",
@@ -111,7 +138,8 @@
       "asmodee-pact-rulebook",
       "wikiversity-roles",
       "bgg-base-all-cards-user",
-      "playin-bestof-rulebook-mirror"
+      "playin-bestof-rulebook-mirror",
+      "zygomatic-base-rulebook"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -127,12 +155,20 @@
       "jeux2colo-base-card-grid",
       "fandom-role-image-reference",
       "asmodee-bestof-components",
-      "asmodee-bestof-box-back"
+      "asmodee-bestof-box-back",
+      "zygomatic-base-rulebook",
+      "playin-base-cards"
     ],
     "communityImagePage": "https://werewolves-of-millers-hollow.fandom.com/wiki/Witch",
-    "imageResearchStatus": "已找到非官方原版卡图线索；逐张公开展示许可未确认",
-    "imageNote": "另有Asmodee官方Best Of整套角色徽章组件图，可核对该角色在精选版中的组件外形；该图为整套合照，不是单张独立卡面，本站仅提供来源链接。",
-    "bestOfRulebookPage": 13
+    "imageResearchStatus": "已接入Zygomatic官方基础版规则书第2页在线预览；独立高清卡面扫描与授权状态仍待核验",
+    "imageNote": "当前展示的是出版方官方规则书中的基础版角色卡图像总览，保留原版插画与卡面外观；它不是每张卡单独扫描。第三方商品拼图和社区照片仍只提供来源链接，不复制或托管。",
+    "bestOfRulebookPage": 13,
+    "imagePreview": {
+      "sourceId": "zygomatic-base-rulebook",
+      "page": 2,
+      "label": "基础版原版角色卡图像总览",
+      "note": "官方规则书第2页展示基础版角色卡原版插画。此页为整套图像总览，不是单张独立扫描。"
+    }
   },
   "role5-5": {
     "overview": "村民阵营的反击角色。猎人被狼人袭击或被村民投票淘汰时，可以在离场前选择一名玩家一同淘汰。",
@@ -145,7 +181,8 @@
       "asmodee-pact-rulebook",
       "wikiversity-roles",
       "bgg-base-all-cards-user",
-      "playin-bestof-rulebook-mirror"
+      "playin-bestof-rulebook-mirror",
+      "zygomatic-base-rulebook"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -161,12 +198,20 @@
       "jeux2colo-base-card-grid",
       "fandom-role-image-reference",
       "asmodee-bestof-components",
-      "asmodee-bestof-box-back"
+      "asmodee-bestof-box-back",
+      "zygomatic-base-rulebook",
+      "playin-base-cards"
     ],
     "communityImagePage": "https://werewolves-of-millers-hollow.fandom.com/wiki/Hunter",
-    "imageResearchStatus": "已找到非官方原版卡图线索；逐张公开展示许可未确认",
-    "imageNote": "另有Asmodee官方Best Of整套角色徽章组件图，可核对该角色在精选版中的组件外形；该图为整套合照，不是单张独立卡面，本站仅提供来源链接。",
-    "bestOfRulebookPage": 15
+    "imageResearchStatus": "已接入Zygomatic官方基础版规则书第2页在线预览；独立高清卡面扫描与授权状态仍待核验",
+    "imageNote": "当前展示的是出版方官方规则书中的基础版角色卡图像总览，保留原版插画与卡面外观；它不是每张卡单独扫描。第三方商品拼图和社区照片仍只提供来源链接，不复制或托管。",
+    "bestOfRulebookPage": 15,
+    "imagePreview": {
+      "sourceId": "zygomatic-base-rulebook",
+      "page": 2,
+      "label": "基础版原版角色卡图像总览",
+      "note": "官方规则书第2页展示基础版角色卡原版插画。此页为整套图像总览，不是单张独立扫描。"
+    }
   },
   "role6-6": {
     "overview": "丘比特在准备阶段建立一对情侣关系。情侣会相互牵连：其中一人出局，另一人立即殉情；若情侣跨越阵营，胜利目标也会改变。",
@@ -179,7 +224,8 @@
       "asmodee-pact-rulebook",
       "wikiversity-roles",
       "bgg-base-all-cards-user",
-      "playin-bestof-rulebook-mirror"
+      "playin-bestof-rulebook-mirror",
+      "zygomatic-base-rulebook"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -195,12 +241,20 @@
       "jeux2colo-base-card-grid",
       "fandom-role-image-reference",
       "asmodee-bestof-components",
-      "asmodee-bestof-box-back"
+      "asmodee-bestof-box-back",
+      "zygomatic-base-rulebook",
+      "playin-base-cards"
     ],
     "communityImagePage": "https://werewolves-of-millers-hollow.fandom.com/wiki/Cupid",
-    "imageResearchStatus": "已找到非官方原版卡图线索；逐张公开展示许可未确认",
-    "imageNote": "另有Asmodee官方Best Of整套角色徽章组件图，可核对该角色在精选版中的组件外形；该图为整套合照，不是单张独立卡面，本站仅提供来源链接。",
-    "bestOfRulebookPage": 9
+    "imageResearchStatus": "已接入Zygomatic官方基础版规则书第2页在线预览；独立高清卡面扫描与授权状态仍待核验",
+    "imageNote": "当前展示的是出版方官方规则书中的基础版角色卡图像总览，保留原版插画与卡面外观；它不是每张卡单独扫描。第三方商品拼图和社区照片仍只提供来源链接，不复制或托管。",
+    "bestOfRulebookPage": 9,
+    "imagePreview": {
+      "sourceId": "zygomatic-base-rulebook",
+      "page": 2,
+      "label": "基础版原版角色卡图像总览",
+      "note": "官方规则书第2页展示基础版角色卡原版插画。此页为整套图像总览，不是单张独立扫描。"
+    }
   },
   "role7-7": {
     "overview": "盗贼是开局可改变身份的特殊角色。主持人需要额外准备两张普通村民牌，分发后把剩余两张牌背面朝上放在桌面中央。",
@@ -212,7 +266,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "wikiversity-roles",
-      "bgg-base-all-cards-user"
+      "bgg-base-all-cards-user",
+      "zygomatic-base-rulebook"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -226,10 +281,19 @@
       "bgg-base-all-cards-user",
       "ludum-base-card-grid",
       "jeux2colo-base-card-grid",
-      "fandom-role-image-reference"
+      "fandom-role-image-reference",
+      "zygomatic-base-rulebook",
+      "playin-base-cards"
     ],
     "communityImagePage": "https://werewolves-of-millers-hollow.fandom.com/wiki/Thief",
-    "imageResearchStatus": "已找到非官方原版卡图线索；逐张公开展示许可未确认"
+    "imageResearchStatus": "已接入Zygomatic官方基础版规则书第2页在线预览；独立高清卡面扫描与授权状态仍待核验",
+    "imagePreview": {
+      "sourceId": "zygomatic-base-rulebook",
+      "page": 2,
+      "label": "基础版原版角色卡图像总览",
+      "note": "官方规则书第2页展示基础版角色卡原版插画。此页为整套图像总览，不是单张独立扫描。"
+    },
+    "imageNote": "当前展示的是出版方官方规则书中的基础版角色卡图像总览，保留原版插画与卡面外观；它不是每张卡单独扫描。第三方商品拼图和社区照片仍只提供来源链接，不复制或托管。"
   },
   "role8-8": {
     "overview": "小女孩可以在狼人夜间行动时冒险偷看，以获取狼队信息。她若被狼人发现，可能直接成为当晚的牺牲者。",
@@ -242,7 +306,8 @@
       "asmodee-pact-rulebook",
       "wikiversity-roles",
       "bgg-base-all-cards-user",
-      "playin-bestof-rulebook-mirror"
+      "playin-bestof-rulebook-mirror",
+      "zygomatic-base-rulebook"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -258,12 +323,20 @@
       "jeux2colo-base-card-grid",
       "fandom-role-image-reference",
       "asmodee-bestof-components",
-      "asmodee-bestof-box-back"
+      "asmodee-bestof-box-back",
+      "zygomatic-base-rulebook",
+      "playin-base-cards"
     ],
     "communityImagePage": "https://werewolves-of-millers-hollow.fandom.com/wiki/Little_Girl",
-    "imageResearchStatus": "已找到非官方原版卡图线索；逐张公开展示许可未确认",
-    "imageNote": "另有Asmodee官方Best Of整套角色徽章组件图，可核对该角色在精选版中的组件外形；该图为整套合照，不是单张独立卡面，本站仅提供来源链接。",
-    "bestOfRulebookPage": 10
+    "imageResearchStatus": "已接入Zygomatic官方基础版规则书第2页在线预览；独立高清卡面扫描与授权状态仍待核验",
+    "imageNote": "当前展示的是出版方官方规则书中的基础版角色卡图像总览，保留原版插画与卡面外观；它不是每张卡单独扫描。第三方商品拼图和社区照片仍只提供来源链接，不复制或托管。",
+    "bestOfRulebookPage": 10,
+    "imagePreview": {
+      "sourceId": "zygomatic-base-rulebook",
+      "page": 2,
+      "label": "基础版原版角色卡图像总览",
+      "note": "官方规则书第2页展示基础版角色卡原版插画。此页为整套图像总览，不是单张独立扫描。"
+    }
   },
   "role10-10": {
     "overview": "村庄白痴在被村庄投票淘汰时可以公开身份，村民会立即赦免他，让他继续留在游戏中。",
@@ -274,12 +347,16 @@
     "versionNotes": "国内平台常将其简化为“被投票出局可免死”，但后续投票权和其他出局方式需要分开说明。",
     "sourceIds": [
       "asmodee-pact-rulebook",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "asmodee-newmoon-rulebook-2020",
+      "zygomatic-newmoon-components-image"
     ],
     "imageSourceIds": [
       "newmoon-okkazeo-player-photo",
       "newmoon-excalibur-role-icons",
-      "newmoon-bgg-role-markers"
+      "newmoon-bgg-role-markers",
+      "asmodee-newmoon-rulebook-2020",
+      "zygomatic-newmoon-components-image"
     ],
     "cardImage": {
       "src": "https://www.okkazeo.com/images/photos/annonces/661555d37964f4.62607698.jpg",
@@ -294,7 +371,19 @@
       "rightsStatus": "link-only",
       "displayPolicy": "source-link-only"
     },
-    "imageNote": "《新月》这五个身份在该版中以圆形贴纸形式贴在基础版普通村民牌中央，并非独立长方形角色卡。当前找到第三方实拍图，可在下方打开原图查看；本站不下载、不托管。"
+    "imageNote": "此处展示出版方官方规则书中的原版角色插图；五个角色在《新月》实体盒装中以圆形贴纸形式提供，并贴在基础版村民卡中央，不是独立长方形卡。官方组件照片及五角色总览可在下方来源中查看。",
+    "imagePreview": {
+      "sourceId": "asmodee-newmoon-rulebook-2020",
+      "page": 24,
+      "label": "《新月》角色原版插图",
+      "note": "官方规则书中该角色单独介绍页的原版圆形插图。该扩展的实体组件为贴在基础版村民卡上的圆形贴纸。"
+    },
+    "imagePreviewOverview": {
+      "sourceId": "asmodee-newmoon-rulebook-2020",
+      "page": 23,
+      "label": "五枚新月角色图标总览"
+    },
+    "imageResearchStatus": "已接入官方规则书逐角色插图页；官方组件图可查看五枚圆形贴纸总览"
   },
   "role11-11": {
     "overview": "替罪羊在村庄投票出现平局时承担代价，代替平票玩家被淘汰；出局前还可以决定下一天谁有投票权。",
@@ -305,12 +394,16 @@
     "versionNotes": "不同扩展、翻译和平台可能使用“替罪羊”“替死鬼”等名称；具体触发条件以对应规则书为准。",
     "sourceIds": [
       "asmodee-pact-rulebook",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "asmodee-newmoon-rulebook-2020",
+      "zygomatic-newmoon-components-image"
     ],
     "imageSourceIds": [
       "newmoon-okkazeo-player-photo",
       "newmoon-excalibur-role-icons",
-      "newmoon-bgg-role-markers"
+      "newmoon-bgg-role-markers",
+      "asmodee-newmoon-rulebook-2020",
+      "zygomatic-newmoon-components-image"
     ],
     "cardImage": {
       "src": "https://www.okkazeo.com/images/photos/annonces/661555d37964f4.62607698.jpg",
@@ -325,7 +418,19 @@
       "rightsStatus": "link-only",
       "displayPolicy": "source-link-only"
     },
-    "imageNote": "《新月》这五个身份在该版中以圆形贴纸形式贴在基础版普通村民牌中央，并非独立长方形角色卡。当前找到第三方实拍图，可在下方打开原图查看；本站不下载、不托管。"
+    "imageNote": "此处展示出版方官方规则书中的原版角色插图；五个角色在《新月》实体盒装中以圆形贴纸形式提供，并贴在基础版村民卡中央，不是独立长方形卡。官方组件照片及五角色总览可在下方来源中查看。",
+    "imagePreview": {
+      "sourceId": "asmodee-newmoon-rulebook-2020",
+      "page": 26,
+      "label": "《新月》角色原版插图",
+      "note": "官方规则书中该角色单独介绍页的原版圆形插图。该扩展的实体组件为贴在基础版村民卡上的圆形贴纸。"
+    },
+    "imagePreviewOverview": {
+      "sourceId": "asmodee-newmoon-rulebook-2020",
+      "page": 23,
+      "label": "五枚新月角色图标总览"
+    },
+    "imageResearchStatus": "已接入官方规则书逐角色插图页；官方组件图可查看五枚圆形贴纸总览"
   },
   "role12-12": {
     "overview": "守卫在夜间保护一名玩家，使其免受当夜狼人袭击。守卫的保护是短暂的，并有连续保护限制。",
@@ -336,12 +441,16 @@
     "versionNotes": "此处按《盟约》规则书的 Salvateur（守护者）规则整理；国内“守卫”常见规则可能有不同的守护限制。",
     "sourceIds": [
       "asmodee-pact-rulebook",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "asmodee-newmoon-rulebook-2020",
+      "zygomatic-newmoon-components-image"
     ],
     "imageSourceIds": [
       "newmoon-okkazeo-player-photo",
       "newmoon-excalibur-role-icons",
-      "newmoon-bgg-role-markers"
+      "newmoon-bgg-role-markers",
+      "asmodee-newmoon-rulebook-2020",
+      "zygomatic-newmoon-components-image"
     ],
     "cardImage": {
       "src": "https://www.okkazeo.com/images/photos/annonces/661555d37964f4.62607698.jpg",
@@ -356,7 +465,19 @@
       "rightsStatus": "link-only",
       "displayPolicy": "source-link-only"
     },
-    "imageNote": "《新月》这五个身份在该版中以圆形贴纸形式贴在基础版普通村民牌中央，并非独立长方形角色卡。当前找到第三方实拍图，可在下方打开原图查看；本站不下载、不托管。"
+    "imageNote": "此处展示出版方官方规则书中的原版角色插图；五个角色在《新月》实体盒装中以圆形贴纸形式提供，并贴在基础版村民卡中央，不是独立长方形卡。官方组件照片及五角色总览可在下方来源中查看。",
+    "imagePreview": {
+      "sourceId": "asmodee-newmoon-rulebook-2020",
+      "page": 27,
+      "label": "《新月》角色原版插图",
+      "note": "官方规则书中该角色单独介绍页的原版圆形插图。该扩展的实体组件为贴在基础版村民卡上的圆形贴纸。"
+    },
+    "imagePreviewOverview": {
+      "sourceId": "asmodee-newmoon-rulebook-2020",
+      "page": 23,
+      "label": "五枚新月角色图标总览"
+    },
+    "imageResearchStatus": "已接入官方规则书逐角色插图页；官方组件图可查看五枚圆形贴纸总览"
   },
   "role13-13": {
     "overview": "长老拥有额外生命，第一次被狼人袭击时不会出局，第二次遭到狼人袭击才会被淘汰。",
@@ -368,14 +489,18 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "wikiversity-roles",
-      "playin-bestof-rulebook-mirror"
+      "playin-bestof-rulebook-mirror",
+      "asmodee-newmoon-rulebook-2020",
+      "zygomatic-newmoon-components-image"
     ],
     "imageSourceIds": [
       "newmoon-okkazeo-player-photo",
       "newmoon-excalibur-role-icons",
       "newmoon-bgg-role-markers",
       "asmodee-bestof-components",
-      "asmodee-bestof-box-back"
+      "asmodee-bestof-box-back",
+      "asmodee-newmoon-rulebook-2020",
+      "zygomatic-newmoon-components-image"
     ],
     "cardImage": {
       "src": "https://www.okkazeo.com/images/photos/annonces/661555d37964f4.62607698.jpg",
@@ -390,8 +515,20 @@
       "rightsStatus": "link-only",
       "displayPolicy": "source-link-only"
     },
-    "imageNote": "《新月》这五个身份在该版中以圆形贴纸形式贴在基础版普通村民牌中央，并非独立长方形角色卡。当前找到第三方实拍图，可在下方打开原图查看；本站不下载、不托管。 另有Asmodee官方Best Of整套角色徽章组件图，可核对该角色在精选版中的组件外形；该图为整套合照，不是单张独立卡面，本站仅提供来源链接。",
-    "bestOfRulebookPage": 13
+    "imageNote": "此处展示出版方官方规则书中的原版角色插图；五个角色在《新月》实体盒装中以圆形贴纸形式提供，并贴在基础版村民卡中央，不是独立长方形卡。官方组件照片及五角色总览可在下方来源中查看。",
+    "bestOfRulebookPage": 13,
+    "imagePreview": {
+      "sourceId": "asmodee-newmoon-rulebook-2020",
+      "page": 25,
+      "label": "《新月》角色原版插图",
+      "note": "官方规则书中该角色单独介绍页的原版圆形插图。该扩展的实体组件为贴在基础版村民卡上的圆形贴纸。"
+    },
+    "imagePreviewOverview": {
+      "sourceId": "asmodee-newmoon-rulebook-2020",
+      "page": 23,
+      "label": "五枚新月角色图标总览"
+    },
+    "imageResearchStatus": "已接入官方规则书逐角色插图页；官方组件图可查看五枚圆形贴纸总览"
   },
   "role14-14": {
     "overview": "吹笛者是拥有独立目标的角色，通过夜间魅惑逐步控制其他玩家。被魅惑者会互相认识，但仍保留各自的角色能力。",
@@ -403,14 +540,18 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "wikiversity-roles",
-      "playin-bestof-rulebook-mirror"
+      "playin-bestof-rulebook-mirror",
+      "asmodee-newmoon-rulebook-2020",
+      "zygomatic-newmoon-components-image"
     ],
     "imageSourceIds": [
       "newmoon-okkazeo-player-photo",
       "newmoon-excalibur-role-icons",
       "newmoon-bgg-role-markers",
       "asmodee-bestof-components",
-      "asmodee-bestof-box-back"
+      "asmodee-bestof-box-back",
+      "asmodee-newmoon-rulebook-2020",
+      "zygomatic-newmoon-components-image"
     ],
     "cardImage": {
       "src": "https://www.okkazeo.com/images/photos/annonces/661555d37964f4.62607698.jpg",
@@ -425,8 +566,20 @@
       "rightsStatus": "link-only",
       "displayPolicy": "source-link-only"
     },
-    "imageNote": "《新月》这五个身份在该版中以圆形贴纸形式贴在基础版普通村民牌中央，并非独立长方形角色卡。当前找到第三方实拍图，可在下方打开原图查看；本站不下载、不托管。 另有Asmodee官方Best Of整套角色徽章组件图，可核对该角色在精选版中的组件外形；该图为整套合照，不是单张独立卡面，本站仅提供来源链接。",
-    "bestOfRulebookPage": 20
+    "imageNote": "此处展示出版方官方规则书中的原版角色插图；五个角色在《新月》实体盒装中以圆形贴纸形式提供，并贴在基础版村民卡中央，不是独立长方形卡。官方组件照片及五角色总览可在下方来源中查看。",
+    "bestOfRulebookPage": 20,
+    "imagePreview": {
+      "sourceId": "asmodee-newmoon-rulebook-2020",
+      "page": 28,
+      "label": "《新月》角色原版插图",
+      "note": "官方规则书中该角色单独介绍页的原版圆形插图。该扩展的实体组件为贴在基础版村民卡上的圆形贴纸。"
+    },
+    "imagePreviewOverview": {
+      "sourceId": "asmodee-newmoon-rulebook-2020",
+      "page": 23,
+      "label": "五枚新月角色图标总览"
+    },
+    "imageResearchStatus": "已接入官方规则书逐角色插图页；官方组件图可查看五枚圆形贴纸总览"
   },
   "role15-15": {
     "overview": "纵火狂是《村庄》扩展的秘密身份牌，技能直接作用于建筑，而不是简单给某位玩家挂上火焰标记。",

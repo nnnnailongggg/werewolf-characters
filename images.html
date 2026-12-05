@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f1e8">
+<meta name="description" content="狼人杀角色集图片资源档案：追踪角色卡图、社区图像、赛事身份牌和公开展示许可。">
+<title>图片资源档案 · 狼人杀角色集</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Serif+SC:wght@400;500;600;700;900&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="images.css">
+<script src="images.js" defer></script>
+</head>
+<body>
+<div class="topline"><span>FIELD NOTES / NO. 004</span><span>IMAGE SOURCES & RIGHTS REGISTER</span><span>EST. 2026</span></div>
+<header class="site-header">
+ <a class="brand" href="./" aria-label="狼人杀角色集首页"><span class="brand-mark"><i></i><b>W</b></span><span><strong>狼人杀角色集</strong><small>WEREWOLF CHARACTER INDEX</small></span></a>
+ <nav class="main-nav"><a href="./#catalog">角色图鉴</a><a href="editions.html">版本与扩展</a><a href="buildings.html">建筑与职业</a><a class="active" href="images.html">图片资源</a><a href="./#sources">资料来源</a></nav>
+ <a class="saved-nav" href="./#catalog">返回角色图鉴 ↗</a>
+</header>
+<main class="images-main">
+ <section class="images-hero">
+  <div class="eyebrow dark"><span class="rule"></span> IMAGE ARCHIVE / 04 <span class="rule"></span></div>
+  <h1>图片资源档案</h1>
+  <p>每一张图片都要回答三个问题：它对应哪个角色、来自哪里、是否允许公开展示。<br>这里集中管理图片线索、原始来源、版本映射与授权状态。</p>
+  <div class="images-hero-note"><span class="note-mark">!</span><span><strong>展示原则</strong> 未确认公开展示许可的图片只提供站外来源链接，不复制、不托管、不热链嵌入；不以 AI 图或自制卡面替代原版。</span></div>
+ </section>
+ <section class="image-stats" aria-label="图片资源统计">
+  <div><strong id="stat-image-sources">—</strong><span>视觉资料来源</span></div>
+  <div><strong id="stat-image-roles">—</strong><span>关联角色档案</span></div>
+  <div><strong id="stat-card-candidates">—</strong><span>已登记卡图候选</span></div>
+  <div><strong id="stat-approved-images">—</strong><span>已确认可展示卡图</span></div>
+ </section>
+ <section class="image-register" id="image-register">
+  <div class="section-intro"><div><div class="eyebrow dark"><span class="rule"></span> SOURCE REGISTER / 01</div><h2>来源与授权清单 <small>IMAGE REFERENCES</small></h2></div><p>按授权状态筛选，<br>逐项查看来源和关联角色。</p></div>
+  <div class="image-toolbar">
+   <label class="image-search"><span>⌕</span><input id="image-search" type="search" placeholder="搜索角色、版本、来源或作者…" autocomplete="off"></label>
+   <span id="image-result-count" class="image-result-count">正在读取图片来源…</span>
+  </div>
+  <div class="image-filters" id="image-filters" role="group" aria-label="按授权状态筛选">
+   <button class="active" data-image-filter="all">全部来源</button>
+   <button data-image-filter="unverified">授权待核验</button>
+   <button data-image-filter="link-only">仅外链 / 保留权利</button>
+   <button data-image-filter="open-license">开放许可</button>
+   <button data-image-filter="approved">已确认授权</button>
+   <button data-image-filter="official">官方规则与产品资料</button>
+  </div>
+  <div class="image-source-grid" id="image-source-grid" aria-live="polite"></div>
+  <div class="image-empty" id="image-empty" hidden><strong>没有找到匹配的来源</strong><span>请尝试其他关键词或切换授权状态。</span></div>
+ </section>
+ <section class="image-policy">
+  <div class="policy-number">02 / POLICY</div>
+  <div><h2>什么情况下才能展示原版卡图？</h2><p>仅当素材的权利状态允许本站公开展示，且图片确实对应具体角色、版本与语言时，才会接入角色卡片。第三方网页能打开、图片可下载或仓库公开，都不等于获得转载许可。</p></div>
+  <ul>
+   <li><strong>已确认授权</strong><span>保留许可文本、署名要求和核验日期后，才可托管展示。</span></li>
+   <li><strong>开放许可</strong><span>逐项遵守 CC 等许可的署名、相同方式共享及其他条件。</span></li>
+   <li><strong>仅外链 / 待核验</strong><span>只展示来源入口，不把图片嵌入本站，也不将其标为原版卡面。</span></li>
+  </ul>
+ </section>
+</main>
+<footer><div class="footer-brand">狼人杀角色集 <small>WEREWOLF CHARACTER INDEX</small></div><p>独立整理项目 · 非官方出版物 · 角色与游戏名称归其权利人所有</p><span>BUILT FOR THE CURIOUS.</span></footer>
+</body></html>

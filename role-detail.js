@@ -85,7 +85,7 @@ function imageReferencePanel(detail, sources) {
 function imageView(role, detail, sources) {
   const art = detail.cardImage || null;
   const source = art && art.sourceId ? sources.find((item) => item.id === art.sourceId) : null;
-  const canDisplay = art &&
+  const canDisplay = art && source &&
     ["licensed", "permission-granted", "user-provided-authorized"].includes(art.rightsStatus) &&
     !isOfficialImageSource(source);
   const referencePanel = imageReferencePanel(detail, sources);

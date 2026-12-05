@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 1,
+  "title": "米勒山谷狼人官方版本与扩展目录",
+  "scope": "法国原版《Les Loups-Garous de Thiercelieux》官方出版版本；不包含国内狼人杀平台变体。",
+  "countingPolicy": [
+    "产品盒装数、角色卡张数、独立角色种类数和新增角色数分别统计。",
+    "合集与精选版只记录其收录关系，不把重复角色再次计为新角色。",
+    "官方产品页与不同年份规则书出现数量差异时，保留各自来源口径，不擅自合并。",
+    "角色首次出现版本与后续盒装再次收录版本分开记录。"
+  ],
+  "editions": [
+    {
+      "id": "miller-base-2001",
+      "name": "基础版",
+      "originalName": "Les Loups-Garous de Thiercelieux",
+      "year": 2001,
+      "type": "基础游戏",
+      "category": "base",
+      "summary": "原始村庄与狼人阵营框架，构成所有扩展的基础规则。",
+      "roleIds": [
+        "role1-1",
+        "role2-2",
+        "role3-3",
+        "role4-4",
+        "role5-5",
+        "role6-6",
+        "role7-7",
+        "role8-8"
+      ],
+      "roleGroups": [
+        {
+          "label": "基础身份档案",
+          "ids": [
+            "role1-1",
+            "role2-2",
+            "role3-3",
+            "role4-4",
+            "role5-5",
+            "role6-6",
+            "role7-7",
+            "role8-8"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "label": "历史规则书内容",
+          "value": "24张角色牌",
+          "sourceIds": [
+            "asmodee-pact-rulebook"
+          ]
+        },
+        {
+          "label": "当前基础盒装角色构成",
+          "value": "13张村民、4张狼人、6张特殊角色卡",
+          "sourceIds": [
+            "asmodee-fr-base"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "zygomatic-base-official",
+        "asmodee-fr-base",
+        "asmodee-pact-rulebook"
+      ],
+      "notes": "警长/队长是选举产生的公开职务，不计为独立秘密身份。当前商品页的分项卡数与历史规则书总数按原来源分别保留。"
+    },
+    {
+      "id": "miller-new-moon-2006",
+      "name": "新月",
+      "originalName": "Nouvelle Lune",
+      "year": 2006,
+      "type": "扩展",
+      "category": "expansion",
+      "summary": "加入事件卡、变体规则和五个新角色；另有两名必须配合新月事件卡使用的奖励角色。",
+      "roleIds": [
+        "role10-10",
+        "role11-11",
+        "role12-12",
+        "role13-13",
+        "role14-14",
+        "role40-40",
+        "role41-41"
+      ],
+      "roleGroups": [
+        {
+          "label": "五个新增秘密角色",
+          "ids": [
+            "role10-10",
+            "role11-11",
+            "role12-12",
+            "role13-13",
+            "role14-14"
+          ]
+        },
+        {
+          "label": "新月配套奖励角色",
+          "ids": [
+            "role40-40",
+            "role41-41"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "label": "官方产品页",
+          "value": "36张事件卡、5张角色卡",
+          "sourceIds": [
+            "asmodee-fr-newmoon"
+          ]
+        },
+        {
+          "label": "《The Pact》规则书",
+          "value": "36张事件卡、9种变体、5个新角色",
+          "sourceIds": [
+            "asmodee-pact-rulebook"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "asmodee-fr-newmoon",
+        "asmodee-newmoon",
+        "asmodee-pact-rulebook",
+        "asmodee-characters-rulebook-en"
+      ],
+      "notes": "吉普赛人与公告员是《新月》事件卡体系的奖励角色；其中公告员是公开职位，不是秘密身份。两张奖励卡也出现在《Personnages》盒装中，但不计入该扩展的16个主角色。"
+    },
+    {
+      "id": "miller-village-2009",
+      "name": "村庄",
+      "originalName": "Le Village",
+      "year": 2009,
+      "type": "扩展",
+      "category": "expansion",
+      "summary": "增加建筑、公开职业与特殊身份，使玩家的秘密身份可以叠加公开职业能力。",
+      "roleIds": [
+        "role15-15",
+        "role16-16",
+        "role17-17",
+        "role18-18",
+        "role19-19",
+        "role20-20",
+        "role21-21",
+        "role22-22",
+        "role23-23",
+        "role24-24",
+        "role181-181",
+        "role182-182",
+        "role183-183"
+      ],
+      "roleGroups": [
+        {
+          "label": "村庄特殊身份",
+          "ids": [
+            "role15-15",
+            "role16-16",
+            "role17-17"
+          ]
+        },
+        {
+          "label": "公开职业与标记",
+          "ids": [
+            "role18-18",
+            "role19-19",
+            "role20-20",
+            "role21-21",
+            "role22-22",
+            "role23-23",
+            "role24-24",
+            "role181-181",
+            "role182-182",
+            "role183-183"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "label": "2009版《The Pact》历史说明",
+          "value": "29张角色牌，其中3个新角色；29枚角色标记、14栋建筑",
+          "sourceIds": [
+            "asmodee-pact-rulebook"
+          ]
+        },
+        {
+          "label": "Asmodee France当前产品页",
+          "value": "14张建筑卡、9种角色标记、2个新增特殊角色",
+          "sourceIds": [
+            "asmodee-fr-village"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "asmodee-fr-village",
+        "asmodee-pact-rulebook",
+        "jeuxavolonte-village-rulebook"
+      ],
+      "notes": "白狼在2009版《村庄》规则书中出现，后续《Characters》规则书也有收录。建筑职业是公开身份，不能与秘密身份合并计数。"
+    },
+    {
+      "id": "miller-personnages-2012",
+      "name": "特殊身份扩展",
+      "originalName": "Personnages",
+      "year": 2012,
+      "type": "扩展",
+      "category": "expansion",
+      "summary": "加入一组强力隐藏身份；盒装还为《新月》持有者附带吉普赛人与公告员两张奖励卡。",
+      "roleIds": [
+        "role17-17",
+        "role25-25",
+        "role26-26",
+        "role27-27",
+        "role28-28",
+        "role29-29",
+        "role30-30",
+        "role31-31",
+        "role32-32",
+        "role33-33",
+        "role34-34",
+        "role35-35",
+        "role36-36",
+        "role37-37",
+        "role38-38",
+        "role39-39",
+        "role40-40",
+        "role41-41"
+      ],
+      "roleGroups": [
+        {
+          "label": "16个主角色（其中白狼为跨盒装再收录）",
+          "ids": [
+            "role17-17",
+            "role25-25",
+            "role26-26",
+            "role27-27",
+            "role28-28",
+            "role29-29",
+            "role30-30",
+            "role31-31",
+            "role32-32",
+            "role33-33",
+            "role34-34",
+            "role35-35",
+            "role36-36",
+            "role37-37",
+            "role38-38",
+            "role39-39"
+          ]
+        },
+        {
+          "label": "《新月》奖励卡，不计入主角色新增数",
+          "ids": [
+            "role40-40",
+            "role41-41"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "label": "Asmodee France当前产品页",
+          "value": "16个新增隐藏身份；22张角色卡，其中另说明有2张《新月》奖励角色卡",
+          "sourceIds": [
+            "asmodee-fr-personnages"
+          ]
+        },
+        {
+          "label": "2021版官方英文规则书",
+          "value": "24张卡；规则书正文收录16个主角色，并在第25—26页列出2个《新月》奖励角色",
+          "sourceIds": [
+            "asmodee-characters-rulebook-en"
+          ]
+        },
+        {
+          "label": "2014年《The Pact》历史说明",
+          "value": "24张角色牌、17个新角色",
+          "sourceIds": [
+            "asmodee-pact-rulebook"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "asmodee-fr-personnages",
+        "asmodee-characters-rulebook-en",
+        "asmodee-pact-rulebook",
+        "playin-characters-montage-1",
+        "playin-characters-montage-2"
+      ],
+      "notes": "必须保留不同版本的官方统计口径：当前Asmodee France商品页称16个新增隐藏身份、22张角色卡；2021版官方英文规则书为24张卡并列出16个主角色及2个新月奖励角色；2014年《The Pact》历史说明则记载24张卡、17个新角色。当前主角色名单中role25—39为15个首次出现的角色，role17白狼为跨盒装再收录；吉普赛人与公告员归属《新月》奖励角色。官方来源之间的历史数量差异暂不强行解释。"
+    },
+    {
+      "id": "miller-pact-2014",
+      "name": "盟约",
+      "originalName": "Le Pacte",
+      "year": 2014,
+      "type": "合集",
+      "category": "compilation",
+      "summary": "整合基础版、新月、村庄与特殊身份扩展的合集，不作为独立新增角色扩展。",
+      "roleIds": [],
+      "includedEditionIds": [
+        "miller-base-2001",
+        "miller-new-moon-2006",
+        "miller-village-2009",
+        "miller-personnages-2012"
+      ],
+      "claims": [
+        {
+          "label": "Asmodee France产品页",
+          "value": "33种不同角色、47张角色卡、29枚角色标记、14栋建筑、36张事件卡",
+          "sourceIds": [
+            "asmodee-fr-pact"
+          ]
+        },
+        {
+          "label": "《The Pact》官方规则书",
+          "value": "47张角色牌、29枚角色标记、14栋建筑、36张事件卡、9种变体",
+          "sourceIds": [
+            "asmodee-pact-rulebook"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "asmodee-fr-pact",
+        "asmodee-pact",
+        "asmodee-pact-rulebook"
+      ],
+      "notes": "47张角色牌不等于47种独立角色；官方产品页的33种不同角色是去重口径。"
+    },
+    {
+      "id": "miller-best-of",
+      "name": "精华版",
+      "originalName": "Best Of",
+      "year": null,
+      "type": "精选合集",
+      "category": "compilation",
+      "summary": "从基础版和扩展中精选经典身份，适合单独游玩；不构成新的独立扩展角色集合。",
+      "roleIds": [],
+      "claims": [
+        {
+          "label": "Asmodee France产品页",
+          "value": "28张卡、19种不同角色、队长勋章",
+          "sourceIds": [
+            "asmodee-fr-bestof"
+          ]
+        },
+        {
+          "label": "Zygomatic官方产品页",
+          "value": "28枚角色牌、队长勋章、规则书",
+          "sourceIds": [
+            "zygomatic-bestof-official"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "asmodee-fr-bestof",
+        "zygomatic-bestof-official"
+      ],
+      "notes": "当前尚未把19种精选角色逐一映射到角色ID，因此不展示猜测性的角色名单。"
+    },
+    {
+      "id": "miller-25th-2026",
+      "name": "25周年特别版",
+      "originalName": "Édition Spéciale 25 Ans",
+      "year": 2026,
+      "type": "纪念特别版",
+      "category": "special",
+      "summary": "收录系列经典角色，并加入四个新角色与四个场景。",
+      "roleIds": [
+        "role43-43",
+        "role44-44",
+        "role45-45",
+        "role46-46"
+      ],
+      "roleGroups": [
+        {
+          "label": "四个新增角色",
+          "ids": [
+            "role43-43",
+            "role44-44",
+            "role45-45",
+            "role46-46"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "label": "Asmodee France产品页",
+          "value": "28枚角色徽章、4个新角色、4个场景",
+          "sourceIds": [
+            "asmodee-fr-25th"
+          ]
+        },
+        {
+          "label": "Zygomatic官方规则书",
+          "value": "法文规则书用于核验四个新角色技能",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "asmodee-fr-25th",
+        "zygomatic-25-official",
+        "zygomatic-25-rulebook"
+      ],
+      "notes": "28枚角色徽章是盒装总量，不是28个新增角色；四个新增角色均已建立独立档案。"
+    }
+  ]
+}

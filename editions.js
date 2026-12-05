@@ -108,28 +108,29 @@ function renderCardInventoryGroups(item) {
 function renderComparisonRole(roleItem) {
  const role = roles.find((entry) => entry.id === roleItem.roleId);
  if (!role) return "";
+ const page = roleItem.page ? " · 规则书第" + roleItem.page + "页" : "";
  return '<a class="edition-comparison-role" href="role.html?id=' + encodeURIComponent(roleItem.roleId) + '">' +
   '<span><b>' + escapeHTML(role.name) + '</b><small>' + escapeHTML(roleItem.originalName || "") +
-  ' · ' + escapeHTML(roleItem.roleType || "角色") + ' · 规则书第' + escapeHTML(roleItem.page) + '页</small></span>' +
+  ' · ' + escapeHTML(roleItem.roleType || "角色") + page + '</small></span>' +
   '<span class="edition-comparison-role-arrow">↗</span></a>';
 }
 function renderComparison(item) {
  const base = editions.find((entry) => entry.id === item.baseEditionId);
  const expansion = editions.find((entry) => entry.id === item.expansionEditionId);
- const stats = [
+ const stats = item.stats || [
   {label:"基础版角色牌",value:"24",unit:"张"},
   {label:"新月事件卡",value:String(item.eventCardSystem?.totalCards || 36),unit:"张"},
   {label:"新增角色",value:String(item.newRoles?.length || 5),unit:"种"},
   {label:"玩法变体",value:"9 / 8",unit:"种口径"}
  ];
  const statHtml = stats.map((stat) => '<div class="edition-comparison-stat"><span>' + escapeHTML(stat.label) +
-  '</span><strong>' + escapeHTML(stat.value) + '<small>' + escapeHTML(stat.unit) + '</small></strong></div>').join("");
+  '</span><strong>' + escapeHTML(stat.value) + '<small>' + escapeHTML(stat.unit || "") + '</small></strong></div>').join("");
  const differences = (item.differences || []).map((entry) =>
   '<article class="edition-comparison-difference"><header><strong>' + escapeHTML(entry.topic) +
   '</strong><span>' + escapeHTML(entry.classification || "") + '</span></header>' +
   '<div class="edition-comparison-columns"><div><small>' + escapeHTML(base?.name || "基础版") +
-  '</small><p>' + escapeHTML(entry.base) + '</p></div><div><small>' + escapeHTML(expansion?.name || "新月") +
-  '</small><p>' + escapeHTML(entry.newMoon) + '</p></div></div>' +
+  '</small><p>' + escapeHTML(entry.base) + '</p></div><div><small>' + escapeHTML(expansion?.name || "扩展") +
+  '</small><p>' + escapeHTML(entry.newMoon || entry.expansion || "") + '</p></div></div>' +
   '<footer>' + (entry.printedPages ? '<span>' + escapeHTML(entry.printedPages) + '</span>' : '') +
   '<div>' + (entry.sourceIds || []).map(sourceLink).join("") + '</div></footer></article>'
  ).join("");
@@ -150,38 +151,42 @@ function renderComparison(item) {
    '<small>' + escapeHTML(entry.kind) + '</small></strong><p>' + escapeHTML(entry.dependency) +
    '</p><div>' + (entry.sourceIds || []).map(sourceLink).join("") + '</div></div>';
  }).join("");
- const countClaims = (item.variantCountClaims || []).map((claim) =>
+ const countClaims = (item.sourceClaims || item.variantCountClaims || []).map((claim) =>
   '<div class="edition-count-claim"><strong>' + escapeHTML(claim.value) + '</strong><p>' +
   escapeHTML(claim.note) + '</p><div>' + (claim.sourceIds || []).map(sourceLink).join("") + '</div></div>'
  ).join("");
  const cautions = (item.cautions || []).map(note => '<li>' + escapeHTML(note) + '</li>').join("");
- return '<article class="edition-comparison-card">' +
-  '<div class="edition-comparison-intro"><div><span>COMPARISON / ' + escapeHTML(item.id) +
-  '</span><h3>' + escapeHTML(item.title) + '</h3><p>' + escapeHTML(item.summary) + '</p></div>' +
-  '<div class="edition-comparison-versions"><div><small>BASE / 2001</small><strong>' +
-  escapeHTML(base?.name || "基础版") + '</strong></div><b>VS</b><div><small>EXPANSION / 2006</small><strong>' +
-  escapeHTML(expansion?.name || "新月") + '</strong></div></div></div>' +
-  '<div class="edition-comparison-stats">' + statHtml + '</div>' +
-  '<section class="edition-comparison-block"><header><h4>核心差异</h4><span>WHAT CHANGED</span></header>' +
-  '<div class="edition-comparison-difference-list">' + differences + '</div></section>' +
-  '<section class="edition-comparison-block"><header><h4>新月新增的五种角色</h4><span>FIVE NEW CHARACTERS</span></header>' +
-  '<div class="edition-comparison-role-grid">' + newRoles + '</div></section>' +
-  '<section class="edition-comparison-block"><header><h4>九种玩法变体</h4><span>NINE OPTIONAL VARIANTS</span></header>' +
-  '<div class="edition-variant-grid">' + variants + '</div></section>' +
-  '<section class="edition-comparison-block"><header><h4>36张事件卡如何运行</h4><span>EVENT CARD SYSTEM</span></header>' +
+ const section = (title,eyebrow,body) => body ? '<section class="edition-comparison-block"><header><h4>' +
+  escapeHTML(title) + '</h4><span>' + escapeHTML(eyebrow || "") + '</span></header>' + body + '</section>' : "";
+ const rolesSection = section(item.newRolesTitle || "新月新增的五种角色",item.newRolesEyebrow || "NEW CHARACTERS",
+  '<div class="edition-comparison-role-grid">' + newRoles + '</div>');
+ const variantsSection = section(item.variantsTitle || "九种玩法变体","OPTIONAL VARIANTS",
+  '<div class="edition-variant-grid">' + variants + '</div>');
+ const eventSection = event.totalCards ? section(item.eventSystemTitle || "36张事件卡如何运行","EVENT CARD SYSTEM",
   '<div class="edition-event-system"><div><strong>触发时机</strong><p>' + escapeHTML(event.startTiming) +
   '</p></div><div><strong>宣读者</strong><p>' + escapeHTML(event.reader) + '</p></div>' +
   '<div><strong>效果类别</strong><div class="edition-event-types">' + eventTypes + '</div></div>' +
   '<div><strong>新手节奏建议</strong><p>' + escapeHTML(event.beginnerPacing) + '</p></div>' +
   '<div><strong>主持人控制</strong><p>' + escapeHTML(event.moderatorControl) + '</p></div>' +
   '<div><strong>灵媒事件卡</strong><p>' + escapeHTML(event.spiritualism) + '</p></div>' +
-  '<div class="edition-event-sources">' + (event.sourceIds || []).map(sourceLink).join("") + '</div></div></section>' +
-  '<section class="edition-comparison-block"><header><h4>新月规则书的夜间唤醒顺序</h4><span>NEW MOON CALL ORDER</span></header>' +
-  '<ol class="edition-call-order">' + order + '</ol></section>' +
-  '<section class="edition-comparison-block"><header><h4>依赖新月事件卡的后续奖励角色</h4><span>BONUS CHARACTERS</span></header>' +
-  '<div class="edition-bonus-grid">' + bonus + '</div></section>' +
-  '<section class="edition-comparison-block"><header><h4>来源口径与待核验事项</h4><span>SOURCE DIFFERENCES</span></header>' +
-  '<div class="edition-count-claims">' + countClaims + '</div><ul class="edition-comparison-cautions">' + cautions + '</ul></section>' +
+  '<div class="edition-event-sources">' + (event.sourceIds || []).map(sourceLink).join("") + '</div></div>') : "";
+ const orderSection = order ? section(item.callOrderTitle || "新月规则书的夜间唤醒顺序","NIGHT CALL ORDER",
+  '<ol class="edition-call-order">' + order + '</ol>') : "";
+ const bonusSection = bonus ? section(item.bonusTitle || "依赖新月事件卡的后续奖励角色","BONUS CHARACTERS",
+  '<div class="edition-bonus-grid">' + bonus + '</div>') : "";
+ const claimsSection = section(item.claimsTitle || "来源口径与待核验事项","SOURCE DIFFERENCES",
+  '<div class="edition-count-claims">' + countClaims + '</div><ul class="edition-comparison-cautions">' + cautions + '</ul>');
+ const versionLabel = item.expansionLabel || ("EXPANSION / " + (expansion?.year || ""));
+ return '<article class="edition-comparison-card">' +
+  '<div class="edition-comparison-intro"><div><span>COMPARISON / ' + escapeHTML(item.id) +
+  '</span><h3>' + escapeHTML(item.title) + '</h3><p>' + escapeHTML(item.summary) + '</p></div>' +
+  '<div class="edition-comparison-versions"><div><small>' + escapeHTML(item.baseLabel || ("BASE / " + (base?.year || ""))) + '</small><strong>' +
+  escapeHTML(base?.name || "基础版") + '</strong></div><b>VS</b><div><small>' + escapeHTML(versionLabel) + '</small><strong>' +
+  escapeHTML(expansion?.name || "扩展") + '</strong></div></div></div>' +
+  '<div class="edition-comparison-stats">' + statHtml + '</div>' +
+  '<section class="edition-comparison-block"><header><h4>核心差异</h4><span>WHAT CHANGED</span></header>' +
+  '<div class="edition-comparison-difference-list">' + differences + '</div></section>' +
+  rolesSection + variantsSection + eventSection + orderSection + bonusSection + claimsSection +
   '<div class="edition-comparison-footer">' + (item.sourceIds || []).map(sourceLink).join("") + '</div>' +
  '</article>';
 }

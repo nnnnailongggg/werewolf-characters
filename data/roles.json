@@ -2048,7 +2048,10 @@
   {
     "id": "role75-75",
     "name": "通灵人",
-    "aliases": [],
+    "aliases": [
+      "通灵者",
+      "掘墓人"
+    ],
     "sourceGroup": "国内狼人杀",
     "sourcePack": "五扩",
     "version": "五扩",
@@ -2058,10 +2061,12 @@
     "status": "社区资料收录；原资料称五扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "langrensha-roles-2021"
+      "langrensha-roles-2021",
+      "2113-role-catalog",
+      "werewolf-community"
     ],
     "related": [],
-    "notes": "警长可能是职位而非秘密身份牌。",
+    "notes": "社区资料另称“通灵者”或“掘墓人”；不要与其他平台的“通灵师”自动合并。",
     "confidence": "待核验",
     "originLabel": "社区资料所称五扩",
     "originClassification": "community-claimed-expansion",
@@ -2082,7 +2087,9 @@
     "status": "社区资料收录；原资料称五扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "langrensha-roles-2021"
+      "langrensha-roles-2021",
+      "2113-role-catalog",
+      "werewolf-community"
     ],
     "related": [],
     "notes": "警长可能是职位而非秘密身份牌。",
@@ -2106,7 +2113,8 @@
     "status": "社区资料收录；原资料称五扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "langrensha-roles-2021"
+      "langrensha-roles-2021",
+      "2113-role-catalog"
     ],
     "related": [],
     "notes": "警长可能是职位而非秘密身份牌。",
@@ -2127,18 +2135,22 @@
     "faction": "公共职位/特殊",
     "kind": "公共职位",
     "summary": "部分扩展目录将其列作角色；与基础版竞选警长职位分开记录。",
-    "status": "单一玩家整理来源；职位/身份牌性质与版本归属待核验",
+    "status": "社区职位资料已交叉收录；五扩独立身份牌性质未核验",
     "sourceIds": [
-      "bilibili-roles"
+      "bilibili-roles",
+      "langrensha-roles-2021",
+      "2113-role-catalog"
     ],
-    "related": [],
+    "related": [
+      "role9-9"
+    ],
     "notes": "警长可能是职位而非秘密身份牌。",
     "confidence": "待核验",
     "originLabel": "社区资料所称五扩（单一来源）",
     "originClassification": "community-claimed-expansion",
     "originStatus": "single-source-unverified",
     "sourcePackClaim": "五扩",
-    "originNote": "目前只找到一份个人整理目录将其列为五扩身份；其记录类型为公共职位，是否存在独立身份牌、是否与基础版警长职位重复，尚未找到第二来源或原始卡牌证据。"
+    "originNote": "Bilibili个人整理目录将其列在五扩角色段落；2113文章在五扩段落附近描述警长，但说明其为第一天投票选出的公共职位；2021年另一篇社区文章也在通用角色列表中介绍警长。现有证据不能证明存在独立秘密身份牌，故保留为公共职位档案，不计作已确认的五扩独立身份卡。"
   },
   {
     "id": "role79-79",

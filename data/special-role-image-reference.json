@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "title": "M1.18 白狼与公告员图像核验",
+  "summary": "本阶段只建立版本与图像证据链，不把规则书插图误标为实体卡扫描；未获授权的图像只提供来源链接。",
+  "roles": [
+    {
+      "roleId": "role17-17",
+      "name": "白狼",
+      "componentType": "秘密身份卡",
+      "firstAppearance": "miller-village-2009",
+      "reprintEditions": [
+        "miller-personnages-2012",
+        "miller-pact-2014"
+      ],
+      "imageStatus": "rulebook-art-verified; independent-card-scan-pending",
+      "statusLabel": "三版规则书插图已交叉核验；单张实物卡扫描待补",
+      "historyNote": "2009《村庄》首次出现；2012《Personnages》24卡目录与角色页再次收录；2014《The Pact》继续收录。首次归属仍为《村庄》。",
+      "physicalPhotoNote": "BGG All Cards与Okkazeo整盒照片已登记为玩家/卖家实拍线索，但尚未确认白狼卡在照片中能否清晰独立辨认。",
+      "references": [
+        {
+          "sourceId": "village-white-wolf-rulebook",
+          "page": 8,
+          "label": "《村庄》2009规则书 · 第8页",
+          "referenceType": "rulebook-art",
+          "note": "白狼首次归属版本中的原版角色插图；不是独立实体卡扫描。"
+        },
+        {
+          "sourceId": "1jour1jeu-pact-rulebook-mirror",
+          "page": 8,
+          "label": "《The Pact》规则书 · 第8页",
+          "referenceType": "rulebook-art",
+          "note": "2014合集规则书再次展示白狼插图；第15页为规则说明。"
+        },
+        {
+          "sourceId": "1jour1jeu-characters-rulebook-mirror",
+          "page": 19,
+          "label": "《Personnages》规则书 · 第19页",
+          "referenceType": "rulebook-art",
+          "note": "2012扩展再次收录白狼；第3页的24卡目录图也能看到白狼卡图。"
+        },
+        {
+          "sourceId": "bgg-village-all-cards-user",
+          "label": "BGG玩家上传 · All Cards（2017）",
+          "referenceType": "player-photo-lead",
+          "note": "玩家上传的多卡合照，图注All Cards；尚未确认白狼卡是否能清晰定位，且页面保留所有权利。"
+        },
+        {
+          "sourceId": "okkazeo-village-player-photo",
+          "label": "Okkazeo玩家/卖家整盒实拍",
+          "referenceType": "seller-photo-lead",
+          "note": "整盒组件照片，白狼单卡是否可辨认待核验；公开展示许可未确认。"
+        }
+      ]
+    },
+    {
+      "roleId": "role41-41",
+      "name": "公告员",
+      "componentType": "《新月》奖励公开职位卡/徽章",
+      "firstAppearance": "miller-personnages-2012",
+      "mechanicOrigin": "miller-new-moon-2006",
+      "imageStatus": "rulebook-insignia-verified; independent-card-scan-pending",
+      "statusLabel": "三处徽章插图已交叉核对；单张奖励卡实拍待补",
+      "historyNote": "作为《Personnages》盒装附带的《新月》奖励公开职位卡收录；机制依赖《新月》事件卡。不是秘密身份牌。",
+      "physicalPhotoNote": "已确认盾形徽章与鼓图案，但目前找到的是规则书插图，不能冒充独立实体卡正面照片。",
+      "references": [
+        {
+          "sourceId": "1jour1jeu-characters-rulebook-mirror",
+          "page": 26,
+          "label": "《Personnages》规则书 · 第26页",
+          "referenceType": "rulebook-insignia",
+          "note": "Town Crier奖励职位的盾形徽章与鼓图案。"
+        },
+        {
+          "sourceId": "1jour1jeu-pact-rulebook-mirror",
+          "page": 23,
+          "label": "《The Pact》规则书 · 第23页",
+          "referenceType": "rulebook-insignia",
+          "note": "2014合集继续收录同一公开职位徽章。"
+        },
+        {
+          "sourceId": "papj-newmoon-rulebook-mirror",
+          "page": 32,
+          "label": "法文《新月》规则书 · PDF第32页（印刷第23页）",
+          "referenceType": "rulebook-insignia",
+          "note": "法文Garde Champêtre图示与职位规则；仍是规则书插图。"
+        },
+        {
+          "sourceId": "trictrac-town-crier-video",
+          "label": "Tric Trac TV · Garde Champêtre角色介绍",
+          "referenceType": "video-reference",
+          "note": "2012年角色介绍视频；尚未逐帧提取实体卡正面。"
+        }
+      ]
+    }
+  ],
+  "policy": "所有第三方镜像与玩家上传图像只提供站外来源链接；没有明确授权的图片不下载、不热链、不托管。规则书插图、角色徽章、玩家合照和单张实体卡扫描分开标记。"
+}

@@ -461,14 +461,22 @@
           "sourceIds": [
             "asmodee-fr-village"
           ]
+        },
+        {
+          "label": "2020官方《The Pact》英文规则书的扩展清单",
+          "value": "29张角色卡（含3个历史新增角色）、29枚可见标记、14栋建筑；其中明确依赖建筑的新增角色为纵火狂和乌鸦/Scandalmonger",
+          "sourceIds": [
+            "asmodee-pact-rulebook-en"
+          ]
         }
       ],
       "sourceIds": [
         "asmodee-fr-village",
         "asmodee-pact-rulebook",
-        "jeuxavolonte-village-rulebook"
+        "jeuxavolonte-village-rulebook",
+        "asmodee-pact-rulebook-en"
       ],
-      "notes": "《村庄》必须区分秘密角色、公开职业标记、建筑卡和额外标记。当前Zygomatic页面列29枚可见角色标记、14张建筑卡、2张角色贴纸和2枚额外标记；Asmodee France页面列14张建筑卡、9枚角色标记和2个特殊角色。2009版历史规则书还记载白狼，但当前Zygomatic组件清单只明确列出两个角色贴纸，故白狼标为历史规则书记录，当前盒装是否包含不作推断。",
+      "notes": "《村庄》必须区分秘密角色、公开职业标记、建筑卡和额外标记。当前Zygomatic页面列29枚可见角色标记、14张建筑卡、2张角色贴纸和2枚额外标记；Asmodee France页面列14张建筑卡、9枚角色标记和2个特殊角色。2009版历史规则书还记载白狼，但当前Zygomatic组件清单只明确列出两个角色贴纸，故白狼标为历史规则书记录，当前盒装是否包含不作推断。 2020官方《The Pact》英文规则书将乌鸦在英文整合版中称为Scandalmonger；其匿名告示技能与2009年法文Corbeau一致。该规则书的详细内容目录将纵火狂和Scandalmonger列为必须搭配建筑的《村庄》角色，而白狼在独立胜利目标的Loners类别中单独列出。",
       "displayOrder": 3,
       "secretRoleIds": [
         "role15-15",
@@ -495,10 +503,12 @@
           "sourceIds": [
             "zygomatic-village-official",
             "asmodee-fr-village",
-            "jeuxavolonte-village-rulebook"
+            "jeuxavolonte-village-rulebook",
+            "asmodee-pact-rulebook-en"
           ],
           "originEditionId": "miller-village-2009",
-          "componentNote": "当前Zygomatic页面将其列为两个角色贴纸之一。"
+          "componentNote": "当前Zygomatic页面将其列为两个角色贴纸之一。",
+          "rulebookPage": 18
         },
         {
           "roleId": "role16-16",
@@ -507,10 +517,12 @@
           "sourceIds": [
             "zygomatic-village-official",
             "asmodee-fr-village",
-            "jeuxavolonte-village-rulebook"
+            "jeuxavolonte-village-rulebook",
+            "asmodee-pact-rulebook-en"
           ],
           "originEditionId": "miller-village-2009",
-          "componentNote": "当前Zygomatic页面将其列为两个角色贴纸之一。"
+          "componentNote": "当前Zygomatic页面将其列为两个角色贴纸之一。",
+          "rulebookPage": 19
         },
         {
           "roleId": "role17-17",
@@ -519,10 +531,12 @@
           "sourceIds": [
             "jeuxavolonte-village-rulebook",
             "village-white-wolf-rulebook",
-            "1jour1jeu-pact-rulebook-mirror"
+            "1jour1jeu-pact-rulebook-mirror",
+            "asmodee-pact-rulebook-en"
           ],
           "originEditionId": "miller-village-2009",
-          "componentNote": "2009版《村庄》规则书第8页介绍白狼，并在组件/角色图中列出白狼卡。它是白狼的首次归属；2021年后的当前商品组件清单与2009版历史规则书口径不同，不据此推断所有后续盒装均含白狼。"
+          "componentNote": "2009版《村庄》规则书第8页介绍白狼，并在组件/角色图中列出白狼卡。它是白狼的首次归属；2021年后的当前商品组件清单与2009版历史规则书口径不同，不据此推断所有后续盒装均含白狼。",
+          "rulebookPage": 15
         },
         {
           "roleId": "role18-18",
@@ -531,7 +545,8 @@
           "sourceIds": [
             "zygomatic-village-official",
             "asmodee-fr-village",
-            "jeuxavolonte-village-rulebook"
+            "jeuxavolonte-village-rulebook",
+            "asmodee-pact-rulebook-en"
           ],
           "originEditionId": "miller-village-2009",
           "componentNote": "公开职业/可见标记，叠加于秘密身份，不计入新增秘密角色数。"
@@ -543,7 +558,8 @@
           "sourceIds": [
             "zygomatic-village-official",
             "asmodee-fr-village",
-            "jeuxavolonte-village-rulebook"
+            "jeuxavolonte-village-rulebook",
+            "asmodee-pact-rulebook-en"
           ],
           "originEditionId": "miller-village-2009",
           "componentNote": "公开职业/可见标记，叠加于秘密身份，不计入新增秘密角色数。"
@@ -555,7 +571,8 @@
           "sourceIds": [
             "zygomatic-village-official",
             "asmodee-fr-village",
-            "jeuxavolonte-village-rulebook"
+            "jeuxavolonte-village-rulebook",
+            "asmodee-pact-rulebook-en"
           ],
           "originEditionId": "miller-village-2009",
           "componentNote": "公开职业/可见标记，叠加于秘密身份，不计入新增秘密角色数。"
@@ -567,7 +584,8 @@
           "sourceIds": [
             "zygomatic-village-official",
             "asmodee-fr-village",
-            "jeuxavolonte-village-rulebook"
+            "jeuxavolonte-village-rulebook",
+            "asmodee-pact-rulebook-en"
           ],
           "originEditionId": "miller-village-2009",
           "componentNote": "公开职业/可见标记，叠加于秘密身份，不计入新增秘密角色数。"
@@ -579,7 +597,8 @@
           "sourceIds": [
             "zygomatic-village-official",
             "asmodee-fr-village",
-            "jeuxavolonte-village-rulebook"
+            "jeuxavolonte-village-rulebook",
+            "asmodee-pact-rulebook-en"
           ],
           "originEditionId": "miller-village-2009",
           "componentNote": "公开职业/可见标记，叠加于秘密身份，不计入新增秘密角色数。"
@@ -591,7 +610,8 @@
           "sourceIds": [
             "zygomatic-village-official",
             "asmodee-fr-village",
-            "jeuxavolonte-village-rulebook"
+            "jeuxavolonte-village-rulebook",
+            "asmodee-pact-rulebook-en"
           ],
           "originEditionId": "miller-village-2009",
           "componentNote": "公开职业/可见标记，叠加于秘密身份，不计入新增秘密角色数。"
@@ -603,7 +623,8 @@
           "sourceIds": [
             "zygomatic-village-official",
             "asmodee-fr-village",
-            "jeuxavolonte-village-rulebook"
+            "jeuxavolonte-village-rulebook",
+            "asmodee-pact-rulebook-en"
           ],
           "originEditionId": "miller-village-2009",
           "componentNote": "公开职业/可见标记，叠加于秘密身份，不计入新增秘密角色数。"
@@ -615,7 +636,8 @@
           "sourceIds": [
             "zygomatic-village-official",
             "asmodee-fr-village",
-            "jeuxavolonte-village-rulebook"
+            "jeuxavolonte-village-rulebook",
+            "asmodee-pact-rulebook-en"
           ],
           "originEditionId": "miller-village-2009",
           "componentNote": "公开职业/可见标记，叠加于秘密身份，不计入新增秘密角色数。"
@@ -627,7 +649,8 @@
           "sourceIds": [
             "zygomatic-village-official",
             "asmodee-fr-village",
-            "jeuxavolonte-village-rulebook"
+            "jeuxavolonte-village-rulebook",
+            "asmodee-pact-rulebook-en"
           ],
           "originEditionId": "miller-village-2009",
           "componentNote": "公开职业/可见标记，叠加于秘密身份，不计入新增秘密角色数。"
@@ -639,7 +662,8 @@
           "sourceIds": [
             "zygomatic-village-official",
             "asmodee-fr-village",
-            "jeuxavolonte-village-rulebook"
+            "jeuxavolonte-village-rulebook",
+            "asmodee-pact-rulebook-en"
           ],
           "originEditionId": "miller-village-2009",
           "componentNote": "公开职业/可见标记，叠加于秘密身份，不计入新增秘密角色数。"
@@ -698,6 +722,9 @@
           ],
           "note": "2009版历史规则书组件表，含白狼1张；与当前新版商品组件清单分开记录。"
         }
+      ],
+      "comparisonIds": [
+        "base-vs-village-2009"
       ]
     },
     {

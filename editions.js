@@ -205,7 +205,7 @@ function renderClaims(item) {
 function renderCard(item) {
  const category = ({base:"基础版",expansion:"扩展",compilation:"合集 / 精选",special:"纪念特别版"})[item.category] || item.type;
  const included = (item.includedEditionIds || []).map((id) => editions.find((ed) => ed.id === id)).filter(Boolean);
- return '<article class="edition-card">' +
+ return '<article class="edition-card" id="edition-' + escapeHTML(item.id) + '">' +
   '<div class="edition-card-top"><span class="edition-number">EDITION / ' + String(editions.indexOf(item)+1).padStart(2,"0") + '</span><span class="edition-type">' + escapeHTML(category) + '</span></div>' +
   '<div class="edition-card-title"><h3>' + escapeHTML(item.name) + '</h3><span>' + escapeHTML(item.year || "精选") + '</span></div>' +
   '<p class="edition-original">' + escapeHTML(item.originalName || "") + '</p>' +
@@ -217,7 +217,8 @@ function renderCard(item) {
   '<div class="edition-roles"><strong>角色收录关系</strong>' + renderRoleGroups(item) + '</div>' +
   (included.length ? '<div class="edition-includes"><strong>整合内容</strong><span>' + included.map((ed)=>escapeHTML(ed.name)).join(" + ") + '</span></div>' : '') +
   '<div class="edition-card-notes"><strong>版本说明</strong><p>' + escapeHTML(item.notes || "") + '</p></div>' +
-  '<div class="edition-card-footer"><span>' + escapeHTML(item.type) + '</span><div>' + (item.sourceIds || []).map(sourceLink).join("") + '</div></div>' +
+  '<div class="edition-card-footer"><span>' + escapeHTML(item.type) + '</span><div>' + (item.sourceIds || []).map(sourceLink).join("") + '</div>' +
+  '<a class="edition-graph-link" href="relations.html?node=edition-' + encodeURIComponent(item.id) + '">在关系图谱中查看 ↗</a></div>' +
  '</article>';
 }
 function render() {
@@ -252,6 +253,10 @@ async function init() {
    '<div class="edition-policy-row"><span>' + String(index+1).padStart(2,"0") + '</span><p>' + escapeHTML(line) + '</p></div>'
   ).join("");
   render();
+  if (location.hash) {
+   const targetId = decodeURIComponent(location.hash.slice(1));
+   requestAnimationFrame(() => document.getElementById(targetId)?.scrollIntoView({behavior:"smooth",block:"start"}));
+  }
   $("#edition-search").addEventListener("input",render);
   $("#edition-category").addEventListener("change",render);
  } catch(error) {

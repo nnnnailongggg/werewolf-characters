@@ -51,6 +51,17 @@
       "sourceId": "zygomatic-25-rulebook",
       "page": 5,
       "label": "25周年版角色徽章插图（第5页）"
+    },
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        9
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "普通村民没有特殊能力；依靠讨论和投票参与村民阵营目标。"
     }
   },
   "role2-2": {
@@ -172,13 +183,24 @@
       "sourceId": "zygomatic-25-rulebook",
       "page": 5,
       "label": "25周年版角色徽章插图（第5页）"
+    },
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        9
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "预言家每夜查看自己选择的一名玩家的角色卡；规则书明确是查看角色卡，不应改写为只查看阵营。"
     }
   },
   "role4-4": {
     "overview": "村民阵营的药剂角色，拥有一瓶治疗药剂和一瓶毒药。她可以救回狼人当夜袭击的玩家，也可以在夜间毒杀自己怀疑的玩家。",
     "mechanism": "主持人夜间叫醒女巫并告知狼人袭击目标；女巫可选择使用治疗药剂，也可使用毒药指定一名玩家。两种药剂各只能使用一次。",
     "timing": "夜间女巫行动阶段。",
-    "limits": "《盟约》规则书允许两瓶药剂在同一夜使用，也允许女巫用治疗药剂自救；治疗药剂不能解除感染。具体房规可能不同。",
+    "limits": "治疗药剂与毒药各只能使用一次；《The Pact》规则书允许同一夜使用两瓶，也允许女巫用治疗药剂自救。规则书明确女巫不能解除吹笛者魅惑；关于能否解除狼教父感染，本规则书此处没有明确说明，暂不作结论。",
     "winCondition": "通常与村民阵营共同消灭狼人；若另有身份效果或感染转化，则按对应规则结算。",
     "versionNotes": "女巫自救、同夜双药、毒杀是否能触发其他角色技能等问题，常因版本或房规不同而变化。本页优先记录《盟约》规则书。",
     "sourceIds": [
@@ -227,13 +249,24 @@
       "sourceId": "zygomatic-25-rulebook",
       "page": 5,
       "label": "25周年版角色徽章插图（第5页）"
+    },
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        9
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "女巫拥有治疗与毒杀两瓶药剂，各限用一次；可以同一夜使用两瓶，也可以用治疗药剂自救。规则书明确女巫不能解除吹笛者魅惑；是否能解除狼教父感染，本段未明确，不作推断。"
     }
   },
   "role5-5": {
     "overview": "村民阵营的反击角色。猎人被狼人袭击或被村民投票淘汰时，可以在离场前选择一名玩家一同淘汰。",
-    "mechanism": "当猎人因规则允许的原因出局并翻开角色牌后，立即指定另一名玩家出局。",
+    "mechanism": "猎人被狼人吞噬或被村庄投票淘汰时，必须在离场前立即选择一名玩家淘汰。若猎人是某位被淘汰玩家的情侣，也必须在离场前射杀另一名玩家。",
     "timing": "猎人被淘汰并公开身份后立即触发。",
-    "limits": "《盟约》规则书描述了被狼人吞噬或被村民投票淘汰时的反击；殉情、毒杀等特殊出局情形应按具体规则书或房规核对。",
+    "limits": "本规则书明确的常规触发情形是被狼人吞噬或被村庄投票淘汰；情侣殉情时另有必须开枪的特别说明。毒杀等其他出局原因不自动套用，须按具体规则或房规核验。",
     "winCondition": "正常情况下与村民阵营共同消灭狼人；若反击导致无人存活，规则书说明此时没有阵营获胜。",
     "versionNotes": "国内部分板型对猎人被毒、殉情、感染后的开枪条件有额外规定，不可直接套用。",
     "sourceIds": [
@@ -282,6 +315,17 @@
       "sourceId": "zygomatic-25-rulebook",
       "page": 6,
       "label": "25周年版角色徽章插图（第6页）"
+    },
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        10
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "猎人被狼人吞噬或被村民投票淘汰时，可以立即选择另一名玩家淘汰；若其情侣出局，猎人也必须在离场前射杀一名玩家。若最终无人存活，则没有阵营获胜。"
     }
   },
   "role6-6": {
@@ -289,7 +333,7 @@
     "mechanism": "第一夜指定两名玩家成为情侣，可以指定自己。主持人随后叫醒情侣，让双方互相确认。",
     "timing": "第一夜的准备阶段。",
     "limits": "情侣不得互相淘汰或伤害。若一名情侣是村民、另一名是狼人（或按规则书所列的特殊情况），情侣需共同面对其他所有玩家。",
-    "winCondition": "若情侣分属村民与狼人阵营，二人需存活到最后、淘汰其他所有玩家；其他情侣组合按对应阵营目标结算。",
+    "winCondition": "若一名情侣属于村民阵营、另一名属于狼人阵营或吹笛者，二人的共同目标改为淘汰所有其他玩家；其他情侣组合按各自阵营目标结算。",
     "versionNotes": "丘比特在不同国内平台可能被归为神职、第三方或不占坑位；本页按米勒山谷狼人《盟约》规则描述。",
     "sourceIds": [
       "asmodee-pact-rulebook",
@@ -337,6 +381,17 @@
       "sourceId": "zygomatic-25-rulebook",
       "page": 6,
       "label": "25周年版角色徽章插图（第6页）"
+    },
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        9
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "丘比特第一夜指定两名玩家成为情侣，可以指定自己；一名情侣出局，另一名立即殉情。若一方为村民、另一方为狼人或吹笛者，情侣共同目标改为淘汰所有其他玩家。"
     }
   },
   "role7-7": {
@@ -443,13 +498,24 @@
       "sourceId": "zygomatic-25-rulebook",
       "page": 5,
       "label": "25周年版角色徽章插图（第5页）"
+    },
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        10
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "小女孩只在狼人睁眼行动时微微睁眼偷看；若被狼人发现，可被立即吞噬并代替原定受害者。"
     }
   },
   "role10-10": {
     "overview": "村庄白痴在被村庄投票淘汰时可以公开身份，村民会立即赦免他，让他继续留在游戏中。",
     "mechanism": "当村庄投票结果指向白痴时，白痴翻开角色牌并留场，不执行本次淘汰。",
     "timing": "白天投票结算阶段。",
-    "limits": "公开身份后失去投票权；若被狼人袭击或被猎人射杀，仍会正常出局。",
+    "limits": "公开身份后失去投票权；若被狼人吞噬或被猎人射杀，仍会出局。若白痴担任队长，其出局后不传递队长职务，该职务永久失去。",
     "winCondition": "与村民阵营共同消灭狼人。",
     "versionNotes": "国内平台常将其简化为“被投票出局可免死”，但后续投票权和其他出局方式需要分开说明。",
     "sourceIds": [
@@ -494,7 +560,18 @@
       "page": 6,
       "label": "25周年版角色徽章插图（第6页）"
     },
-    "imageResearchStatus": "已接入官方规则书逐角色插图页；官方组件图可查看五枚圆形贴纸总览；另有25周年版官方徽章图像入口"
+    "imageResearchStatus": "已接入官方规则书逐角色插图页；官方组件图可查看五枚圆形贴纸总览；另有25周年版官方徽章图像入口",
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        11
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "白痴被村庄投票淘汰时翻开身份牌并被赦免，继续留场但失去投票权；若被狼人吞噬或被猎人射杀仍会出局；若其担任队长，出局后队长职务不传递并永久失去。"
+    }
   },
   "role11-11": {
     "overview": "替罪羊在村庄投票出现平局时承担代价，代替平票玩家被淘汰；出局前还可以决定下一天谁有投票权。",
@@ -545,13 +622,24 @@
       "page": 8,
       "label": "25周年版角色徽章插图（第8页）"
     },
-    "imageResearchStatus": "已接入官方规则书逐角色插图页；官方组件图可查看五枚圆形贴纸总览；另有25周年版官方徽章图像入口"
+    "imageResearchStatus": "已接入官方规则书逐角色插图页；官方组件图可查看五枚圆形贴纸总览；另有25周年版官方徽章图像入口",
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        10
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "村庄投票平局时，替罪羊代替平票者被淘汰；出局前指定下一天谁能投票或不能投票。若指定的唯一投票者次夜被狼人淘汰，次日可能没有村庄投票。"
+    }
   },
   "role12-12": {
     "overview": "守卫在夜间保护一名玩家，使其免受当夜狼人袭击。守卫的保护是短暂的，并有连续保护限制。",
     "mechanism": "每夜在狼人行动前被叫醒，指定一名玩家获得当夜保护。",
     "timing": "每个夜晚，狼人行动之前。",
-    "limits": "可以守护自己；不能连续两夜守护同一玩家。规则书还指出，守护不能阻止小女孩被发现、笛声魅惑或狼教父感染。",
+    "limits": "守护只针对当夜狼人袭击；可以自保，但不能连续两夜保护同一玩家。规则书明确保护对小女孩被发现、吹笛者魅惑和狼教父感染无效，不应理解为通用免疫。",
     "winCondition": "与村民阵营共同消灭狼人。",
     "versionNotes": "此处按《盟约》规则书的 Salvateur（守护者）规则整理；国内“守卫”常见规则可能有不同的守护限制。",
     "sourceIds": [
@@ -592,13 +680,24 @@
       "page": 23,
       "label": "五枚新月角色图标总览"
     },
-    "imageResearchStatus": "已接入官方规则书逐角色插图页；官方组件图可查看五枚圆形贴纸总览"
+    "imageResearchStatus": "已接入官方规则书逐角色插图页；官方组件图可查看五枚圆形贴纸总览",
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        10
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "守卫每夜在狼人之前行动，指定一名玩家免受当夜狼人袭击；可自保，但不能连续两夜保护同一玩家。保护不阻止小女孩被发现、吹笛者魅惑或狼教父感染。"
+    }
   },
   "role13-13": {
     "overview": "长老拥有额外生命，第一次被狼人袭击时不会出局，第二次遭到狼人袭击才会被淘汰。",
     "mechanism": "第一次狼袭后不翻开身份牌；再次被狼人袭击时才出局。",
     "timing": "夜间狼人袭击结算；其他淘汰方式另行结算。",
-    "limits": "村庄投票、女巫毒药、猎人射击等方式可以一次淘汰长老；若因此失去长老，村民阵营的特殊能力可能受到惩罚。被女巫救回时只恢复一条额外生命。",
+    "limits": "狼人袭击长老时，第一次被袭击可存活，第二次才会出局；村庄投票、女巫毒药、猎人射击和理发师剃刀均可一次淘汰长老。若长老因此出局，村民失去特殊能力直到游戏结束。第一次被狼教父咬时不受感染影响；若女巫救回，长老只恢复一条生命。",
     "winCondition": "与村民阵营共同消灭狼人。",
     "versionNotes": "不同版本对长老失去生命、村民技能惩罚及感染效果有细节差异；本页依据《盟约》规则书。",
     "sourceIds": [
@@ -645,13 +744,24 @@
       "page": 23,
       "label": "五枚新月角色图标总览"
     },
-    "imageResearchStatus": "已接入官方规则书逐角色插图页；官方组件图可查看五枚圆形贴纸总览；另有Best Of官方28枚角色牌块组件合照"
+    "imageResearchStatus": "已接入官方规则书逐角色插图页；官方组件图可查看五枚圆形贴纸总览；另有Best Of官方28枚角色牌块组件合照",
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        10
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "长老第一次被狼人袭击时存活，第二次才会被狼袭淘汰；投票、女巫毒药、猎人射击或理发师剃刀可一次淘汰。若因此出局，村民失去特殊能力；第一次被狼教父咬时不受感染影响，女巫救回后只恢复一条生命。"
+    }
   },
   "role14-14": {
     "overview": "吹笛者是拥有独立目标的角色，通过夜间魅惑逐步控制其他玩家。被魅惑者会互相认识，但仍保留各自的角色能力。",
     "mechanism": "每夜指定两名新玩家被魅惑；主持人随后叫醒所有已被魅惑者，让他们彼此确认。",
     "timing": "每个夜晚的笛手行动阶段。",
-    "limits": "不能魅惑自己；女巫不能解除魅惑；狼人也可能被魅惑。若被狼教父感染，吹笛者会转为普通狼人并放弃原目标。",
+    "limits": "吹笛者不能魅惑自己；守卫不能防止魅惑，女巫不能解除魅惑，狼人也可能被魅惑。被魅惑玩家保留原有能力，魅惑不会在情侣之间传递。若被狼教父感染，吹笛者转为普通狼人并放弃原独立目标。",
     "winCondition": "当场上只剩被魅惑的玩家时，吹笛者获胜。",
     "versionNotes": "吹笛者在不同扩展中的称呼、魅惑人数及胜利条件可能存在差异。",
     "sourceIds": [
@@ -698,7 +808,18 @@
       "page": 23,
       "label": "五枚新月角色图标总览"
     },
-    "imageResearchStatus": "已接入官方规则书逐角色插图页；官方组件图可查看五枚圆形贴纸总览；另有Best Of官方28枚角色牌块组件合照"
+    "imageResearchStatus": "已接入官方规则书逐角色插图页；官方组件图可查看五枚圆形贴纸总览；另有Best Of官方28枚角色牌块组件合照",
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        15
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "吹笛者每夜魅惑两名新玩家；随后新旧被魅惑者互相确认。只要场上只剩被魅惑者就获胜。不能魅惑自己；魅惑不传递给情侣，已魅惑玩家保留原有能力；被狼教父感染后转为普通狼人。"
+    }
   },
   "role15-15": {
     "overview": "纵火狂是《村庄》扩展的秘密身份牌，技能直接作用于建筑，而不是简单给某位玩家挂上火焰标记。",
@@ -816,6 +937,17 @@
       "page": 8,
       "label": "《The Pact》合集版白狼插图",
       "note": "2014年合集规则书第8页再次展示白狼插图；规则说明见第15页。"
+    },
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        15
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "白狼每夜与狼人共同袭击；每隔一夜可在狼队行动后单独醒来淘汰一名狼人；只有成为全场唯一幸存者才获胜。"
     }
   },
   "role18-18": {
@@ -983,7 +1115,18 @@
       "label": "官方《Characters》原版角色插图",
       "note": "Asmodee官方2021英文规则书第4页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
     },
-    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开"
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开",
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        9
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "Villageois-Villageois的卡片正反面都使用普通村民图案；发牌后村庄可以确定持有者确为普通村民。"
+    }
   },
   "role26-26": {
     "overview": "两姐妹是村民阵营的协作身份。她们在第一夜互相确认，建立一条可信的信息联系。",
@@ -1109,7 +1252,18 @@
       "label": "官方《Characters》原版角色插图",
       "note": "Asmodee官方2021英文规则书第7页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
     },
-    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开；另有Best Of官方28枚角色牌块组件合照"
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开；另有Best Of官方28枚角色牌块组件合照",
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        15
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "有天使在场时，游戏先进行第一天讨论与投票，再进入第一夜；若天使在第一轮被投票、狼人袭击或女巫毒药淘汰，则立即获胜，否则转为普通村民。"
+    }
   },
   "role29-29": {
     "overview": "口吃法官可以在一次白天投票中启动第二轮连续投票，从而让村庄在同一天淘汰两名玩家。",
@@ -1453,7 +1607,18 @@
       "label": "官方《Characters》原版角色插图",
       "note": "Asmodee官方2021英文规则书第15页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
     },
-    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开"
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开",
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "editionLabel": "2014《The Pact》法文规则书",
+      "printedPages": [
+        15
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "开局前主持人按明显标准将村民分为两组；阴谋家必须淘汰自己不属于的那一组全部玩家，且只有完成该目标才独立获胜。若被狼教父感染则转为狼人。"
+    }
   },
   "role36-36": {
     "overview": "野孩子开局选择一名玩家作为自己的榜样。只要榜样存活，野孩子属于村民；榜样一旦出局，野孩子从下一夜开始转为狼人。",

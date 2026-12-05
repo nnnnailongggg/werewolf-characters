@@ -461,5 +461,30 @@
     "url": "https://www.asmodee.fr/product/loups-garous-de-thiercelieux-les-25eme-anniver/",
     "note": "官方确认25周年版包含28枚角色徽章、4个新角色和4个场景。",
     "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "playin-bestof-rulebook-mirror",
+    "name": "《Best Of》法文规则书 PDF（Playin镜像）",
+    "type": "出版方规则书镜像／第三方托管",
+    "url": "https://www.play-in.com/pdf/rules_games/best_of__les_loups-garous_de_thiercelieux_regles_fr.pdf",
+    "note": "此PDF为《Best Of》法文规则书的第三方托管镜像。第3页列出角色类型与数量：19种角色；按明细数量合计28张角色牌。规则书同页另提到1张自定义空白角色卡，但它与28张总数的包含关系不明确，数据库保留这一待核对事项，不推断物理总卡数。第3页同时说明该精选版从2001基础版、2006新月、2012 Personnages及2014盟约的角色中选取。",
+    "verifiedPages": "3,7-21,22-23",
+    "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "asmodee-bestof-components",
+    "name": "Asmodee官方：《Best Of》盒装与角色徽章组件图",
+    "type": "官方出版方商品组件图",
+    "url": "https://cdn.svc.asmodee.net/production-asmodeefrv2/uploads/image-converter/2025/10/LG04FR_BOXECLATE_20241205.webp",
+    "note": "Asmodee官方CDN商品图，展示Best Of盒装与整套角色徽章组件。属于整套组件合照，不是19张独立卡面；用于核对Best Of版组件外形与图案。本站只链接来源，不复制或托管。",
+    "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "asmodee-bestof-box-back",
+    "name": "Asmodee官方：《Best Of》盒装背面与角色清单图",
+    "type": "官方出版方商品图",
+    "url": "https://cdn.svc.asmodee.net/production-asmodeefrv2/uploads/image-converter/2025/10/LG04FR_DOS_20241205.webp",
+    "note": "Asmodee官方CDN商品图，盒背列出Best Of角色清单，并标注盒装内容为1本规则、28张卡、1枚勋章和1条绳带。用于与法文规则书第3页的角色组成表交叉核对。本站只链接来源，不复制或托管。",
+    "verifiedAt": "2026-12-05"
   }
 ]

@@ -390,7 +390,8 @@
     "sourceIds": [
       "jeuxavolonte-village-rulebook",
       "asmodee-fr-village",
-      "asmodee-village"
+      "asmodee-village",
+      "asmodee-pact-rulebook-en"
     ],
     "related": [],
     "notes": "2009版规则书明确记载其一次性纵火技能。不同再版商品页对新增角色数量的表述有差异。",
@@ -405,7 +406,8 @@
     "aliases": [
       "Raven",
       "Le Corbeau",
-      "诽谤者（部分平台译名）"
+      "诽谤者（部分平台译名）",
+      "Scandalmonger（《The Pact》英文规则书名称）"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "村庄扩展/特殊角色",
@@ -417,10 +419,11 @@
     "sourceIds": [
       "jeuxavolonte-village-rulebook",
       "asmodee-fr-village",
-      "asmodee-village"
+      "asmodee-village",
+      "asmodee-pact-rulebook-en"
     ],
     "related": [],
-    "notes": "法文原名为 Corbeau，英文为 Raven；“诽谤者”只保留为部分平台译名，不再作为英文别名。",
+    "notes": "法文原名为 Corbeau，英文为 Raven；“诽谤者”只保留为部分平台译名，不再作为英文别名。《The Pact》英文整合规则书将该角色称为 Scandalmonger；其技能与2009年法文规则书中的 Corbeau（乌鸦）一致，均使用匿名告示使目标下次投票额外承受两票。",
     "confidence": "高",
     "millerLineage": {
       "firstAppearanceEditionId": "miller-village-2009"
@@ -450,7 +453,8 @@
       "asmodee-characters-rulebook-en",
       "1jour1jeu-pact-rulebook-mirror",
       "1jour1jeu-characters-rulebook-mirror",
-      "royaljouet-personnages-inventory"
+      "royaljouet-personnages-inventory",
+      "asmodee-pact-rulebook-en"
     ],
     "related": [
       "role42-42"

@@ -425,3 +425,5 @@
 .role-relation-foot a{color:#8c7045;font:8px var(--sans);text-decoration:none}
 .role-relations-empty{padding:16px;border:1px dashed #ded8cc;color:#999181;font:10px/1.8 var(--sans)}
 @media(max-width:760px){.role-relations-heading{align-items:flex-start;flex-direction:column;gap:9px}.role-relations-grid{grid-template-columns:1fr}}
+
+.role-relation-status.status-catalogued{border-color:#ccd8d9;background:#eef2f1;color:#5e7880}

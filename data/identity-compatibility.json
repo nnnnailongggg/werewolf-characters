@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "title": "秘密身份 × 公开建筑职业 × 荣誉职位兼容矩阵",
+  "scope": "以2009《Le Village》历史规则书及2020官方《The Pact》英文整合规则书为依据；只将规则书明确说明的组合和互动标为已核验，不把未列举的组合推断为平衡或推荐配置。",
+  "stackingRules": [
+    {
+      "id": "secret-plus-building",
+      "status": "allowed",
+      "label": "秘密身份 + 一个公开建筑职业",
+      "rule": "主持人给每名玩家发一张秘密身份牌，并可额外发放一个建筑标记。秘密身份仍决定胜利目标；建筑职业增加公开能力。",
+      "example": "女巫 + 酒馆老板；预言家 + 理发师。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "pages": "p.7"
+    },
+    {
+      "id": "secret-plus-sheriff",
+      "status": "allowed",
+      "label": "秘密身份 + 警长",
+      "rule": "警长是额外公共职位，不替换秘密身份。警长票计两票，平票时作出决定。",
+      "example": "女巫 + 酒馆老板 + 警长。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "pages": "pp.7,12"
+    },
+    {
+      "id": "secret-plus-town-crier",
+      "status": "allowed",
+      "label": "秘密身份 + 公告员",
+      "rule": "公告员是公开授予的荣誉职位，可叠加在秘密身份与建筑职业上；其能力依赖《新月》事件卡。",
+      "example": "预言家 + 理发师 + 公告员。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "pages": "pp.7,23"
+    },
+    {
+      "id": "sheriff-town-crier-same-player",
+      "status": "incompatible",
+      "label": "同一玩家同时担任警长与公告员",
+      "rule": "不允许。警长必须将公告员职位授予另一名玩家；如果公告员后来当选警长，必须把公告员职位交给其他村民。",
+      "example": "警长与公告员必须由不同玩家担任。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "pages": "p.23"
+    },
+    {
+      "id": "vagabond-plus-building",
+      "status": "state-transition",
+      "label": "流浪汉 + 建筑",
+      "rule": "两者不是同时持有的两个公开职业。流浪汉没有建筑；接管空置建筑时交回行囊标记，迁入建筑并领取其职业标记。流浪汉可以拒绝入住。",
+      "example": "流浪汉 → 执达吏分配空置农场 → 农夫职业。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "pages": "pp.16–17"
+    },
+    {
+      "id": "multiple-buildings",
+      "status": "not-supported",
+      "label": "同一玩家同时持有多个建筑职业",
+      "rule": "设置流程给每名玩家一张秘密身份牌和一个可选建筑标记；规则没有提供同一玩家同时领取多个建筑标记的规则，因此网站按每人最多一个建筑职业记录。",
+      "example": "一个秘密身份 + 一个建筑职业；不将多栋建筑叠在同一玩家身上。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "pages": "p.6"
+    },
+    {
+      "id": "farmer-sheriff",
+      "status": "conditional",
+      "label": "农夫 + 警长",
+      "rule": "启用农场时，从第二轮起由农夫群体内部选举警长；警长继任者也必须是存活农夫。最后一名农夫出局后，不再有警长。",
+      "example": "农夫职业群体中一名玩家担任警长。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "pages": "p.16"
+    },
+    {
+      "id": "town-crier-event-cards",
+      "status": "conditional",
+      "label": "公告员 +《新月》事件卡",
+      "rule": "公告员只使用非灵媒事件卡；主持人预先分配可供公告的事件卡。没有《新月》事件卡模块时，不启用公告员能力。",
+      "example": "警长任命公告员，公告员从次日清晨开始宣读事件卡。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en",
+        "asmodee-newmoon-rulebook-en-legacy"
+      ],
+      "pages": "The Pact p.23"
+    }
+  ],
+  "interactions": [
+    {
+      "id": "schoolmarm-vagabond",
+      "label": "女教师 → 流浪汉",
+      "status": "blocked",
+      "rule": "女教师不能禁止流浪汉投票。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "pages": "p.16"
+    },
+    {
+      "id": "barber-vagabond",
+      "label": "理发师 → 流浪汉",
+      "status": "blocked",
+      "rule": "理发师不能选择流浪汉作为处决目标。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "pages": "p.17"
+    },
+    {
+      "id": "scandalmonger-vagabond",
+      "label": "乌鸦 / Scandalmonger → 流浪汉",
+      "status": "blocked",
+      "rule": "乌鸦不能指定流浪汉作为匿名告示目标。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "pages": "p.19"
+    },
+    {
+      "id": "pyromaniac-vagabond",
+      "label": "纵火狂 → 流浪汉",
+      "status": "blocked",
+      "rule": "纵火狂的建筑火灾能力不作用于流浪汉；流浪汉没有自己的建筑。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "pages": "p.17–18"
+    },
+    {
+      "id": "schoolmarm-barkeep",
+      "label": "女教师 → 酒馆老板",
+      "status": "allowed",
+      "rule": "女教师可以禁止酒馆老板在本轮投票。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "pages": "p.16"
+    },
+    {
+      "id": "scandalmonger-pub",
+      "label": "乌鸦 / Scandalmonger → 酒馆",
+      "status": "allowed",
+      "rule": "乌鸦可以把匿名告示放在酒馆，即使酒馆老板尚未参与导致玩家出局的投票。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "pages": "p.19"
+    },
+    {
+      "id": "barkeep-special-powers",
+      "label": "酒馆老板的保护边界",
+      "status": "conditional",
+      "rule": "酒馆老板免疫狼人袭击与村民投票淘汰，但规则书明确说明其他特殊能力仍可能对其生效；其保护不是绝对免疫。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "pages": "p.17"
+    },
+    {
+      "id": "pyromaniac-building",
+      "label": "纵火狂 → 任意建筑",
+      "status": "special-resolution",
+      "rule": "每局一次点燃一栋建筑。次日建筑永久移除，原住户转为流浪汉；若该建筑住户是当晚狼队目标，该目标存活，目标右侧第一名狼人被烧死。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "pages": "p.18"
+    },
+    {
+      "id": "bonesetter-unique-power",
+      "label": "接骨师 → 已消耗的一次性建筑能力",
+      "status": "restores",
+      "rule": "接骨师可以让一名玩家恢复已使用过的一次性建筑能力，主持人归还对应职业标记。规则书未把它描述为复活或恢复秘密身份技能。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "pages": "p.16"
+    },
+    {
+      "id": "bailiff-vagabond",
+      "label": "执达吏 → 流浪汉",
+      "status": "transfer",
+      "rule": "建筑住户被淘汰后，执达吏可指定流浪汉入住；若对应一次性能力已使用，接管后标记与能力恢复。执达吏出局后停止分配。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "pages": "p.17"
+    }
+  ],
+  "honorificTransitions": [
+    {
+      "id": "town-crier-becomes-sheriff",
+      "rule": "公告员当选警长时，必须把公告员职位转交给另一名村民。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "pages": "p.23"
+    },
+    {
+      "id": "town-crier-eliminated",
+      "rule": "公告员出局后，由警长任命继任者；新公告员接收前任尚未使用的事件卡。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "pages": "p.23"
+    },
+    {
+      "id": "sheriff-eliminated",
+      "rule": "警长出局后，新警长可以立即任命新的公告员，也可以保留原公告员。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "pages": "p.23"
+    }
+  ],
+  "unresolved": [
+    {
+      "label": "未列举的具体配对是否平衡",
+      "note": "规则书给出可叠加原则与两个示例，但没有逐一列出所有秘密身份与九种建筑职业的完整配对表。没有明确禁止的组合不等于经过官方平衡测试。"
+    },
+    {
+      "label": "公告员是否可以由流浪汉担任",
+      "note": "规则书说明公告员由警长授予另一名玩家，但没有在该段单独说明流浪汉是否可以担任。暂不作肯定或否定推断。"
+    },
+    {
+      "label": "特殊身份获得建筑后的全部交互",
+      "note": "规则书没有逐个列出白狼、吹笛者等每一种秘密身份与每一种建筑职业的全部交互；只记录明确写出的例外。"
+    }
+  ],
+  "sourceIds": [
+    "asmodee-pact-rulebook-en",
+    "asmodee-pact-rulebook",
+    "asmodee-newmoon-rulebook-en-legacy"
+  ]
+}

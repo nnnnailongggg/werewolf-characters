@@ -288,6 +288,199 @@
         "asmodee-pact-rulebook",
         "asmodee-characters-rulebook-en"
       ]
+    },
+    {
+      "id": "base-vs-village-2009",
+      "title": "基础版 vs.《村庄》",
+      "subtitle": "从单一秘密身份，扩展为秘密身份、公开建筑职业与荣誉职位可以叠加的三层系统",
+      "baseEditionId": "miller-base-2001",
+      "expansionEditionId": "miller-village-2009",
+      "summary": "《村庄》不替代基础版或《新月》的昼夜流程，而是在秘密身份之外可选地分配建筑与公开职业。建筑能力分为永久和一次性；住户被淘汰后建筑可由流浪汉接管，建筑被纵火摧毁则永久移除。警长、公告员等荣誉职位还可以继续叠加。",
+      "stats": [
+        {
+          "label": "建筑类型",
+          "value": "9",
+          "unit": "类"
+        },
+        {
+          "label": "建筑组件",
+          "value": "14",
+          "unit": "栋"
+        },
+        {
+          "label": "可见职业标记",
+          "value": "29",
+          "unit": "枚"
+        },
+        {
+          "label": "额外能力标记",
+          "value": "3",
+          "unit": "枚"
+        }
+      ],
+      "baseLabel": "BASE / 2001",
+      "expansionLabel": "EXPANSION / 2009",
+      "differences": [
+        {
+          "topic": "核心游戏流程",
+          "classification": "core-rules-preserved",
+          "base": "昼夜交替、夜间角色行动、清晨公布受害者、白天讨论与投票。",
+          "newMoon": "保留原有昼夜循环；规则书明确建筑为可选模块，使用《村庄》不会取代基础版或《新月》的核心流程。",
+          "printedPages": "The Pact pp.6–7",
+          "sourceIds": [
+            "asmodee-pact-rulebook-en",
+            "asmodee-pact-rulebook"
+          ]
+        },
+        {
+          "topic": "玩家身份结构",
+          "classification": "three-layer-identity",
+          "base": "玩家持有一张秘密身份牌，决定阵营、胜利条件与秘密技能。",
+          "newMoon": "秘密身份之外，可获得公开建筑职业；还可再叠加警长、公告员等荣誉职位。公开职业不改变秘密身份的胜利目标。",
+          "printedPages": "The Pact p.7",
+          "sourceIds": [
+            "asmodee-pact-rulebook-en",
+            "asmodee-pact-rulebook"
+          ]
+        },
+        {
+          "topic": "建筑与职业数量",
+          "classification": "building-component-system",
+          "base": "没有建筑卡与可见职业标记系统。",
+          "newMoon": "9类建筑共14栋：农场6栋，另有教堂、棚屋、学校、面包店、理发店、执达吏宅邸、酒馆、庄园各1栋；配套29枚可见标记。",
+          "printedPages": "The Pact pp.16–17",
+          "sourceIds": [
+            "asmodee-pact-rulebook-en",
+            "asmodee-pact-rulebook",
+            "asmodee-village",
+            "zygomatic-village-official"
+          ]
+        },
+        {
+          "topic": "建筑能力的持续方式",
+          "classification": "permanent-or-unique-powers",
+          "base": "没有建筑职业能力。",
+          "newMoon": "建筑能力分永久、一次性和条件性永久；一次性使用后交回标记。接骨师可以恢复另一名玩家已使用的一次性建筑能力。",
+          "printedPages": "The Pact pp.16–17",
+          "sourceIds": [
+            "asmodee-pact-rulebook-en",
+            "asmodee-pact-rulebook"
+          ]
+        },
+        {
+          "topic": "建筑空置与流浪汉",
+          "classification": "building-reassignment",
+          "base": "没有流浪汉与建筑迁入机制。",
+          "newMoon": "住户被淘汰后交回标记，建筑可供流浪汉入住；执达吏选择接管者，流浪汉可拒绝。接管后若原建筑的一次性能力已消耗，该能力可重新恢复。",
+          "printedPages": "The Pact pp.16–17",
+          "sourceIds": [
+            "asmodee-pact-rulebook-en",
+            "asmodee-pact-rulebook"
+          ]
+        },
+        {
+          "topic": "荣誉职位",
+          "classification": "honorific-positions",
+          "base": "警长是公共职位，通常由全体玩家选举。",
+          "newMoon": "警长仍是公共职位；启用农夫建筑时，警长改由农夫群体内部选举且继任者也须为农夫。公告员由警长授予他人，依赖《新月》事件卡，并非建筑职业。",
+          "printedPages": "The Pact pp.7,12,23",
+          "sourceIds": [
+            "asmodee-pact-rulebook-en",
+            "asmodee-pact-rulebook",
+            "asmodee-newmoon-rulebook-en-legacy"
+          ]
+        },
+        {
+          "topic": "扩展新增特殊角色",
+          "classification": "role-and-component-lineage",
+          "base": "不包含《村庄》新增特殊角色。",
+          "newMoon": "2009历史规则书列白狼、纵火狂、乌鸦三种新增角色；当前Asmodee商品页列两张新增角色卡。2020《The Pact》详细目录将纵火狂和乌鸦/Scandalmonger列为必须搭配建筑的《村庄》角色，白狼则单列为独立胜利目标角色。",
+          "printedPages": "2009 rulebook pp.8–9; The Pact pp.4,15,18–19",
+          "sourceIds": [
+            "asmodee-pact-rulebook-en",
+            "asmodee-pact-rulebook",
+            "asmodee-village",
+            "asmodee-fr-village",
+            "jeuxavolonte-village-rulebook"
+          ]
+        },
+        {
+          "topic": "与《新月》的兼容",
+          "classification": "modular-expansion-compatibility",
+          "base": "基础版可独立进行。",
+          "newMoon": "《村庄》可以与《新月》事件卡及角色共同使用；公告员、吉普赛人仍按事件卡模块运行，不能混算成建筑职业。",
+          "printedPages": "The Pact pp.4,23",
+          "sourceIds": [
+            "asmodee-pact-rulebook-en",
+            "asmodee-pact-rulebook"
+          ]
+        }
+      ],
+      "newRoles": [
+        {
+          "roleId": "role17-17",
+          "originalName": "White Werewolf / Loup-Garou blanc",
+          "page": 8,
+          "roleType": "2009历史规则书列为新增；独立胜利目标"
+        },
+        {
+          "roleId": "role15-15",
+          "originalName": "Pyromaniac / Le Pyromane",
+          "page": 18,
+          "roleType": "村民阵营；必须使用建筑系统"
+        },
+        {
+          "roleId": "role16-16",
+          "originalName": "Raven / Le Corbeau / Scandalmonger",
+          "page": 19,
+          "roleType": "村民阵营；必须使用建筑系统"
+        }
+      ],
+      "newRolesTitle": "《村庄》历史规则书列出的三种新增特殊角色",
+      "newRolesEyebrow": "THREE HISTORICAL ROLE ENTRIES",
+      "sourceClaims": [
+        {
+          "value": "2009历史规则书：3个新增角色",
+          "note": "历史版角色清单列白狼、纵火狂、乌鸦；这是历史规则书的角色收录口径。",
+          "sourceIds": [
+            "asmodee-pact-rulebook",
+            "jeuxavolonte-village-rulebook"
+          ]
+        },
+        {
+          "value": "当前Asmodee商品页：2张新增角色卡",
+          "note": "Asmodee加拿大现行商品页列14张建筑卡、2张新角色卡、29枚角色标记；不把2009历史清单直接套用到所有再版。",
+          "sourceIds": [
+            "asmodee-village"
+          ]
+        },
+        {
+          "value": "The Pact：2个必须搭配建筑的村庄角色",
+          "note": "2020官方《The Pact》英文详细目录把纵火狂和Scandalmonger列为必须搭配建筑的《村庄》角色；白狼另列在独立胜利目标类别。",
+          "sourceIds": [
+            "asmodee-pact-rulebook-en"
+          ]
+        }
+      ],
+      "claimsTitle": "版本组件与角色数量的官方口径",
+      "cautions": [
+        "14栋建筑不是14种建筑：实际为9类，农场有6栋，其余8类各1栋。",
+        "29枚可见职业标记不是29种职业：15枚流浪汉行囊、6枚农夫奶牛、8枚其他职业标记。",
+        "另有3枚能力/职位标记：警长勋章、纵火狂火焰标记、乌鸦匿名告示标记；不要与29枚可见职业标记混算。",
+        "白狼、纵火狂、乌鸦属于2009历史规则书的三种新增特殊角色记录；当前商品页和《The Pact》整合清单对《村庄》新增卡的口径不同，必须按具体版次展示。",
+        "乌鸦在2009法文规则书中称Le Corbeau；2020《The Pact》英文整合规则书称Scandalmonger。其匿名告示与下次投票额外两票的规则一致，作为同一角色档案，不重复计数。",
+        "公告员不是《村庄》建筑职业；它是由警长授予、依赖《新月》事件卡的公开职位。",
+        "建筑职业不改变秘密身份的胜利条件；不能把酒馆老板等公开职业直接归入村民秘密身份阵营。"
+      ],
+      "sourceIds": [
+        "asmodee-pact-rulebook-en",
+        "asmodee-pact-rulebook",
+        "asmodee-village",
+        "asmodee-fr-village",
+        "zygomatic-village-official",
+        "jeuxavolonte-village-rulebook",
+        "asmodee-newmoon-rulebook-en-legacy"
+      ]
     }
   ]
 }

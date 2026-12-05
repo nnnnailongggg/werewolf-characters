@@ -429,11 +429,13 @@
     "timing": "每夜普通狼人行动阶段；隔一夜在狼人行动结束后单独行动。",
     "limits": "单独行动的目标必须是狼人；不是“白狼王”式的自爆或带人技能。",
     "winCondition": "成为村庄中唯一的幸存者。",
-    "versionNotes": "2009年规则书第8页明确记载白狼的唯一幸存者目标及隔夜淘汰狼人能力。后续商品版本是否随盒包含白狼，需按具体盒装核验。",
+    "versionNotes": "2009版《村庄》规则书第8页确认白狼；2021版官方《Characters》英文规则书第7页也收录White Werewolf。跨盒装再次收录不代表新增一种独立角色。",
     "sourceIds": [
       "jeuxavolonte-village-rulebook",
       "asmodee-fr-village",
-      "asmodee-village"
+      "asmodee-village",
+      "asmodee-characters-rulebook-en",
+      "asmodee-pact-rulebook"
     ],
     "imageSourceIds": [
       "yumpu-village-role-page",
@@ -580,7 +582,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
-      "toycenter-characters-gallery"
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -607,7 +610,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
-      "toycenter-characters-gallery"
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -634,7 +638,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
-      "toycenter-characters-gallery"
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -661,7 +666,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
-      "toycenter-characters-gallery"
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -688,7 +694,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
-      "toycenter-characters-gallery"
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -715,7 +722,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
-      "toycenter-characters-gallery"
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -742,7 +750,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
-      "toycenter-characters-gallery"
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -769,7 +778,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
-      "toycenter-characters-gallery"
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -796,7 +806,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
-      "toycenter-characters-gallery"
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -823,7 +834,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
-      "toycenter-characters-gallery"
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -850,7 +862,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
-      "toycenter-characters-gallery"
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -877,7 +890,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
-      "toycenter-characters-gallery"
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -904,7 +918,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
-      "toycenter-characters-gallery"
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -931,7 +946,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
-      "toycenter-characters-gallery"
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -958,7 +974,8 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
-      "toycenter-characters-gallery"
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -976,52 +993,40 @@
     "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第1行第1列。图片仍由来源网站提供，本站不下载、不托管。"
   },
   "role40-40": {
-    "overview": "吉普赛人属于《新月》事件卡配套机制中的角色。规则书将其列为需要配合事件卡与灵媒流程使用的角色。",
-    "mechanism": "现有可核验资料确认其与“灵媒／Spirit”流程有关，但尚未取得足以完整复述其全部发动步骤的原始角色说明。",
-    "timing": "规则书行动顺序将吉普赛人列在夜间角色阶段，并可指定灵媒；具体流程待逐页核验。",
-    "limits": "不要将国内平台“吉普赛娘”“灵媒师”等同名或近名身份的技能直接套用。",
-    "winCondition": "规则书将其列入村民侧的新月配套角色；详细条件待原始规则核验。",
-    "versionNotes": "当前先保留角色与扩展关联，不把社区简述当成完整规则。；同时属于《新月》扩展的奖励角色体系，用于配合灵媒卡。",
+    "overview": "吉普赛人是《新月》事件卡体系的奖励角色，必须配合灵媒（Spiritualism）事件卡使用；不是《Personnages》16个主角色之一。",
+    "mechanism": "开局时，主持人取出《新月》的5张灵媒卡。每夜主持人叫醒吉普赛人并询问是否发动；若发动，主持人读出所选灵媒卡上的4个问题。吉普赛人用手势选定其中一个问题，再指向一名玩家。次日清晨，该玩家成为灵媒并公开提出问题，由第一名出局玩家回答“是”或“否”，随后弃掉该张灵媒卡。",
+    "timing": "开局准备5张灵媒卡；每夜在角色行动阶段询问是否发动；次日清晨由被指定玩家担任灵媒提问。",
+    "limits": "必须有《新月》事件卡与灵媒卡；每次发动消耗一张灵媒卡。角色只能选择问题并指定提问者，不会直接查验某位玩家身份。",
+    "winCondition": "与村民阵营共同消灭狼人；不拥有独立胜利目标。",
+    "versionNotes": "Asmodee官方2021年《Characters》英文规则书第25页将Gypsy列为《新月》持有者可使用的奖励角色；《The Pact》规则书第7页也将吉普赛人列为新月事件卡专属角色。她不属于《Personnages》16个主角色的去重新增名单。",
     "sourceIds": [
+      "asmodee-characters-rulebook-en",
       "asmodee-pact-rulebook",
-      "wikiversity-roles",
-      "trictrac-characters-article",
-      "toycenter-characters-gallery"
+      "asmodee-fr-newmoon",
+      "asmodee-newmoon"
     ],
-    "cardImage": {
-      "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
-      "cropX": 2,
-      "cropY": 2,
-      "sourceId": "playin-characters-montage-1",
-      "credit": "Playin第三方零售商商品图中的原版角色卡拼图；本站不复制或托管图片。",
-      "rightsStatus": "link-only",
-      "displayPolicy": "source-link-only"
-    },
     "imageSourceIds": [
       "playin-characters-montage-1",
       "toycenter-characters-gallery"
-    ],
-    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第3行第3列。图片仍由来源网站提供，本站不下载、不托管。"
+    ]
   },
   "role41-41": {
-    "overview": "公告员属于与警长及《新月》事件卡配合的公开职位／主持流程，不应简单视为一张普通秘密身份牌。",
-    "mechanism": "目前资料显示其与警长选择公告员、由公告员持有事件卡并在清晨选择是否宣读有关。",
-    "timing": "清晨公告及白天讨论开始前。",
-    "limits": "该职位依赖《新月》事件卡与警长机制；其任命、继任和是否可兼任警长需按具体规则书执行。",
-    "winCondition": "不独立改变玩家秘密角色的胜利条件。",
-    "versionNotes": "当前档案把它保留为附加职位，后续需补齐新月规则书中的原始流程。",
+    "overview": "公告员是《新月》事件卡体系中的公开附加职位，由警长公开授予另一名玩家；它不是秘密身份牌，也不改变该玩家原有阵营。",
+    "mechanism": "开局前主持人挑选若干张非灵媒类事件卡，并在公告员获任命后交给他。自任命后的次日清晨开始，主持人询问公告员是否有公告；若有，公告员公开读出自己选择的一张事件卡并执行效果，然后弃掉该卡。警长可在事件公告结束后、村庄投票前撤销其职位并任命新公告员。若公告员被淘汰，警长任命继任者，未使用的事件卡交给继任者。",
+    "timing": "警长在游戏开始前或职位空缺时任命；公告员从任命后的次日清晨开始，在白天讨论与投票前发布事件。",
+    "limits": "警长不能任命自己；同一玩家不能同时担任警长与公告员。公告员只能使用非灵媒事件卡。公告员若当选新警长，必须把公告员职位交给其他玩家。",
+    "winCondition": "没有独立胜利条件；玩家仍按自己的秘密身份所属阵营或角色目标获胜。",
+    "versionNotes": "Asmodee官方2021年《Characters》英文规则书第25—26页将Town Crier列为《新月》持有者可使用的奖励角色；《The Pact》规则书第7页将其列为新月专属公开职位。它不是一张普通秘密身份牌。",
     "sourceIds": [
+      "asmodee-characters-rulebook-en",
       "asmodee-pact-rulebook",
-      "wikiversity-roles",
-      "trictrac-characters-article",
-      "toycenter-characters-gallery"
+      "asmodee-fr-newmoon",
+      "asmodee-newmoon"
     ],
     "imageSourceIds": [
       "characters-rulebook-town-crier",
       "newmoon-bgg-role-markers"
-    ],
-    "imageLabel": "公开职位 · 无独立秘密身份卡",
-    "imageNote": "公告员是由警长授予玩家的公开附加职位，规则书说明其额外能力与事件卡有关；它不是一张独立秘密身份牌，因此本站不伪造独立卡面。可在下方查看非官方规则书镜像中的原始插图与说明。"
+    ]
   },
   "role42-42": {
     "overview": "白狼人（White Werewolf）与普通狼人共同参与夜间袭击，但隔一夜可以单独袭击一名狼人。它的目标不是帮助狼队获胜，而是成为唯一幸存者。",

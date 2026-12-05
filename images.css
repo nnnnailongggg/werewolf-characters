@@ -110,3 +110,13 @@
 
 .new-moon-card-reference{padding-top:58px}
 .new-moon-card-reference .base-card-reference-note{margin-top:22px}
+
+
+.personnages-card-reference{padding-top:58px}
+.personnages-card-reference .base-card-reference-note{margin-top:22px}
+.personnages-card-reference .base-card-map-item{min-height:118px}
+.personnages-card-reference .personnages-map-status{display:inline-block;margin-top:7px;color:#8a7045;font:10px/1.5 var(--sans);letter-spacing:.04em}
+.personnages-card-reference .personnages-map-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:7px}
+.personnages-card-reference .personnages-map-links a{margin-top:0}
+.personnages-card-reference .personnages-bonus-heading{margin:34px 0 12px;font:600 15px var(--serif);color:#292821}
+.personnages-card-reference .personnages-count-note{padding:18px 20px;margin:18px 0;border-left:2px solid #b69b6b;background:#f3f0e8;color:#5e594d;font:12px/1.8 var(--sans)}

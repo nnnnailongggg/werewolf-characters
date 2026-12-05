@@ -6,14 +6,36 @@ let editions = [];
 let roles = [];
 let sources = [];
 
-function roleLink(id, cardCount, originalName, rulebookPage) {
- const role = roles.find((item) => item.id === id);
+const appearanceLabels = {
+ "first-introduction":"首次引入","historical-rulebook-entry":"历史规则书收录",
+ "cross-edition-reprint":"跨盒装再收录","new-moon-bonus-card":"《新月》奖励卡",
+ "new-moon-bonus-public-position":"奖励公开职位","public-profession-or-marker":"公开职业/标记",
+ "compilation-included":"合集收录","public-profession-marker-included":"公开职业标记并入合集",
+ "selected-reprint":"精选再收录","new-role":"周年版新增","returning-role":"既有角色再收录"
+};
+const componentLabels = {
+ "secret-role-card":"秘密身份卡","character-component":"角色组件",
+ "character-sticker":"角色贴纸","historical-role-card":"历史规则书角色",
+ "visible-role-marker":"公开标记","role-card":"角色卡",
+ "bonus-role-card":"奖励角色卡","bonus-public-position-card":"公开职位卡",
+ "public-position-card":"公开职位","role-tile":"角色牌块","role-blazon":"角色徽章"
+};
+function roleLink(id, item) {
+ const role = roles.find((entry) => entry.id === id);
  if (!role) return "";
- const sourceNote = originalName || role.kind || "角色";
- const pageNote = Number.isInteger(rulebookPage) ? ' · 规则书第' + rulebookPage + '页' : '';
+ const appearance = item.roleAppearances?.find((entry) => entry.roleId === id);
+ const breakdown = item.cardBreakdown?.find((entry) => entry.roleId === id);
+ const originalName = appearance?.originalName || breakdown?.originalName || role.kind || "角色";
+ const relation = appearanceLabels[appearance?.relation] || "";
+ const component = componentLabels[appearance?.componentType] || "";
+ const origin = appearance?.originEditionId ? editions.find((entry) => entry.id === appearance.originEditionId) : null;
+ const dependency = appearance?.mechanicOriginEditionId ? editions.find((entry) => entry.id === appearance.mechanicOriginEditionId) : null;
+ const page = appearance?.rulebookPage || breakdown?.rulebookPage;
+ const notes = [originalName,relation,component,origin && origin.id !== item.id ? "原始归属："+origin.name : "",dependency ? "依赖："+dependency.name : "",Number.isInteger(page) ? "规则书第"+page+"页" : ""].filter(Boolean).join(" · ");
+ const count = appearance?.cardCount ?? breakdown?.cardCount ?? item.cardCounts?.[id];
  return '<a class="edition-role-link" href="role.html?id=' + encodeURIComponent(id) + '">' +
-   '<span>' + escapeHTML(role.name) + '</span><small>' + escapeHTML(sourceNote + pageNote) + '</small>' +
-   (Number.isInteger(cardCount) ? '<em>×' + cardCount + '</em>' : '') + '</a>';
+   '<span>' + escapeHTML(role.name) + '</span><small>' + escapeHTML(notes) + '</small>' +
+   (Number.isInteger(count) ? '<em>×' + count + '</em>' : '') + '</a>';
 }
 function sourceLink(id) {
  const source = sources.find((item) => item.id === id);
@@ -27,16 +49,29 @@ function renderRoleGroups(item) {
   '<div class="edition-role-group"><strong>' + escapeHTML(group.label) +
   (Number.isInteger(group.cardCount) ? '<small>' + group.ids.length + '种角色 · ' + group.cardCount + '张</small>' : '') +
   '</strong><div class="edition-role-list">' +
-  group.ids.map((id) => roleLink(id, item.cardCounts?.[id], item.cardBreakdown?.find((row) => row.roleId === id)?.originalName, item.cardBreakdown?.find((row) => row.roleId === id)?.rulebookPage)).join("") + '</div></div>'
+  group.ids.map((id) => roleLink(id, item)).join("") + '</div></div>'
  ).join("");
 }
 function renderCardComposition(item) {
- if (!Number.isInteger(item.distinctRoleCount) || !Number.isInteger(item.roleCardCount)) return "";
+ const count = Number.isInteger(item.componentCount) ? item.componentCount : item.roleCardCount;
+ if (!Number.isInteger(item.distinctRoleCount) || !Number.isInteger(count)) return "";
  return '<div class="edition-composition">' +
   '<div><span>不同角色</span><strong>' + item.distinctRoleCount + '<small>种</small></strong></div>' +
-  '<div><span>角色牌数量</span><strong>' + item.roleCardCount + '<small>张</small></strong></div>' +
-  (item.customBlankCardMentioned ? '<p>规则书另提到' + item.customBlankCardMentioned + '张自定义空白角色卡；是否计入盒装28张总数尚未明确。</p>' : '') +
+  '<div><span>' + escapeHTML(item.componentCountLabel || "角色组件") + '</span><strong>' + count + '<small>件</small></strong></div>' +
+  (item.customBlankCardMentioned ? '<p>规则书另提到' + item.customBlankCardMentioned + '张自定义空白角色卡；是否计入盒装总数尚未明确。</p>' : '') +
  '</div>';
+}
+function renderComponentInventory(item) {
+ if (!item.componentInventory?.length) return "";
+ return '<div class="edition-inventory"><strong>组件清单 <small>COMPONENT INVENTORY</small></strong><div class="edition-inventory-list">' +
+  item.componentInventory.map((component) => {
+   const amount = Number.isInteger(component.count) ? '<b>' + component.count + ' ' + escapeHTML(component.unit || "") + '</b>' : '<b>数量未单列</b>';
+   const sourceNames = (component.sourceIds || []).map((id) => sources.find((source) => source.id === id)).filter(Boolean);
+   return '<div class="edition-inventory-row"><span>' + escapeHTML(component.label) + '</span>' + amount +
+    (component.note ? '<small>' + escapeHTML(component.note) + '</small>' : '') +
+    (sourceNames.length ? '<div>' + sourceNames.map((source) => '<a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHTML(source.name) + ' ↗</a>').join("") + '</div>' : '') +
+   '</div>';
+  }).join("") + '</div></div>';
 }
 function renderClaims(item) {
  return (item.claims || []).map((claim) =>
@@ -54,6 +89,7 @@ function renderCard(item) {
   '<p class="edition-summary">' + escapeHTML(item.summary) + '</p>' +
   '<div class="edition-claims">' + renderClaims(item) + '</div>' +
   renderCardComposition(item) +
+  renderComponentInventory(item) +
   '<div class="edition-roles"><strong>角色收录关系</strong>' + renderRoleGroups(item) + '</div>' +
   (included.length ? '<div class="edition-includes"><strong>整合内容</strong><span>' + included.map((ed)=>escapeHTML(ed.name)).join(" + ") + '</span></div>' : '') +
   '<div class="edition-card-notes"><strong>版本说明</strong><p>' + escapeHTML(item.notes || "") + '</p></div>' +

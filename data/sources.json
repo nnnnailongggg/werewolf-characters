@@ -652,5 +652,47 @@
     "uploader": "Evelyn Naish (@Dreval)",
     "uploadedAt": "2015-04-06",
     "originalResolution": "2672×2104"
+  },
+  {
+    "id": "bgg-pact-gameskeep-2497141",
+    "name": "BoardGameGeek 玩家上传：《盟约》组件照片候选（Image 2497141）",
+    "type": "非官方玩家上传的实物组件照片候选",
+    "url": "https://boardgamegeek.com/image/2497141/the-werewolves-of-millers-hollow-the-pact",
+    "note": "BGG图像页标注“No rights reserved”，上传者为Lenka Komanicka（@Games Keep），日期2015-04-22，原图规格3264×2448 px。图像页标题未提供具体内容说明，尚未确认是否包含可逐张识别的角色卡。BGG许可说明中的“No Rights Reserved”是上传者对其上传内容的权利声明；不自动证明上传者拥有卡面插画权利。本站暂只保留来源链接，不嵌入或托管。",
+    "mediaType": "unclassified-component-photo",
+    "rightsStatus": "bgg-no-rights-reserved-photo-underlying-art-unverified",
+    "displayPolicy": "source-link-only",
+    "uploader": "Lenka Komanicka (@Games Keep)",
+    "uploadedAt": "2015-04-22",
+    "originalResolution": "3264×2448",
+    "license": "BGG No Rights Reserved（上传者声明；卡面插画权利待核验）"
+  },
+  {
+    "id": "bgg-pact-gameskeep-2497144",
+    "name": "BoardGameGeek 玩家上传：《盟约》组件照片候选（Image 2497144）",
+    "type": "非官方玩家上传的实物组件照片候选",
+    "url": "https://boardgamegeek.com/image/2497144/the-werewolves-of-millers-hollow-the-pact",
+    "note": "BGG图像页标注“No rights reserved”，上传者为Lenka Komanicka（@Games Keep），日期2015-04-22，原图规格3264×2127 px。图像页标题未提供具体内容说明，尚未确认是否包含可逐张识别的角色卡。BGG许可说明中的“No Rights Reserved”是上传者对其上传内容的权利声明；不自动证明上传者拥有卡面插画权利。本站暂只保留来源链接，不嵌入或托管。",
+    "mediaType": "unclassified-component-photo",
+    "rightsStatus": "bgg-no-rights-reserved-photo-underlying-art-unverified",
+    "displayPolicy": "source-link-only",
+    "uploader": "Lenka Komanicka (@Games Keep)",
+    "uploadedAt": "2015-04-22",
+    "originalResolution": "3264×2127",
+    "license": "BGG No Rights Reserved（上传者声明；卡面插画权利待核验）"
+  },
+  {
+    "id": "bgg-pact-gameskeep-2497145",
+    "name": "BoardGameGeek 玩家上传：《盟约》组件照片候选（Image 2497145）",
+    "type": "非官方玩家上传的实物组件照片候选",
+    "url": "https://boardgamegeek.com/image/2497145/the-werewolves-of-millers-hollow-the-pact",
+    "note": "BGG图像页标注“No rights reserved”，上传者为Lenka Komanicka（@Games Keep），日期2015-04-22，原图规格3264×2448 px。图像页标题未提供具体内容说明，尚未确认是否包含可逐张识别的角色卡。BGG许可说明中的“No Rights Reserved”是上传者对其上传内容的权利声明；不自动证明上传者拥有卡面插画权利。本站暂只保留来源链接，不嵌入或托管。",
+    "mediaType": "unclassified-component-photo",
+    "rightsStatus": "bgg-no-rights-reserved-photo-underlying-art-unverified",
+    "displayPolicy": "source-link-only",
+    "uploader": "Lenka Komanicka (@Games Keep)",
+    "uploadedAt": "2015-04-22",
+    "originalResolution": "3264×2448",
+    "license": "BGG No Rights Reserved（上传者声明；卡面插画权利待核验）"
   }
 ]

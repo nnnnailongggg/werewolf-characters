@@ -260,7 +260,8 @@ function renderRoleRelationships(role, relationData, allRoles, sources) {
    '<div class="role-relations-empty">暂未找到有足够来源支持的直接关系。可以在关系图谱中查看其他已核验关系。</div>') +
   '</section>';
 }
-\nfunction render(role, detail, allRoles, sources, editions, relationData) {
+
+function render(role, detail, allRoles, sources, editions, relationData) {
   const aliases = (role.aliases || []).join("、");
   const art = detail.cardImage || null;
   const sourceIds = [...new Set([...(role.sourceIds || []), ...(detail.sourceIds || []), ...(art ? [art.sourceId] : [])])];
@@ -301,7 +302,8 @@ function renderRoleRelationships(role, relationData, allRoles, sources) {
         '<a class="detail-source-link" href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer"><span>' + escapeHTML(source.name) + '</span><small>' + escapeHTML(source.type || "资料") + ' ↗</small></a>'
       ).join("") + '</div>' : '<p class="detail-image-note">来源仍待补充。</p>') +
     '</section>' +
-    renderRoleTimeline(role, editions, sources) +\n    renderRoleRelationships(role, relationData, allRoles, sources) +
+    renderRoleTimeline(role, editions, sources) +
+    renderRoleRelationships(role, relationData, allRoles, sources) +
     (related.length ? '<section class="related-section"><h2 class="related-heading">关联角色 / RELATED ROLES</h2><div class="related-list">' +
       related.map((item) => '<a class="related-link" href="role.html?id=' + encodeURIComponent(item.id) + '">' + escapeHTML(item.name) + ' ↗</a>').join("") +
     '</div></section>' : '');
@@ -329,14 +331,16 @@ async function init() {
       fetch("data/roles.json"),
       fetch("data/sources.json"),
       fetch("data/role-details.json"),
-      fetch("data/editions.json"),\n      fetch("data/role-relationships.json")
+      fetch("data/editions.json"),
+      fetch("data/role-relationships.json")
     ]);
     if (responses.some((response) => !response.ok)) throw new Error("角色档案读取失败");
     const roles = await responses[0].json();
     const sources = await responses[1].json();
     const details = await responses[2].json();
     const editionData = await responses[3].json();
-    const editions = editionData.editions || [];\n    const relationData = await responses[4].json();
+    const editions = editionData.editions || [];
+    const relationData = await responses[4].json();
     const role = roles.find((item) => item.id === id);
     if (role && role.canonicalId) {
       location.replace("role.html?id=" + encodeURIComponent(role.canonicalId));

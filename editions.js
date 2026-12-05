@@ -73,6 +73,37 @@ function renderComponentInventory(item) {
    '</div>';
   }).join("") + '</div></div>';
 }
+function renderCardInventoryGroups(item) {
+ if (!item.cardInventoryGroups?.length) return "";
+ const groups = item.cardInventoryGroups.map((group) => {
+  const cards = (group.cards || []).map((card) => {
+   const role = roles.find((entry) => entry.id === card.roleId);
+   if (!role) return "";
+   return '<a class="edition-card-manifest-item" href="role.html?id=' + encodeURIComponent(card.roleId) + '">' +
+    '<span><b>' + escapeHTML(role.name) + '</b><small>' + escapeHTML(card.originalName || "") +
+    ' · 规则书第' + escapeHTML(card.page) + '页' +
+    (card.note ? ' · ' + escapeHTML(card.note) : '') + '</small></span>' +
+    '<em>×' + escapeHTML(card.count) + '</em></a>';
+  }).join("");
+  return '<section class="edition-card-manifest-group"><header><strong>' + escapeHTML(group.label) +
+   '<small>' + escapeHTML(group.originalLabel || "") + '</small></strong><em>' +
+   escapeHTML(group.roleCount) + '种 · ' + escapeHTML(group.cardCount) + '张</em></header>' +
+   '<div class="edition-card-manifest-list">' + cards + '</div></section>';
+ }).join("");
+ const excluded = (item.excludedComponents || []).map((component) =>
+  '<div class="edition-card-manifest-excluded"><strong>不计入47张角色卡：' + escapeHTML(component.name) +
+  '（' + escapeHTML(component.originalName || "") + '）</strong><span>' + escapeHTML(component.count) +
+  ' ' + escapeHTML(component.unit || "件") + ' · 规则书第' + escapeHTML(component.rulebookPage) +
+  '页。' + escapeHTML(component.note || "") + '</span></div>'
+ ).join("");
+ return '<div class="edition-card-manifest"><div class="edition-card-manifest-heading"><strong>47张角色卡逐项清单</strong>' +
+  '<span>' + escapeHTML(item.cardInventorySummary?.uniqueRoleCount || 33) + '种角色 / ' +
+  escapeHTML(item.cardInventorySummary?.totalCards || 47) + '张卡 / ' +
+  escapeHTML(item.cardInventorySummary?.groupCount || item.cardInventoryGroups.length) + '组</span></div>' +
+  '<div class="edition-card-manifest-grid">' + groups + '</div>' + excluded +
+  '<div class="edition-card-manifest-sources">' +
+  (item.cardInventorySummary?.sourceIds || []).map(sourceLink).join("") + '</div></div>';
+}
 function renderClaims(item) {
  return (item.claims || []).map((claim) =>
   '<div class="edition-claim"><div><small>' + escapeHTML(claim.label) + '</small><strong>' + escapeHTML(claim.value) + '</strong></div>' +
@@ -90,6 +121,7 @@ function renderCard(item) {
   '<div class="edition-claims">' + renderClaims(item) + '</div>' +
   renderCardComposition(item) +
   renderComponentInventory(item) +
+  renderCardInventoryGroups(item) +
   '<div class="edition-roles"><strong>角色收录关系</strong>' + renderRoleGroups(item) + '</div>' +
   (included.length ? '<div class="edition-includes"><strong>整合内容</strong><span>' + included.map((ed)=>escapeHTML(ed.name)).join(" + ") + '</span></div>' : '') +
   '<div class="edition-card-notes"><strong>版本说明</strong><p>' + escapeHTML(item.notes || "") + '</p></div>' +

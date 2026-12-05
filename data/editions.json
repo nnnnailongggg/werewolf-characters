@@ -217,7 +217,10 @@
           "note": "公开职务，不计为秘密身份"
         }
       ],
-      "componentCountUnit": "张"
+      "componentCountUnit": "张",
+      "comparisonIds": [
+        "base-vs-new-moon-2006"
+      ]
     },
     {
       "id": "miller-new-moon-2006",
@@ -260,15 +263,23 @@
           "sourceIds": [
             "asmodee-pact-rulebook"
           ]
+        },
+        {
+          "label": "原始《New Moon》规则书",
+          "value": "36张事件卡、9种玩法变体、5种新增角色",
+          "sourceIds": [
+            "asmodee-newmoon-rulebook-en-legacy"
+          ]
         }
       ],
       "sourceIds": [
         "asmodee-fr-newmoon",
         "asmodee-newmoon",
         "asmodee-pact-rulebook",
-        "asmodee-characters-rulebook-en"
+        "asmodee-characters-rulebook-en",
+        "asmodee-newmoon-rulebook-en-legacy"
       ],
-      "notes": "《新月》实体扩展的五个新增角色为白痴、替罪羊、守卫、长老和吹笛者。当前Zygomatic组件页列5枚角色贴纸；Asmodee France产品页列5张角色卡，两个官方页面的术语差异保留。吉普赛人与公告员不是这盒装清单中的五个角色组件；二者是依赖《新月》事件卡系统的奖励身份/职位，实体奖励卡归入《Personnages》相关资料。",
+      "notes": "《新月》是2006年第一扩展。原始英文规则书将盒内角色组件记为5枚预切贴纸，贴在基础版5张普通村民牌中央；Asmodee France现行产品页称5张角色卡，Zygomatic现行组件页称5枚角色贴纸，三种来源表述并列保留。扩展还包含36张事件卡与9种玩法变体。五个新增角色为白痴、长老、替罪羊、守卫和吹笛者。吉普赛人与公告员是依赖新月事件卡的后续奖励角色/公开职位，不属于这五个新增角色组件。",
       "displayOrder": 2,
       "secretRoleIds": [
         "role10-10",
@@ -289,7 +300,8 @@
             "asmodee-pact-rulebook"
           ],
           "originEditionId": "miller-new-moon-2006",
-          "componentNote": "Zygomatic当前页面称角色贴纸；Asmodee France页面称角色卡。"
+          "componentNote": "Zygomatic当前页面称角色贴纸；Asmodee France页面称角色卡。",
+          "rulebookPage": 23
         },
         {
           "roleId": "role11-11",
@@ -301,7 +313,8 @@
             "asmodee-pact-rulebook"
           ],
           "originEditionId": "miller-new-moon-2006",
-          "componentNote": "Zygomatic当前页面称角色贴纸；Asmodee France页面称角色卡。"
+          "componentNote": "Zygomatic当前页面称角色贴纸；Asmodee France页面称角色卡。",
+          "rulebookPage": 25
         },
         {
           "roleId": "role12-12",
@@ -313,7 +326,8 @@
             "asmodee-pact-rulebook"
           ],
           "originEditionId": "miller-new-moon-2006",
-          "componentNote": "Zygomatic当前页面称角色贴纸；Asmodee France页面称角色卡。"
+          "componentNote": "Zygomatic当前页面称角色贴纸；Asmodee France页面称角色卡。",
+          "rulebookPage": 26
         },
         {
           "roleId": "role13-13",
@@ -325,7 +339,8 @@
             "asmodee-pact-rulebook"
           ],
           "originEditionId": "miller-new-moon-2006",
-          "componentNote": "Zygomatic当前页面称角色贴纸；Asmodee France页面称角色卡。"
+          "componentNote": "Zygomatic当前页面称角色贴纸；Asmodee France页面称角色卡。",
+          "rulebookPage": 24
         },
         {
           "roleId": "role14-14",
@@ -337,7 +352,8 @@
             "asmodee-pact-rulebook"
           ],
           "originEditionId": "miller-new-moon-2006",
-          "componentNote": "Zygomatic当前页面称角色贴纸；Asmodee France页面称角色卡。"
+          "componentNote": "Zygomatic当前页面称角色贴纸；Asmodee France页面称角色卡。",
+          "rulebookPage": 27
         }
       ],
       "distinctRoleCount": 5,
@@ -373,7 +389,10 @@
           ]
         }
       ],
-      "componentCountUnit": "枚/张"
+      "componentCountUnit": "枚/张",
+      "comparisonIds": [
+        "base-vs-new-moon-2006"
+      ]
     },
     {
       "id": "miller-village-2009",

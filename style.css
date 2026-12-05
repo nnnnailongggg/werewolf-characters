@@ -274,3 +274,63 @@
 .timeline-sources{display:flex;flex-wrap:wrap;gap:5px 12px;margin-top:6px}
 .timeline-sources a{font:9px var(--sans);color:#987749;text-decoration:none;border-bottom:1px solid #d8c8a6}
 @media(max-width:760px){.role-timeline{margin-top:22px;padding-top:19px}.role-timeline-heading{display:block}.role-timeline-heading p{margin-top:5px}.timeline-entry-top strong{font-size:12px}}
+
+
+/* M1.8: official rulebook image preview, streamed from publisher-hosted PDF */
+.detail-pdf-preview{
+  width:100%;
+  overflow:hidden;
+  border:1px solid #d4cbb7;
+  background:#f8f6ef;
+  box-shadow:0 14px 35px #343c2d12;
+}
+.detail-pdf-preview-heading{
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+  padding:12px 14px;
+  border-bottom:1px solid #e3ddcf;
+}
+.detail-pdf-preview-heading>span{
+  color:#9b875d;
+  font:9px var(--mono);
+  letter-spacing:.12em;
+}
+.detail-pdf-preview-heading>strong{
+  color:var(--green,#31483c);
+  font:600 14px var(--serif,Georgia,serif);
+}
+.detail-pdf-preview iframe{
+  display:block;
+  width:100%;
+  height: min(70vh, 620px);
+  min-height:470px;
+  border:0;
+  background:#f2eee4;
+}
+.detail-pdf-preview-footer{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+  padding:10px 13px;
+  border-top:1px solid #e3ddcf;
+  color:#9b927f;
+  font:9px var(--mono);
+}
+.detail-pdf-preview-footer a{
+  color:#8b7045;
+  text-decoration:none;
+  border-bottom:1px solid #c8b48c;
+}
+.detail-pdf-preview>p{
+  margin:0;
+  padding:0 13px 11px;
+  color:#8c897d;
+  font:10px/1.7 var(--sans);
+}
+.image-source-overview{margin-bottom:8px}
+@media(max-width:760px){
+  .detail-pdf-preview iframe{height:560px;min-height:430px}
+}

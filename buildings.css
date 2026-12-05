@@ -151,3 +151,49 @@
   .building-atlas-grid iframe{height:480px}
   .building-atlas-note{padding:0 13px 12px}
 }
+
+/* M1.22.2 — layered identity and honorific positions */
+.identity-system-section{border-top:1px solid var(--line);padding-top:34px}
+.identity-layer-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.identity-layer{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:17px;border:1px solid #d9d4c8;background:#f8f6ef;min-width:0}
+.identity-layer-number{font:15px var(--mono);color:#a58b5e;padding-top:1px}
+.identity-layer-copy{min-width:0}
+.identity-layer-top{display:flex;flex-direction:column;gap:5px}
+.identity-layer-top strong{font:600 16px var(--serif);color:var(--green)}
+.identity-layer-top span{font:9px var(--mono);color:#9b8e75}
+.identity-layer-copy>p{font:11px/1.8 var(--sans);color:#6e756a;margin:10px 0}
+.identity-layer-copy>small{font:9px var(--sans);color:#a08c68}
+.identity-layer-examples{margin-top:8px;padding-top:8px;border-top:1px solid #e6e1d6;font:10px/1.7 var(--sans);color:#7d7d70}
+.identity-example-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.identity-example{padding:15px 17px;background:#eeebdf;border:1px solid #d8d1c0}
+.identity-example>span{font:9px var(--mono);letter-spacing:.08em;color:#9b8966}
+.identity-example-stack{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:10px 0}
+.identity-example-stack b{font:600 12px var(--serif);color:var(--green);padding:6px 9px;border:1px solid #d4cbb8;background:#f9f7f0}
+.identity-example-stack i{font:12px var(--mono);font-style:normal;color:#a08d69}
+.identity-example>p{font:10px/1.75 var(--sans);color:#72766b;margin:0}
+.identity-subheading{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:28px 0 12px;padding-bottom:9px;border-bottom:1px solid #ddd7c9}
+.identity-subheading strong{font:10px var(--mono);letter-spacing:.08em;color:#92794e}
+.identity-subheading span{font:10px var(--sans);color:#989282}
+.honorific-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.honorific-card{padding:16px;border:1px solid #d9d4c8;background:#f8f6ef}
+.honorific-card-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.honorific-card-top strong{font:600 17px var(--serif);color:var(--green)}
+.honorific-card-top span{font:9px var(--mono);color:#9a8d75}
+.honorific-card>small{display:block;margin-top:6px;font:9px var(--sans);color:#9a927f}
+.honorific-card>p,.honorific-village-interaction p{font:10px/1.8 var(--sans);color:#74776c;margin:9px 0}
+.honorific-village-interaction{padding:10px;background:#efede4;border-left:2px solid #b59b6d}
+.honorific-village-interaction>b{font:9px var(--mono);color:#8d7958}
+.honorific-village-interaction p{margin-bottom:0}
+.honorific-component{margin-top:9px;font:9px var(--sans);color:#998b71}
+.honorific-card>a{display:inline-block;margin-top:9px;font:10px var(--sans);color:#8a6d3e;border-bottom:1px solid #c8b48c;padding-bottom:2px}
+.honorific-sources{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;padding-top:8px;border-top:1px solid #e5e0d5}
+.honorific-sources a{font:9px var(--sans);color:#8a7049}
+.building-lifecycle{display:grid;gap:12px}
+.lifecycle-power-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.lifecycle-transition-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.lifecycle-power-grid article,.lifecycle-transition-grid article{padding:13px;border:1px solid #ddd7c9;background:#f8f6ef}
+.lifecycle-power-grid article>span,.lifecycle-transition-grid article>span{font:8px var(--mono);letter-spacing:.1em;color:#a08e6b}
+.lifecycle-power-grid article>strong,.lifecycle-transition-grid article>strong{display:block;margin:7px 0;font:600 13px var(--serif);color:var(--green)}
+.lifecycle-power-grid article>p,.lifecycle-transition-grid article>p{font:10px/1.75 var(--sans);color:#75786d;margin:0}
+@media(max-width:900px){.identity-layer-list{grid-template-columns:1fr}.lifecycle-power-grid,.lifecycle-transition-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.identity-example-grid,.honorific-grid,.lifecycle-power-grid,.lifecycle-transition-grid{grid-template-columns:1fr}.identity-subheading{align-items:flex-start;flex-direction:column;gap:5px}.identity-example-stack{gap:5px}.identity-example-stack b{font-size:10px}}

@@ -14,7 +14,8 @@
       "cropX": 0,
       "cropY": 0,
       "sourceId": "playin-base-cards",
-      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role2-2": {
@@ -33,7 +34,8 @@
       "cropX": 1,
       "cropY": 0,
       "sourceId": "playin-base-cards",
-      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role3-3": {
@@ -52,7 +54,8 @@
       "cropX": 2,
       "cropY": 0,
       "sourceId": "playin-base-cards",
-      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role4-4": {
@@ -71,7 +74,8 @@
       "cropX": 1,
       "cropY": 2,
       "sourceId": "playin-base-cards",
-      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role5-5": {
@@ -90,7 +94,8 @@
       "cropX": 1,
       "cropY": 1,
       "sourceId": "playin-base-cards",
-      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role6-6": {
@@ -109,7 +114,8 @@
       "cropX": 2,
       "cropY": 1,
       "sourceId": "playin-base-cards",
-      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role7-7": {
@@ -128,7 +134,8 @@
       "cropX": 0,
       "cropY": 2,
       "sourceId": "playin-base-cards",
-      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role8-8": {
@@ -147,7 +154,8 @@
       "cropX": 0,
       "cropY": 1,
       "sourceId": "playin-base-cards",
-      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 商品卡牌拼图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role10-10": {
@@ -333,10 +341,11 @@
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
-      "cropX": 1,
+      "cropX": 0,
       "cropY": 2,
       "sourceId": "playin-characters-montage-2",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role26-26": {
@@ -354,7 +363,8 @@
       "cropX": 2,
       "cropY": 1,
       "sourceId": "playin-characters-montage-1",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role27-27": {
@@ -372,7 +382,8 @@
       "cropX": 2,
       "cropY": 1,
       "sourceId": "playin-characters-montage-2",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role28-28": {
@@ -390,7 +401,8 @@
       "cropX": 1,
       "cropY": 0,
       "sourceId": "playin-characters-montage-1",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role29-29": {
@@ -408,7 +420,8 @@
       "cropX": 1,
       "cropY": 0,
       "sourceId": "playin-characters-montage-2",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role30-30": {
@@ -426,7 +439,8 @@
       "cropX": 2,
       "cropY": 0,
       "sourceId": "playin-characters-montage-1",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role31-31": {
@@ -444,7 +458,8 @@
       "cropX": 0,
       "cropY": 1,
       "sourceId": "playin-characters-montage-2",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role32-32": {
@@ -462,7 +477,8 @@
       "cropX": 2,
       "cropY": 0,
       "sourceId": "playin-characters-montage-2",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role33-33": {
@@ -480,7 +496,8 @@
       "cropX": 1,
       "cropY": 1,
       "sourceId": "playin-characters-montage-1",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role34-34": {
@@ -498,7 +515,8 @@
       "cropX": 1,
       "cropY": 1,
       "sourceId": "playin-characters-montage-2",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role35-35": {
@@ -516,7 +534,8 @@
       "cropX": 0,
       "cropY": 0,
       "sourceId": "playin-characters-montage-1",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role36-36": {
@@ -534,7 +553,8 @@
       "cropX": 0,
       "cropY": 2,
       "sourceId": "playin-characters-montage-1",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role37-37": {
@@ -552,7 +572,8 @@
       "cropX": 0,
       "cropY": 1,
       "sourceId": "playin-characters-montage-1",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role38-38": {
@@ -570,7 +591,8 @@
       "cropX": 1,
       "cropY": 2,
       "sourceId": "playin-characters-montage-1",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role39-39": {
@@ -588,7 +610,8 @@
       "cropX": 0,
       "cropY": 0,
       "sourceId": "playin-characters-montage-2",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role40-40": {
@@ -607,7 +630,8 @@
       "cropX": 2,
       "cropY": 2,
       "sourceId": "playin-characters-montage-1",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。"
+      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
+      "rightsStatus": "link-only"
     }
   },
   "role41-41": {

@@ -249,3 +249,7 @@
   .image-reference-panel{padding:13px}
   .image-source-list{grid-template-columns:1fr}
 }
+
+.image-source-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:3px}
+.image-source-actions a{color:#8b7045;font-size:10px;text-decoration:none;border-bottom:1px solid #c8b48c}
+.image-source-actions a:hover{color:var(--green,#31483c);border-color:var(--green,#31483c)}

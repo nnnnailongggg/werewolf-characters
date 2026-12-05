@@ -386,127 +386,188 @@
     "imageNote": "《新月》这五个身份在该版中以圆形贴纸形式贴在基础版普通村民牌中央，并非独立长方形角色卡。当前找到第三方实拍图，可在下方打开原图查看；本站不下载、不托管。"
   },
   "role15-15": {
-    "overview": "纵火狂是《村庄》扩展中的角色，技能依赖建筑组件。它可以在一局中一次性点燃一座建筑，并改变建筑住户的身份或狼队袭击结算。",
-    "mechanism": "夜间被叫醒后，可选择一座建筑放置火焰标记。次日该建筑被移出游戏，原住户转为流浪汉。",
-    "timing": "夜间纵火狂行动阶段；效果在次日清晨结算。",
-    "limits": "必须使用《村庄》扩展的建筑组件；每局只能使用一次。若所选建筑正是当晚狼人袭击目标所在建筑，规则书规定还会影响狼队袭击结果。",
-    "winCondition": "保留其村民阵营目标，与村民共同消灭狼人。",
-    "versionNotes": "这不是单纯对某个玩家施加标记的通用技能，而是与《村庄》建筑系统绑定。",
+    "overview": "纵火狂是《村庄》扩展的秘密身份牌，技能直接作用于建筑，而不是简单给某位玩家挂上火焰标记。",
+    "mechanism": "夜间被叫醒时，可以选择一座建筑并放置火焰标记。次日清晨建筑被永久移出桌面，原住户不会出局，而是转为流浪汉。若所选建筑正是当晚狼人袭击目标所在建筑，受害者右侧最近的一名狼人被烧死；其他狼人受惊，当晚不再产生受害者。",
+    "timing": "夜间纵火狂行动阶段；次日清晨结算建筑火灾、住户变更和狼队袭击结果。",
+    "limits": "整局只能发动一次；必须使用《村庄》建筑系统。建筑被移除后不再分配，原住户转为流浪汉。烧中狼队目标建筑时，按规则书处理目标右侧第一名狼人并取消当夜受害者。",
+    "winCondition": "2009版规则书未单列独立胜利条件；本档按村民侧特殊角色归档，其他版本以对应规则为准。",
+    "versionNotes": "2009年规则书第8页列有纵火狂；Asmodee法国现行商品页也将纵火狂列为新增特殊角色。技能按2009版规则书记录。",
     "sourceIds": [
-      "asmodee-pact-rulebook",
-      "bgg-village-all-cards-user"
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
+    ],
+    "imageSourceIds": [
+      "yumpu-village-role-page",
+      "bgg-village-all-cards-user",
+      "okkazeo-village-player-photo",
+      "tabletopfinder-village-components"
     ]
   },
   "role16-16": {
-    "overview": "乌鸦在夜间匿名张贴指控，使指定玩家在下一次村庄投票中承受额外票数。",
-    "mechanism": "每夜在狼人入睡后选择一名玩家；主持人将乌鸦标记放在该玩家的建筑前。该玩家在下一轮投票中额外承受两票。",
-    "timing": "夜间，狼人行动结束之后；效果在下一次白天投票结算。",
-    "limits": "不能指定流浪汉；需要使用《村庄》扩展中的乌鸦标记和相关组件。",
+    "overview": "乌鸦每夜结束时秘密指认一名玩家，将匿名告示贴在其住宅上，使该玩家下一次投票多承受两票。",
+    "mechanism": "狼人入睡后，在主持人叫醒乌鸦时指定一名玩家；主持人将匿名告示标记放在该玩家的建筑上。下一次投票结算时，该玩家自动额外承受2票。",
+    "timing": "夜间狼队行动结束后、清晨之前；效果作用于下一次白天投票。",
+    "limits": "不能指定流浪汉；可以把匿名告示贴在酒馆，即使酒馆老板还没有参与投票。该技能依赖《村庄》建筑与告示标记组件。",
     "winCondition": "与村民阵营共同消灭狼人。",
-    "versionNotes": "此处记录《村庄》扩展规则；国内平台可能存在不同的“乌鸦”技能版本。",
+    "versionNotes": "2009年规则书第8页明确记载乌鸦每夜行动、额外两票和不能指定流浪汉。英文名为 Raven，不应与其他平台的 Scandalmonger 混为同一角色。",
     "sourceIds": [
-      "asmodee-pact-rulebook",
-      "bgg-village-all-cards-user"
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
+    ],
+    "imageSourceIds": [
+      "yumpu-village-role-page",
+      "bgg-village-all-cards-user",
+      "okkazeo-village-player-photo",
+      "tabletopfinder-village-components"
     ]
   },
   "role17-17": {
-    "overview": "白狼在普通狼人行动之外拥有针对狼人的独立袭击能力，并以成为最后幸存者为目标。",
-    "mechanism": "每夜与狼人一起参与普通袭击；隔一夜可被单独叫醒，选择淘汰一名狼人。",
-    "timing": "普通狼人行动阶段，以及隔夜单独行动阶段。",
-    "limits": "单独行动的目标是狼人；不能把其他平台的“白狼王”技能套用到此角色。",
+    "overview": "白狼表面上与普通狼人协作，实际拥有独立的唯一幸存者目标。",
+    "mechanism": "每夜与狼人一起醒来并参与普通袭击；隔一夜，在其他狼人入睡后单独醒来，可以选择淘汰一名狼人。",
+    "timing": "每夜普通狼人行动阶段；隔一夜在狼人行动结束后单独行动。",
+    "limits": "单独行动的目标必须是狼人；不是“白狼王”式的自爆或带人技能。",
     "winCondition": "成为村庄中唯一的幸存者。",
-    "versionNotes": "《米勒山谷狼人》系列中的白狼与国内狼人杀“白狼王”不是同一个身份。",
+    "versionNotes": "2009年规则书第8页明确记载白狼的唯一幸存者目标及隔夜淘汰狼人能力。后续商品版本是否随盒包含白狼，需按具体盒装核验。",
     "sourceIds": [
-      "asmodee-pact-rulebook",
-      "wikiversity-roles",
-      "bgg-village-all-cards-user"
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
     ],
     "imageSourceIds": [
-      "village-white-wolf-rulebook"
+      "yumpu-village-role-page",
+      "bgg-village-all-cards-user",
+      "okkazeo-village-player-photo",
+      "tabletopfinder-village-components"
     ]
   },
   "role18-18": {
-    "overview": "农夫属于《村庄》扩展的公开职业／建筑系统，不是普通的秘密身份牌。农夫群体拥有选举队长的权利。",
-    "mechanism": "从第二轮开始，农夫们讨论并投票选出队长；若队长出局，由其从存活农夫中指定继任者。",
-    "timing": "白天的农夫群体讨论与投票阶段。",
-    "limits": "该机制需要《村庄》扩展的公开职业标记与建筑系统；若最后一名农夫出局，队长职位不再存在。",
-    "winCondition": "仍按玩家的秘密角色所属阵营获胜，公开职业不替代秘密角色的胜利目标。",
-    "versionNotes": "公开职业与秘密身份可以叠加，不能把农夫当作普通神职牌。",
+    "overview": "农夫是《村庄》扩展的公开职业，拥有农场建筑和奶牛标记。农夫群体内部选举队长，秘密身份仍然独立存在。",
+    "mechanism": "从第二轮开始，农夫们讨论并投票，在农夫群体内部选出队长。若队长出局，由其指定一名存活农夫继任；若最后一名农夫也出局，则不再有队长。",
+    "timing": "第二轮起，在白天由农夫群体讨论并投票。",
+    "limits": "队长只能从农夫中选出；继任者也必须是存活农夫。该职位不取代玩家的秘密身份。",
+    "winCondition": "仍按玩家的秘密角色所属阵营获胜。",
+    "versionNotes": "2009年规则书第6页；农夫对应农场和奶牛标记。规则书的可见标记清单包含6枚奶牛标记。",
     "sourceIds": [
-      "asmodee-pact-rulebook",
-      "bgg-village-all-cards-user"
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
+    ],
+    "imageSourceIds": [
+      "jeuxdenim-village-buildings-photo",
+      "tabletopfinder-village-components",
+      "okkazeo-village-player-photo"
     ]
   },
   "role19-19": {
-    "overview": "教师（规则书中的女教师／Institutr ice）是《村庄》扩展的公开职业。她能在每天投票前限制部分玩家的投票权。",
-    "mechanism": "每天投票开始前，可以指定最多两名玩家本轮不得投票；教师本人不参与投票。",
+    "overview": "女教师是《村庄》扩展的公开职业，拥有学校建筑。她能在每天投票前限制部分玩家的投票权。",
+    "mechanism": "每天投票开始前，女教师可以指定最多两名玩家本轮不得投票。女教师本人不投票；被禁投者仍可参加村庄讨论。",
     "timing": "白天，投票开始之前。",
-    "limits": "教师本人不投票；不能禁止流浪汉投票。被禁投者仍可以参加白天讨论。",
-    "winCondition": "仍按秘密角色所属阵营获胜。",
-    "versionNotes": "该身份依赖《村庄》公开职业与建筑组件。",
+    "limits": "女教师本人不参与投票；不能禁止流浪汉投票。她可以禁止酒馆老板投票。",
+    "winCondition": "仍按玩家的秘密角色所属阵营获胜。",
+    "versionNotes": "2009年规则书第7页；法文原名 Institutrice，准确含义为女教师。能力为永久职业能力。",
     "sourceIds": [
-      "asmodee-pact-rulebook",
-      "bgg-village-all-cards-user"
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
+    ],
+    "imageSourceIds": [
+      "jeuxdenim-village-buildings-photo",
+      "tabletopfinder-village-components",
+      "okkazeo-village-player-photo"
     ]
   },
   "role20-20": {
-    "overview": "执达吏／Bailli 是《村庄》扩展的公开职位，负责把空置建筑分配给流浪汉。",
-    "mechanism": "建筑住户出局、建筑空置后，执达吏可以指定一名流浪汉接管空置建筑及其相关能力标记。",
-    "timing": "白天建筑状态发生变化后。",
-    "limits": "执达吏出局后，后续不再分配空置建筑；流浪汉可以拒绝接收指定建筑。",
-    "winCondition": "仍按秘密角色所属阵营获胜。",
-    "versionNotes": "这是公开职位，不是独立的夜间秘密角色。",
+    "overview": "执达吏是《村庄》扩展的公开职位，负责管理空置建筑并把住房分配给流浪汉。",
+    "mechanism": "当建筑住户出局、建筑空置时，执达吏可以指定一名流浪汉接管该建筑。流浪汉迁入后交回自己的行囊标记，并领取该建筑对应的能力标记；若建筑原本的一次性能力已经用过，也可重新取得相应标记。",
+    "timing": "建筑空置后，在白天进行住房分配。",
+    "limits": "执达吏出局后，后续不再分配住房，其宅邸保持空置。流浪汉可以拒绝接收被指定的建筑。",
+    "winCondition": "仍按玩家的秘密角色所属阵营获胜。",
+    "versionNotes": "2009年规则书第7页；法文原名 Bailli。它是公开职业，不是夜间秘密身份。",
     "sourceIds": [
-      "asmodee-pact-rulebook",
-      "bgg-village-all-cards-user"
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
+    ],
+    "imageSourceIds": [
+      "jeuxdenim-village-buildings-photo",
+      "tabletopfinder-village-components",
+      "okkazeo-village-player-photo"
     ]
   },
   "role21-21": {
-    "overview": "酒馆老板是《村庄》扩展的公开职业。规则赋予其相对免受狼人袭击和村庄投票的保护，但行为会影响保护是否持续。",
-    "mechanism": "在规则允许的条件下，狼人不能袭击酒馆老板，村民也不能投票淘汰他；若他投票指向最终出局的玩家（即使该玩家后来被赦免），会失去免疫标记。",
-    "timing": "夜间袭击与白天投票结算。",
-    "limits": "保护并非绝对免疫，其他特殊能力仍可能对其生效；规则书要求酒馆老板通常先于其他人投票。",
-    "winCondition": "仍按秘密角色所属阵营获胜。",
-    "versionNotes": "这是建筑／公开职业系统中的能力，不应与其他平台同名角色混用。",
+    "overview": "酒馆老板是《村庄》扩展的公开职业，拥有酒馆建筑。其保护能力有条件，并非绝对免疫。",
+    "mechanism": "狼人不能袭击酒馆老板，村民也不能在投票中淘汰他。若酒馆老板投票反对一名最终被淘汰的玩家（即使该玩家后来被赦免），酒馆老板会失去免疫标记。",
+    "timing": "夜间狼人袭击阶段和白天投票阶段。",
+    "limits": "酒馆老板通常先于其他玩家单独投票；一旦投票条件触发，免疫失效。规则书还说明其他特殊能力仍可能对酒馆老板生效。",
+    "winCondition": "仍按玩家的秘密角色所属阵营获胜。",
+    "versionNotes": "2009年规则书第7页；能力类型为永久（条件性）。",
     "sourceIds": [
-      "asmodee-pact-rulebook",
-      "bgg-village-all-cards-user"
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
+    ],
+    "imageSourceIds": [
+      "jeuxdenim-village-buildings-photo",
+      "tabletopfinder-village-components",
+      "okkazeo-village-player-photo"
     ]
   },
   "role22-22": {
-    "overview": "面包师是《村庄》扩展的公开职业，拥有特殊的夜间睁眼时机。",
-    "mechanism": "主持人宣布狼人入睡后，面包师短暂睁眼，随后按主持人指示重新闭眼。",
-    "timing": "夜间狼人行动结束之后。",
-    "limits": "规则书对该职业的描述主要是特殊睁眼时机；不要把它擅自扩写成查验或攻击技能。",
-    "winCondition": "仍按秘密角色所属阵营获胜。",
-    "versionNotes": "属于《村庄》公开职业／建筑机制。",
+    "overview": "面包师是《村庄》扩展的公开职业，拥有面包店建筑。规则书赋予其特殊的夜间睁眼时机。",
+    "mechanism": "每夜，主持人宣布“狼人入睡”后，面包师立即睁眼；片刻后，主持人要求面包师重新闭眼。",
+    "timing": "夜间，狼人行动结束之后。",
+    "limits": "规则书只规定特殊睁眼时机，没有赋予面包师查验、攻击或救援能力；不要把它扩写成额外技能。",
+    "winCondition": "仍按玩家的秘密角色所属阵营获胜。",
+    "versionNotes": "2009年规则书第7页；法文原名 Boulanger，公开职业能力为永久。",
     "sourceIds": [
-      "asmodee-pact-rulebook",
-      "bgg-village-all-cards-user"
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
+    ],
+    "imageSourceIds": [
+      "jeuxdenim-village-buildings-photo",
+      "tabletopfinder-village-components",
+      "okkazeo-village-player-photo",
+      "tabletopfinder-village-building-detail"
     ]
   },
   "role23-23": {
-    "overview": "理发师是《村庄》扩展的公开职业，拥有一次性的白天处决能力。",
-    "mechanism": "白天可以选择淘汰一名玩家；若目标是狼人，理发师得到村庄认可并存活；若目标不是狼人，理发师会立即出局。",
-    "timing": "白天，玩家讨论或投票阶段中按规则发动。",
-    "limits": "不能选择流浪汉；使用后失去能力标记。规则书明确列出的狼人目标包括普通狼人、大野狼、狼教父和白狼。",
-    "winCondition": "仍按秘密角色所属阵营获胜。",
-    "versionNotes": "必须区分理发师公开职业能力与其他平台可能存在的同名秘密角色。",
+    "overview": "理发师是《村庄》扩展的公开职业，拥有理发店建筑和一次性的处决能力。",
+    "mechanism": "白天任何时候，理发师可以淘汰一名自己选择的玩家。若目标是狼人，理发师得到村庄认可并存活；若目标不是狼人，理发师立即出局。",
+    "timing": "白天任何时候。",
+    "limits": "不能选择流浪汉；发动后失去能力并交回标记。规则书使用“狼人”这一统称，具体再版对特殊狼人是否计入应按对应规则核验。",
+    "winCondition": "仍按玩家的秘密角色所属阵营获胜。",
+    "versionNotes": "2009年规则书第7页；能力为一次性。不要与其他平台同名的秘密身份混用。",
     "sourceIds": [
-      "asmodee-pact-rulebook",
-      "bgg-village-all-cards-user"
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
+    ],
+    "imageSourceIds": [
+      "jeuxdenim-village-buildings-photo",
+      "tabletopfinder-village-components",
+      "okkazeo-village-player-photo",
+      "tabletopfinder-village-building-detail"
     ]
   },
   "role24-24": {
-    "overview": "流浪汉是《村庄》扩展的公开身份标记，没有自己的建筑。建筑空置后，执达吏可以邀请流浪汉接管。",
-    "mechanism": "当建筑空置时，执达吏可以指定流浪汉迁入该建筑，并领取对应的能力标记。",
-    "timing": "白天建筑分配阶段。",
-    "limits": "流浪汉可以拒绝接收建筑；某些公开职业能力（如教师、理发师、乌鸦和纵火狂）不对流浪汉生效。",
-    "winCondition": "仍按秘密角色所属阵营获胜。",
-    "versionNotes": "流浪汉不是独立阵营，也不是普通的秘密身份牌。",
+    "overview": "流浪汉是《村庄》扩展的公开身份标记，没有自己的建筑。流浪汉仍然持有秘密角色，公开身份标记不会替代其阵营。",
+    "mechanism": "当建筑空置时，执达吏可以指定一名流浪汉接管建筑。该玩家迁入后交回行囊标记，并领取对应建筑的能力标记。",
+    "timing": "建筑空置后的白天住房分配阶段。",
+    "limits": "流浪汉可以拒绝入住。女教师、理发师、乌鸦和纵火狂的相关能力不对流浪汉生效。",
+    "winCondition": "仍按玩家的秘密角色所属阵营获胜。",
+    "versionNotes": "2009年规则书第7页；流浪汉没有建筑，但有15枚行囊标记。",
     "sourceIds": [
-      "asmodee-pact-rulebook",
-      "bgg-village-all-cards-user"
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
+    ],
+    "imageSourceIds": [
+      "jeuxdenim-village-buildings-photo",
+      "tabletopfinder-village-components",
+      "okkazeo-village-player-photo"
     ]
   },
   "role25-25": {
@@ -1106,6 +1167,60 @@
     "relatedRoleIds": [
       "role69-69",
       "role70-70"
+    ]
+  },
+  "role181-181": {
+    "overview": "告解神父是《村庄》扩展的公开职业，拥有教堂建筑和一次性查验能力。",
+    "mechanism": "白天任何时候，告解神父可以指定一名玩家；该玩家必须立即向告解神父秘密展示自己的角色身份牌。",
+    "timing": "白天任何时候。",
+    "limits": "发动后失去能力并交回职业标记；被指定者必须展示身份牌，其他玩家不应看到。",
+    "winCondition": "仍按玩家的秘密角色所属阵营获胜。",
+    "versionNotes": "2009年规则书第6页；法文原名 Confesseur，建筑为教堂，能力为一次性。",
+    "sourceIds": [
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
+    ],
+    "imageSourceIds": [
+      "jeuxdenim-village-buildings-photo",
+      "tabletopfinder-village-components",
+      "okkazeo-village-player-photo"
+    ]
+  },
+  "role182-182": {
+    "overview": "接骨师是《村庄》扩展的公开职业，拥有棚屋和一次性恢复能力。",
+    "mechanism": "白天任何时候，接骨师可以指定一名玩家，为其恢复已经使用过的一次性建筑能力。主持人把对应的能力标记还给该玩家，使其可以再次使用一次。",
+    "timing": "白天任何时候。",
+    "limits": "接骨师发动后自己失去能力并交回标记；恢复的是其他建筑的一次性能力，不是复活出局玩家，也不是恢复角色生命。",
+    "winCondition": "仍按玩家的秘密角色所属阵营获胜。",
+    "versionNotes": "2009年规则书第6页；法文原名 Rebouteux，英文社区常译 Bonesetter 或 Quack。",
+    "sourceIds": [
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
+    ],
+    "imageSourceIds": [
+      "jeuxdenim-village-buildings-photo",
+      "tabletopfinder-village-components",
+      "okkazeo-village-player-photo"
+    ]
+  },
+  "role183-183": {
+    "overview": "庄园主是《村庄》扩展的公开职业，拥有庄园建筑和一次性赦免能力。",
+    "mechanism": "每次投票结束后，如果即将被淘汰的玩家提出请求，庄园主可以赦免该玩家。被赦免者不会出局，也不需要公开身份牌；庄园主也可以选择赦免自己。",
+    "timing": "白天投票结束后、被投票者正式出局之前。",
+    "limits": "只能使用一次；发动后失去能力并交回标记。规则书明确赦免必须由即将被淘汰者提出请求。",
+    "winCondition": "仍按玩家的秘密角色所属阵营获胜。",
+    "versionNotes": "2009年规则书第7页；法文原名 Châtelain，建筑为庄园，能力为一次性。",
+    "sourceIds": [
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
+    ],
+    "imageSourceIds": [
+      "jeuxdenim-village-buildings-photo",
+      "tabletopfinder-village-components",
+      "okkazeo-village-player-photo"
     ]
   }
 }

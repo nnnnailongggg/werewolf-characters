@@ -194,6 +194,38 @@
       "mappingStatus": "多张卡牌正面和卡背同框；带有日期标记，不是逐张独立扫描",
       "rightsStatus": "unverified",
       "nextAction": "作为卡面识别与版本比对线索；上传者和公开展示许可未确认，只保留来源页与原图外链。"
+    },
+    {
+      "id": "newmoon-bgg-136644",
+      "sourceId": "newmoon-bgg-role-markers",
+      "title": "《新月》六项卡面排列实拍（含基础村民底卡）",
+      "category": "physical-card-photo",
+      "categoryLabel": "社区玩家实拍 · 角色贴纸/底卡",
+      "status": "reference-only",
+      "statusLabel": "六项顺序已映射 · 仅来源外链",
+      "statusTone": "reference",
+      "uploader": "drzodiacus",
+      "uploadedAt": "2006-07-27",
+      "originalResolution": "1600×1200 px",
+      "mappingStatus": "图注顺序：基础版普通村民、替罪羊、吹笛者、守护者、长老、白痴；后五项为《新月》新增角色",
+      "rightsStatus": "all-rights-reserved",
+      "nextAction": "仅作角色贴纸顺序与外观识别；若要公开展示，需联系上传者并确认底层卡面作品权利。"
+    },
+    {
+      "id": "newmoon-okkazeo-sticker-photo",
+      "sourceId": "newmoon-okkazeo-player-photo",
+      "title": "《新月》五枚圆形角色贴纸及盒装实拍",
+      "category": "physical-card-photo",
+      "categoryLabel": "二手玩家实拍 · 圆形贴纸",
+      "status": "reference-only",
+      "statusLabel": "组件形态可辨认 · 仅来源外链",
+      "statusTone": "reference",
+      "uploader": "Okkazeo二手卖家（账号/摄影者待核验）",
+      "uploadedAt": "未注明",
+      "originalResolution": "网页预览512×512 px；原始规格待核验",
+      "mappingStatus": "五枚贴纸与盒装、事件卡同框；贴纸对应白痴、长老、替罪羊、吹笛者、守护者",
+      "rightsStatus": "unverified",
+      "nextAction": "仅作组件形态和图案核对；公开展示前须联系上传者并核对卡面插画权利。"
     }
   ]
 }

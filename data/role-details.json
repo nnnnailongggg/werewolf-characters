@@ -3619,5 +3619,218 @@
     "relatedRoleIds": [
       "role9-9"
     ]
+  },
+  "role79-79": {
+    "overview": "国内社区资料所称六扩角色。圣女在预言家之后行动，可选择一名玩家净化，使其失去夜间睁眼杀人的能力；技能只能发动一次。",
+    "mechanism": "在预言家行动后，圣女选择一名玩家进行净化；被净化者失去夜间睁眼杀人的能力。",
+    "timing": "夜间行动顺序在预言家之后；每局只能发动一次。",
+    "limits": "只能净化一名玩家，技能一次性。社区百科进一步描述：若目标为狼人，其仍属于狼人阵营、查验仍显示狼人，但失去夜间杀人能力；该细节作为社区版本补充，不视为所有板型通用。",
+    "winCondition": "社区来源未单独说明圣女的胜利条件；角色主档案将其归入村民阵营。",
+    "versionNotes": "2021年两篇社区文章仅概括为“失去睁眼杀人的能力”；萌娘百科对狼人目标的阵营与查验状态作了更细说明。本站保留来源差异，不把细节扩展成普遍规则。",
+    "sourceIds": [
+      "langrensha-roles-2021",
+      "2113-role-catalog",
+      "werewolf-community",
+      "bilibili-roles"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "langrensha-roles-2021",
+        "2113-role-catalog",
+        "werewolf-community",
+        "bilibili-roles"
+      ],
+      "verifiedAt": "2026-12-06",
+      "note": "两篇社区文章记载预言家之后净化一人、使其失去夜间睁眼杀人能力且只能发动一次；萌娘百科对狼人被净化后的阵营与查验状态提供更细版本说明。"
+    }
+  },
+  "role80-80": {
+    "overview": "国内社区资料所称六扩角色。面包师可以给一名玩家送面包标记；狼人当晚只能袭击带标记者或其左右相邻玩家，技能只能发动一次。",
+    "mechanism": "面包师选择一名玩家送出面包。狼人袭击时，目标范围被限制为带有面包标记的玩家及其左右两侧玩家。",
+    "timing": "夜间选择送面包；该标记影响狼人当晚的袭击目标选择。技能只能发动一次。",
+    "limits": "技能一次性。来源没有说明狼人目标范围内无人可选时如何处理，也没有说明是否允许空刀；萌娘百科社区版本称当晚不得空刀，作为该版本的补充规则。",
+    "winCondition": "社区来源未单独说明该面包师的胜利条件；角色主档案将其归入村民/特殊阵营。",
+    "versionNotes": "此条是国内社区资料所称六扩的送面包角色，与米勒山谷狼人《村庄》扩展中的面包师（role22-22）不是同一技能：后者是另一套公开职业/主持流程记录，不能因同名而合并。",
+    "sourceIds": [
+      "langrensha-roles-2021",
+      "2113-role-catalog",
+      "werewolf-community",
+      "bilibili-roles"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "langrensha-roles-2021",
+        "2113-role-catalog",
+        "werewolf-community",
+        "bilibili-roles"
+      ],
+      "verifiedAt": "2026-12-06",
+      "note": "两篇社区文章记载一次性送面包、限制狼队只能袭击标记者及其左右玩家；萌娘百科的社区版本另注明不得空刀。与米勒山谷狼人《村庄》面包师是不同机制。"
+    }
+  },
+  "role81-81": {
+    "overview": "国内社区资料所称六扩角色。女巫的学徒仅在本局有女巫时加入；女巫死亡后，学徒获得一次有限的药剂能力。",
+    "mechanism": "女巫死亡后，学徒可以在毒药和救药两种能力中选择一种发动一次。主持人通过抛硬币决定技能是否成功；若失败，学徒当晚因药剂爆炸而死亡。",
+    "timing": "仅在女巫死亡后获得发动资格；具体选择与抛硬币结算发生在其后可行动的夜晚。",
+    "limits": "本局必须有女巫；女巫死亡后才可发动；毒药和救药只能二选一，且整局只能发动一次。技能成功率由主持人抛硬币决定；失败时学徒死亡。",
+    "winCondition": "社区来源未单独说明女巫的学徒的胜利条件；角色主档案将其归入村民阵营。",
+    "versionNotes": "两篇2021年社区文章对触发条件、二选一、一次性和抛硬币判定的描述一致；未说明成功后药剂效果的其他边界，本站不自行补齐。",
+    "sourceIds": [
+      "langrensha-roles-2021",
+      "2113-role-catalog",
+      "bilibili-roles"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "langrensha-roles-2021",
+        "2113-role-catalog",
+        "bilibili-roles"
+      ],
+      "verifiedAt": "2026-12-06",
+      "note": "两篇社区文章均记载仅在有女巫时加入，女巫死亡后毒药/救药二选一、一次性、抛硬币判定，失败则学徒死亡。"
+    }
+  },
+  "role82-82": {
+    "overview": "国内社区资料所称六扩角色。赏金猎人每晚标记一名玩家；若该玩家在天亮时被宣布死亡，赏金猎人可以在随后夜间击杀一名玩家。",
+    "mechanism": "每晚选择一名玩家进行标记。如果该玩家在天亮时被宣布死亡，赏金猎人可以在当晚击杀一名玩家。",
+    "timing": "夜间标记目标；若目标在次日天亮时被宣布死亡，则触发当晚的击杀机会。",
+    "limits": "不能连续两晚标记同一名玩家。来源没有进一步说明标记者死亡、目标复活或同一夜多种死亡来源同时发生时的处理方式。",
+    "winCondition": "社区来源未单独说明赏金猎人的胜利条件；角色主档案将其归入村民阵营。",
+    "versionNotes": "2021年两篇社区文章均记载标记、目标天亮死亡后获得击杀机会，以及不能连续两晚标记同一人；其他结算边界仍待具体板型规则确认。",
+    "sourceIds": [
+      "langrensha-roles-2021",
+      "2113-role-catalog",
+      "werewolf-community",
+      "bilibili-roles"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "langrensha-roles-2021",
+        "2113-role-catalog",
+        "werewolf-community",
+        "bilibili-roles"
+      ],
+      "verifiedAt": "2026-12-06",
+      "note": "两篇社区文章均记载夜间标记、目标天亮死亡后获得击杀机会、不能连续两晚标记同一人；触发后具体结算仍按对应板型。"
+    }
+  },
+  "role83-83": {
+    "overview": "国内社区资料所称六扩角色。圣灵弓手若在夜间被狼人杀害，会在最后时刻射出圣灵之箭，使下一晚狼人失去杀人能力。",
+    "mechanism": "圣灵弓手被狼人夜间击杀时触发；下一夜狼人不能执行杀人行动。",
+    "timing": "触发点为夜间被狼人杀害；效果作用于随后的下一夜。",
+    "limits": "来源明确的触发条件是被狼人杀害，不包括投票、毒药或其他死亡方式；没有说明下一夜若场上无狼人或狼人行动被其他效果改变时如何处理。",
+    "winCondition": "社区来源未单独说明圣灵弓手的胜利条件；角色主档案将其归入村民阵营。",
+    "versionNotes": "两篇2021年社区文章对“夜间被狼杀死后，下一晚狼人失去杀人能力”的描述一致；没有提供其他死亡方式的触发规则。",
+    "sourceIds": [
+      "langrensha-roles-2021",
+      "2113-role-catalog",
+      "bilibili-roles"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "langrensha-roles-2021",
+        "2113-role-catalog",
+        "bilibili-roles"
+      ],
+      "verifiedAt": "2026-12-06",
+      "note": "两篇社区文章均记载夜间被狼人杀死后，下一夜狼人失去杀人能力；未提供其他死亡方式的触发说明。"
+    }
+  },
+  "role84-84": {
+    "overview": "国内社区资料所称六扩特殊角色。太阳死亡时，游戏额外进行一个白天。",
+    "mechanism": "太阳死亡后触发一个额外白天阶段。",
+    "timing": "太阳死亡结算后，插入额外白天。",
+    "limits": "来源只说明死亡时增加一个白天，没有说明不同死亡方式是否均触发，也没有说明额外白天的发言、投票和处决流程是否完全照常。",
+    "winCondition": "社区来源未单独说明太阳的胜利条件；角色主档案将其归入特殊阵营。",
+    "versionNotes": "两篇2021年社区文章均仅记载“太阳死亡时进行一个额外的白天”，没有进一步的阶段流程细节。",
+    "sourceIds": [
+      "langrensha-roles-2021",
+      "2113-role-catalog",
+      "bilibili-roles"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "langrensha-roles-2021",
+        "2113-role-catalog",
+        "bilibili-roles"
+      ],
+      "verifiedAt": "2026-12-06",
+      "note": "两篇社区文章均只记载太阳死亡时增加一个白天，未说明额外白天的完整流程。"
+    }
+  },
+  "role85-85": {
+    "overview": "国内社区资料所称六扩特殊角色。月亮死亡时，游戏额外进行一个夜晚。",
+    "mechanism": "月亮死亡后触发一个额外夜晚阶段。",
+    "timing": "月亮死亡结算后，插入额外夜晚。",
+    "limits": "来源只说明死亡时增加一个夜晚，没有说明不同死亡方式是否均触发，也没有列出额外夜晚的角色行动顺序或狼人是否可以重复袭击。",
+    "winCondition": "社区来源未单独说明月亮的胜利条件；角色主档案将其归入特殊阵营。",
+    "versionNotes": "两篇2021年社区文章均仅记载“月亮死亡时进行一个额外的夜晚”，额外夜晚的具体流程仍待核验。",
+    "sourceIds": [
+      "langrensha-roles-2021",
+      "2113-role-catalog",
+      "bilibili-roles"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "langrensha-roles-2021",
+        "2113-role-catalog",
+        "bilibili-roles"
+      ],
+      "verifiedAt": "2026-12-06",
+      "note": "两篇社区文章均只记载月亮死亡时增加一个夜晚，未说明额外夜晚的行动顺序。"
+    }
+  },
+  "role86-86": {
+    "overview": "国内社区资料所称六扩角色。术士在首夜指定一名玩家；若该玩家当夜死亡，术士会得知伤害来源，若死于狼人袭击则获知距离死者最近的狼人。",
+    "mechanism": "首夜指定一名玩家。若目标当夜被杀，术士在当晚得知伤害来源玩家；若目标死于狼人袭击，则得知距离死者最近的狼人。若目标被种狼感染，技能不发动。",
+    "timing": "第一夜指定目标；目标在该夜死亡后，于当晚结算信息。",
+    "limits": "目标限定为首夜指定的玩家；种狼感染会使技能不发动。来源没有说明目标在其他时间死亡、复活或受到多重伤害时的完整处理方式。",
+    "winCondition": "社区来源未单独说明术士的胜利条件；角色主档案将其归入村民/特殊阵营。",
+    "versionNotes": "两篇2021年社区文章对首夜指定、目标夜间死亡后获知伤害来源，以及狼人击杀时获知最近狼人、种狼感染时不发动的描述一致。",
+    "sourceIds": [
+      "langrensha-roles-2021",
+      "2113-role-catalog",
+      "bilibili-roles"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "langrensha-roles-2021",
+        "2113-role-catalog",
+        "bilibili-roles"
+      ],
+      "verifiedAt": "2026-12-06",
+      "note": "两篇社区文章均记载首夜标记、目标当夜死亡后获知伤害来源；狼杀时改为获知最近狼人，种狼感染时不发动。"
+    }
+  },
+  "role87-87": {
+    "overview": "国内社区资料所称六扩角色。双生儿被描述为同一个人的两个分身，彼此同生同死；当双生儿共同投票出局的玩家数达到本局加入的狼人数量时，双生儿单独获胜。",
+    "mechanism": "双生儿同生同死。统计双生儿共同投票出局的玩家数量；达到本局游戏加入的狼人数量时，双生儿单独获胜。",
+    "timing": "在每次投票处决后累计双生儿投票出局的玩家数量，并在达到狼人初始加入数量时检查胜利条件。",
+    "limits": "来源没有明确说明双生儿由几名玩家持有、两者投票是否必须投向同一目标、平票或其他方式出局是否计入统计；不自行补齐这些细节。",
+    "winCondition": "双生儿共同投票出局的玩家数量达到本局加入的狼人数量时，双生儿单独获胜。",
+    "versionNotes": "两篇2021年社区文章都将双生儿描述为两个分身、同生同死，并给出按投票出局人数达到狼人数量而独立获胜的条件；具体持牌人数与累计口径仍待原始卡牌或完整规则核验。",
+    "sourceIds": [
+      "langrensha-roles-2021",
+      "2113-role-catalog",
+      "bilibili-roles"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "langrensha-roles-2021",
+        "2113-role-catalog",
+        "bilibili-roles"
+      ],
+      "verifiedAt": "2026-12-06",
+      "note": "两篇社区文章均记载双生儿同生同死及按共同投票出局人数达到狼人数量而独立获胜；持牌人数和计数边界未完整说明。"
+    }
   }
 }

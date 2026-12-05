@@ -20,7 +20,10 @@
     ],
     "related": [],
     "notes": "",
-    "confidence": "中"
+    "confidence": "中",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-base-2001"
+    }
   },
   {
     "id": "role2-2",
@@ -43,7 +46,10 @@
     ],
     "related": [],
     "notes": "",
-    "confidence": "中"
+    "confidence": "中",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-base-2001"
+    }
   },
   {
     "id": "role3-3",
@@ -65,7 +71,10 @@
     ],
     "related": [],
     "notes": "",
-    "confidence": "中"
+    "confidence": "中",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-base-2001"
+    }
   },
   {
     "id": "role4-4",
@@ -87,7 +96,10 @@
     ],
     "related": [],
     "notes": "",
-    "confidence": "中"
+    "confidence": "中",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-base-2001"
+    }
   },
   {
     "id": "role5-5",
@@ -109,7 +121,10 @@
     ],
     "related": [],
     "notes": "",
-    "confidence": "中"
+    "confidence": "中",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-base-2001"
+    }
   },
   {
     "id": "role6-6",
@@ -131,7 +146,10 @@
     ],
     "related": [],
     "notes": "",
-    "confidence": "中"
+    "confidence": "中",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-base-2001"
+    }
   },
   {
     "id": "role7-7",
@@ -152,7 +170,10 @@
     ],
     "related": [],
     "notes": "",
-    "confidence": "中"
+    "confidence": "中",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-base-2001"
+    }
   },
   {
     "id": "role8-8",
@@ -174,7 +195,10 @@
     ],
     "related": [],
     "notes": "",
-    "confidence": "中"
+    "confidence": "中",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-base-2001"
+    }
   },
   {
     "id": "role9-9",
@@ -217,7 +241,10 @@
     ],
     "related": [],
     "notes": "",
-    "confidence": "中"
+    "confidence": "中",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-new-moon-2006"
+    }
   },
   {
     "id": "role11-11",
@@ -239,7 +266,10 @@
     ],
     "related": [],
     "notes": "",
-    "confidence": "中"
+    "confidence": "中",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-new-moon-2006"
+    }
   },
   {
     "id": "role12-12",
@@ -261,7 +291,10 @@
     ],
     "related": [],
     "notes": "",
-    "confidence": "中"
+    "confidence": "中",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-new-moon-2006"
+    }
   },
   {
     "id": "role13-13",
@@ -284,7 +317,10 @@
     ],
     "related": [],
     "notes": "",
-    "confidence": "中"
+    "confidence": "中",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-new-moon-2006"
+    }
   },
   {
     "id": "role14-14",
@@ -307,7 +343,10 @@
     ],
     "related": [],
     "notes": "",
-    "confidence": "中"
+    "confidence": "中",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-new-moon-2006"
+    }
   },
   {
     "id": "role15-15",
@@ -330,7 +369,10 @@
     ],
     "related": [],
     "notes": "2009版规则书明确记载其一次性纵火技能。不同再版商品页对新增角色数量的表述有差异。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-village-2009"
+    }
   },
   {
     "id": "role16-16",
@@ -354,7 +396,10 @@
     ],
     "related": [],
     "notes": "法文原名为 Corbeau，英文为 Raven；“诽谤者”只保留为部分平台译名，不再作为英文别名。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-village-2009"
+    }
   },
   {
     "id": "role17-17",
@@ -382,7 +427,10 @@
       "role42-42"
     ],
     "notes": "白狼与国内狼人杀“白狼王”不是同一身份。2009版规则书列有白狼角色牌；Asmodee法国现行商品页仅列乌鸦和纵火狂两张新增特殊角色，白狼可能涉及旧版或大盒套装差异。 2009版《村庄》规则书将其列为村庄角色；2021版官方《Characters》规则书也收录白狼角色，属于跨盒装再收录，不应重复计为新角色。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-village-2009"
+    }
   },
   {
     "id": "role18-18",
@@ -406,7 +454,11 @@
     ],
     "related": [],
     "notes": "公开职业/标记与玩家秘密身份叠加，不替代秘密身份及胜利阵营。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-village-2009",
+      "recordType": "public-profession-or-marker"
+    }
   },
   {
     "id": "role19-19",
@@ -430,7 +482,11 @@
     ],
     "related": [],
     "notes": "公开职业/标记与玩家秘密身份叠加，不替代秘密身份及胜利阵营。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-village-2009",
+      "recordType": "public-profession-or-marker"
+    }
   },
   {
     "id": "role20-20",
@@ -453,7 +509,11 @@
     ],
     "related": [],
     "notes": "公开职业/标记与玩家秘密身份叠加，不替代秘密身份及胜利阵营。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-village-2009",
+      "recordType": "public-profession-or-marker"
+    }
   },
   {
     "id": "role21-21",
@@ -476,7 +536,11 @@
     ],
     "related": [],
     "notes": "公开职业/标记与玩家秘密身份叠加，不替代秘密身份及胜利阵营。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-village-2009",
+      "recordType": "public-profession-or-marker"
+    }
   },
   {
     "id": "role22-22",
@@ -500,7 +564,11 @@
     ],
     "related": [],
     "notes": "公开职业/标记与玩家秘密身份叠加，不替代秘密身份及胜利阵营。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-village-2009",
+      "recordType": "public-profession-or-marker"
+    }
   },
   {
     "id": "role23-23",
@@ -523,7 +591,11 @@
     ],
     "related": [],
     "notes": "公开职业/标记与玩家秘密身份叠加，不替代秘密身份及胜利阵营。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-village-2009",
+      "recordType": "public-profession-or-marker"
+    }
   },
   {
     "id": "role24-24",
@@ -546,7 +618,11 @@
     ],
     "related": [],
     "notes": "公开职业/标记与玩家秘密身份叠加，不替代秘密身份及胜利阵营。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-village-2009",
+      "recordType": "public-profession-or-marker"
+    }
   },
   {
     "id": "role25-25",
@@ -571,7 +647,10 @@
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-personnages-2012"
+    }
   },
   {
     "id": "role26-26",
@@ -597,7 +676,10 @@
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-personnages-2012"
+    }
   },
   {
     "id": "role27-27",
@@ -622,7 +704,10 @@
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-personnages-2012"
+    }
   },
   {
     "id": "role28-28",
@@ -648,7 +733,10 @@
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-personnages-2012"
+    }
   },
   {
     "id": "role29-29",
@@ -673,7 +761,10 @@
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-personnages-2012"
+    }
   },
   {
     "id": "role30-30",
@@ -699,7 +790,10 @@
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-personnages-2012"
+    }
   },
   {
     "id": "role31-31",
@@ -725,7 +819,10 @@
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-personnages-2012"
+    }
   },
   {
     "id": "role32-32",
@@ -751,7 +848,10 @@
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-personnages-2012"
+    }
   },
   {
     "id": "role33-33",
@@ -776,7 +876,10 @@
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-personnages-2012"
+    }
   },
   {
     "id": "role34-34",
@@ -801,7 +904,10 @@
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-personnages-2012"
+    }
   },
   {
     "id": "role35-35",
@@ -826,7 +932,10 @@
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-personnages-2012"
+    }
   },
   {
     "id": "role36-36",
@@ -852,7 +961,10 @@
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-personnages-2012"
+    }
   },
   {
     "id": "role37-37",
@@ -878,7 +990,10 @@
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-personnages-2012"
+    }
   },
   {
     "id": "role38-38",
@@ -905,7 +1020,10 @@
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-personnages-2012"
+    }
   },
   {
     "id": "role39-39",
@@ -932,7 +1050,10 @@
     ],
     "related": [],
     "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-personnages-2012"
+    }
   },
   {
     "id": "role40-40",
@@ -958,8 +1079,12 @@
       "wikiversity-roles"
     ],
     "related": [],
-    "notes": "这是《新月》配套的奖励角色，不计入《Personnages》16个主角色；《Personnages》盒装为新月持有者附赠此角色卡。不得与国内同名变体混用。",
-    "confidence": "高"
+    "notes": "这是《新月》配套的奖励角色，不计入《Personnages》16个主角色；《Personnages》盒装为新月持有者附赠此角色卡。不得与国内同名变体混用。实体奖励卡归入《Personnages》收录；其规则机制依赖《新月》事件卡体系，不代表该奖励卡本身装在《新月》五枚角色贴纸/角色卡组件内。",
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-personnages-2012",
+      "mechanicOriginEditionId": "miller-new-moon-2006"
+    }
   },
   {
     "id": "role41-41",
@@ -984,8 +1109,12 @@
       "wikiversity-roles"
     ],
     "related": [],
-    "notes": "公告员是警长授予的公开附加职位，不是独立秘密身份牌；不能与警长由同一玩家兼任。需要《新月》事件卡。",
-    "confidence": "高"
+    "notes": "公告员是警长授予的公开附加职位，不是独立秘密身份牌；不能与警长由同一玩家兼任。需要《新月》事件卡。实体奖励卡归入《Personnages》收录；其规则机制依赖《新月》事件卡体系，不代表该奖励卡本身装在《新月》五枚角色贴纸/角色卡组件内。",
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-personnages-2012",
+      "mechanicOriginEditionId": "miller-new-moon-2006"
+    }
   },
   {
     "id": "role42-42",
@@ -1014,89 +1143,117 @@
     "id": "role43-43",
     "name": "木偶师",
     "aliases": [
-      "The Puppeteer"
+      "The Puppeteer",
+      "Marionnettiste",
+      "Puppeteer"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "25周年特别版",
     "version": "25周年特别版",
-    "faction": "待规则书确认",
-    "kind": "角色",
+    "faction": "村民阵营",
+    "kind": "特殊",
     "summary": "控制/操纵类新角色，详细技能以周年版规则书为准。",
     "status": "25周年版官方规则书已核验；技能按法文规则书整理",
     "sourceIds": [
       "asmodee-25",
       "icv2-25",
-      "gamingtrend-25"
+      "gamingtrend-25",
+      "zygomatic-25-official",
+      "zygomatic-25-rulebook"
     ],
     "related": [],
     "notes": "",
-    "confidence": "中"
+    "confidence": "中",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-25th-2026"
+    }
   },
   {
     "id": "role44-44",
     "name": "智慧猴",
     "aliases": [
-      "The Wise Monkey"
+      "The Wise Monkey",
+      "Singe Savant",
+      "Wise Monkey"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "25周年特别版",
     "version": "25周年特别版",
-    "faction": "待规则书确认",
-    "kind": "角色",
+    "faction": "村民阵营",
+    "kind": "神职",
     "summary": "信息搜集类新角色，详细技能以周年版规则书为准。",
     "status": "25周年版官方规则书已核验；技能按法文规则书整理",
     "sourceIds": [
       "asmodee-25",
       "icv2-25",
-      "gamingtrend-25"
+      "gamingtrend-25",
+      "zygomatic-25-official",
+      "zygomatic-25-rulebook"
     ],
     "related": [],
     "notes": "",
-    "confidence": "中"
+    "confidence": "中",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-25th-2026"
+    }
   },
   {
     "id": "role45-45",
     "name": "巨人",
     "aliases": [
-      "The Colossus"
+      "The Colossus",
+      "Colosse",
+      "Colossus"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "25周年特别版",
     "version": "25周年特别版",
-    "faction": "待规则书确认",
-    "kind": "角色",
+    "faction": "村民阵营",
+    "kind": "特殊",
     "summary": "强力防御/对抗类新角色，详细技能以周年版规则书为准。",
     "status": "25周年版官方规则书已核验；技能按法文规则书整理",
     "sourceIds": [
       "asmodee-25",
       "icv2-25",
-      "gamingtrend-25"
+      "gamingtrend-25",
+      "zygomatic-25-official",
+      "zygomatic-25-rulebook"
     ],
     "related": [],
     "notes": "",
-    "confidence": "中"
+    "confidence": "中",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-25th-2026"
+    }
   },
   {
     "id": "role46-46",
     "name": "强大的狼母",
     "aliases": [
-      "The Mighty Wolf-Mother"
+      "The Mighty Wolf-Mother",
+      "Puissante Mère des Loups",
+      "Powerful Wolf Mother"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "25周年特别版",
     "version": "25周年特别版",
-    "faction": "待规则书确认",
-    "kind": "角色",
+    "faction": "狼人阵营",
+    "kind": "狼人",
     "summary": "狼人阵营新角色，详细技能以周年版规则书为准。",
     "status": "25周年版官方规则书已核验；技能按法文规则书整理",
     "sourceIds": [
       "asmodee-25",
       "icv2-25",
-      "gamingtrend-25"
+      "gamingtrend-25",
+      "zygomatic-25-official",
+      "zygomatic-25-rulebook"
     ],
     "related": [],
     "notes": "",
-    "confidence": "中"
+    "confidence": "中",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-25th-2026"
+    }
   },
   {
     "id": "role47-47",
@@ -3870,7 +4027,11 @@
     ],
     "related": [],
     "notes": "公开职业，建筑为教堂；不是独立秘密身份牌。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-village-2009",
+      "recordType": "public-profession-or-marker"
+    }
   },
   {
     "id": "role182-182",
@@ -3895,7 +4056,11 @@
     ],
     "related": [],
     "notes": "公开职业，建筑为棚屋；不是女巫或普通治疗角色。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-village-2009",
+      "recordType": "public-profession-or-marker"
+    }
   },
   {
     "id": "role183-183",
@@ -3919,6 +4084,10 @@
     ],
     "related": [],
     "notes": "公开职业，建筑为庄园；不是独立秘密身份牌。",
-    "confidence": "高"
+    "confidence": "高",
+    "millerLineage": {
+      "firstAppearanceEditionId": "miller-village-2009",
+      "recordType": "public-profession-or-marker"
+    }
   }
 ]

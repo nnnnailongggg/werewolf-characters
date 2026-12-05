@@ -138,3 +138,32 @@
 - 42张身份牌图像的创作者、素材来源与展示许可尚未核验。
 - 需要逐张确认其为作者原创、AI生成、玩家重绘还是其他游戏/赛事素材，不能仅凭第三方网站展示就认定为可复用。
 - 后续应优先联系图片作者取得明确的公开展示许可，或寻找带有CC BY/CC BY-SA/CC0等可核验许可的替代素材。
+
+
+## M1.14 非官方卡图来源扩充（2026-12-05）
+
+### 19. Jeux2colo：基础版角色卡分布图
+- 页面：https://www.jeux2colo.fr/grands-jeux-veillees/les-loups-garous-de-thiercelieux
+- 图片：https://jeux2colo.fr/fichesanimation/LesLoupsGarousdeThiercelieux/imageh1.jpg
+- 可见基础版角色卡正面和数量分布；许可未明确，只保留外链。
+
+### 20. Ludum：基础版角色卡拼图
+- 页面：https://www.ludum.fr/jeux-d-ambiance-en-famille/les-loups-garous-de-thiercelieux-1288
+- 图片：https://www.ludum.fr/44608-large_default/les-loups-garous-de-thiercelieux.jpg
+- 可见多张基础版角色卡正面；许可未明确，只保留外链。
+
+### 21. 1jour-1jeu：基础版玩家实拍
+- 页面：https://www.1jour-1jeu.com/jeu-de-cartes/2001-les-loups-garous-de-thiercelieux/image/11723
+- 图片：https://cdn.1j1ju.com/thumbs/big/medias/13/41/88-les-loups-garous-de-thiercelieux-zoom.jpeg
+- 可见卡牌桌面照片，带日期标记；上传者及许可未核实，只保留外链。
+
+### 22. Wikimedia Commons：Paterm玩家实拍照片
+- 页面：https://commons.wikimedia.org/wiki/File:Les_Loups-garous_1.JPG
+- 原图：https://upload.wikimedia.org/wikipedia/commons/1/11/Les_Loups-garous_1.JPG
+- 摄影者Paterm，拍摄日期2011-07-17，原图3462×2848，文件页列出CC BY-SA 4.0。
+- 照片本身可按CC BY-SA 4.0条件分享并署名；其中卡面插画的独立权利未核验，不能裁切拆分成单张角色卡图。
+
+### 23. BoardGameGeek许可筛选说明
+- 基础版图片库提供Copying allowed、Commercial use allowed、Modification allowed筛选。
+- BGG的No Rights Reserved代表上传者放弃其上传内容的权利，但上传者必须拥有图片或取得许可；原创作品还需要权利人的书面许可。
+- 因此不将“No Rights Reserved”自动解释为原版卡面插画已获得再授权。相关图片逐张识别和许可范围核验仍未完成。

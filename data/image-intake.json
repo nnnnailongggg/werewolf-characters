@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-05",
-  "description": "原版实体卡图候选收集队列。来源页面公开可访问不代表允许本站转载；所有候选在完成权利核验前只保留来源链接。",
+  "description": "原版实体卡图候选收集队列。来源页面公开可访问不代表允许本站转载；No Rights Reserved照片声明也不自动覆盖卡面插画版权。所有候选在完成权利核验前只保留来源链接。",
   "items": [
     {
       "id": "base-bgg-78006",
@@ -82,6 +82,54 @@
       "mappingStatus": "42个身份名称映射到42张插画；目录中另有1张未被ROLE_ART引用的fool.png",
       "rightsStatus": "unverified",
       "nextAction": "只作为名称与视觉风格参考；不进入原版卡图素材库，不以其替代真实赛事身份牌。"
+    },
+    {
+      "id": "pact-gameskeep-2497141",
+      "sourceId": "bgg-pact-gameskeep-2497141",
+      "title": "《盟约》组件照片候选（Image 2497141）",
+      "category": "unclassified-component-photo",
+      "categoryLabel": "BGG No Rights Reserved · 内容待识别",
+      "status": "photo-rights-declared-art-unverified",
+      "statusLabel": "照片标注No Rights Reserved · 卡面权利待核验",
+      "statusTone": "reference",
+      "uploader": "Lenka Komanicka (@Games Keep)",
+      "uploadedAt": "2015-04-22",
+      "originalResolution": "3264×2448 px",
+      "mappingStatus": "图像页未提供内容说明；是否包含实体角色卡尚待识别",
+      "rightsStatus": "bgg-no-rights-reserved-photo-underlying-art-unverified",
+      "nextAction": "先核对原图内容，再确认照片与卡面插画的权利范围；完成前只保留来源链接。"
+    },
+    {
+      "id": "pact-gameskeep-2497144",
+      "sourceId": "bgg-pact-gameskeep-2497144",
+      "title": "《盟约》组件照片候选（Image 2497144）",
+      "category": "unclassified-component-photo",
+      "categoryLabel": "BGG No Rights Reserved · 内容待识别",
+      "status": "photo-rights-declared-art-unverified",
+      "statusLabel": "照片标注No Rights Reserved · 卡面权利待核验",
+      "statusTone": "reference",
+      "uploader": "Lenka Komanicka (@Games Keep)",
+      "uploadedAt": "2015-04-22",
+      "originalResolution": "3264×2127 px",
+      "mappingStatus": "图像页未提供内容说明；是否包含实体角色卡尚待识别",
+      "rightsStatus": "bgg-no-rights-reserved-photo-underlying-art-unverified",
+      "nextAction": "先核对原图内容，再确认照片与卡面插画的权利范围；完成前只保留来源链接。"
+    },
+    {
+      "id": "pact-gameskeep-2497145",
+      "sourceId": "bgg-pact-gameskeep-2497145",
+      "title": "《盟约》组件照片候选（Image 2497145）",
+      "category": "unclassified-component-photo",
+      "categoryLabel": "BGG No Rights Reserved · 内容待识别",
+      "status": "photo-rights-declared-art-unverified",
+      "statusLabel": "照片标注No Rights Reserved · 卡面权利待核验",
+      "statusTone": "reference",
+      "uploader": "Lenka Komanicka (@Games Keep)",
+      "uploadedAt": "2015-04-22",
+      "originalResolution": "3264×2448 px",
+      "mappingStatus": "图像页未提供内容说明；是否包含实体角色卡尚待识别",
+      "rightsStatus": "bgg-no-rights-reserved-photo-underlying-art-unverified",
+      "nextAction": "先核对原图内容，再确认照片与卡面插画的权利范围；完成前只保留来源链接。"
     }
   ]
 }

@@ -103,11 +103,31 @@ function imageReferencePanel(detail, sources) {
     '<div class="image-source-list">' + links + rolePage + empty + '</div></section>';
 }
 
+
+function imagePreviewPanel(detail, sources) {
+  const previews = [detail.imagePreview,detail.imagePreviewOverview,detail.imagePreviewPact,detail.imagePreviewNewMoon]
+    .filter((item,index,array) => item && item.sourceId && array.findIndex(other => other && other.sourceId===item.sourceId && other.page===item.page)===index);
+  if (!previews.length) return "";
+  const items = previews.map(preview => {
+    const source = sources.find(item => item.id === preview.sourceId);
+    if (!source || !source.url) return "";
+    const target = String(source.url).split("#")[0] + (Number.isInteger(Number(preview.page)) ? "#page=" + Number(preview.page) : "");
+    return '<a class="detail-image-preview-link" href="' + escapeHTML(target) + '" target="_blank" rel="noopener noreferrer">' +
+      '<strong>' + escapeHTML(preview.label || source.name) + '</strong>' +
+      '<small>' + escapeHTML(source.name) + (Number.isInteger(Number(preview.page)) ? ' · PDF第' + Number(preview.page) + '页' : '') + '</small>' +
+      '<p>' + escapeHTML(preview.note || source.note || "") + '</p>' +
+    '</a>';
+  }).join("");
+  return '<section class="detail-image-preview-panel"><h3>原版插图参考 <small>RULEBOOK IMAGE REFERENCES</small></h3>' +
+    '<p>以下为第三方托管规则书中的原版插图或徽章线索，不是独立实体卡正面扫描。本站只链接来源页，不复制、热链或托管图片。</p>' +
+    '<div class="detail-image-preview-list">' + items + '</div></section>';
+}
+
 function imageView(role, detail, sources) {
   const art = detail.cardImage || null;
   const source = art && art.sourceId ? sources.find((item) => item.id === art.sourceId) : null;
   const canDisplay = canDisplayCardImage(role, art, source);
-  const referencePanel = imageReferencePanel(detail, sources);
+  const referencePanel = imageReferencePanel(detail, sources) + imagePreviewPanel(detail, sources);
   if (!canDisplay) {
     const hasCommunityLead = (detail.imageSourceIds || []).some((id) => {
       const item = sources.find((entry) => entry.id === id);

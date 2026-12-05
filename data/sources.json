@@ -245,20 +245,22 @@
     "name": "Ludum 玩家/零售商页面：基础版角色卡合照",
     "type": "非官方零售商图片线索",
     "url": "https://www.ludum.fr/jeux-d-ambiance-en-famille/les-loups-garous-de-thiercelieux-1288",
-    "note": "商品页图片展示基础版多张原版角色卡正面，可用于核对角色插画与卡面外观。该图片未发现明确的开放许可或转载授权，当前仅链接至来源页，不直接嵌入或托管。",
+    "note": "第三方桌游零售商页面展示基础版多张原版角色卡正面拼图，可用于核对角色插画与卡面。图片公开展示许可未明确；本站只保留来源页和原图外链，不直接嵌入或托管。",
     "mediaType": "group-photo",
     "rightsStatus": "unverified",
-    "displayPolicy": "source-link-only"
+    "displayPolicy": "source-link-only",
+    "imageUrl": "https://www.ludum.fr/44608-large_default/les-loups-garous-de-thiercelieux.jpg"
   },
   {
     "id": "jeux2colo-base-card-grid",
     "name": "Jeux2colo 玩家教学页：基础版角色卡分布图",
     "type": "非官方玩家教学图片线索",
-    "url": "https://jeux2colo.fr/veilleeloupsgarousdethiercelieux.php",
-    "note": "页面展示基础版角色卡正面及数量，适合辅助识别角色和卡面。图片公开展示许可未明确，当前仅链接至来源页，不直接嵌入或托管。",
+    "url": "https://www.jeux2colo.fr/grands-jeux-veillees/les-loups-garous-de-thiercelieux",
+    "note": "页面展示基础版角色卡正面及数量分布，适合辅助识别卡面与角色名称。图片公开展示许可未明确；本站只保留来源页和原图外链，不直接嵌入或托管。",
     "mediaType": "group-photo",
     "rightsStatus": "unverified",
-    "displayPolicy": "source-link-only"
+    "displayPolicy": "source-link-only",
+    "imageUrl": "https://jeux2colo.fr/fichesanimation/LesLoupsGarousdeThiercelieux/imageh1.jpg"
   },
   {
     "id": "fandom-role-image-reference",
@@ -275,13 +277,16 @@
     "name": "Wikimedia Commons：玩家实拍游戏卡牌（Paterm）",
     "type": "非官方玩家实拍照片",
     "url": "https://commons.wikimedia.org/wiki/File:Les_Loups-garous_1.JPG",
-    "note": "Paterm于2011年拍摄并上传，文件页列出CC BY-SA 4.0等许可。照片展示玩家手持卡牌，主要可见卡背，不是各角色正面卡图；不作为角色卡正面素材。",
-    "mediaType": "gameplay-photo-card-backs",
+    "note": "Paterm于2011年拍摄并上传，Wikimedia Commons文件页列出CC BY-SA 4.0等许可。照片展示玩家手持多张角色卡，部分正面插画可见，但不是完整、独立的角色卡扫描。照片本身可按CC BY-SA 4.0条件分享并署名；其中卡面插画的独立权利未核验，不得裁切拆分为角色卡图。",
+    "mediaType": "gameplay-photo-card-faces-partial",
     "rightsStatus": "cc-by-sa-4.0",
     "displayPolicy": "attributed-photo-only",
     "author": "Paterm",
     "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Les_Loups-garous_1.JPG",
+    "originalResolution": "3462×2848",
+    "verifiedAt": "2026-12-05"
   },
   {
     "id": "newmoon-okkazeo-player-photo",
@@ -697,5 +702,17 @@
     "originalResolution": "3264×2448",
     "license": "BGG No Rights Reserved（上传者声明；卡面插画权利待核验）",
     "licenseUrl": "https://boardgamegeek.com/licenses"
+  },
+  {
+    "id": "onejour1jeu-base-card-spread",
+    "name": "1jour-1jeu 玩家实拍：基础版卡牌桌面展示（Image 11723）",
+    "type": "非官方玩家实拍卡牌照片",
+    "url": "https://www.1jour-1jeu.com/jeu-de-cartes/2001-les-loups-garous-de-thiercelieux/image/11723",
+    "imageUrl": "https://cdn.1j1ju.com/thumbs/big/medias/13/41/88-les-loups-garous-de-thiercelieux-zoom.jpeg",
+    "note": "玩家桌面照片展示基础版多张卡牌正面、卡背和游戏盒；可作为原版卡面识别参考。图片上可见日期标记，上传者与公开转载许可尚未核实。本站只保留来源页和原图外链，不直接嵌入或托管。",
+    "mediaType": "player-photo-card-spread",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only",
+    "uploader": "页面上传者/拍摄者待核验"
   }
 ]

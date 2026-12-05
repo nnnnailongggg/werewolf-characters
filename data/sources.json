@@ -630,12 +630,27 @@
   },
   {
     "id": "zfyou-jcms-role-card-gallery",
-    "name": "狼人杀入坑指南：京城大师赛身份牌图鉴（42张）",
-    "type": "第三方社区身份牌图鉴",
+    "name": "狼人杀入坑指南：京城大师赛42种身份生成式插画图鉴（非实体卡面）",
+    "type": "第三方社区指南中的生成式身份插画",
     "url": "https://zf-you.github.io/werewolf-guide/pages/roles.html",
-    "note": "第三方玩家维护的京城大师赛版型与身份指南。公开页面展示42种身份牌图像；其GitHub仓库 images/identities 目录含42个480×680图像文件。仓库未提供这些图片素材的开放许可文件（仅有Lucide图标许可说明），因此本站只保留图鉴页面外链，不复制、下载、托管或直接嵌入。",
-    "mediaType": "jcms-role-card-gallery",
+    "note": "更正M1.11的初步分类：该页面展示42种身份的配图，但上游仓库 tools/identity-art-20260912.md 明确记录这些图像由图像生成工具生成；script.js 的 ROLE_ART 映射42个身份名。images/identities目录实际有43个PNG，其中fool.png未被ROLE_ART引用。故这些素材属于生成式角色插画，不是原版实体身份牌扫描/实拍。上游仓库未提供覆盖这些图像的开放许可；本站仅保留指南页面外链，不复制、下载、托管或直接嵌入，也不把它们标作原版卡面。",
+    "mediaType": "ai-generated-role-illustration-gallery",
     "rightsStatus": "unverified",
-    "displayPolicy": "source-link-only"
+    "displayPolicy": "source-link-only",
+    "uploader": "ZF-You（指南仓库维护者；具体图像权利人未独立核验）",
+    "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "bgg-pact-nonwolf-cards",
+    "name": "BoardGameGeek 玩家上传：《盟约》非狼人角色卡合照（Image 2478813）",
+    "type": "非官方玩家上传的实体卡图照片线索",
+    "url": "https://boardgamegeek.com/image/2478813/the-werewolves-of-millers-hollow-the-pact",
+    "note": "图片标题为“Non-Wolf Cards”，由BoardGameGeek用户Evelyn Naish（@Dreval）于2015-04-06上传；原图页面列出2672×2104像素下载规格。可作为《盟约》非狼人角色实体卡图的识别线索，但尚未逐张确认具体角色、语言与版次。页面标注© All rights reserved；未取得上传者及相关卡面权利人的公开展示许可，本站只链接来源页，不下载、复制、热链或托管。",
+    "mediaType": "group-photo",
+    "rightsStatus": "all-rights-reserved",
+    "displayPolicy": "source-link-only",
+    "uploader": "Evelyn Naish (@Dreval)",
+    "uploadedAt": "2015-04-06",
+    "originalResolution": "2672×2104"
   }
 ]

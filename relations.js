@@ -24,19 +24,19 @@ let searchText="", activeGroup="all", activeStatus="all";
 let nodeMap=new Map(), roleMap=new Map(), sourceMap=new Map(), buildingMap=new Map();
 
 function nodeHref(node){
- if(node.roleId) return "role.html?id="+encodeURIComponent(node.roleId);
  if(node.type==="building") return "buildings.html#buildings";
+ if(node.roleId) return "role.html?id="+encodeURIComponent(node.roleId);
  if(node.type==="expansion-module") return "editions.html#edition-comparisons";
  return "relations.html?node="+encodeURIComponent(node.id);
 }
 function nodeDescription(node){
+ if(node.type==="building"&&node.buildingId){
+  const building=buildingMap.get(node.buildingId);
+  return building ? building.summary+" "+building.mechanism : node.subtitle||"";
+ }
  if(node.roleId){
   const role=roleMap.get(node.roleId), detail=details[node.roleId]||{};
   return detail.overview||role?.summary||node.subtitle||"";
- }
- if(node.buildingId){
-  const building=buildingMap.get(node.buildingId);
-  return building ? building.summary+" "+building.mechanism : node.subtitle||"";
  }
  if(node.id==="module-new-moon-events") return "《新月》扩展中的事件卡模块。公告员职位依赖该模块，不能把公告员计入《村庄》的建筑职业。";
  const descriptions={
@@ -150,7 +150,7 @@ function renderGraph(){
 function renderFocusPanel(){
  const node=nodeMap.get(selectedNodeId);
  if(!node){$("#relation-focus-panel").innerHTML='<div class="relation-empty">未找到该节点。</div>';return;}
- const role=node.roleId?roleMap.get(node.roleId):null;
+ const role=node.type==="building"?null:(node.roleId?roleMap.get(node.roleId):null);
  const edges=filteredEdges().filter(e=>e.source===node.id||e.target===node.id);
  const meta=[nodeTypeLabels[node.type],node.subtitle].filter(Boolean).join(" · ");
  $("#relation-focus-panel").innerHTML=

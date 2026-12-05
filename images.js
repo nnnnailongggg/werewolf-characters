@@ -113,7 +113,13 @@ function renderIntake(items, sources) {
         '<div><span>ROLE MAPPING</span><strong>' + escapeHTML(item.mappingStatus || "待核验") + '</strong></div>' +
       '</div>' +
       '<p class="image-intake-next"><strong>下一步</strong>' + escapeHTML(item.nextAction || "待确认") + '</p>' +
+      (item.imageReferenceNote ? '<p class="image-intake-next">' + escapeHTML(item.imageReferenceNote) + '</p>' : '') +
       '<div class="image-source-actions">' + (url ? '<a href="' + escapeHTML(url) + '" target="_blank" rel="noopener noreferrer">打开原始来源 ↗</a>' : '') + '</div>' +
+      (Array.isArray(item.imageReferences) && item.imageReferences.length ? '<div class="image-source-actions image-intake-reference-actions">' + item.imageReferences.map((reference, referenceIndex) => {
+        const referenceUrl = safeUrl(reference.url);
+        if (!referenceUrl) return '';
+        return '<a href="' + escapeHTML(referenceUrl) + '" target="_blank" rel="noopener noreferrer">' + escapeHTML(reference.label || ('站外缩略预览 ' + (referenceIndex + 1))) + ' ↗</a>';
+      }).join('') + '</div>' : '') +
     '</article>';
   }).join("");
 }

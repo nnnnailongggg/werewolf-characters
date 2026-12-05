@@ -2202,16 +2202,29 @@
     "timing": "首夜确认；之后每夜参加狼队行动。狼兄出局后会触发狼弟的觉醒流程。",
     "limits": "在维基学院所整理的凹呜狼人杀／Panda Kill／GodLie版本中，狼兄通常不能自爆但可以自刀；具体规则应以对应板型为准。",
     "winCondition": "属于狼人阵营，通常与狼队共同获胜。",
-    "versionNotes": "该技能来源记录了节目与赛事板型，不足以证明它属于所有资料所称的“国内四扩”统一规则。",
+    "versionNotes": "该技能来源记录了节目与赛事板型，不足以证明它属于所有资料所称的“国内四扩”统一规则。 《狼人杀到底有多少角色？》与2113四扩汇编将狼弟描述为狼兄死亡当晚额外单独杀一人，随后跟狼队行动；维基学院所列凹呜狼人杀/Panda Kill/GodLie版本则明确为狼兄出局后的第一个夜晚觉醒刀、再下一个夜晚才加入狼队。请按具体板型核对，不视为统一时序。",
     "sourceIds": [
       "wolfbrothers",
       "wikiversity-roles",
-      "bilibili-roles"
+      "bilibili-roles",
+      "langrensha-roles-2021",
+      "2113-role-catalog"
     ],
     "relatedRoleIds": [
       "role70-70",
       "role74-74"
-    ]
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "langrensha-roles-2021",
+        "2113-role-catalog",
+        "wolfbrothers",
+        "wikiversity-roles"
+      ],
+      "verifiedAt": "2026-12-06",
+      "note": "狼兄、狼弟分别建档。维基学院所记节目板型与2021年两篇社区汇编对狼弟觉醒后何时加入狼队的表述不完全一致。"
+    }
   },
   "role70-70": {
     "overview": "狼弟是国内“狼兄弟”组合中的年幼角色。首夜与狼兄互认，初期不加入狼队行动；狼兄出局后会觉醒，获得额外袭击能力。",
@@ -2219,16 +2232,29 @@
     "timing": "首夜互认；狼兄出局后的首个夜晚发动觉醒刀；再下一夜起加入狼队。",
     "limits": "在该资料所述版本中，觉醒刀不能空刀；觉醒夜可能误杀其他狼人，因为狼弟尚不知道狼队身份。若狼队刀与狼弟觉醒刀选中同一人，女巫解药和守卫保护不能救下该目标。",
     "winCondition": "属于狼人阵营，通常与狼队共同获胜。",
-    "versionNotes": "狼弟在狼兄出局前被预言家查验为好人，觉醒后查验为狼人；这属于特定节目／赛事规则版本，不代表所有民间玩法。",
+    "versionNotes": "狼弟在狼兄出局前被预言家查验为好人，觉醒后查验为狼人；这属于特定节目／赛事规则版本，不代表所有民间玩法。 《狼人杀到底有多少角色？》与2113四扩汇编将狼弟描述为狼兄死亡当晚额外单独杀一人，随后跟狼队行动；维基学院所列凹呜狼人杀/Panda Kill/GodLie版本则明确为狼兄出局后的第一个夜晚觉醒刀、再下一个夜晚才加入狼队。请按具体板型核对，不视为统一时序。",
     "sourceIds": [
       "wolfbrothers",
       "wikiversity-roles",
-      "bilibili-roles"
+      "bilibili-roles",
+      "langrensha-roles-2021",
+      "2113-role-catalog"
     ],
     "relatedRoleIds": [
       "role69-69",
       "role74-74"
-    ]
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "langrensha-roles-2021",
+        "2113-role-catalog",
+        "wolfbrothers",
+        "wikiversity-roles"
+      ],
+      "verifiedAt": "2026-12-06",
+      "note": "狼兄、狼弟分别建档。维基学院所记节目板型与2021年两篇社区汇编对狼弟觉醒后何时加入狼队的表述不完全一致。"
+    }
   },
   "role74-74": {
     "overview": "狼兄弟是狼兄与狼弟的组合关系记录，不是第三张独立身份牌。两名角色的行动状态会随狼兄是否存活而改变。",

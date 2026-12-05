@@ -106,6 +106,16 @@
       "sourceId": "zygomatic-25-rulebook",
       "page": 4,
       "label": "25周年版角色徽章插图（第4页）"
+    },
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "printedPages": [
+        8
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "普通狼人每夜与狼队共同袭击村民；不能袭击狼人。胜利目标按狼人阵营处理。"
     }
   },
   "role3-3": {
@@ -331,7 +341,7 @@
   "role7-7": {
     "overview": "盗贼是开局可改变身份的特殊角色。主持人需要额外准备两张普通村民牌，分发后把剩余两张牌背面朝上放在桌面中央。",
     "mechanism": "第一夜盗贼查看两张未分配身份牌，并可用自己的身份牌交换其中一张；交换后以新身份继续游戏。",
-    "timing": "第一夜，其他夜间角色行动之前。",
+    "timing": "第一夜；主持人将两张未分配的身份牌背面朝上放在桌面中央后，盗贼查看并决定是否交换。",
     "limits": "若桌面两张备用牌都是狼人，盗贼必须选择其中一张狼人牌。需要额外加入两张普通村民牌来保证配置。",
     "winCondition": "交换后按所获得的角色所属阵营及其胜利条件结算。",
     "versionNotes": "不同版本对盗贼可选牌、是否必须交换以及额外牌组数量可能有差异。",
@@ -366,7 +376,17 @@
       "label": "基础版原版角色卡图像总览",
       "note": "官方规则书第2页展示基础版角色卡原版插画。此页为整套图像总览，不是单张独立扫描。"
     },
-    "imageNote": "当前展示的是出版方官方规则书中的基础版角色卡图像总览，保留原版插画与卡面外观；它不是每张卡单独扫描。第三方商品拼图和社区照片仍只提供来源链接，不复制或托管。"
+    "imageNote": "当前展示的是出版方官方规则书中的基础版角色卡图像总览，保留原版插画与卡面外观；它不是每张卡单独扫描。第三方商品拼图和社区照片仍只提供来源链接，不复制或托管。",
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "printedPages": [
+        13
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "需额外加入两张普通村民牌；发牌后将两张未分配牌背面朝上放在桌面中央。第一夜盗贼查看并可与其中一张交换；若两张都是狼人，必须交换其中一张。"
+    }
   },
   "role8-8": {
     "overview": "小女孩可以在狼人夜间行动时冒险偷看，以获取狼队信息。她若被狼人发现，可能直接成为当晚的牺牲者。",
@@ -1324,13 +1344,23 @@
       "sourceId": "zygomatic-25-rulebook",
       "page": 7,
       "label": "25周年版角色徽章插图（第7页）"
+    },
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "printedPages": [
+        13
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "主持人开局前选出三张具有特殊能力的非狼人角色牌，正面放在桌面中央。每夜演员可选一张使用至下一夜，用过的牌移除；若盗贼也在场，先准备盗贼的两张备用牌。"
     }
   },
   "role34-34": {
     "overview": "忠诚的仆人可以在村庄投票淘汰玩家、但其身份牌尚未公开的短暂窗口中，放弃自己的角色并接管被淘汰者的角色。",
     "mechanism": "在被淘汰者身份牌翻开之前，忠诚的仆人可以亮明自己，收走自己的身份牌，并秘密拿走被淘汰者的身份牌，之后按新角色继续游戏。",
     "timing": "白天村庄投票淘汰后、被淘汰者身份公开之前。",
-    "limits": "若忠诚的仆人是情侣，不能发动。新角色的能力通常重置为可用状态；感染、情侣、队长、魅惑等状态不会简单地全部继承，须按规则书逐项处理。",
+    "limits": "若忠诚的仆人本人是情侣，则不能发动。接管角色后，新角色能力通常按首次行动状态重新开始；被淘汰者原有的感染、情侣、魅惑、队长、公告员或丘比特身份不直接转移。忠诚的仆人自己原有的感染状态会保留，但其魅惑、队长或公告员职位会失去。",
     "winCondition": "接管新角色后，按新角色的阵营和胜利目标结算。",
     "versionNotes": "原版规则包含多项状态继承例外，不能简单概括为“女仆继承死者全部身份和状态”。",
     "sourceIds": [
@@ -1371,6 +1401,16 @@
       "sourceId": "zygomatic-25-rulebook",
       "page": 7,
       "label": "25周年版角色徽章插图（第7页）"
+    },
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "printedPages": [
+        13
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "在村庄投票淘汰后、被淘汰者身份公开前可发动；若女仆本人是情侣则不能发动。接管角色后能力按新角色重新开始，感染、情侣、魅惑、队长、公告员等状态按规则书逐项处理。"
     }
   },
   "role35-35": {
@@ -1454,7 +1494,17 @@
       "label": "官方《Characters》原版角色插图",
       "note": "Asmodee官方2021英文规则书第16页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
     },
-    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开；另有Best Of官方28枚角色牌块组件合照"
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开；另有Best Of官方28枚角色牌块组件合照",
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "printedPages": [
+        14
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "第一夜选择榜样；只要榜样存活，野孩子保持村民身份。榜样被淘汰后，野孩子从下一夜起加入狼人行动；榜样本身是否为狼人不影响这一规则。"
+    }
   },
   "role37-37": {
     "overview": "狼犬在第一夜作出一次性选择：成为普通村民，或加入狼人阵营。选择之后不能改变。",
@@ -1499,13 +1549,23 @@
       "label": "官方《Characters》原版角色插图",
       "note": "Asmodee官方2021英文规则书第18页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
     },
-    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开；另有Best Of官方28枚角色牌块组件合照"
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开；另有Best Of官方28枚角色牌块组件合照",
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "printedPages": [
+        14
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "第一夜在普通村民与狼人之间作出永久选择。选择狼人后每夜与狼队行动；选择村民则夜间闭眼，白天参与村民讨论和投票。"
+    }
   },
   "role38-38": {
     "overview": "大野狼除了参与普通狼队袭击，还可能在同一夜单独发动第二次袭击。额外袭击能力取决于其他狼人阵营角色是否已经出局。",
     "mechanism": "先与狼人共同袭击一名村民；若仍满足条件，大野狼随后单独醒来，再选择一名村民袭击。",
     "timing": "每夜狼人行动后，满足条件时单独行动。",
-    "limits": "当狼人、野孩子或狼犬等指定角色已被淘汰后，额外袭击条件不再成立；不能袭击狼人队友。",
+    "limits": "只要任何狼人、野孩子或狼犬已经被淘汰，额外单独袭击条件就不再成立；大野狼不能把狼人作为袭击目标。",
     "winCondition": "与狼人阵营共同消灭其他居民。",
     "versionNotes": "不同规则版本对“任何狼人是否出局”及野孩子、狼犬的计入方式存在差异，本页按《盟约》规则书。",
     "sourceIds": [
@@ -1543,13 +1603,23 @@
       "label": "官方《Characters》原版角色插图",
       "note": "Asmodee官方2021英文规则书第19页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
     },
-    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开；另有Best Of官方28枚角色牌块组件合照"
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开；另有Best Of官方28枚角色牌块组件合照",
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "printedPages": [
+        8
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "大野狼先参与普通狼队袭击；只要尚未有狼人、野孩子或狼犬被淘汰，便可在同一夜单独醒来再袭击一名非狼人目标。"
+    }
   },
   "role39-39": {
     "overview": "狼教父除了参与普通狼队袭击，还拥有一次感染能力。感染目标不会在当夜直接出局，而是秘密转化为普通狼人。",
-    "mechanism": "每夜与狼人共同袭击；在一局中一次，狼队入睡后可示意主持人把当晚目标改为感染。主持人秘密告知目标已被感染。",
+    "mechanism": "每夜先与狼队共同袭击；整局仅一次，狼队入睡后可示意主持人将当晚被选中的受害者改为感染目标。该玩家当夜不被吞噬，而是秘密转为普通狼人。",
     "timing": "普通狼队袭击之后；特殊能力整局只能使用一次。",
-    "limits": "感染不是普通狼刀；被感染玩家从此每夜加入狼人行动。若其原本有夜间能力，规则书要求主持人之后仍按原能力叫醒。",
+    "limits": "感染不是普通狼刀；被感染玩家从此每夜加入狼人行动。若其原本拥有夜间能力，主持人之后仍须按原能力叫醒。",
     "winCondition": "与狼人阵营共同消灭其他居民。",
     "versionNotes": "“感染狼教父”“种狼”等国内角色名称和感染时机可能不同，不能合并为一个技能版本。",
     "sourceIds": [
@@ -1587,7 +1657,17 @@
       "label": "官方《Characters》原版角色插图",
       "note": "Asmodee官方2021英文规则书第20页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
     },
-    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开；另有Best Of官方28枚角色牌块组件合照"
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开；另有Best Of官方28枚角色牌块组件合照",
+    "rulebookVerification": {
+      "status": "official-verified",
+      "sourceId": "asmodee-pact-rulebook",
+      "editionId": "miller-pact-2014",
+      "printedPages": [
+        8
+      ],
+      "verifiedAt": "2026-12-05",
+      "note": "狼教父每夜参与狼队袭击；整局仅一次，可在狼队入睡后示意感染，使当晚目标不被吞噬而秘密转为普通狼人。目标原有夜间能力仍按规则继续。"
+    }
   },
   "role40-40": {
     "overview": "吉普赛人是《新月》事件卡体系的奖励角色，必须配合灵媒（Spiritualism）事件卡使用；不是《Personnages》16个主角色之一。",

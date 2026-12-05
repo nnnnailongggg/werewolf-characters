@@ -324,5 +324,77 @@
     "mediaType": "rulebook-illustration",
     "rightsStatus": "unverified",
     "displayPolicy": "source-link-only"
+  },
+  {
+    "id": "asmodee-fr-village",
+    "name": "Asmodee France：《Le Village》官方产品页",
+    "type": "官方产品资料（规则与组件数量交叉核对）",
+    "url": "https://www.asmodee.fr/product/loups-garous-les-le-village-ext/",
+    "note": "官方页面说明《村庄》扩展引入建筑与职业，并将乌鸦、纵火狂列为两个新增特殊角色；产品页列出14张建筑卡、9种角色标记和2个特殊角色。该页用于核对版本说明，不作为用户要求的非官方图片来源。"
+  },
+  {
+    "id": "jeuxavolonte-village-rulebook",
+    "name": "Jeux à volonté：2009版《Le Village》规则书镜像",
+    "type": "第三方规则书镜像（2009版法文）",
+    "url": "https://www.jeuxavolonte.asso.fr/regles/les_loups_garous_de_thiercelieux_le_village.pdf",
+    "note": "第三方网站托管的2009年8月1日更新版法文规则书。第6—8页可核验14栋建筑、29枚可见职业标记、建筑职业能力及白狼/纵火狂/乌鸦规则。规则书明确插画版权归原权利人并禁止未经书面同意使用；本站仅链接，不复制。",
+    "rightsStatus": "link-only",
+    "displayPolicy": "source-link-only",
+    "verifiedPages": "6—8"
+  },
+  {
+    "id": "yumpu-village-role-page",
+    "name": "Yumpu：2009版《村庄》规则书第8页角色插图",
+    "type": "第三方规则书扫描页图",
+    "url": "https://www.yumpu.com/fr/document/view/17094092/les-loups-garous-de-thiercelieux-le-village-regles/8",
+    "imageUrl": "https://img.yumpu.com/17094092/8/500x640/les-loups-garous-de-thiercelieux-le-village-regles.jpg",
+    "note": "第三方文档平台展示的规则书第8页扫描图，可辨认白狼、纵火狂、乌鸦及火焰/匿名告示标记。图片仍属于原规则书插画，本站只提供来源页和原图外链，不复制或托管。",
+    "mediaType": "rulebook-page-scan",
+    "rightsStatus": "link-only",
+    "displayPolicy": "source-link-only"
+  },
+  {
+    "id": "jeuxdenim-village-buildings-photo",
+    "name": "Jeux de Nim：玩家/桌游媒体《Le Village》建筑组件照片",
+    "type": "非官方桌游媒体图片线索",
+    "url": "https://www.jeuxdenim.be/jeu-LoupsGarousVillage",
+    "imageUrl": "https://www.jeuxdenim.be/images/jeux/LoupsGarousVillage_large02.jpg",
+    "note": "第三方桌游媒体页面展示《村庄》扩展的多栋建筑纸板组件实物照片。可用于核对建筑外观与组件形态，但照片未逐栋标注名称，不能单独据此完成每栋建筑的精确映射；本站只链接，不复制或托管。",
+    "mediaType": "player-component-photo",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only"
+  },
+  {
+    "id": "tabletopfinder-village-components",
+    "name": "TableTopFinder：村庄扩展建筑与标记组件图",
+    "type": "非官方零售商/商品图线索",
+    "url": "https://www.tabletopfinder.eu/fr/boardgame/33121/les-loups-garous-de-thiercelieux-le-village",
+    "imageUrl": "https://cdn.anyfinder.eu/assets/eb1xUco84lCcKKmu8xOovbRGdkl8djIkB3jPtQ0zKz0TCgmkgJOTQiHb8x07tk1j?height=768",
+    "note": "第三方商品页面展示建筑纸板组件，以及乌鸦与火焰标记。用于核对组件外观，不代表开放转载许可；本站只链接来源页和原图。",
+    "mediaType": "product-component-image",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only"
+  },
+  {
+    "id": "tabletopfinder-village-building-detail",
+    "name": "TableTopFinder：面包店、理发店建筑与职业标记细节",
+    "type": "非官方零售商/商品图线索",
+    "url": "https://www.tabletopfinder.eu/fr/boardgame/33121/les-loups-garous-de-thiercelieux-le-village",
+    "imageUrl": "https://cdn.anyfinder.eu/assets/a7nJegPS3Siq0RWKWhEc7ObK36Sc1dBdA11d8TJvpHL5ILquOnjfproWfHI20cKN?height=768",
+    "note": "第三方商品图展示面包店、理发店建筑及对应面包/剃刀职业标记。可用于辨认这两类组件；图片权利状态未确认，本站仅提供外链。",
+    "mediaType": "product-component-image",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only"
+  },
+  {
+    "id": "okkazeo-village-player-photo",
+    "name": "Okkazeo：玩家二手实拍《Le Village》整盒组件",
+    "type": "非官方玩家/卖家实拍",
+    "url": "https://www.okkazeo.com/annonces/1394595/les-loups-garous-de-thiercelieux-le-village",
+    "imageUrl": "https://www.okkazeo.com/images/photos/annonces/69b83fbd50fac8.13314533.jpg",
+    "note": "二手卖家实拍整盒组件，能看到建筑纸板、角色标记与卡牌的实际包装形态。并非逐张卡面高清扫描；许可未明确，本站只提供站外链接。",
+    "mediaType": "seller-component-photo",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only"
   }
 ]

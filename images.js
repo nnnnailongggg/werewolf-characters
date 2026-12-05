@@ -242,6 +242,83 @@ function renderNewMoonCardReference(reference, roles, sources) {
       '”。此处只提供文字映射和站外来源，不嵌入、下载或托管未获许可的照片。</p>';
 }
 
+
+function renderPersonnagesCardReference(reference, roles, sources) {
+  const container = $("#personnages-card-reference-content");
+  if (!container) return;
+  const sourceById = new Map(sources.map(source => [source.id,source]));
+  const roleById = new Map(roles.map(role => [role.id,role]));
+  const linkFor = (sourceId,label) => {
+    const source = sourceById.get(sourceId);
+    if (!source) return "";
+    const page = safeUrl(source.url);
+    const image = safeUrl(source.imageUrl);
+    return '<span class="personnages-map-links">' +
+      (page ? '<a href="' + escapeHTML(page) + '" target="_blank" rel="noopener noreferrer">' + escapeHTML(label || "来源页面") + ' ↗</a>' : '') +
+      (image ? '<a href="' + escapeHTML(image) + '" target="_blank" rel="noopener noreferrer">站外查看原图 ↗</a>' : '') +
+      '</span>';
+  };
+  const gridPosition = ref => Number.isInteger(ref.row) && Number.isInteger(ref.column)
+    ? '拼图第' + (ref.row+1) + '行 · 第' + (ref.column+1) + '列'
+    : (ref.positionStatus === "not-isolated" || ref.positionStatus === "not-verified" ? "多卡合照 · 未独立定位" : "规则书插图/来源线索");
+  const renderCard = (card,index,bonus=false) => {
+    const role = roleById.get(card.roleId);
+    const refs = (card.imageRefs || []).map(ref => {
+      const source = sourceById.get(ref.sourceId);
+      if (!source) return "";
+      const position = gridPosition(ref);
+      const page = safeUrl(source.url);
+      const image = safeUrl(source.imageUrl);
+      return '<div class="personnages-map-links">' +
+        '<span class="personnages-map-status">' + escapeHTML(position) + '</span>' +
+        (page ? '<a href="' + escapeHTML(page) + '" target="_blank" rel="noopener noreferrer">' + escapeHTML(source.name) + ' ↗</a>' : '') +
+        (image ? '<a href="' + escapeHTML(image) + '" target="_blank" rel="noopener noreferrer">站外查看图片 ↗</a>' : '') +
+        '</div>';
+    }).join("");
+    const officialRefs = (card.secondaryImageRefs || []).map(ref => {
+      const source = sourceById.get(ref.sourceId);
+      if (!source) return "";
+      return '<div class="personnages-map-links"><span class="personnages-map-status">官方样卡图 · ' + escapeHTML(gridPosition(ref)) + '</span>' +
+        linkFor(ref.sourceId,source.name) + '</div>';
+    }).join("");
+    return '<article class="base-card-map-item">' +
+      '<span class="base-card-map-index">' + String(card.sequence || index+1).padStart(2,"0") + '</span>' +
+      '<div class="base-card-map-copy">' +
+        '<h3>' + escapeHTML(role ? role.name : card.roleId) + '<small>' + escapeHTML(card.englishName || "") + '</small></h3>' +
+        '<p>' + escapeHTML(card.frenchName || "") + ' · ' + escapeHTML(bonus ? "《新月》奖励卡/职位" : (card.relation === "cross-edition-reprint" ? "跨盒装再收录" : "主角色")) + '</p>' +
+        '<p>' + escapeHTML(card.note || "") + '</p>' +
+        '<span class="personnages-map-status">' + escapeHTML(card.imageStatus || "来源待核验") + (Number.isInteger(card.rulebookPage) ? ' · 官方规则书第' + card.rulebookPage + '页' : '') + '</span>' +
+        refs + officialRefs +
+        (role ? '<a href="role.html?id=' + encodeURIComponent(role.id) + '">打开角色档案 ↗</a>' : '') +
+      '</div></article>';
+  };
+  const main = (reference.mainRoleCards || []).map((card,index)=>renderCard(card,index,false)).join("");
+  const bonus = (reference.bonusCards || []).map((card,index)=>renderCard(card,index,true)).join("");
+  const grids = (reference.sourceGrids || []).map(grid => {
+    const source = sourceById.get(grid.sourceId);
+    if (!source) return "";
+    return '<div class="base-card-map-copy"><h3>' + escapeHTML(grid.label) + '</h3>' +
+      '<p>' + escapeHTML(grid.role) + (grid.tileCount ? ' · ' + grid.tileCount + '格' : '') + '</p>' +
+      linkFor(grid.sourceId,"打开来源页面") + '</div>';
+  }).join("");
+  const claims = (reference.officialClaims || []).map(item => {
+    const source = sourceById.get(item.sourceId);
+    return '<p><strong>' + escapeHTML(source ? source.name : item.sourceId) + '：</strong>' + escapeHTML(item.claim) + '</p>';
+  }).join("");
+  const unresolved = (reference.unresolved || []).map(item => '<li>' + escapeHTML(item) + '</li>').join("");
+  container.innerHTML =
+    '<div class="personnages-count-note">' + escapeHTML(reference.countingPolicy || "") +
+      (reference.componentNotes || []).map(item=>'<p>' + escapeHTML(item) + '</p>').join("") + '</div>' +
+    '<div class="base-card-reference-note"><p><strong>原版拼图与实拍来源</strong></p>' + grids + '</div>' +
+    '<h3 class="personnages-bonus-heading">16条主角色档案 / MAIN ROLES</h3>' +
+    '<div class="base-card-map-grid">' + main + '</div>' +
+    '<h3 class="personnages-bonus-heading">《新月》奖励卡 / BONUS CARDS</h3>' +
+    '<div class="base-card-map-grid">' + bonus + '</div>' +
+    '<div class="base-card-reference-note"><p><strong>出版方组件与数量口径</strong></p>' + claims + '</div>' +
+    '<div class="base-card-reference-note"><p><strong>仍待核验</strong></p><ul>' + unresolved + '</ul></div>' +
+    '<p class="base-card-reference-foot">映射原则：Playin两张拼图只用于定位插画格，不代表完整卡牌扫描；白狼按《村庄》首次归属保留；吉普赛人与公告员作为《新月》奖励卡/职位分列。所有未获明确许可的图片只提供站外链接。</p>';
+}
+
 async function init() {
   try {
     const responses = await Promise.all([
@@ -250,16 +327,18 @@ async function init() {
       fetch("data/role-details.json"),
       fetch("data/image-intake.json"),
       fetch("data/base-card-reference.json"),
-      fetch("data/new-moon-card-reference.json")
+      fetch("data/new-moon-card-reference.json"),
+      fetch("data/personnages-card-reference.json")
     ]);
     if (responses.some(response => !response.ok)) throw new Error("图片资源数据读取失败");
-    const [roles,sources,details,intake,baseCardReference,newMoonCardReference] = await Promise.all(responses.map(response => response.json()));
+    const [roles,sources,details,intake,baseCardReference,newMoonCardReference,personnagesCardReference] = await Promise.all(responses.map(response => response.json()));
     inventory = buildInventory(roles,details,sources);
     renderStats(inventory,roles,details);
     render();
     renderIntake(intake.items || [],sources);
     renderBaseCardReference(baseCardReference,roles,sources);
     renderNewMoonCardReference(newMoonCardReference,roles,sources);
+    renderPersonnagesCardReference(personnagesCardReference,roles,sources);
   } catch (error) {
     $("#image-result-count").textContent = "图片来源数据加载失败，请刷新页面重试。";
     $("#image-source-grid").innerHTML = "";

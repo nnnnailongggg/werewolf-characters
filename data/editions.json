@@ -175,24 +175,49 @@
       "componentCountLabel": "角色卡",
       "componentInventory": [
         {
-          "label": "角色卡",
+          "label": "角色卡总数",
           "count": 24,
           "unit": "张",
           "sourceIds": [
             "zygomatic-base-official"
           ],
-          "note": "Zygomatic当前官方产品页的总数"
+          "note": "Zygomatic当前官方产品页口径"
         },
         {
-          "label": "物料拆分",
-          "count": null,
-          "unit": "",
+          "label": "普通村民",
+          "count": 13,
+          "unit": "张",
+          "sourceIds": [
+            "asmodee-pact-rulebook"
+          ]
+        },
+        {
+          "label": "狼人",
+          "count": 4,
+          "unit": "张",
+          "sourceIds": [
+            "asmodee-pact-rulebook"
+          ]
+        },
+        {
+          "label": "特殊角色",
+          "count": 6,
+          "unit": "张",
+          "sourceIds": [
+            "asmodee-pact-rulebook"
+          ]
+        },
+        {
+          "label": "队长标记",
+          "count": 1,
+          "unit": "张",
           "sourceIds": [
             "asmodee-pact-rulebook"
           ],
-          "note": "原版规则书列出13张普通村民、4张狼人、6张特殊角色及1张队长标记；队长不是秘密身份"
+          "note": "公开职务，不计为秘密身份"
         }
-      ]
+      ],
+      "componentCountUnit": "张"
     },
     {
       "id": "miller-new-moon-2006",
@@ -347,7 +372,8 @@
             "asmodee-fr-newmoon"
           ]
         }
-      ]
+      ],
+      "componentCountUnit": "枚/张"
     },
     {
       "id": "miller-village-2009",
@@ -1005,7 +1031,8 @@
             "zygomatic-personnages-official"
           ]
         }
-      ]
+      ],
+      "componentCountUnit": "张"
     },
     {
       "id": "miller-pact-2014",
@@ -1676,7 +1703,8 @@
             "asmodee-fr-pact"
           ]
         }
-      ]
+      ],
+      "componentCountUnit": "张"
     },
     {
       "id": "miller-best-of",
@@ -2241,7 +2269,8 @@
             "zygomatic-bestof-official"
           ]
         }
-      ]
+      ],
+      "componentCountUnit": "枚/张"
     },
     {
       "id": "miller-25th-2026",
@@ -2490,7 +2519,7 @@
           "roleId": "role45-45",
           "originalName": "Colosse",
           "cardCount": 1,
-          "rulebookPage": 9,
+          "rulebookPage": 8,
           "newRole": true
         }
       ],
@@ -2714,7 +2743,7 @@
           "originEditionId": "miller-25th-2026",
           "cardCount": 1,
           "originalName": "Colosse",
-          "rulebookPage": 9
+          "rulebookPage": 8
         }
       ],
       "componentInventory": [
@@ -2762,7 +2791,8 @@
             "zygomatic-25-rulebook"
           ]
         }
-      ]
+      ],
+      "componentCountUnit": "枚"
     }
   ]
 }

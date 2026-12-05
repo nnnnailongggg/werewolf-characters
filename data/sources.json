@@ -182,14 +182,24 @@
     "name": "BoardGameGeek 玩家上传：基础版全部角色卡照片（Image 78006）",
     "type": "非官方社区图片线索",
     "url": "https://boardgamegeek.com/image/78006/the-werewolves-of-millers-hollow",
-    "note": "用户 HappyProle 于2005年上传，图注称为基础版全部角色卡（盗贼、村民、狼人、警长、预言家、丘比特、猎人、小女孩、女巫）。属于社区用户上传的原版卡图照片线索；版本较早，需核对语言与版次。图片权利状态未确认，当前只作来源链接与版本核对，不复制托管。"
+    "note": "用户 HappyProle 于2005年上传，图注称为基础版全部角色卡（盗贼、村民、狼人、警长、预言家、丘比特、猎人、小女孩、女巫）。属于社区用户上传的原版卡图照片线索；版本较早，需核对语言与版次。图片权利状态未确认，当前只作来源链接与版本核对，不复制托管。",
+    "rightsStatus": "unverified-default-all-rights-reserved",
+    "displayPolicy": "source-link-only",
+    "mediaType": "group-photo",
+    "uploader": "HappyProle",
+    "uploadedAt": "2005-05-05"
   },
   {
     "id": "bgg-village-all-cards-user",
     "name": "BoardGameGeek 玩家上传：村庄扩展全部卡牌（Image 3644270）",
     "type": "非官方社区图片线索",
     "url": "https://boardgamegeek.com/image/3644270/the-werewolves-of-millers-hollow-the-village",
-    "note": "用户 Robert Aehnelt 于2017年上传，图注为“All Cards”，原图页面提供1200×789版本。可作为村庄扩展卡牌外观核对线索；页面标注© All rights reserved，不能据此视为可自由复制，当前只保留来源链接。"
+    "note": "用户 Robert Aehnelt 于2017年上传，图注为“All Cards”，原图页面提供1200×789版本。可作为村庄扩展卡牌外观核对线索；页面标注© All rights reserved，不能据此视为可自由复制，当前只保留来源链接。",
+    "rightsStatus": "all-rights-reserved",
+    "displayPolicy": "source-link-only",
+    "mediaType": "group-photo",
+    "uploader": "Robert Aehnelt",
+    "uploadedAt": "2017-07-19"
   },
   {
     "id": "trictrac-characters-article",

@@ -208,3 +208,35 @@
 - 2005年Tric Trac社区讨论明确提及《新月》角色采用圆形贴纸，贴在基础版村民卡上；这与BGG玩家照片的六项排列和Okkazeo实拍相互印证。
 - 36张事件卡不计入5种新增身份；普通村民底卡也不计入新月新增角色数。
 - 目前没有获得可直接托管的明确授权，因此本站只展示文字映射和外链。
+
+
+## M1.17《Personnages》原版卡面拼图与玩家实拍（2026-12-05）
+
+### Playin法文商品图：拼图A（9格）
+- 页面：https://www.play-in.com/fr/produit/298465/les-loups-garous-de-thiercelieux-extension-personnages-2019
+- 原图：https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg
+- 从左至右、从上至下：Abominable Sectaire、Ange、Chevalier à l'Épée Rouillée、Chien-loup、Comédien、Deux Sœurs、Enfant Sauvage、Grand méchant loup、Gitane。
+- 其中Gitane是《新月》奖励角色，不属于16条主角色档案。
+- 这是角色插画拼图，不是完整独立卡牌扫描；仅来源外链。
+
+### Playin法文商品图：拼图B（7格）
+- 页面：https://www.play-in.com/fr/produit/298465/les-loups-garous-de-thiercelieux-extension-personnages-2019
+- 原图：https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg
+- 从左至右、从上至下：Infect Père des Loups、Juge Bègue、Montreur d'Ours、Renard、Servante Dévouée、Trois Frères、Villageois-Villageoise。
+- 两张Playin拼图合计16格，映射15个首次引入主角色和吉普赛人奖励卡；白狼未出现在这两张拼图中。
+
+### 玩家与零售商实拍线索
+- Ludotek玩家实拍：https://ludotek.net/2023/04/01/loup-garou-de-thiercelieux/ ，展示盒装、规则书及狐狸、狼犬、驯熊人、野孩子、高级村民等部分实体卡。
+- Idealo多卡桌面展示：https://www.idealo.fr/prix/3718099/lui-meme-les-loups-garous-de-thiercelieux-extension-personnages.html ，用于卡牌外观和组件形态交叉核对。
+- Ubuy商品图组：https://www.nepal.ubuy.com/en/product/81LAAK52U-zygomatic-the-werewolves-of-miller-x27-s-hollow-characters-expansion-party-game-bluffing-deduction-strategy-game-for-kids-and-adults-ages ，有白狼卡面候选，但未完成独立定位与版次确认。
+- 上述图片的权利人或公开展示许可未确认，只提供来源链接。
+
+### 官方样卡图
+- Asmodee Canada产品页：https://www.asmodee.ca/product/loups-garous-de-thiercelieux-les-personnages/
+- 官方样卡图：https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2023/07/LMELG03FREN-WEREWOLVES_OF_MILLER_HOLLOW-CHARACTERS-ML-COMPONENTS_2.png
+- 该图展示九张样卡插画，用于交叉核对，不是全套卡图，也不作为可自由转载素材。
+
+### 版本/数量口径
+- 《Personnages》主角色映射按现有角色谱系处理为15个首次引入主角色+白狼跨盒装再收录；另有吉普赛人与公告员两张《新月》奖励卡/职位。
+- Asmodee France当前商品页称16个新增隐藏身份、22张角色卡并另说明2张奖励卡；Asmodee美国商品页称24张卡和16个新角色。该统计差异保留，不自行统一。
+- 公告员为公开附加职位，不计入秘密身份；白狼首次归属仍为《村庄》，不重复计数。

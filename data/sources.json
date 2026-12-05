@@ -822,5 +822,27 @@
     "url": "https://www.trictrac.tv/video/Le_Garde_Champetre_mais_qu_est_ce_que_donc",
     "note": "2012年Tric Trac TV发布的公告员角色介绍视频，可用于核对角色设定与早期扩展语境；视频画面尚未逐帧提取实体卡正面，不作为卡面扫描或可复用图片。",
     "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "tabletopfinder-pact-card-spread",
+    "name": "TableTopFinder：《The Pact》多卡实拍图组",
+    "type": "第三方桌游资料聚合页／商品图片线索",
+    "url": "https://www.tabletopfinder.eu/nl/boardgame/1155/de-weerwolven-van-wakkerdam-het-pact",
+    "note": "TableTopFinder产品页展示多张《The Pact》图片，其中包含多卡桌面排列照片和整套组件照片，可作为角色卡外观与组件识别线索。页面未注明原摄影者/上传者；图中卡牌语言、具体印次与每张卡的角色对应关系尚未逐项核验。图片权利及卡面插画权利均未确认，本站仅链接来源页，不热链、下载、复制或托管。",
+    "mediaType": "player-photo-card-spread",
+    "rightsStatus": "unknown",
+    "displayPolicy": "source-link-only",
+    "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "fandom-bestof-card-comparison",
+    "name": "Wiki Loup-Garou：Best Of实体卡面与基础版对照图线索",
+    "type": "非官方玩家百科／社区卡面比较线索",
+    "url": "https://loupgarou.fandom.com/fr/wiki/Loups-Garous_de_Thiercelieux_%3A_le_Best_of",
+    "note": "该社区条目包含“Différentes cartes dans le Best of”及基础版卡面与Best Of卡面对照的图片段落，可作为寻找Best Of实物卡面照片的线索。当前未能逐张核验图片文件页、原上传者、摄影者、具体印次或卡面插画权利；Fandom文本许可不自动覆盖嵌入图片。本站只保留来源页链接。",
+    "mediaType": "player-photo-card-spread",
+    "rightsStatus": "unverified-nontext",
+    "displayPolicy": "source-link-only",
+    "verifiedAt": "2026-12-05"
   }
 ]

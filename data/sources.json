@@ -587,5 +587,45 @@
     "mediaType": "academic-card-sheet",
     "rightsStatus": "unverified",
     "displayPolicy": "source-link-only"
+  },
+  {
+    "id": "jiuchiroulin-netease-role-catalog",
+    "name": "酒池肉林社区：网易狼人杀角色图鉴（含角色图片缓存）",
+    "type": "非官方玩家社区角色图鉴",
+    "url": "https://123616.top/?page=roles",
+    "note": "玩家自发非官方社区页面，列出网易狼人杀16张狼人阵营、24张好人阵营及5张其他身份，共45个角色条目。页面自述图片缓存自游戏卡牌展示；抽查到的图片是透明背景角色立绘/展示图，不是完整实体卡面扫描。图片原始权利仍归相应权利人，本站仅保留来源页外链，不复制、下载、托管或直接嵌入。",
+    "mediaType": "role-illustration-catalog",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only"
+  },
+  {
+    "id": "downjoy-lrsgf-database",
+    "name": "当乐：狼人杀手游数据库与卡牌图鉴",
+    "type": "第三方游戏门户数据库",
+    "url": "https://ng.d.cn/db/lrsgf/index.html",
+    "note": "第三方游戏门户的角色索引，列出20个身份并链接到单角色详情页；部分详情页含角色图片、阵营与技能摘要。具体游戏版本、图片原始创作者及公开展示许可尚未核验，只作名称/技能/图片来源线索，不嵌入或托管图片。",
+    "mediaType": "role-detail-image-and-text",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only"
+  },
+  {
+    "id": "bwiki-lrs-wiki",
+    "name": "BWiki：狼人杀WIKI（角色、赛事与玩法索引）",
+    "type": "玩家维护百科",
+    "url": "https://wiki.biligame.com/lrs/%E9%A6%96%E9%A1%B5",
+    "note": "玩家维护的历史百科，设有角色图鉴、主线版型、跑跑狼、赛事、活动与同人等栏目。页面标注创建于2021年3月，首页最近编辑记录为2021年4月；适合作为历史资料与社区术语索引，时效性和规则版本需另行核验。",
+    "mediaType": "community-wiki-index",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only"
+  },
+  {
+    "id": "jingcheng-bilibili-20261127",
+    "name": "Bilibili：京城大师赛 2026-11-27 视频索引",
+    "type": "非官方赛事视频索引",
+    "url": "https://www.bilibili.com/list/34738070",
+    "note": "赛事视频索引页列出2026年11月27日京城大师赛及当日板型片段，页面可见盗宝大师等身份/板型标题；可辅助追踪赛事身份与实际对局，不等同于规则书或卡牌原图授权。",
+    "mediaType": "tournament-video-index",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only"
   }
 ]

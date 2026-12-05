@@ -12,6 +12,7 @@ const mediaLabels = {
   "community-wiki-index":"玩家维护百科索引",
   "tournament-video-index":"赛事视频索引",
   "jcms-role-card-gallery":"京城大师赛社区身份牌图像集",
+  "ai-generated-role-illustration-gallery":"生成式身份插画图库（非实体卡面）",
   "academic-card-sheet":"学术论文中的卡图拼图",
   "player-photo-sticker-sheet":"玩家实拍角色贴纸",
   "role-icons-overview":"角色图标总览",
@@ -84,6 +85,33 @@ function renderStats(inventory, roles, details) {
   $("#stat-card-candidates").textContent = candidates.length;
   $("#stat-approved-images").textContent = approved.length;
 }
+function renderIntake(items, sources) {
+  const container = $("#image-intake-grid");
+  if (!container) return;
+  const sourceById = new Map(sources.map(source => [source.id, source]));
+  const labels = {
+    "physical-card-photo":"实体卡实拍候选",
+    "academic-image-reference":"学术资料图像参考",
+    "generated-art-excluded":"生成式插画 · 非实体卡图"
+  };
+  container.innerHTML = (items || []).map((item, index) => {
+    const source = sourceById.get(item.sourceId);
+    const url = safeUrl(source && source.url);
+    return '<article class="image-intake-card">' +
+      '<div class="image-card-top"><span class="image-ref-number">INTAKE / ' + String(index+1).padStart(2,"0") + '</span><span class="image-intake-status ' + escapeHTML(item.statusTone || "pending") + '">' + escapeHTML(item.statusLabel || item.status || "状态待核验") + '</span></div>' +
+      '<h3>' + escapeHTML(item.title) + '</h3>' +
+      '<p class="image-intake-category">' + escapeHTML(item.categoryLabel || labels[item.category] || item.category || "图片候选") + '</p>' +
+      '<div class="image-intake-meta">' +
+        '<div><span>UPLOADER</span><strong>' + escapeHTML(item.uploader || "未注明") + '</strong></div>' +
+        '<div><span>UPLOADED</span><strong>' + escapeHTML(item.uploadedAt || "未注明") + '</strong></div>' +
+        '<div><span>ORIGINAL SIZE</span><strong>' + escapeHTML(item.originalResolution || "未核验") + '</strong></div>' +
+        '<div><span>ROLE MAPPING</span><strong>' + escapeHTML(item.mappingStatus || "待核验") + '</strong></div>' +
+      '</div>' +
+      '<p class="image-intake-next"><strong>下一步</strong>' + escapeHTML(item.nextAction || "待确认") + '</p>' +
+      '<div class="image-source-actions">' + (url ? '<a href="' + escapeHTML(url) + '" target="_blank" rel="noopener noreferrer">打开原始来源 ↗</a>' : '') + '</div>' +
+    '</article>';
+  }).join("");
+}
 function roleLinksMarkup(source) {
   const roles = [...source.linkedRoles].sort((a,b) => a.name.localeCompare(b.name,"zh-CN") || a.pack.localeCompare(b.pack,"zh-CN"));
   if (!roles.length) return '<p class="image-no-roles">尚未关联具体角色档案</p>';
@@ -138,13 +166,15 @@ async function init() {
     const responses = await Promise.all([
       fetch("data/roles.json"),
       fetch("data/sources.json"),
-      fetch("data/role-details.json")
+      fetch("data/role-details.json"),
+      fetch("data/image-intake.json")
     ]);
     if (responses.some(response => !response.ok)) throw new Error("图片资源数据读取失败");
-    const [roles,sources,details] = await Promise.all(responses.map(response => response.json()));
+    const [roles,sources,details,intake] = await Promise.all(responses.map(response => response.json()));
     inventory = buildInventory(roles,details,sources);
     renderStats(inventory,roles,details);
     render();
+    renderIntake(intake.items || [],sources);
   } catch (error) {
     $("#image-result-count").textContent = "图片来源数据加载失败，请刷新页面重试。";
     $("#image-source-grid").innerHTML = "";

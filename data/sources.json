@@ -129,18 +129,24 @@
   {
     "id": "playin-characters-montage-1",
     "name": "Playin：特殊身份扩展原版卡图（第一组）",
-    "type": "原版卡图来源（零售商产品图）",
+    "type": "非官方零售商商品图（原版卡面拼图）",
     "url": "https://www.play-in.com/fr/produit/298465/les-loups-garous-de-thiercelieux-extension-personnages-2019",
     "imageUrl": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
-    "note": "已找到对应版本的原版卡牌拼图来源。当前仅登记来源链接，公开站点暂不直接嵌入图片；待确认权利人许可后再展示卡图。卡牌插画版权归原权利人。"
+    "note": "Playin第三方零售商商品图，展示《Personnages》扩展原版角色卡插画。可直接打开图片核对卡面；图片许可未明确，本站只提供来源页和原图外链，不复制或托管。",
+    "mediaType": "3x3-role-art-montage",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only"
   },
   {
     "id": "playin-characters-montage-2",
     "name": "Playin：特殊身份扩展原版卡图（第二组）",
-    "type": "原版卡图来源（零售商产品图）",
+    "type": "非官方零售商商品图（原版卡面拼图）",
     "url": "https://www.play-in.com/fr/produit/298465/les-loups-garous-de-thiercelieux-extension-personnages-2019",
     "imageUrl": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
-    "note": "已找到对应版本的原版卡牌拼图来源。当前仅登记来源链接，公开站点暂不直接嵌入图片；待确认权利人许可后再展示卡图。卡牌插画版权归原权利人。"
+    "note": "Playin第三方零售商商品图，展示《Personnages》扩展原版角色卡插画。可直接打开图片核对卡面；图片许可未明确，本站只提供来源页和原图外链，不复制或托管。",
+    "mediaType": "3x3-role-art-montage",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only"
   },
   {
     "id": "tabletopgaming-25",
@@ -264,5 +270,59 @@
     "author": "Paterm",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "id": "newmoon-okkazeo-player-photo",
+    "name": "Okkazeo 玩家实拍：《新月》五枚角色贴纸",
+    "type": "非官方二手交易用户实拍",
+    "url": "https://www.okkazeo.com/annonces/1097135/les-loups-garous-de-thiercelieux-extension-nouvelle-lune",
+    "imageUrl": "https://www.okkazeo.com/images/photos/annonces/661555d37964f4.62607698.jpg",
+    "note": "第三方卖家实拍，左上区域可辨认五枚圆形角色贴纸及法文名称：白痴、长老、替罪羊、吹笛者、守护者。图片用于核对原版贴纸外观；许可未明确，本站只提供站外图片链接，不复制或托管。",
+    "mediaType": "player-photo-sticker-sheet",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only"
+  },
+  {
+    "id": "newmoon-excalibur-role-icons",
+    "name": "Excalibur 玩家/零售商页面：《新月》五角色图示",
+    "type": "非官方零售商产品图",
+    "url": "https://www.excalibur34.fr/jeux-dambiance/1843-nouvelle-lune-3558380085997.html",
+    "imageUrl": "https://www.excalibur34.fr/27025-thickbox_default/nouvelle-lune.jpg",
+    "note": "法文产品图列出五个新月角色及其图标，可用于交叉核对角色名称与贴纸图案。公开展示许可未明确，本站只提供站外图片链接。",
+    "mediaType": "role-icons-overview",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only"
+  },
+  {
+    "id": "newmoon-bgg-role-markers",
+    "name": "BoardGameGeek 玩家上传：《新月》新增村民贴纸照片（Image 136644）",
+    "type": "非官方社区图片线索",
+    "url": "https://boardgamegeek.com/image/136644/the-werewolves-of-millers-hollow-new-moon",
+    "note": "用户上传照片的图注列出基础村民、替罪羊、吹笛者、守护者、长老和白痴的排列顺序。页面标注© All rights reserved，当前仅保留来源页链接。",
+    "mediaType": "community-photo",
+    "rightsStatus": "all-rights-reserved",
+    "displayPolicy": "source-link-only",
+    "uploader": "drzodiacus",
+    "uploadedAt": "2006-07-27"
+  },
+  {
+    "id": "characters-rulebook-town-crier",
+    "name": "非官方规则书镜像：Town Crier（公告员）插图与职位说明",
+    "type": "第三方规则书镜像",
+    "url": "https://manuals.plus/m/ddc2209b9b0fc3b5b1bfe2126f2816b611aac1b90a55638e17f692a2db9ce161.pdf#page=27",
+    "note": "规则书将 Town Crier 描述为警长授予玩家的公开附加职位，另有小型插图；它不是独立秘密身份牌。本站只链接原始页面，不制作仿造卡面。",
+    "mediaType": "rulebook-illustration",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only"
+  },
+  {
+    "id": "village-white-wolf-rulebook",
+    "name": "非官方规则书镜像：《村庄》白狼人角色页",
+    "type": "第三方规则书镜像",
+    "url": "https://www.jeuxavolonte.asso.fr/regles/les_loups_garous_de_thiercelieux_le_village.pdf#page=8",
+    "note": "《村庄》规则书第8页包含白狼人原版角色插图和规则说明。该角色归属《村庄》扩展，不应错配到《特殊身份扩展》角色拼图。",
+    "mediaType": "rulebook-illustration",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only"
   }
 ]

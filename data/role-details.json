@@ -765,7 +765,9 @@
       "asmodee-bestof-box-back",
       "asmodee-pact-rulebook",
       "asmodee-characters-rulebook-en",
-      "zygomatic-bestof-official"
+      "zygomatic-bestof-official",
+      "idealo-characters-card-spread",
+      "ubuy-characters-card-grid"
     ],
     "imageNote": "白狼首次归属《村庄》。主预览展示《Le Pacte》规则书中的白狼卡面；下方另提供《Characters》规则书第19页的跨盒装再收录插图。 Best Of官方组件合照可从下方来源打开；该图展示28枚角色牌块，不是单张独立扫描。",
     "bestOfRulebookPage": 19,
@@ -937,7 +939,8 @@
       "playin-characters-montage-2",
       "toycenter-characters-gallery",
       "asmodee-characters-rulebook-en",
-      "zygomatic-personnages-official"
+      "zygomatic-personnages-official",
+      "ludotek-personnages-player-photo"
     ],
     "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。",
     "imagePreview": {
@@ -1197,7 +1200,8 @@
       "asmodee-bestof-box-back",
       "asmodee-characters-rulebook-en",
       "zygomatic-personnages-official",
-      "zygomatic-bestof-official"
+      "zygomatic-bestof-official",
+      "ludotek-personnages-player-photo"
     ],
     "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。 Best Of官方组件合照可从下方来源打开；该图展示28枚角色牌块，不是单张独立扫描。",
     "bestOfRulebookPage": 11,
@@ -1245,7 +1249,8 @@
       "zygomatic-personnages-official",
       "zygomatic-25-official",
       "zygomatic-25-rulebook",
-      "zygomatic-bestof-official"
+      "zygomatic-bestof-official",
+      "ludotek-personnages-player-photo"
     ],
     "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。 25周年版对应徽章可通过下方官方规则书页码与商品实拍来源查看；徽章并非独立长方形卡面。 Best Of官方组件合照可从下方来源打开；该图展示28枚角色牌块，不是单张独立扫描。",
     "bestOfRulebookPage": 14,
@@ -1426,7 +1431,8 @@
       "asmodee-bestof-box-back",
       "asmodee-characters-rulebook-en",
       "zygomatic-personnages-official",
-      "zygomatic-bestof-official"
+      "zygomatic-bestof-official",
+      "ludotek-personnages-player-photo"
     ],
     "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。 Best Of官方组件合照可从下方来源打开；该图展示28枚角色牌块，不是单张独立扫描。",
     "bestOfRulebookPage": 17,
@@ -1470,7 +1476,8 @@
       "asmodee-bestof-box-back",
       "asmodee-characters-rulebook-en",
       "zygomatic-personnages-official",
-      "zygomatic-bestof-official"
+      "zygomatic-bestof-official",
+      "ludotek-personnages-player-photo"
     ],
     "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。 Best Of官方组件合照可从下方来源打开；该图展示28枚角色牌块，不是单张独立扫描。",
     "bestOfRulebookPage": 18,
@@ -1597,7 +1604,16 @@
       "note": "Asmodee官方2021英文规则书第25页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
     },
     "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开",
-    "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。"
+    "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。",
+    "cardImage": {
+      "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
+      "cropX": 2,
+      "cropY": 2,
+      "sourceId": "playin-characters-montage-1",
+      "credit": "Playin第三方零售商商品图中的Gitane角色插画拼图（《新月》奖励卡）；不是完整独立卡牌扫描，本站只提供外链。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    }
   },
   "role41-41": {
     "overview": "公告员是《新月》事件卡体系中的公开附加职位，由警长公开授予另一名玩家；它不是秘密身份牌，也不改变该玩家原有阵营。",

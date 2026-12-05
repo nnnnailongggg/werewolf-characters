@@ -57,12 +57,28 @@ function buildInventory(roles, details, sources) {
   }
   return [...bySource.values()].sort((a,b) => b.linkedRoles.length-a.linkedRoles.length || a.name.localeCompare(b.name,"zh-CN"));
 }
+function canDisplayCardImage(role, art, source) {
+  const localPath = String(art && art.localPath || "");
+  return Boolean(role && art && source &&
+    authorizedStatuses.has(art.rightsStatus) &&
+    authorizedStatuses.has(source.rightsStatus) &&
+    art.roleId === role.id &&
+    art.imageType === "role-card-front" &&
+    art.edition && art.language && art.credit &&
+    art.verifiedAt && !Number.isNaN(Date.parse(art.verifiedAt)) &&
+    localPath.startsWith("assets/cards/") &&
+    !localPath.split("/").includes("..") &&
+    !isOfficial(source));
+}
 function renderStats(inventory, roles, details) {
   const linkedRoleIds = new Set(inventory.flatMap(source => source.linkedRoles.map(role => role.id)));
   const candidates = Object.values(details).filter(detail => Boolean(detail.cardImage));
-  const approved = candidates.filter(detail => detail.cardImage &&
-    authorizedStatuses.has(detail.cardImage.rightsStatus) &&
-    !isOfficial(inventory.find(source => source.id === detail.cardImage.sourceId) || {}));
+  const sourceById = new Map(inventory.map(source => [source.id, source]));
+  const approved = roles.filter(role => {
+    const art = (details[role.id] || {}).cardImage;
+    const source = art && sourceById.get(art.sourceId);
+    return canDisplayCardImage(role, art, source);
+  });
   $("#stat-image-sources").textContent = inventory.length;
   $("#stat-image-roles").textContent = linkedRoleIds.size;
   $("#stat-card-candidates").textContent = candidates.length;

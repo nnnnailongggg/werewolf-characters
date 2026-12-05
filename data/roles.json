@@ -3552,15 +3552,16 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "标记玩家并可对投票者触发追击。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "每晚标记一名玩家，并可对上一日投票给该玩家的人发动一次夺魂；被夺魂出局的神职通常不能发动死亡技能。",
+    "status": "GodLie同款板型有TapTap攻略与社区资料交叉记载；次数细节保留来源差异",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "taptap-godlie-fox-fairy"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role141-141",
@@ -3571,17 +3572,18 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "村民",
+    "faction": "村民/神职",
     "kind": "角色",
-    "summary": "可复活一名出局者，但会改变其原有技能状态。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "夜间复活一名已出局玩家；被复活者保留原阵营但失去原技能，狼人复活后仍受行动限制。",
+    "status": "GodLie同款板型有TapTap攻略与社区资料交叉记载；发动次数未在所有来源中明确",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "taptap-godlie-yinyang-envoy"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role142-142",
@@ -3592,17 +3594,18 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "村民",
+    "faction": "村民/神职",
     "kind": "角色",
-    "summary": "拥有多种一次性药剂或保护机制。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "拥有未明之雾与法老之蛇两种一次性药剂：前者限制狼队刀口，后者可在公布死亡前救回狼刀目标。",
+    "status": "网易手游迷雾鸦影板型的第三方资料与社区整理交叉记载；非出版方规则书核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "baidu-netease-game-roles"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role143-143",
@@ -3615,11 +3618,10 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "通过相邻玩家状态触发公开提示。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "每晚在狼队行动前检查自己两侧存活玩家；其中存在神职则公开嗥叫，否则不嗥叫。",
+    "status": "目前主要依据玩家整理资料；具体相邻与死亡座位判定待核验",
     "sourceIds": [
-      "bilibili-roles",
-      "werewolf-community"
+      "bilibili-roles"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -3636,11 +3638,10 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "第三方",
     "kind": "角色",
-    "summary": "与傀儡组成第三方阵营，通过吸噬标记达成胜利。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "首夜指定一名傀儡，与其组成第三方；每晚共同吸噬并标记一名玩家，标记全部其他存活玩家且吸血鬼存活时获胜。",
+    "status": "目前主要依据单一玩家整理资料；与其他吸血鬼角色不自动合并",
     "sourceIds": [
-      "bilibili-roles",
-      "werewolf-community"
+      "bilibili-roles"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -3657,15 +3658,15 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "庇护目标并反弹部分针对该目标的技能。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "庇护一名玩家；该玩家受到特定夜间技能时，技能可能反弹并导致施法者出局。",
+    "status": "玩家整理与社区百科有相同核心描述；庇护频率及每名目标次数存在细节差异",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中低"
   },
   {
     "id": "role146-146",
@@ -3678,15 +3679,15 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "可改变预言家当夜的查验结果。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "首夜被预言家查验为好人；从第二夜起可一次性颠倒黑白，使预言家当夜查验结果反转。",
+    "status": "英雄榜第七季赛事规则手册与玩家整理资料交叉记载",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "sohu-werewolf-heroes-s7-rules"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role147-147",
@@ -3697,17 +3698,17 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "村民",
+    "faction": "村民/神职",
     "kind": "角色",
-    "summary": "预测当夜死亡情况，成功或失败时获得不同信息。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "夜间最先行动，可预测当夜死亡人数并指定一名玩家；预测成功与失败会获得不同信息。",
+    "status": "英雄榜第七季赛事规则手册与玩家整理资料交叉记载；具体反馈绑定狼女卜命人板型",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "sohu-werewolf-heroes-s7-rules"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role148-148",
@@ -3718,17 +3719,17 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "村民",
+    "faction": "村民/神职",
     "kind": "角色",
-    "summary": "可在投票结算时转移票数。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "放逐票数公布后可将即将被处决玩家的一票转移给另一名玩家，再重新计算处决结果。",
+    "status": "英雄榜第七季赛事规则手册与玩家整理资料交叉记载；发动次数未说明",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "sohu-werewolf-heroes-s7-rules"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role149-149",
@@ -3741,15 +3742,16 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "可查验或诅咒好人角色，版本技能差异明显。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "至少存在查验型与诅咒型两种狼巫规则：前者查验具体身份并可从第二夜验杀纯白之女，后者封锁好人技能且隔夜冷却。",
+    "status": "同名异版已拆分说明；网易手游板型与其他社区板型不得合并为单一规则",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "baidu-netease-game-roles"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role150-150",
@@ -3760,17 +3762,18 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "村民",
+    "faction": "村民/神职",
     "kind": "角色",
-    "summary": "查验具体身份，并可能对狼人产生额外效果。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "每晚查验一名玩家的具体身份；从第二夜起查验到狼人时可将其验杀。",
+    "status": "纯白夜影板型的第三方资料与社区资料交叉记载；平台角色另有独立档案",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "baidu-netease-game-roles"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role151-151",
@@ -3783,11 +3786,10 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "可感染一名玩家，使其转变为狼人阵营。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "每局可放弃一次狼刀，改为感染一名玩家使其转入狼人阵营；被感染者保留原有技能。",
+    "status": "目前主要依据单一玩家整理资料；感染后的狼队互认与夜间行动细则待核验",
     "sourceIds": [
-      "bilibili-roles",
-      "werewolf-community"
+      "bilibili-roles"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -4595,10 +4597,11 @@
     "version": "网易狼人杀手游",
     "faction": "狼人阵营",
     "kind": "角色",
-    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
-    "status": "社区图鉴收录；技能与图片版本待核验",
+    "summary": "网易手游纯白夜影板型中的狼巫：每晚查验一名非狼人阵营玩家的具体身份，从第二夜起查验到纯白之女时将其验杀。",
+    "status": "第三方百科记载了纯白夜影板型技能；非出版方规则书核验",
     "sourceIds": [
-      "jiuchiroulin-netease-role-catalog"
+      "jiuchiroulin-netease-role-catalog",
+      "baidu-netease-game-roles"
     ],
     "related": [],
     "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
@@ -4919,10 +4922,11 @@
     "version": "网易狼人杀手游",
     "faction": "村民阵营",
     "kind": "角色",
-    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
-    "status": "社区图鉴收录；技能与图片版本待核验",
+    "summary": "网易手游迷雾鸦影板型中的炼金魔女，拥有未明之雾与法老之蛇两种各限一次的药剂。",
+    "status": "第三方百科记载了迷雾鸦影板型技能；非出版方规则书核验",
     "sourceIds": [
-      "jiuchiroulin-netease-role-catalog"
+      "jiuchiroulin-netease-role-catalog",
+      "baidu-netease-game-roles"
     ],
     "related": [],
     "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
@@ -4937,10 +4941,11 @@
     "version": "网易狼人杀手游",
     "faction": "村民阵营",
     "kind": "角色",
-    "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
-    "status": "社区图鉴收录；技能与图片版本待核验",
+    "summary": "网易手游纯白夜影板型中的纯白之女：每晚查验具体身份，从第二夜起查验到狼人时将其验杀。",
+    "status": "第三方百科记载了纯白夜影板型技能；非出版方规则书核验",
     "sourceIds": [
-      "jiuchiroulin-netease-role-catalog"
+      "jiuchiroulin-netease-role-catalog",
+      "baidu-netease-game-roles"
     ],
     "related": [],
     "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",

@@ -176,5 +176,40 @@
     "type": "版权与内容使用边界",
     "url": "https://www.zygomatic-games.com/fr/conditions-generales-dutilisation/",
     "note": "官方条款说明网站文字、图形及视觉内容的知识产权属于Asmodee或相应权利人，复制或展示须取得事先授权；自动文本与数据挖掘亦受条款限制。本站仅登记卡图出处，未获许可不嵌入或托管卡图。"
+  },
+  {
+    "id": "bgg-base-all-cards-user",
+    "name": "BoardGameGeek 玩家上传：基础版全部角色卡照片（Image 78006）",
+    "type": "非官方社区图片线索",
+    "url": "https://boardgamegeek.com/image/78006/the-werewolves-of-millers-hollow",
+    "note": "用户 HappyProle 于2005年上传，图注称为基础版全部角色卡（盗贼、村民、狼人、警长、预言家、丘比特、猎人、小女孩、女巫）。属于社区用户上传的原版卡图照片线索；版本较早，需核对语言与版次。图片权利状态未确认，当前只作来源链接与版本核对，不复制托管。"
+  },
+  {
+    "id": "bgg-village-all-cards-user",
+    "name": "BoardGameGeek 玩家上传：村庄扩展全部卡牌（Image 3644270）",
+    "type": "非官方社区图片线索",
+    "url": "https://boardgamegeek.com/image/3644270/the-werewolves-of-millers-hollow-the-village",
+    "note": "用户 Robert Aehnelt 于2017年上传，图注为“All Cards”，原图页面提供1200×789版本。可作为村庄扩展卡牌外观核对线索；页面标注© All rights reserved，不能据此视为可自由复制，当前只保留来源链接。"
+  },
+  {
+    "id": "trictrac-characters-article",
+    "name": "Tric Trac 社区文章：特殊身份扩展角色逐个介绍",
+    "type": "非官方桌游媒体/视频索引",
+    "url": "https://trictrac.net/article/article-les-loups-garous-de-thiercelieux-personnages-l-extension-aux-poils-est-la",
+    "note": "社区桌游媒体文章，列出特殊身份扩展中的多名角色，并链接到逐角色介绍视频（如三兄弟、狐狸、野孩子、熊预言者等）。可辅助识别角色与寻找原版外观视频画面；文章封面是扩展盒图，不是角色卡扫描。视频截图需逐帧核对，不自动当作可复用素材。"
+  },
+  {
+    "id": "toycenter-characters-gallery",
+    "name": "Toy Center 零售商：特殊身份扩展商品图集",
+    "type": "非官方零售商图片线索",
+    "url": "https://toy-center.fr/jeu/les-loups-garous-de-thiercelieux-personnages-extension-661232.html",
+    "note": "第三方零售商商品图集含扩展盒图、卡牌组合及若干角色插画特写。部分图片为角色插画局部，并非完整卡面；页面说明图片仅供参考。可用于核对原版美术风格和角色图像，不得将其误标为完整卡牌扫描。"
+  },
+  {
+    "id": "bghut-characters-gallery",
+    "name": "卡牌屋：米勒山谷狼人角色扩商品页图片",
+    "type": "非官方桌游零售商图片线索",
+    "url": "https://bghut.com/goods-12349.html",
+    "note": "第三方桌游商店商品页，含角色扩充相关商品图片及版本信息。图片内容和分辨率需人工核验；该页部分自动生成的角色介绍有明显错误，不作为规则依据。图片使用权未确认，仅作图片发现线索。"
   }
 ]

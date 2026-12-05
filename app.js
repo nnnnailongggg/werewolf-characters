@@ -20,6 +20,7 @@ const roleDetailText = (role) => {
     detail.winCondition, detail.versionNotes].filter(Boolean).join(" ").toLowerCase();
 };
 const roleSourceText = (role) => (role.sourceGroup || "") + " " + (role.sourcePack || "");
+const catalogRoles = () => roles.filter((role) => !role.canonicalId);
 const factionLabel = (value = "") => value.replace("阵营", "").replace("特殊/", "");
 const statusLabel = (value = "") => {
   if (/待.*(核验|补充)|待原始/.test(value)) return "待核验";
@@ -110,7 +111,7 @@ function matches(role) {
 }
 
 function getFilteredRoles() {
-  const filtered = roles.filter(matches);
+  const filtered = catalogRoles().filter(matches);
   const sort = $("#sort").value;
   if (sort === "name") filtered.sort((a, b) => a.name.localeCompare(b.name, "zh-CN"));
   if (sort === "source") filtered.sort((a, b) => roleSourceText(a).localeCompare(roleSourceText(b), "zh-CN"));
@@ -165,21 +166,21 @@ function render() {
     ? "筛选到 " + filtered.length + " 条档案 · 当前显示 " + rangeStart + "–" + rangeEnd
     : "没有符合条件的角色档案";
   $("#result-note").textContent = "每页 " + PAGE_SIZE + " 条 · 点击卡片查看完整角色档案 ↗";
-  $("#all-count").textContent = roles.length;
+  $("#all-count").textContent = catalogRoles().length;
   renderPagination(filtered.length);
   persistSaved();
 }
 
 function renderStats() {
-  $("#stat-roles").textContent = roles.length;
+  $("#stat-roles").textContent = catalogRoles().length;
   $("#stat-sources").textContent = sources.length;
-  $("#stat-groups").textContent = new Set(roles.map((role) => role.sourceGroup)).size;
+  $("#stat-groups").textContent = new Set(catalogRoles().map((role) => role.sourceGroup)).size;
   $("#stat-pending").textContent = roles.filter((role) => (role.status || "").includes("待")).length;
 }
 
 function renderVersions() {
   const select = $("#version");
-  const versions = [...new Set(roles.map((role) => role.sourcePack).filter(Boolean))].sort((a, b) => a.localeCompare(b, "zh-CN"));
+  const versions = [...new Set(catalogRoles().map((role) => role.sourcePack).filter(Boolean))].sort((a, b) => a.localeCompare(b, "zh-CN"));
   select.innerHTML = '<option value="all">全部版本</option>' + versions.map((version) =>
     '<option value="' + escapeHTML(version) + '">' + escapeHTML(version) + '</option>').join("");
 }

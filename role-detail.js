@@ -251,9 +251,10 @@ function renderRoleRelationships(role, relationData, allRoles, sources) {
     escapeHTML(source.name) + ' ↗</a>'
    ).join("") + '</div></article>';
  }).join("");
+ const graphTarget = roleNode ? "relations.html?node=" + encodeURIComponent(role.id) : "relations.html";
  return '<section class="role-relations-section"><div class="role-relations-heading"><div><h2>关联规则与角色 <small>RULE RELATIONSHIPS</small></h2>' +
   '<p>' + (roleNode ? '本角色在已核验规则中的直接关联。' : '本角色目前尚无已收录的直接关系。') +
-  ' 未列出的组合不代表不兼容。</p></div><a href="relations.html?node=' + encodeURIComponent(role.id) +
+  ' 未列出的组合不代表不兼容。</p></div><a href="' + escapeHTML(graphTarget) +
   '">在关系图谱中查看 ↗</a></div>' +
   (cards ? '<div class="role-relations-grid">' + cards + '</div>' :
    '<div class="role-relations-empty">暂未找到有足够来源支持的直接关系。可以在关系图谱中查看其他已核验关系。</div>') +

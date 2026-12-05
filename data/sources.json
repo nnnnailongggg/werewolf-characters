@@ -882,5 +882,15 @@
     "url": "https://www.langrensha.net/strategy/2021062502.html",
     "note": "2021-06-25社区文章按三扩、四扩、五扩、六扩等称谓整理角色，并附技能摘要。仅证明该文章采用这些社区编号口径，不是出版方目录或原始盒装规则书；技能与版本归属须逐项核验。",
     "authorityLevel": "community-compilation"
+  },
+  {
+    "id": "2113-role-catalog",
+    "name": "2113手游网：狼人杀角色详解（身份职业牌详细技能）",
+    "type": "社区角色详解",
+    "url": "https://www.2113.net/news/51194.html",
+    "note": "2021-03-30发布。按基础、新月、村庄、三扩、四扩、五扩、六扩等社区口径整理角色技能；属于第三方游戏资讯文章，非出版方规则书。与其他社区资料在角色扩展归属、技能时机和具体结算上可能存在差异。逐条核验并保留冲突，不视为官方规则。",
+    "authorityLevel": "community-article",
+    "publishedAt": "2021-03-30",
+    "verifiedAt": "2026-12-06"
   }
 ]

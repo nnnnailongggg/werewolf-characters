@@ -1765,7 +1765,9 @@
     "status": "社区资料收录；原资料称四扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "langrensha-roles-2021"
+      "langrensha-roles-2021",
+      "2113-role-catalog",
+      "werewolf-community"
     ],
     "related": [],
     "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
@@ -1789,7 +1791,9 @@
     "status": "社区资料收录；原资料称四扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "langrensha-roles-2021"
+      "langrensha-roles-2021",
+      "2113-role-catalog",
+      "werewolf-community"
     ],
     "related": [],
     "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
@@ -1813,7 +1817,9 @@
     "status": "社区资料收录；原资料称四扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "langrensha-roles-2021"
+      "langrensha-roles-2021",
+      "2113-role-catalog",
+      "werewolf-community"
     ],
     "related": [],
     "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
@@ -1837,7 +1843,9 @@
     "status": "社区资料收录；原资料称四扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "langrensha-roles-2021"
+      "langrensha-roles-2021",
+      "2113-role-catalog",
+      "werewolf-community"
     ],
     "related": [],
     "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
@@ -1862,7 +1870,9 @@
     "sourceIds": [
       "bilibili-roles",
       "downjoy-lrsgf-database",
-      "langrensha-roles-2021"
+      "langrensha-roles-2021",
+      "2113-role-catalog",
+      "werewolf-community"
     ],
     "related": [],
     "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
@@ -1871,7 +1881,7 @@
     "originClassification": "community-claimed-expansion",
     "originStatus": "community-claim",
     "sourcePackClaim": "四扩",
-    "originNote": "“四扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
+    "originNote": "2113手游网的社区角色文章将骑士列为四扩；《狼人杀到底有多少角色？》则将骑士放在四扩清单之前的通用角色列表。技能摘要相近，但扩展归属存在社区资料口径差异。当前“四扩”仅保留为社区资料称谓，尚无出版方官方目录或原始规则书证据。"
   },
   {
     "id": "role69-69",
@@ -1938,7 +1948,8 @@
     "status": "社区资料收录；原资料称四扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "langrensha-roles-2021"
+      "langrensha-roles-2021",
+      "2113-role-catalog"
     ],
     "related": [],
     "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
@@ -1962,7 +1973,9 @@
     "status": "社区资料收录；原资料称四扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "langrensha-roles-2021"
+      "langrensha-roles-2021",
+      "2113-role-catalog",
+      "werewolf-community"
     ],
     "related": [],
     "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
@@ -1986,7 +1999,9 @@
     "status": "社区资料收录；原资料称四扩，出版方版本归属及逐项技能待核验",
     "sourceIds": [
       "bilibili-roles",
-      "langrensha-roles-2021"
+      "langrensha-roles-2021",
+      "2113-role-catalog",
+      "werewolf-community"
     ],
     "related": [],
     "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",

@@ -1127,7 +1127,7 @@
         "asmodee-pact",
         "asmodee-pact-rulebook"
       ],
-      "notes": "《Le Pacte》是基础版、《Nouvelle Lune》、《Le Village》和《Personnages》的整合合集，不作为新增角色扩展。官方产品页统计33种不同角色、47张角色卡、29枚可见角色标记、36张事件卡和14栋建筑。角色首次来源沿用各扩展；白狼去重；公开职业标记另列，不并入33种不同角色。",
+      "notes": "《Le Pacte》是基础版、《Nouvelle Lune》、《Le Village》和《Personnages》的整合合集，不作为新增角色扩展。官方产品页统计33种不同角色、47张角色卡、29枚可见角色标记、36张事件卡和14栋建筑。角色首次来源沿用各扩展；白狼去重；公开职业标记另列，不并入33种不同角色。 逐角色卡面索引：33种角色对应47张角色卡，规则书页码与重复卡数量已逐项登记。规则书另列1枚警长标记（公开职位标记，不计入33种角色或47张角色卡）；公告员虽为公开职位，仍有1张奖励职位卡并列入33种组件角色映射。",
       "displayOrder": 5,
       "secretRoleIds": [
         "role1-1",
@@ -1248,7 +1248,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-base-2001"
+          "originEditionId": "miller-base-2001",
+          "rulebookPage": 9,
+          "cardCount": 9
         },
         {
           "roleId": "role2-2",
@@ -1258,7 +1260,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-base-2001"
+          "originEditionId": "miller-base-2001",
+          "rulebookPage": 8,
+          "cardCount": 4
         },
         {
           "roleId": "role3-3",
@@ -1268,7 +1272,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-base-2001"
+          "originEditionId": "miller-base-2001",
+          "rulebookPage": 9,
+          "cardCount": 1
         },
         {
           "roleId": "role4-4",
@@ -1278,7 +1284,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-base-2001"
+          "originEditionId": "miller-base-2001",
+          "rulebookPage": 9,
+          "cardCount": 1
         },
         {
           "roleId": "role5-5",
@@ -1288,7 +1296,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-base-2001"
+          "originEditionId": "miller-base-2001",
+          "rulebookPage": 10,
+          "cardCount": 1
         },
         {
           "roleId": "role6-6",
@@ -1298,7 +1308,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-base-2001"
+          "originEditionId": "miller-base-2001",
+          "rulebookPage": 9,
+          "cardCount": 1
         },
         {
           "roleId": "role7-7",
@@ -1308,7 +1320,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-base-2001"
+          "originEditionId": "miller-base-2001",
+          "rulebookPage": 13,
+          "cardCount": 1
         },
         {
           "roleId": "role8-8",
@@ -1318,7 +1332,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-base-2001"
+          "originEditionId": "miller-base-2001",
+          "rulebookPage": 10,
+          "cardCount": 1
         },
         {
           "roleId": "role10-10",
@@ -1328,7 +1344,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-new-moon-2006"
+          "originEditionId": "miller-new-moon-2006",
+          "rulebookPage": 11,
+          "cardCount": 1
         },
         {
           "roleId": "role11-11",
@@ -1338,7 +1356,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-new-moon-2006"
+          "originEditionId": "miller-new-moon-2006",
+          "rulebookPage": 10,
+          "cardCount": 1
         },
         {
           "roleId": "role12-12",
@@ -1348,7 +1368,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-new-moon-2006"
+          "originEditionId": "miller-new-moon-2006",
+          "rulebookPage": 10,
+          "cardCount": 1
         },
         {
           "roleId": "role13-13",
@@ -1358,7 +1380,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-new-moon-2006"
+          "originEditionId": "miller-new-moon-2006",
+          "rulebookPage": 10,
+          "cardCount": 1
         },
         {
           "roleId": "role14-14",
@@ -1368,27 +1392,35 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-new-moon-2006"
+          "originEditionId": "miller-new-moon-2006",
+          "rulebookPage": 15,
+          "cardCount": 1
         },
         {
           "roleId": "role15-15",
           "relation": "compilation-included",
-          "componentType": "character-sticker",
+          "componentType": "role-card",
           "sourceIds": [
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-village-2009"
+          "originEditionId": "miller-village-2009",
+          "rulebookPage": 18,
+          "cardCount": 1,
+          "componentNote": "《The Pact》规则书第18页：纵火狂为1张角色卡，另配1枚火焰标记。"
         },
         {
           "roleId": "role16-16",
           "relation": "compilation-included",
-          "componentType": "character-sticker",
+          "componentType": "role-card",
           "sourceIds": [
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-village-2009"
+          "originEditionId": "miller-village-2009",
+          "rulebookPage": 19,
+          "cardCount": 1,
+          "componentNote": "《The Pact》规则书第19页：乌鸦/诽谤者为1张角色卡，另配匿名告示标记。"
         },
         {
           "roleId": "role17-17",
@@ -1401,7 +1433,8 @@
           ],
           "originEditionId": "miller-village-2009",
           "rulebookPage": 15,
-          "componentNote": "《The Pact》合集继续收录白狼；第8页展示原版插图，第15页给出角色规则。首次归属仍为2009版《村庄》。"
+          "componentNote": "《The Pact》合集继续收录白狼；第8页展示原版插图，第15页给出角色规则。首次归属仍为2009版《村庄》。",
+          "cardCount": 1
         },
         {
           "roleId": "role25-25",
@@ -1411,7 +1444,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-personnages-2012"
+          "originEditionId": "miller-personnages-2012",
+          "rulebookPage": 9,
+          "cardCount": 1
         },
         {
           "roleId": "role26-26",
@@ -1421,7 +1456,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-personnages-2012"
+          "originEditionId": "miller-personnages-2012",
+          "rulebookPage": 11,
+          "cardCount": 2
         },
         {
           "roleId": "role27-27",
@@ -1431,7 +1468,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-personnages-2012"
+          "originEditionId": "miller-personnages-2012",
+          "rulebookPage": 11,
+          "cardCount": 3
         },
         {
           "roleId": "role28-28",
@@ -1441,7 +1480,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-personnages-2012"
+          "originEditionId": "miller-personnages-2012",
+          "rulebookPage": 15,
+          "cardCount": 1
         },
         {
           "roleId": "role29-29",
@@ -1451,7 +1492,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-personnages-2012"
+          "originEditionId": "miller-personnages-2012",
+          "rulebookPage": 12,
+          "cardCount": 1
         },
         {
           "roleId": "role30-30",
@@ -1461,7 +1504,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-personnages-2012"
+          "originEditionId": "miller-personnages-2012",
+          "rulebookPage": 12,
+          "cardCount": 1
         },
         {
           "roleId": "role31-31",
@@ -1471,7 +1516,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-personnages-2012"
+          "originEditionId": "miller-personnages-2012",
+          "rulebookPage": 11,
+          "cardCount": 1
         },
         {
           "roleId": "role32-32",
@@ -1481,7 +1528,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-personnages-2012"
+          "originEditionId": "miller-personnages-2012",
+          "rulebookPage": 12,
+          "cardCount": 1
         },
         {
           "roleId": "role33-33",
@@ -1491,7 +1540,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-personnages-2012"
+          "originEditionId": "miller-personnages-2012",
+          "rulebookPage": 13,
+          "cardCount": 1
         },
         {
           "roleId": "role34-34",
@@ -1501,7 +1552,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-personnages-2012"
+          "originEditionId": "miller-personnages-2012",
+          "rulebookPage": 13,
+          "cardCount": 1
         },
         {
           "roleId": "role35-35",
@@ -1511,7 +1564,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-personnages-2012"
+          "originEditionId": "miller-personnages-2012",
+          "rulebookPage": 15,
+          "cardCount": 1
         },
         {
           "roleId": "role36-36",
@@ -1521,7 +1576,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-personnages-2012"
+          "originEditionId": "miller-personnages-2012",
+          "rulebookPage": 14,
+          "cardCount": 1
         },
         {
           "roleId": "role37-37",
@@ -1531,7 +1588,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-personnages-2012"
+          "originEditionId": "miller-personnages-2012",
+          "rulebookPage": 14,
+          "cardCount": 1
         },
         {
           "roleId": "role38-38",
@@ -1541,7 +1600,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-personnages-2012"
+          "originEditionId": "miller-personnages-2012",
+          "rulebookPage": 8,
+          "cardCount": 1
         },
         {
           "roleId": "role39-39",
@@ -1551,7 +1612,9 @@
             "asmodee-fr-pact",
             "asmodee-pact-rulebook"
           ],
-          "originEditionId": "miller-personnages-2012"
+          "originEditionId": "miller-personnages-2012",
+          "rulebookPage": 8,
+          "cardCount": 1
         },
         {
           "roleId": "role40-40",
@@ -1562,7 +1625,9 @@
             "asmodee-pact-rulebook"
           ],
           "originEditionId": "miller-personnages-2012",
-          "mechanicOriginEditionId": "miller-new-moon-2006"
+          "mechanicOriginEditionId": "miller-new-moon-2006",
+          "rulebookPage": 23,
+          "cardCount": 1
         },
         {
           "roleId": "role41-41",
@@ -1576,7 +1641,8 @@
           "originEditionId": "miller-personnages-2012",
           "mechanicOriginEditionId": "miller-new-moon-2006",
           "rulebookPage": 23,
-          "componentNote": "《The Pact》继续收录Town Crier奖励职位卡；规则书第23页展示其盾形徽章。职位机制依赖《新月》事件卡，不是秘密身份。"
+          "componentNote": "《The Pact》继续收录Town Crier奖励职位卡；规则书第23页展示其盾形徽章。职位机制依赖《新月》事件卡，不是秘密身份。",
+          "cardCount": 1
         }
       ],
       "publicRoleAppearances": [

@@ -299,10 +299,11 @@
     "type": "非官方二手交易用户实拍",
     "url": "https://www.okkazeo.com/annonces/1097135/les-loups-garous-de-thiercelieux-extension-nouvelle-lune",
     "imageUrl": "https://www.okkazeo.com/images/photos/annonces/661555d37964f4.62607698.jpg",
-    "note": "第三方卖家实拍，左上区域可辨认五枚圆形角色贴纸及法文名称：白痴、长老、替罪羊、吹笛者、守护者。图片用于核对原版贴纸外观；许可未明确，本站只提供站外图片链接，不复制或托管。",
+    "note": "Okkazeo二手卖家实拍：《新月》盒装、五枚圆形角色贴纸和事件卡。图中五枚贴纸可辨认白痴、长老、替罪羊、吹笛者、守护者；照片不是五张独立长方形角色卡扫描。上传者/摄影者身份及公开展示许可未确认；本站仅保留来源页和原图外链。",
     "mediaType": "player-photo-sticker-sheet",
     "rightsStatus": "unverified",
-    "displayPolicy": "source-link-only"
+    "displayPolicy": "source-link-only",
+    "mappingStatus": "卖家实拍展示五枚圆形贴纸、盒装和事件卡；可核对贴纸图案与组件形态，不作为逐张高清卡面扫描"
   },
   {
     "id": "newmoon-excalibur-role-icons",
@@ -320,12 +321,18 @@
     "name": "BoardGameGeek 玩家上传：《新月》新增村民贴纸照片（Image 136644）",
     "type": "非官方社区图片线索",
     "url": "https://boardgamegeek.com/image/136644/the-werewolves-of-millers-hollow-new-moon",
-    "note": "用户上传照片的图注列出基础村民、替罪羊、吹笛者、守护者、长老和白痴的排列顺序。页面标注© All rights reserved，当前仅保留来源页链接。",
+    "note": "BGG用户drzodiacus于2006-07-27上传，原图1600×1200 px。上传者图注按从左至右、从上至下列出：基础版普通村民底卡、替罪羊、吹笛者、守护者（Saviour）、长老、白痴。该照片是《新月》新增角色贴纸/卡面识别线索，不是五张独立长方形角色卡。页面标注© All rights reserved；本站仅保留来源页链接，不复制、嵌入或托管。",
     "mediaType": "community-photo",
     "rightsStatus": "all-rights-reserved",
     "displayPolicy": "source-link-only",
     "uploader": "drzodiacus",
-    "uploadedAt": "2006-07-27"
+    "uploadedAt": "2006-07-27",
+    "originalResolution": "1600×1200 px",
+    "caption": "The new villagers (left to right, top to bottom): standard (basic game), scapegoat, piper, saviour, elder and idiot",
+    "license": "© All rights reserved",
+    "licenseUrl": "https://boardgamegeek.com/licenses",
+    "languageEditionStatus": "图注为英文；照片中卡面具体语言/印刷版次待核验",
+    "mappingStatus": "图注明确给出六项顺序：基础版普通村民底卡、替罪羊、吹笛者、守护者、长老、白痴；其中后五项对应《新月》角色贴纸"
   },
   {
     "id": "characters-rulebook-town-crier",

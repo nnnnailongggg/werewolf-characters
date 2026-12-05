@@ -465,97 +465,116 @@
         {
           "roleId": "role2-2",
           "originalName": "Loups-Garous (3 cartes)",
-          "cardCount": 3
+          "cardCount": 3,
+          "rulebookPage": 7
         },
         {
           "roleId": "role39-39",
           "originalName": "Infect Père des Loups",
-          "cardCount": 1
+          "cardCount": 1,
+          "rulebookPage": 8
         },
         {
           "roleId": "role38-38",
           "originalName": "Grand-Méchant-Loup",
-          "cardCount": 1
+          "cardCount": 1,
+          "rulebookPage": 8
         },
         {
           "roleId": "role1-1",
           "originalName": "Villageois (7 cartes)",
-          "cardCount": 7
+          "cardCount": 7,
+          "rulebookPage": 9
         },
         {
           "roleId": "role6-6",
           "originalName": "Cupidon",
-          "cardCount": 1
+          "cardCount": 1,
+          "rulebookPage": 9
         },
         {
           "roleId": "role3-3",
           "originalName": "Voyante",
-          "cardCount": 1
+          "cardCount": 1,
+          "rulebookPage": 10
         },
         {
           "roleId": "role26-26",
           "originalName": "Deux Sœurs (2 cartes)",
-          "cardCount": 2
+          "cardCount": 2,
+          "rulebookPage": 10
         },
         {
           "roleId": "role8-8",
           "originalName": "Petite Fille",
-          "cardCount": 1
+          "cardCount": 1,
+          "rulebookPage": 10
         },
         {
           "roleId": "role31-31",
           "originalName": "Renard",
-          "cardCount": 1
+          "cardCount": 1,
+          "rulebookPage": 11
         },
         {
           "roleId": "role30-30",
           "originalName": "Chevalier à l'Épée Rouillée",
-          "cardCount": 1
+          "cardCount": 1,
+          "rulebookPage": 12
         },
         {
           "roleId": "role13-13",
           "originalName": "Ancien",
-          "cardCount": 1
+          "cardCount": 1,
+          "rulebookPage": 13
         },
         {
           "roleId": "role4-4",
           "originalName": "Sorcière",
-          "cardCount": 1
+          "cardCount": 1,
+          "rulebookPage": 13
         },
         {
           "roleId": "role32-32",
           "originalName": "Montreur d'Ours",
-          "cardCount": 1
+          "cardCount": 1,
+          "rulebookPage": 14
         },
         {
           "roleId": "role5-5",
           "originalName": "Chasseur",
-          "cardCount": 1
+          "cardCount": 1,
+          "rulebookPage": 15
         },
         {
           "roleId": "role36-36",
           "originalName": "Enfant Sauvage",
-          "cardCount": 1
+          "cardCount": 1,
+          "rulebookPage": 17
         },
         {
           "roleId": "role37-37",
           "originalName": "Chien-Loup",
-          "cardCount": 1
+          "cardCount": 1,
+          "rulebookPage": 18
         },
         {
           "roleId": "role17-17",
           "originalName": "Loup-Garou Blanc",
-          "cardCount": 1
+          "cardCount": 1,
+          "rulebookPage": 19
         },
         {
           "roleId": "role14-14",
           "originalName": "Joueur de Flûte",
-          "cardCount": 1
+          "cardCount": 1,
+          "rulebookPage": 20
         },
         {
           "roleId": "role28-28",
           "originalName": "Ange",
-          "cardCount": 1
+          "cardCount": 1,
+          "rulebookPage": 20
         }
       ]
     },

@@ -57,7 +57,7 @@ function renderCardComposition(item) {
  if (!Number.isInteger(item.distinctRoleCount) || !Number.isInteger(count)) return "";
  return '<div class="edition-composition">' +
   '<div><span>不同角色</span><strong>' + item.distinctRoleCount + '<small>种</small></strong></div>' +
-  '<div><span>' + escapeHTML(item.componentCountLabel || "角色组件") + '</span><strong>' + count + '<small>件</small></strong></div>' +
+  '<div><span>' + escapeHTML(item.componentCountLabel || "角色组件") + '</span><strong>' + count + '<small>' + escapeHTML(item.componentCountUnit || "件") + '</small></strong></div>' +
   (item.customBlankCardMentioned ? '<p>规则书另提到' + item.customBlankCardMentioned + '张自定义空白角色卡；是否计入盒装总数尚未明确。</p>' : '') +
  '</div>';
 }

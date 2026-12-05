@@ -186,3 +186,25 @@
 - 三张图片页面标注“No rights reserved”，但图注未说明具体组件内容。
 - BGG许可说明要求上传者仅在拥有内容或获得权利人许可时，才应选择非默认许可。因此上传者的“No Rights Reserved”不能自动证明其拥有照片中卡面插画的权利。
 - 在确认图片内容及底层卡面权利之前，继续只保留来源链接。
+
+
+## M1.16《新月》卡面与贴纸实拍核验（2026-12-05）
+
+### BGG Image 136644：六项排列照片
+- 来源：https://boardgamegeek.com/image/136644/the-werewolves-of-millers-hollow-new-moon
+- 上传者：drzodiacus；上传日期：2006-07-27；原图规格：1600×1200 px。
+- 图注：The new villagers (left to right, top to bottom): standard (basic game), scapegoat, piper, saviour, elder and idiot.
+- 映射：基础版普通村民底卡、替罪羊、吹笛者、守护者、长老、白痴。
+- 后五项为《新月》五枚新增圆形角色贴纸。照片图注并非五张独立卡牌扫描。
+- 页面标注© All rights reserved；只提供来源链接，不复制、嵌入或托管。
+
+### Okkazeo二手玩家实拍
+- 来源：https://www.okkazeo.com/annonces/1097135/les-loups-garous-de-thiercelieux-extension-nouvelle-lune
+- 图片：https://www.okkazeo.com/images/photos/annonces/661555d37964f4.62607698.jpg
+- 照片展示《新月》盒装、五枚圆形角色贴纸和事件卡，可用于核对贴纸图案与实物组件形态。
+- 上传者/摄影者身份和公开展示许可未确认；只提供来源页与原图外链。
+
+### 组件形态核对
+- 2005年Tric Trac社区讨论明确提及《新月》角色采用圆形贴纸，贴在基础版村民卡上；这与BGG玩家照片的六项排列和Okkazeo实拍相互印证。
+- 36张事件卡不计入5种新增身份；普通村民底卡也不计入新月新增角色数。
+- 目前没有获得可直接托管的明确授权，因此本站只展示文字映射和外链。

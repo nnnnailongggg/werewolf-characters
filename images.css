@@ -106,3 +106,7 @@
 .base-card-reference-foot{margin:15px 0 0;color:#8b877a;font:11px/1.8 var(--sans)}
 @media(max-width:900px){.base-card-map-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.base-card-map-grid{grid-template-columns:1fr}.base-card-reference-note{align-items:flex-start;flex-direction:column}}
+
+
+.new-moon-card-reference{padding-top:58px}
+.new-moon-card-reference .base-card-reference-note{margin-top:22px}

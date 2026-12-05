@@ -228,9 +228,8 @@ function renderRoleRelationships(role, relationData, allRoles, sources) {
  const edges = (relationData?.edges || []).filter((edge) => edge.source === role.id || edge.target === role.id);
  const nodeLink = (node) => {
   if (!node) return "";
-  const href = node.roleId
-   ? "role.html?id=" + encodeURIComponent(node.roleId)
-   : node.type === "building" ? "buildings.html#buildings"
+  const href = node.type === "building" ? "buildings.html#buildings"
+   : node.roleId ? "role.html?id=" + encodeURIComponent(node.roleId)
    : node.type === "expansion-module" ? "editions.html#edition-comparisons"
    : "relations.html?node=" + encodeURIComponent(node.id);
   return '<a href="' + escapeHTML(href) + '">' + escapeHTML(node.label) + ' ↗</a>';

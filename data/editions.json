@@ -721,6 +721,15 @@
             "jeuxavolonte-village-rulebook"
           ],
           "note": "2009版历史规则书组件表，含白狼1张；与当前新版商品组件清单分开记录。"
+        },
+        {
+          "label": "额外能力/职位标记",
+          "count": 3,
+          "unit": "枚",
+          "sourceIds": [
+            "asmodee-pact-rulebook-en"
+          ],
+          "note": "《The Pact》官方组件清单列3枚额外标记：警长勋章、纵火狂火焰标记、乌鸦匿名告示标记；不计入29枚可见职业标记。"
         }
       ],
       "comparisonIds": [

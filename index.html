@@ -55,8 +55,9 @@
    <div class="faction-filters" id="faction-filters"><span>阵营</span><button class="active" data-faction="all">全部</button><button data-faction="村民阵营">村民</button><button data-faction="狼人阵营">狼人</button><button data-faction="第三方">第三方</button><button data-faction="可变阵营">可变</button></div>
    <label class="version-filter"><span>版本</span><select id="version"><option value="all">全部版本</option></select></label>
   </div>
-  <div class="result-line"><span id="result-count">正在整理角色档案…</span><span id="result-note">点击卡片查看详细资料 ↗</span></div>
+  <div class="result-line"><span id="result-count">正在整理角色档案…</span><span id="result-note">每页 24 条 · 点击卡片查看完整角色档案 ↗</span></div>
   <div class="role-grid" id="role-grid" aria-live="polite"></div>
+  <nav class="pagination" id="pagination" aria-label="角色图鉴分页" hidden></nav>
   <div class="empty-state" id="empty-state" hidden><div class="empty-seal">?</div><h3>没有找到对应角色</h3><p>试试其他关键词，或清除筛选条件。</p><button id="reset-filters">重置筛选</button></div>
  </section>
  <section class="sources-section" id="sources">
@@ -66,5 +67,4 @@
  <section class="about-section" id="about"><div class="about-number">03 / ABOUT</div><div><h2>一份持续生长的<br>狼人杀身份档案。</h2><p>本站收录米勒山谷狼人原版与扩展、国内狼人杀扩展体系、赛事身份、平台角色及民间原创。角色名称、别名、技能描述与版本出处分开记录；当规则尚未找到可靠依据时，会保留“待核验”标记，而不是把不同玩法拼成一个所谓标准答案。</p></div><div class="about-stamp">OPEN<br>ARCHIVE<br>2026</div></section>
 </main>
 <footer><div class="footer-brand">狼人杀角色集 <small>WEREWOLF CHARACTER INDEX</small></div><p>独立整理项目 · 非官方出版物 · 角色与游戏名称归其权利人所有</p><span>BUILT FOR THE CURIOUS.</span></footer>
-<dialog id="detail-dialog"><button class="dialog-close" id="dialog-close" aria-label="关闭">×</button><div class="detail-top"><div class="detail-symbol" id="detail-symbol">✦</div><div><div class="detail-kicker" id="detail-kicker">ROLE FILE / 000</div><h2 id="detail-name"></h2><p id="detail-alias"></p></div></div><div class="detail-tags" id="detail-tags"></div><div class="detail-body"><div><span class="detail-label">技能摘要 / ABILITY</span><p id="detail-summary"></p></div><div><span class="detail-label">来源与版本 / SOURCE</span><p id="detail-source"></p></div><div><span class="detail-label">资料状态 / VERIFICATION</span><p id="detail-status"></p></div><div id="detail-notes-wrap"><span class="detail-label">编者备注 / NOTES</span><p id="detail-notes"></p></div></div><div class="detail-footer"><div class="detail-links" id="detail-links"></div><button id="favorite-button">☆ 加入收藏</button></div></dialog>
 </body></html>

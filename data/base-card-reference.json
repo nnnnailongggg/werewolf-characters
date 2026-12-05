@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "editionId": "miller-base-2001",
+  "editionLabel": "米勒山谷狼人 · 基础版",
+  "referenceSourceId": "bgg-base-all-cards-user",
+  "referenceImageId": 78006,
+  "caption": "All the cards (L-R,Top to Bottom): Thief, Townsfolk, Werewolf, Sheriff, Fortune Teller, Cupido, Hunter, Little Girl, Witch",
+  "uploader": "HappyProle",
+  "uploadedAt": "2005-05-05",
+  "originalResolution": "682×511 px",
+  "languageEditionStatus": "图像页面未注明语言与具体印刷版次，待核验",
+  "rightsStatus": "unverified-default-all-rights-reserved",
+  "displayPolicy": "source-link-only",
+  "note": "以下顺序仅根据上传者图注“L-R, Top to Bottom”逐项整理，不表示实物卡牌数量；基础版普通村民、狼人可能有多张同类卡。图像不在本站嵌入或托管。",
+  "cards": [
+    {
+      "sequence": 1,
+      "name": "盗贼",
+      "englishName": "Thief",
+      "roleId": "role7-7",
+      "kind": "秘密身份牌",
+      "note": "开局选择额外身份牌。"
+    },
+    {
+      "sequence": 2,
+      "name": "村民",
+      "englishName": "Townsfolk",
+      "roleId": "role1-1",
+      "kind": "秘密身份牌",
+      "note": "普通村民卡面类型。"
+    },
+    {
+      "sequence": 3,
+      "name": "狼人",
+      "englishName": "Werewolf",
+      "roleId": "role2-2",
+      "kind": "秘密身份牌",
+      "note": "普通狼人卡面类型。"
+    },
+    {
+      "sequence": 4,
+      "name": "警长",
+      "englishName": "Sheriff",
+      "roleId": "role9-9",
+      "kind": "公共职位卡／标记",
+      "note": "警长是公开竞选职位，不应与秘密身份牌混为一谈。"
+    },
+    {
+      "sequence": 5,
+      "name": "预言家",
+      "englishName": "Fortune Teller",
+      "roleId": "role3-3",
+      "kind": "秘密身份牌",
+      "note": "基础版预言家卡面。"
+    },
+    {
+      "sequence": 6,
+      "name": "丘比特",
+      "englishName": "Cupido",
+      "roleId": "role6-6",
+      "kind": "秘密身份牌",
+      "note": "亦称爱神。"
+    },
+    {
+      "sequence": 7,
+      "name": "猎人",
+      "englishName": "Hunter",
+      "roleId": "role5-5",
+      "kind": "秘密身份牌",
+      "note": "基础版猎人卡面。"
+    },
+    {
+      "sequence": 8,
+      "name": "小女孩",
+      "englishName": "Little Girl",
+      "roleId": "role8-8",
+      "kind": "秘密身份牌",
+      "note": "基础版小女孩卡面。"
+    },
+    {
+      "sequence": 9,
+      "name": "女巫",
+      "englishName": "Witch",
+      "roleId": "role4-4",
+      "kind": "秘密身份牌",
+      "note": "基础版女巫卡面。"
+    }
+  ]
+}

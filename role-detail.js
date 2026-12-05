@@ -262,7 +262,31 @@ function renderRoleRelationships(role, relationData, allRoles, sources) {
   '</section>';
 }
 
-function render(role, detail, allRoles, sources, editions, relationData) {
+function renderRoleOriginAudit(role, originAudit, sources) {
+ const item = originAudit?.roleAudits?.find((entry) => entry.roleId === role.id);
+ if (!item) return "";
+ const refs = (item.sourceIds || []).map((id) => sources.find((source) => source.id === id)).filter(Boolean);
+ const wolf = originAudit.wolfBrothers || {};
+ const isWolfComponent = (wolf.componentRoleIds || []).includes(role.id);
+ const isWolfComposite = wolf.compositeRoleId === role.id;
+ const wolfNote = isWolfComponent || isWolfComposite
+  ? '<div class="role-origin-wolf-note"><strong>狼兄弟关系说明</strong><p>' + escapeHTML(wolf.distinction || "") +
+    '</p><a href="relations.html?node=' + encodeURIComponent(role.id) + '">在关系图谱中查看组合关系 ↗</a></div>'
+  : "";
+ return '<section class="role-origin-audit-panel"><div class="role-origin-audit-top"><div><span>ORIGIN AUDIT / 来源归属核验</span>' +
+  '<strong>' + escapeHTML(item.label || role.originLabel || "来源归属待核验") + '</strong></div>' +
+  '<em>' + escapeHTML(item.status || "待核验") + '</em></div>' +
+  '<p>' + escapeHTML(item.note || role.originNote || "") + '</p>' +
+  (item.claimedLabel ? '<small class="role-origin-claimed">原资料称谓：' + escapeHTML(item.claimedLabel) + '</small>' : "") +
+  '<div class="role-origin-audit-sources">' + refs.map((source) =>
+   '<a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">' +
+   escapeHTML(source.name) + ' ↗</a>'
+  ).join("") + '</div>' + wolfNote +
+  '<a class="role-origin-graph-link" href="relations.html?node=' + encodeURIComponent(role.id) +
+  '">查看本角色的来源与对应关系 ↗</a></section>';
+}
+
+function render(role, detail, allRoles, sources, editions, relationData, originAudit) {
   const aliases = (role.aliases || []).join("、");
   const art = detail.cardImage || null;
   const sourceIds = [...new Set([...(role.sourceIds || []), ...(detail.sourceIds || []), ...(art ? [art.sourceId] : [])])];
@@ -288,7 +312,7 @@ function render(role, detail, allRoles, sources, editions, relationData) {
         '<div class="detail-tags">' +
           '<span class="detail-tag faction">' + escapeHTML(factionLabel(role.faction || "阵营待核验")) + '</span>' +
           '<span class="detail-tag">' + escapeHTML(role.sourceGroup || "来源待整理") + '</span>' +
-          '<span class="detail-tag">' + escapeHTML(role.sourcePack || "版本待核验") + '</span>' +
+          '<span class="detail-tag">' + escapeHTML(role.originLabel || role.sourcePack || "版本待核验") + '</span>' +
           '<span class="detail-tag status">' + escapeHTML(role.status || "待核验") + '</span>' +
         '</div>' +
         '<p class="detail-intro">' + escapeHTML(overview) + '</p>' +
@@ -304,6 +328,7 @@ function render(role, detail, allRoles, sources, editions, relationData) {
       ).join("") + '</div>' : '<p class="detail-image-note">来源仍待补充。</p>') +
     '</section>' +
     renderRoleTimeline(role, editions, sources) +
+    renderRoleOriginAudit(role, originAudit, sources) +
     renderRoleRelationships(role, relationData, allRoles, sources) +
     (related.length ? '<section class="related-section"><h2 class="related-heading">关联角色 / RELATED ROLES</h2><div class="related-list">' +
       related.map((item) => '<a class="related-link" href="role.html?id=' + encodeURIComponent(item.id) + '">' + escapeHTML(item.name) + ' ↗</a>').join("") +
@@ -333,7 +358,8 @@ async function init() {
       fetch("data/sources.json"),
       fetch("data/role-details.json"),
       fetch("data/editions.json"),
-      fetch("data/role-relationships.json")
+      fetch("data/role-relationships.json"),
+      fetch("data/role-origin-audit.json")
     ]);
     if (responses.some((response) => !response.ok)) throw new Error("角色档案读取失败");
     const roles = await responses[0].json();
@@ -342,6 +368,7 @@ async function init() {
     const editionData = await responses[3].json();
     const editions = editionData.editions || [];
     const relationData = await responses[4].json();
+    const originAudit = await responses[5].json();
     const role = roles.find((item) => item.id === id);
     if (role && role.canonicalId) {
       location.replace("role.html?id=" + encodeURIComponent(role.canonicalId));
@@ -351,7 +378,7 @@ async function init() {
       root.innerHTML = '<div class="detail-empty"><h2>没有找到这张角色档案</h2><p>可能是角色编号已更新。</p><a class="detail-back" href="./#catalog">返回角色图鉴 ↗</a></div>';
       return;
     }
-    render(role, details[id] || {}, roles, sources, editions, relationData);
+    render(role, details[id] || {}, roles, sources, editions, relationData, originAudit);
   } catch (error) {
     root.innerHTML = '<div class="detail-empty"><h2>角色档案暂时无法加载</h2><p>请刷新页面，或返回角色图鉴重试。</p><a class="detail-back" href="./#catalog">返回角色图鉴 ↗</a></div>';
     console.error(error);

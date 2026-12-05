@@ -577,5 +577,15 @@
     "rightsStatus": "official-source-link-only",
     "displayPolicy": "source-link-only",
     "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "academic-thesis-base-card-sheet",
+    "name": "学术论文：基础版九张原版角色卡图像",
+    "type": "非官方学术资料图片线索",
+    "url": "https://www.lyceelecorbusier.eu/memoires/2018/2018-P-Viguier.pdf#page=72",
+    "note": "学术论文第72页（PDF页码）展示基础版九张角色卡的图像拼图，可用于辨认原版卡面；不是逐张独立高清扫描。页面未提供可核验的开放许可，本站仅保留PDF页外链，不嵌入或托管。",
+    "mediaType": "academic-card-sheet",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only"
   }
 ]

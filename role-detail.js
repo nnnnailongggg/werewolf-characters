@@ -222,7 +222,45 @@ function renderRoleTimeline(role, editions, sources) {
   }).join("") + '</ol></section>';
 }
 
-function render(role, detail, allRoles, sources, editions) {
+function renderRoleRelationships(role, relationData, allRoles, sources) {
+ const nodes = new Map((relationData?.nodes || []).map((item) => [item.id, item]));
+ const roleNode = nodes.get(role.id);
+ const edges = (relationData?.edges || []).filter((edge) => edge.source === role.id || edge.target === role.id);
+ const nodeLink = (node) => {
+  if (!node) return "";
+  const href = node.roleId
+   ? "role.html?id=" + encodeURIComponent(node.roleId)
+   : node.type === "building" ? "buildings.html#buildings"
+   : node.type === "expansion-module" ? "editions.html#edition-comparisons"
+   : "relations.html?node=" + encodeURIComponent(node.id);
+  return '<a href="' + escapeHTML(href) + '">' + escapeHTML(node.label) + ' ↗</a>';
+ };
+ const statusLabels = {verified:"规则已核验",example:"官方组合示例",conditional:"条件限制",blocked:"明确禁止/不能作用",transition:"状态转换",special:"特殊结算"};
+ const cards = edges.map((edge) => {
+  const from = nodes.get(edge.source), to = nodes.get(edge.target);
+  const isSource = edge.source === role.id;
+  const other = isSource ? to : from;
+  const relation = edge.direction === "both" ? "与本角色的关系" : isSource ? "本角色作用于" : "作用于本角色";
+  const refs = (edge.sourceIds || []).map((id) => sources.find((source) => source.id === id)).filter(Boolean);
+  return '<article class="role-relation-card"><div class="role-relation-card-top"><strong>' +
+   escapeHTML(edge.label) + '</strong><span class="role-relation-status status-' + escapeHTML(edge.status) + '">' +
+   escapeHTML(statusLabels[edge.status] || edge.status) + '</span></div><div class="role-relation-target">' +
+   '<small>' + escapeHTML(relation) + '</small>' + nodeLink(other) + '</div><p>' +
+   escapeHTML(edge.description) + '</p><div class="role-relation-foot"><small>' +
+   escapeHTML(edge.pages || "") + '</small>' + refs.map((source) =>
+    '<a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">' +
+    escapeHTML(source.name) + ' ↗</a>'
+   ).join("") + '</div></article>';
+ }).join("");
+ return '<section class="role-relations-section"><div class="role-relations-heading"><div><h2>关联规则与角色 <small>RULE RELATIONSHIPS</small></h2>' +
+  '<p>' + (roleNode ? '本角色在已核验规则中的直接关联。' : '本角色目前尚无已收录的直接关系。') +
+  ' 未列出的组合不代表不兼容。</p></div><a href="relations.html?node=' + encodeURIComponent(role.id) +
+  '">在关系图谱中查看 ↗</a></div>' +
+  (cards ? '<div class="role-relations-grid">' + cards + '</div>' :
+   '<div class="role-relations-empty">暂未找到有足够来源支持的直接关系。可以在关系图谱中查看其他已核验关系。</div>') +
+  '</section>';
+}
+\nfunction render(role, detail, allRoles, sources, editions, relationData) {
   const aliases = (role.aliases || []).join("、");
   const art = detail.cardImage || null;
   const sourceIds = [...new Set([...(role.sourceIds || []), ...(detail.sourceIds || []), ...(art ? [art.sourceId] : [])])];
@@ -263,7 +301,7 @@ function render(role, detail, allRoles, sources, editions) {
         '<a class="detail-source-link" href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer"><span>' + escapeHTML(source.name) + '</span><small>' + escapeHTML(source.type || "资料") + ' ↗</small></a>'
       ).join("") + '</div>' : '<p class="detail-image-note">来源仍待补充。</p>') +
     '</section>' +
-    renderRoleTimeline(role, editions, sources) +
+    renderRoleTimeline(role, editions, sources) +\n    renderRoleRelationships(role, relationData, allRoles, sources) +
     (related.length ? '<section class="related-section"><h2 class="related-heading">关联角色 / RELATED ROLES</h2><div class="related-list">' +
       related.map((item) => '<a class="related-link" href="role.html?id=' + encodeURIComponent(item.id) + '">' + escapeHTML(item.name) + ' ↗</a>').join("") +
     '</div></section>' : '');
@@ -291,14 +329,14 @@ async function init() {
       fetch("data/roles.json"),
       fetch("data/sources.json"),
       fetch("data/role-details.json"),
-      fetch("data/editions.json")
+      fetch("data/editions.json"),\n      fetch("data/role-relationships.json")
     ]);
     if (responses.some((response) => !response.ok)) throw new Error("角色档案读取失败");
     const roles = await responses[0].json();
     const sources = await responses[1].json();
     const details = await responses[2].json();
     const editionData = await responses[3].json();
-    const editions = editionData.editions || [];
+    const editions = editionData.editions || [];\n    const relationData = await responses[4].json();
     const role = roles.find((item) => item.id === id);
     if (role && role.canonicalId) {
       location.replace("role.html?id=" + encodeURIComponent(role.canonicalId));
@@ -308,7 +346,7 @@ async function init() {
       root.innerHTML = '<div class="detail-empty"><h2>没有找到这张角色档案</h2><p>可能是角色编号已更新。</p><a class="detail-back" href="./#catalog">返回角色图鉴 ↗</a></div>';
       return;
     }
-    render(role, details[id] || {}, roles, sources, editions);
+    render(role, details[id] || {}, roles, sources, editions, relationData);
   } catch (error) {
     root.innerHTML = '<div class="detail-empty"><h2>角色档案暂时无法加载</h2><p>请刷新页面，或返回角色图鉴重试。</p><a class="detail-back" href="./#catalog">返回角色图鉴 ↗</a></div>';
     console.error(error);

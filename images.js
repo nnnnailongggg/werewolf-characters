@@ -23,7 +23,9 @@ const mediaLabels = {
   "seller-component-photo":"卖家实拍整盒组件",
   "rulebook-illustration":"规则书插图",
   "rulebook-page-scan":"规则书页面扫描",
-  "gameplay-photo-card-backs":"游戏实拍 / 卡牌背面"
+  "gameplay-photo-card-backs":"游戏实拍 / 卡牌背面",
+  "gameplay-photo-card-faces-partial":"游戏实拍 / 卡牌正面局部",
+  "player-photo-card-spread":"玩家实拍 / 卡牌桌面拼图"
 };
 const authorizedStatuses = new Set(["licensed","permission-granted","user-provided-authorized"]);
 const isOfficial = (source) => String(source.rightsStatus || "").startsWith("official-") ||
@@ -31,6 +33,7 @@ const isOfficial = (source) => String(source.rightsStatus || "").startsWith("off
 function rightsInfo(source) {
   const status = String(source.rightsStatus || "unknown");
   if (status === "bgg-no-rights-reserved-photo-underlying-art-unverified") return {key:"unverified",label:"照片标注 No Rights Reserved · 卡面待核验",detail:"BGG的No Rights Reserved是上传者对其上传内容的权利声明；但上传者是否拥有卡面插画权利仍需核实。本站暂只保留来源链接。"};
+  if (source.id === "commons-game-cards-photo" && status === "cc-by-sa-4.0") return {key:"open-license",label:"CC BY-SA 4.0 · 照片许可可核验",detail:"摄影者Paterm将照片以CC BY-SA 4.0发布；复用照片须署名并遵守相同方式共享。照片中的卡面插画权利未单独核验，不得拆分为角色卡图。"};
   if (authorizedStatuses.has(status)) return {key:"approved",label:"已确认授权",detail:"已记录明确授权状态；展示前仍需核对授权范围与署名要求。"};
   if (status.startsWith("official-")) return {key:"official",label:"官方规则与产品资料",detail:"用于核对角色、版本或规则；官方来源不等于图片素材可自由转载。"};
   if (status === "third-party-hosted-official-rulebook") return {key:"official",label:"第三方托管官方规则书",detail:"内容仍属于官方规则书素材，不因第三方托管而变成开放素材。"};

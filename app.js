@@ -17,9 +17,9 @@ const roleDetailText = (role) => {
   const detail = roleDetails[role.id] || {};
   return [role.name, (role.aliases || []).join(" "), role.english, role.summary, role.notes,
     detail.overview, detail.mechanism, detail.timing, detail.limits,
-    detail.winCondition, detail.versionNotes].filter(Boolean).join(" ").toLowerCase();
+    detail.winCondition, detail.versionNotes, role.originLabel, role.originNote, role.sourcePackClaim].filter(Boolean).join(" ").toLowerCase();
 };
-const roleSourceText = (role) => (role.sourceGroup || "") + " " + (role.sourcePack || "");
+const roleSourceText = (role) => (role.sourceGroup || "") + " " + (role.originLabel || role.sourcePack || "");
 const catalogRoles = () => roles.filter((role) => !role.canonicalId);
 const factionLabel = (value = "") => value.replace("阵营", "").replace("特殊/", "");
 const statusLabel = (value = "") => {
@@ -87,7 +87,7 @@ function createCard(role, index) {
   const article = document.createElement("article");
   article.className = "role-card";
   const sourceName = role.sourceGroup || "来源待整理";
-  const packName = role.sourcePack || "版本待核验";
+  const packName = role.originLabel || role.sourcePack || "版本待核验";
   const status = role.status || "待核验";
   const isSaved = saved.has(role.id);
   article.innerHTML =
@@ -201,8 +201,11 @@ function renderStats() {
 function renderVersions() {
   const select = $("#version");
   const versions = [...new Set(catalogRoles().map((role) => role.sourcePack).filter(Boolean))].sort((a, b) => a.localeCompare(b, "zh-CN"));
-  select.innerHTML = '<option value="all">全部版本</option>' + versions.map((version) =>
-    '<option value="' + escapeHTML(version) + '">' + escapeHTML(version) + '</option>').join("");
+  select.innerHTML = '<option value="all">全部版本</option>' + versions.map((version) => {
+    const representative = catalogRoles().find((role) => role.sourcePack === version && role.originLabel);
+    const label = representative ? representative.originLabel : version;
+    return '<option value="' + escapeHTML(version) + '">' + escapeHTML(label) + '</option>';
+  }).join("");
 }
 
 function renderSources() {

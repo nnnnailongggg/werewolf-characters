@@ -2698,14 +2698,14 @@
     "faction": "可变",
     "kind": "角色",
     "summary": "复制其他角色的身份或能力。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；具体板型与结算差异待核验",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "第二夜复制角色、第三夜使用技能并跟随目标胜利的社区版本；与变脸者的临时技能借用机制不同。",
+    "confidence": "中低"
   },
   {
     "id": "role102-102",
@@ -2782,14 +2782,15 @@
     "faction": "村民",
     "kind": "角色",
     "summary": "被袭击后可能延迟死亡或需要重复伤害。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；具体板型与结算差异待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "langrensha-roles-2021"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "猪的狼刀延迟、哼叫、连续袭击及死亡后右侧村民连带效果均来自社区规则；其他伤害类型待核验。",
+    "confidence": "中低"
   },
   {
     "id": "role106-106",
@@ -2800,17 +2801,18 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "村民/特殊",
+    "faction": "村民/神职",
     "kind": "角色",
     "summary": "通过押注玩家阵营决定自身与目标的生死。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；具体板型与结算差异待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "langrensha-roles-2021"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "赌徒有一次性押注版，也有从第二夜起可重复发动的社区变体；不要自动并入其他平台猎魔人。",
+    "confidence": "中低"
   },
   {
     "id": "role107-107",
@@ -2863,18 +2865,19 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "村民",
+    "faction": "可变",
     "kind": "角色",
     "summary": "死亡时可能对攻击者或投票者造成反伤。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；具体板型与结算差异待核验",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "downjoy-lrsgf-database"
+      "downjoy-lrsgf-database",
+      "langrensha-roles-2021"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "炸弹人存在狼刀随机炸狼、投票炸所有投票者及第三方投票获胜等不同版本。",
+    "confidence": "中低"
   },
   {
     "id": "role110-110",
@@ -2888,14 +2891,15 @@
     "faction": "第三方",
     "kind": "角色",
     "summary": "建立情侣及证婚人关系，组成独立阵营。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；具体板型与结算差异待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "langrensha-roles-2021"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "鬼魂新娘的情侣、证婚人及后续杀人权属于特定第三方板型，其他版本未必包含相同流程。",
+    "confidence": "中低"
   },
   {
     "id": "role111-111",
@@ -2909,14 +2913,15 @@
     "faction": "狼人",
     "kind": "角色",
     "summary": "夜间恐惧目标，使其当夜技能失效。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；具体板型与结算差异待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "langrensha-roles-2021"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "梦魇的恐惧时点、恐惧到狼人后的狼刀结算需按具体板型核验。",
+    "confidence": "中低"
   },
   {
     "id": "role112-112",
@@ -2927,17 +2932,18 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "狼人/特殊",
+    "faction": "村民/神职",
     "kind": "角色",
     "summary": "夜间指定玩家，使其次日失去投票权。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；具体板型与结算差异待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "langrensha-roles-2021"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "禁票长老限制投票；与禁言长老role92-92不同。",
+    "confidence": "中低"
   },
   {
     "id": "role113-113",
@@ -2951,15 +2957,16 @@
     "faction": "村民",
     "kind": "角色",
     "summary": "对魅惑或伤害具有特殊抗性，可能延迟死亡。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；具体板型与结算差异待核验",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "downjoy-lrsgf-database"
+      "downjoy-lrsgf-database",
+      "langrensha-roles-2021"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "老流氓/老酒鬼被毒或猎枪击中后延迟死亡；次日发言结束或投票结束的结算存在差异。",
+    "confidence": "中低"
   },
   {
     "id": "role114-114",
@@ -2973,14 +2980,15 @@
     "faction": "狼人",
     "kind": "角色",
     "summary": "对部分神职技能具有反制效果。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "status": "社区资料已整理；具体板型与结算差异待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "langrensha-roles-2021"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "恶灵骑士的反伤和夜间免死为社区版本；同验同毒的结算存在来源冲突。",
+    "confidence": "中低"
   },
   {
     "id": "role115-115",

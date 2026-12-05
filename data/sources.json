@@ -770,5 +770,57 @@
     "mediaType": "3x3-role-art-montage",
     "rightsStatus": "official-source-link-only",
     "displayPolicy": "source-link-only"
+  },
+  {
+    "id": "1jour1jeu-pact-rulebook-mirror",
+    "name": "1jour-1jeu：《The Pact》规则书镜像（白狼与公告员插图）",
+    "type": "第三方托管规则书镜像（英文版）",
+    "url": "https://cdn.1j1ju.com/medias/5f/6f/6b-the-werewolves-of-millers-hollow-the-pact-rulebook.pdf",
+    "note": "第三方网站托管的《The Pact》英文规则书镜像。印刷页8展示白狼原版插图；印刷页15说明白狼规则；印刷页23展示Town Crier盾形徽章与鼓图案。它是规则书插图，不是独立实体卡扫描；只提供来源链接，不嵌入或托管。",
+    "mediaType": "rulebook-illustration",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only",
+    "verifiedPages": "8,15,23",
+    "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "1jour1jeu-characters-rulebook-mirror",
+    "name": "1jour-1jeu：《Personnages》规则书镜像（白狼与公告员插图）",
+    "type": "第三方托管规则书镜像（英文版）",
+    "url": "https://cdn.1j1ju.com/medias/14/fc/6d-the-werewolves-of-millers-hollow-characters-rulebook.pdf",
+    "note": "第三方网站托管的《Personnages》英文规则书镜像。第3页目录展示24张卡牌缩略图及两张奖励角色占位，其中包含白狼卡图；印刷页19再次收录白狼；印刷页26展示Town Crier奖励职位徽章。规则书插图并非独立实体卡扫描；只提供来源链接，不嵌入或托管。",
+    "mediaType": "rulebook-illustration",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only",
+    "verifiedPages": "3,19,26",
+    "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "papj-newmoon-rulebook-mirror",
+    "name": "L’Escale à jeux：法文《新月》规则书镜像（公告员徽章）",
+    "type": "第三方收藏者规则书镜像（法文）",
+    "url": "https://www.papj.fr/contentpapj/uploads/2021/05/Regle-du-jeu-Les-loups-Garous.pdf",
+    "note": "第三方桌游收藏者网站托管的法文规则书。PDF第32页（印刷页码23）展示Garde Champêtre盾形徽章与鼓图案及职位说明。它是规则书插图，不是独立实体卡扫描；只提供来源链接，不嵌入或托管。",
+    "mediaType": "rulebook-illustration",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only",
+    "verifiedPages": "32（印刷页23）",
+    "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "royaljouet-personnages-inventory",
+    "name": "Royal Jouet：Personnages扩展组件清单",
+    "type": "第三方零售商商品说明",
+    "url": "https://royaljouet.fr/produit/les-loups-garous-de-thiercelieux-extension-n3/",
+    "note": "零售商商品说明称《Personnages》为24张80×80mm卡牌：15个新角色、白狼、3张基础身份重复卡，以及吉普赛人与公告员两张奖励卡。作为第三方组件清单交叉线索，与出版方规则书24卡目录并列记录；具体印刷批次仍待实物核验。",
+    "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "trictrac-town-crier-video",
+    "name": "Tric Trac TV：《Le Garde Champêtre》角色介绍视频",
+    "type": "第三方桌游媒体角色介绍视频",
+    "url": "https://www.trictrac.tv/video/Le_Garde_Champetre_mais_qu_est_ce_que_donc",
+    "note": "2012年Tric Trac TV发布的公告员角色介绍视频，可用于核对角色设定与早期扩展语境；视频画面尚未逐帧提取实体卡正面，不作为卡面扫描或可复用图片。",
+    "verifiedAt": "2026-12-05"
   }
 ]

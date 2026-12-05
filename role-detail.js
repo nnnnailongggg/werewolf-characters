@@ -131,7 +131,7 @@ function rulebookVerificationPanel(detail, sources) {
   return '<section class="rulebook-verification-panel">' +
     '<div class="rulebook-verification-top"><strong>官方规则书已核验</strong><span>OFFICIAL RULE VERIFIED</span></div>' +
     '<p>' + escapeHTML(audit.note || "已对照对应版本的官方规则书核验。") + '</p>' +
-    '<div class="rulebook-verification-meta"><span>' + escapeHTML(audit.editionId || "") +
+    '<div class="rulebook-verification-meta"><span>' + escapeHTML(audit.editionLabel || audit.editionId || "") +
     (pages ? ' · 印刷页码 ' + escapeHTML(pages) : '') + '</span>' +
     (source ? '<a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">打开官方规则书 ↗</a>' : '') +
     '</div></section>';

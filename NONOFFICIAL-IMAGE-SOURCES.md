@@ -167,3 +167,22 @@
 - 基础版图片库提供Copying allowed、Commercial use allowed、Modification allowed筛选。
 - BGG的No Rights Reserved代表上传者放弃其上传内容的权利，但上传者必须拥有图片或取得许可；原创作品还需要权利人的书面许可。
 - 因此不将“No Rights Reserved”自动解释为原版卡面插画已获得再授权。相关图片逐张识别和许可范围核验仍未完成。
+
+
+## M1.15 基础版九种卡面映射与许可核验（2026-12-05）
+
+### BGG Image 78006：基础版九种卡面设计
+- 来源页：https://boardgamegeek.com/image/78006/the-werewolves-of-millers-hollow
+- 上传者：HappyProle；日期：2005-05-05；原图规格：682×511 px。
+- 图注顺序：Thief、Townsfolk、Werewolf、Sheriff、Fortune Teller、Cupido、Hunter、Little Girl、Witch。
+- 逐项映射到本站：盗贼、村民、狼人、警长、预言家、丘比特、猎人、小女孩、女巫。
+- 警长映射到“公共职位/竞选身份”档案，不作为秘密身份牌计数。
+- 图像页面未显示可核验的开放许可。BGG许可说明指出，未另行选择许可时默认All Rights Reserved；故只保留来源链接，不嵌入或托管。
+
+### BGG No Rights Reserved图片权利边界
+- Image 2497141：https://boardgamegeek.com/image/2497141/the-werewolves-of-millers-hollow-the-pact
+- Image 2497144：https://boardgamegeek.com/image/2497144/the-werewolves-of-millers-hollow-the-pact
+- Image 2497145：https://boardgamegeek.com/image/2497145/the-werewolves-of-millers-hollow-the-pact
+- 三张图片页面标注“No rights reserved”，但图注未说明具体组件内容。
+- BGG许可说明要求上传者仅在拥有内容或获得权利人许可时，才应选择非默认许可。因此上传者的“No Rights Reserved”不能自动证明其拥有照片中卡面插画的权利。
+- 在确认图片内容及底层卡面权利之前，继续只保留来源链接。

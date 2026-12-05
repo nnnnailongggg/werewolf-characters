@@ -38,35 +38,36 @@ function persistSaved() {
   $("#saved-toggle").setAttribute("aria-pressed", String(savedOnly));
 }
 
+function isOfficialImageSource(source = {}) {
+  const combined = [source.id, source.name, source.type, source.mediaType].filter(Boolean).join(" ");
+  return String(source.rightsStatus || "").startsWith("official-") ||
+    /官方|出版方|规则书|rulebook/i.test(combined);
+}
+
+function hasNonOfficialImageReferences(detail) {
+  const ids = detail.imageSourceIds || [];
+  return ids.some((id) => {
+    const source = sources.find((item) => item.id === id);
+    return source && !isOfficialImageSource(source);
+  }) || Boolean(detail.communityImagePage);
+}
+
 function imageMarkup(role) {
   const detail = roleDetails[role.id] || {};
-  const art = detail.cardImage;
-  const hasReferences = (detail.imageSourceIds || []).length > 0 || Boolean(detail.communityImagePage);
-  if (detail.imagePreview) {
-    return '<div class="card-art reference-ready" aria-label="官方原版插图已接入详情页">' +
-      '<span>原版插图</span><small>官方规则书 · 第' + Number(detail.imagePreview.page) + '页<br>点击查看在线预览</small><b>OFFICIAL PDF ↗</b></div>';
-  }
-  if (!art || !art.src) {
-    const label = detail.imageLabel || (hasReferences ? "已找到非官方图源<br>点击详情查看" : "尚未收录");
+  const art = detail.cardImage || null;
+  const source = art && art.sourceId ? sources.find((item) => item.id === art.sourceId) : null;
+  const canDisplay = art && source &&
+    ["licensed", "permission-granted", "user-provided-authorized"].includes(art.rightsStatus) &&
+    !isOfficialImageSource(source);
+  if (!canDisplay) {
+    const label = hasNonOfficialImageReferences(detail)
+      ? "已找到非官方图片线索<br>点击详情查看"
+      : "原版卡图待补";
     return '<div class="card-art missing" aria-label="' + escapeHTML(label.replace(/<br>/g, " ")) + '">' +
       '<span>原版卡图</span><small>' + label + '</small></div>';
   }
-  if (![ "licensed", "permission-granted", "user-provided-authorized" ].includes(art.rightsStatus)) {
-    return '<div class="card-art missing" aria-label="原版卡图来源已找到，站外查看">' +
-      '<span>原版卡图</span><small>原图来源已找到<br>点击详情查看</small></div>';
-  }
-  const rect = art.cropRect;
-  let cropStyle;
-  if (rect && Number(rect.w) > 0 && Number(rect.h) > 0) {
-    cropStyle = 'left:' + (-Number(rect.x || 0) / Number(rect.w) * 100) + '%;top:' +
-      (-Number(rect.y || 0) / Number(rect.h) * 100) + '%;width:' + (100 / Number(rect.w)) +
-      '%;height:' + (100 / Number(rect.h)) + '%';
-  } else {
-    cropStyle = 'left:' + (-(Number(art.cropX) || 0) * 100) + '%;top:' +
-      (-(Number(art.cropY) || 0) * 100) + '%';
-  }
-  return '<div class="card-art" aria-label="' + escapeHTML(role.name) + '原版卡面来源参考">' +
-    '<img src="' + escapeHTML(art.src) + '" alt="' + escapeHTML(role.name) + '原版卡面来源参考" loading="lazy" referrerpolicy="no-referrer" style="' + cropStyle + '"></div>';
+  return '<div class="card-art" aria-label="' + escapeHTML(role.name) + '原版卡面">' +
+    '<img src="' + escapeHTML(art.src) + '" alt="' + escapeHTML(role.name) + '原版卡面" loading="lazy" referrerpolicy="no-referrer"></div>';
 }
 
 function createCard(role, index) {

@@ -85,7 +85,71 @@ function imageView(role, detail, sources) {
     referencePanel;
 }
 
-function render(role, detail, allRoles, sources) {
+const appearanceLabels = {
+ "first-introduction":"首次引入",
+ "historical-rulebook-entry":"历史规则书收录",
+ "cross-edition-reprint":"跨盒装再收录",
+ "new-moon-bonus-card":"《新月》奖励卡",
+ "new-moon-bonus-public-position":"《新月》奖励公开职位",
+ "public-profession-or-marker":"公开职业/标记",
+ "compilation-included":"合集收录",
+ "public-profession-marker-included":"公开职业标记并入合集",
+ "selected-reprint":"精选再收录",
+ "new-role":"周年版新增",
+ "returning-role":"既有角色再收录"
+};
+const componentLabels = {
+ "secret-role-card":"秘密身份卡",
+ "character-component":"角色组件（卡/贴纸）",
+ "character-sticker":"角色贴纸",
+ "historical-role-card":"历史规则书角色",
+ "visible-role-marker":"公开职业标记",
+ "role-card":"角色卡",
+ "bonus-role-card":"奖励角色卡",
+ "bonus-public-position-card":"奖励公开职位卡",
+ "public-position-card":"公开职位",
+ "role-tile":"角色牌块",
+ "role-blazon":"角色徽章"
+};
+function renderRoleTimeline(role, editions, sources) {
+ const entries = (editions || []).flatMap((edition) =>
+  (edition.roleAppearances || []).filter((item) => item.roleId === role.id)
+   .map((appearance) => ({ edition, appearance }))
+ ).sort((a,b) => (a.edition.displayOrder || 999) - (b.edition.displayOrder || 999));
+ if (!entries.length) return "";
+ const firstId = role.millerLineage?.firstAppearanceEditionId;
+ const firstEdition = editions.find((item) => item.id === firstId);
+ const mechanicOrigin = role.millerLineage?.mechanicOriginEditionId
+  ? editions.find((item) => item.id === role.millerLineage.mechanicOriginEditionId)
+  : null;
+ return '<section class="role-timeline"><div class="role-timeline-heading"><h2>版本收录轨迹 <small>EDITION HISTORY</small></h2>' +
+  (firstEdition ? '<p>档案记录的首次归属：<strong>' + escapeHTML(firstEdition.name) + '</strong></p>' : '') +
+  (mechanicOrigin ? '<p>机制/事件体系来源：<strong>' + escapeHTML(mechanicOrigin.name) + '</strong></p>' : '') +
+  '</div><ol class="role-timeline-list">' +
+  entries.map(({edition,appearance}) => {
+   const origin = appearance.originEditionId ? editions.find((item) => item.id === appearance.originEditionId) : null;
+   const dependency = appearance.mechanicOriginEditionId ? editions.find((item) => item.id === appearance.mechanicOriginEditionId) : null;
+   const sourceNames = (appearance.sourceIds || []).slice(0,2).map((id) => sources.find((item) => item.id === id)).filter(Boolean);
+   const meta = [
+    appearanceLabels[appearance.relation] || "版本收录",
+    componentLabels[appearance.componentType] || "组件类型待核验",
+    Number.isInteger(appearance.rulebookPage) ? "规则书第" + appearance.rulebookPage + "页" : ""
+   ].filter(Boolean).join(" · ");
+   const count = Number.isInteger(appearance.cardCount) ? '<b class="timeline-count">×' + appearance.cardCount + '</b>' : "";
+   const originText = origin && origin.id !== edition.id ? '<small>首次归属：' + escapeHTML(origin.name) + '</small>' : "";
+   const dependencyText = dependency ? '<small>依赖体系：' + escapeHTML(dependency.name) + '</small>' : "";
+   const note = appearance.componentNote || "";
+   return '<li><div class="timeline-marker"></div><div class="timeline-entry"><div class="timeline-entry-top"><strong>' +
+    escapeHTML(edition.name) + '</strong><span>' + escapeHTML(edition.year || "年份未核实") + '</span>' + count +
+    '</div><p>' + escapeHTML(meta) + '</p>' + originText + dependencyText +
+    (note ? '<small>' + escapeHTML(note) + '</small>' : '') +
+    (sourceNames.length ? '<div class="timeline-sources">' + sourceNames.map((source) =>
+     '<a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHTML(source.name) + ' ↗</a>'
+    ).join("") + '</div>' : '') + '</div></li>';
+  }).join("") + '</ol></section>';
+}
+
+function render(role, detail, allRoles, sources, editions) {
   const aliases = (role.aliases || []).join("、");
   const art = detail.cardImage || null;
   const sourceIds = [...new Set([...(role.sourceIds || []), ...(detail.sourceIds || []), ...(art ? [art.sourceId] : [])])];
@@ -125,6 +189,7 @@ function render(role, detail, allRoles, sources) {
         '<a class="detail-source-link" href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer"><span>' + escapeHTML(source.name) + '</span><small>' + escapeHTML(source.type || "资料") + ' ↗</small></a>'
       ).join("") + '</div>' : '<p class="detail-image-note">来源仍待补充。</p>') +
     '</section>' +
+    renderRoleTimeline(role, editions, sources) +
     (related.length ? '<section class="related-section"><h2 class="related-heading">关联角色 / RELATED ROLES</h2><div class="related-list">' +
       related.map((item) => '<a class="related-link" href="role.html?id=' + encodeURIComponent(item.id) + '">' + escapeHTML(item.name) + ' ↗</a>').join("") +
     '</div></section>' : '');
@@ -151,12 +216,15 @@ async function init() {
     const responses = await Promise.all([
       fetch("data/roles.json"),
       fetch("data/sources.json"),
-      fetch("data/role-details.json")
+      fetch("data/role-details.json"),
+      fetch("data/editions.json")
     ]);
     if (responses.some((response) => !response.ok)) throw new Error("角色档案读取失败");
     const roles = await responses[0].json();
     const sources = await responses[1].json();
     const details = await responses[2].json();
+    const editionData = await responses[3].json();
+    const editions = editionData.editions || [];
     const role = roles.find((item) => item.id === id);
     if (role && role.canonicalId) {
       location.replace("role.html?id=" + encodeURIComponent(role.canonicalId));
@@ -166,7 +234,7 @@ async function init() {
       root.innerHTML = '<div class="detail-empty"><h2>没有找到这张角色档案</h2><p>可能是角色编号已更新。</p><a class="detail-back" href="./#catalog">返回角色图鉴 ↗</a></div>';
       return;
     }
-    render(role, details[id] || {}, roles, sources);
+    render(role, details[id] || {}, roles, sources, editions);
   } catch (error) {
     root.innerHTML = '<div class="detail-empty"><h2>角色档案暂时无法加载</h2><p>请刷新页面，或返回角色图鉴重试。</p><a class="detail-back" href="./#catalog">返回角色图鉴 ↗</a></div>';
     console.error(error);

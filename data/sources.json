@@ -110,5 +110,43 @@
     "type": "行业媒体",
     "url": "https://gamingtrend.com/news/the-werewolves-of-millers-hollow-celebrates-its-25th-anniversary-with-a-new-edition/",
     "note": "补充周年版新增角色的简短定位；具体技能以正式规则书为准。"
+  },
+  {
+    "id": "asmodee-pact-rulebook",
+    "name": "Asmodee 官方《The Pact》规则书（法文）",
+    "type": "官方原始规则书",
+    "url": "https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2023/07/WerewolvesThePact_FR_Rules.pdf",
+    "note": "用于核对米勒山谷狼人基础版、新月、村庄、特殊身份扩展中的正式规则、角色技能和夜间行动顺序。"
+  },
+  {
+    "id": "playin-base-cards",
+    "name": "Playin：基础版原版卡牌图",
+    "type": "原版卡图来源（零售商产品图）",
+    "url": "https://www.play-in.com/produit/202736-les_loups-garous_de_thiercelieux_-_Edition_2019",
+    "imageUrl": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
+    "note": "页面展示基础版角色卡拼图；网站仅以外链方式显示原版卡面局部，保留来源，卡牌插画版权归原出版方及插画师。"
+  },
+  {
+    "id": "playin-characters-montage-1",
+    "name": "Playin：特殊身份扩展原版卡图（第一组）",
+    "type": "原版卡图来源（零售商产品图）",
+    "url": "https://www.play-in.com/en/produit/298465/les-loups-garous-de-thiercelieux-extension-personnages-2019",
+    "imageUrl": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
+    "note": "展示特殊身份扩展第一组原版卡面拼图；网站通过外链裁切展示，不重绘或改造原画。"
+  },
+  {
+    "id": "playin-characters-montage-2",
+    "name": "Playin：特殊身份扩展原版卡图（第二组）",
+    "type": "原版卡图来源（零售商产品图）",
+    "url": "https://www.play-in.com/fr/produit/298465/les-loups-garous-de-thiercelieux-extension-personnages-2019",
+    "imageUrl": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
+    "note": "展示特殊身份扩展第二组原版卡面拼图；网站通过外链裁切展示，不重绘或改造原画。"
+  },
+  {
+    "id": "tabletopgaming-25",
+    "name": "Tabletop Gaming：25周年版新增角色简介",
+    "type": "行业媒体",
+    "url": "https://www.tabletopgaming.co.uk/news/the-werewolves-of-millers-hollow-25th-anniversary-edition-four-new-roles/",
+    "note": "仅用于核对周年版四个新增角色的公开定位；完整技能仍以正式规则书为准。"
   }
 ]

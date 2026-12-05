@@ -1,0 +1,145 @@
+const $ = (selector) => document.querySelector(selector);
+const escapeHTML = (value = "") => String(value).replace(/[&<>"']/g, (char) => ({
+  "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+}[char]));
+const safeUrl = (value = "") => /^https?:\/\//i.test(String(value)) ? String(value) : "";
+const mediaLabels = {
+  "group-photo":"角色卡合照 / 拼图",
+  "3x3-role-art-montage":"3×3角色插画拼图",
+  "role-page-image":"社区角色页图片",
+  "role-illustration-catalog":"社区缓存的角色展示图",
+  "role-detail-image-and-text":"第三方角色详情页图片与文字",
+  "community-wiki-index":"玩家维护百科索引",
+  "tournament-video-index":"赛事视频索引",
+  "jcms-role-card-gallery":"京城大师赛社区身份牌图像集",
+  "academic-card-sheet":"学术论文中的卡图拼图",
+  "player-photo-sticker-sheet":"玩家实拍角色贴纸",
+  "role-icons-overview":"角色图标总览",
+  "community-photo":"社区玩家实拍",
+  "player-component-photo":"玩家实拍实体组件",
+  "product-component-image":"商品组件图",
+  "seller-component-photo":"卖家实拍整盒组件",
+  "rulebook-illustration":"规则书插图",
+  "rulebook-page-scan":"规则书页面扫描",
+  "gameplay-photo-card-backs":"游戏实拍 / 卡牌背面"
+};
+const authorizedStatuses = new Set(["licensed","permission-granted","user-provided-authorized"]);
+const isOfficial = (source) => String(source.rightsStatus || "").startsWith("official-") ||
+  source.rightsStatus === "third-party-hosted-official-rulebook";
+function rightsInfo(source) {
+  const status = String(source.rightsStatus || "unknown");
+  if (authorizedStatuses.has(status)) return {key:"approved",label:"已确认授权",detail:"已记录明确授权状态；展示前仍需核对授权范围与署名要求。"};
+  if (status.startsWith("official-")) return {key:"official",label:"官方规则与产品资料",detail:"用于核对角色、版本或规则；官方来源不等于图片素材可自由转载。"};
+  if (status === "third-party-hosted-official-rulebook") return {key:"official",label:"第三方托管官方规则书",detail:"内容仍属于官方规则书素材，不因第三方托管而变成开放素材。"};
+  if (status.startsWith("cc-")) return {key:"open-license",label:"开放许可待逐项核验",detail:"需核对许可是否覆盖该图像、署名信息及相同方式共享等条件。"};
+  if (status.startsWith("unverified")) return {key:"unverified",label:"授权待核验",detail:"来源页面可访问，但图片的权利人或公开展示许可尚未确认。"};
+  if (status === "unknown") return {key:"unverified",label:"使用许可未知",detail:"没有足够资料判断是否可以公开展示。"};
+  if (status === "all-rights-reserved") return {key:"link-only",label:"保留所有权利 · 仅外链",detail:"来源明确保留权利，本站不复制或托管。"};
+  if (status === "link-only") return {key:"link-only",label:"仅外链",detail:"只保留来源入口，不在本站直接展示图片。"};
+  if (source.displayPolicy === "source-link-only") return {key:"link-only",label:"仅外链",detail:"当前展示策略为只链接原始来源。"};
+  return {key:"unverified",label:"授权状态待核验",detail:"需进一步确认图片权利和使用范围。"};
+}
+function visualSource(source) {
+  return Boolean(source.mediaType || source.imageUrl || source.displayPolicy);
+}
+function buildInventory(roles, details, sources) {
+  const bySource = new Map(sources.filter(visualSource).map(source => [source.id, {...source, linkedRoles:[]}]));
+  for (const role of roles) {
+    const detail = details[role.id] || {};
+    const ids = new Set([...(role.sourceIds || []), ...(detail.imageSourceIds || []), ...(detail.cardImage && detail.cardImage.sourceId ? [detail.cardImage.sourceId] : [])]);
+    for (const id of ids) {
+      const source = bySource.get(id);
+      if (source && !source.linkedRoles.some(item => item.id === role.id)) {
+        source.linkedRoles.push({id:role.id,name:role.name,pack:role.sourcePack || "版本待核验",group:role.sourceGroup || "来源待整理"});
+      }
+    }
+  }
+  return [...bySource.values()].sort((a,b) => b.linkedRoles.length-a.linkedRoles.length || a.name.localeCompare(b.name,"zh-CN"));
+}
+function renderStats(inventory, roles, details) {
+  const linkedRoleIds = new Set(inventory.flatMap(source => source.linkedRoles.map(role => role.id)));
+  const candidates = Object.values(details).filter(detail => Boolean(detail.cardImage));
+  const approved = candidates.filter(detail => detail.cardImage &&
+    authorizedStatuses.has(detail.cardImage.rightsStatus) &&
+    !isOfficial(inventory.find(source => source.id === detail.cardImage.sourceId) || {}));
+  $("#stat-image-sources").textContent = inventory.length;
+  $("#stat-image-roles").textContent = linkedRoleIds.size;
+  $("#stat-card-candidates").textContent = candidates.length;
+  $("#stat-approved-images").textContent = approved.length;
+}
+function roleLinksMarkup(source) {
+  const roles = [...source.linkedRoles].sort((a,b) => a.name.localeCompare(b.name,"zh-CN") || a.pack.localeCompare(b.pack,"zh-CN"));
+  if (!roles.length) return '<p class="image-no-roles">尚未关联具体角色档案</p>';
+  return '<details class="image-role-list"><summary>查看关联角色 · ' + roles.length + ' 条</summary><ul>' +
+    roles.map(role => '<li><a href="role.html?id=' + encodeURIComponent(role.id) + '">' + escapeHTML(role.name) + ' · ' + escapeHTML(role.pack) + '</a></li>').join("") +
+    '</ul></details>';
+}
+function sourceCardMarkup(source, index) {
+  const rights = rightsInfo(source);
+  const pageUrl = safeUrl(source.url);
+  const imageUrl = safeUrl(source.imageUrl);
+  const media = mediaLabels[source.mediaType] || source.mediaType || source.type || "视觉资料";
+  const roleGroups = new Set(source.linkedRoles.map(role => role.group));
+  const author = source.author || source.uploader || "未注明";
+  const license = source.license || source.rightsStatus || "未提供";
+  const description = source.note || "暂无补充说明。";
+  return '<article class="image-source-card" data-rights="' + rights.key + '">' +
+    '<div class="image-card-top"><span class="image-ref-number">REFERENCE / ' + String(index+1).padStart(2,"0") + '</span><span class="image-rights-pill ' + rights.key + '">' + escapeHTML(rights.label) + '</span></div>' +
+    '<h3>' + escapeHTML(source.name) + '</h3>' +
+    '<p>' + escapeHTML(description) + '</p>' +
+    '<div class="image-source-meta">' +
+      '<div><span>MEDIA TYPE</span><strong>' + escapeHTML(media) + '</strong></div>' +
+      '<div><span>LINKED ROLES</span><strong>' + source.linkedRoles.length + ' 条 · ' + roleGroups.size + ' 个体系</strong></div>' +
+      '<div><span>AUTHOR / UPLOADER</span><strong>' + escapeHTML(author) + '</strong></div>' +
+      '<div><span>RIGHTS / LICENSE</span><strong>' + escapeHTML(license) + '</strong></div>' +
+    '</div>' +
+    '<p class="image-rights-explain">' + escapeHTML(rights.detail) + '</p>' +
+    '<div class="image-source-actions">' +
+      (pageUrl ? '<a href="' + escapeHTML(pageUrl) + '" target="_blank" rel="noopener noreferrer">打开来源页面 ↗</a>' : '') +
+      (imageUrl ? '<a href="' + escapeHTML(imageUrl) + '" target="_blank" rel="noopener noreferrer">站外查看图片 ↗</a>' : '') +
+    '</div>' +
+    roleLinksMarkup(source) +
+    '</article>';
+}
+let inventory = [];
+let activeFilter = "all";
+function render() {
+  const query = $("#image-search").value.trim().toLowerCase();
+  const filtered = inventory.filter(source => {
+    const rights = rightsInfo(source);
+    if (activeFilter !== "all" && rights.key !== activeFilter) return false;
+    if (!query) return true;
+    const linked = source.linkedRoles.map(role => [role.name,role.pack,role.group].join(" ")).join(" ");
+    return [source.name,source.type,source.mediaType,source.note,source.author,source.uploader,source.license,source.rightsStatus,linked].filter(Boolean).join(" ").toLowerCase().includes(query);
+  });
+  $("#image-source-grid").innerHTML = filtered.map(source => sourceCardMarkup(source, inventory.indexOf(source))).join("");
+  $("#image-empty").hidden = filtered.length !== 0;
+  $("#image-result-count").textContent = "显示 " + filtered.length + " / " + inventory.length + " 组来源";
+}
+async function init() {
+  try {
+    const responses = await Promise.all([
+      fetch("data/roles.json"),
+      fetch("data/sources.json"),
+      fetch("data/role-details.json")
+    ]);
+    if (responses.some(response => !response.ok)) throw new Error("图片资源数据读取失败");
+    const [roles,sources,details] = await Promise.all(responses.map(response => response.json()));
+    inventory = buildInventory(roles,details,sources);
+    renderStats(inventory,roles,details);
+    render();
+  } catch (error) {
+    $("#image-result-count").textContent = "图片来源数据加载失败，请刷新页面重试。";
+    $("#image-source-grid").innerHTML = "";
+    console.error(error);
+  }
+}
+$("#image-search").addEventListener("input",render);
+document.querySelectorAll("[data-image-filter]").forEach(button => {
+  button.addEventListener("click",() => {
+    activeFilter = button.dataset.imageFilter;
+    document.querySelectorAll("[data-image-filter]").forEach(item => item.classList.toggle("active",item===button));
+    render();
+  });
+});
+init();

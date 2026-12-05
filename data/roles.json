@@ -3810,7 +3810,8 @@
     "status": "玩家整理记录了幻象替死版本；非官方规则书核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "read01-werewolf-boards-illusionist"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -3976,7 +3977,8 @@
       "bilibili-roles",
       "werewolf-community",
       "jingcheng-guide",
-      "melbourne-masters-role-catalog"
+      "melbourne-masters-role-catalog",
+      "jcms-standalone-bet-board-video"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",

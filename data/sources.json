@@ -160,21 +160,25 @@
     "name": "Zygomatic 官方：米勒山谷狼人基础版产品页",
     "type": "官方出版方产品页与规则书",
     "url": "https://www.zygomatic-games.com/fr/game/les-loups-garous-de-thiercelieux/",
-    "note": "官方产品页确认基础版包含24张角色牌和1本规则书，并提供法文规则下载。基础版角色机制以对应版本规则书为准。"
+    "note": "Zygomatic官方基础版产品页列出24张角色牌和1本规则书；原版规则书将24张物料细分为13张普通村民、4张狼人、6张特殊角色和1张队长标记。",
+    "verifiedAt": "2026-12-05"
   },
   {
     "id": "zygomatic-25-official",
     "name": "Zygomatic 官方：米勒山谷狼人25周年版产品页",
     "type": "官方出版方产品页",
     "url": "https://www.zygomatic-games.com/fr/game/les-loups-garous-de-thiercelieux-edition-25-ans/",
-    "note": "官方确认25周年版包含28个角色标记、4个新角色、4个新场景及1本规则书。"
+    "note": "官方产品页确认25周年特别版有28枚角色徽章、4个新角色、4个场景及1本规则书；28是徽章总数，不是28种新角色。",
+    "verifiedAt": "2026-12-05"
   },
   {
     "id": "zygomatic-25-rulebook",
     "name": "Zygomatic 官方：25周年版法文完整规则书",
     "type": "官方原始规则书 PDF",
     "url": "https://cdn.svc.asmodee.net/production-zygomatic/uploads/2026/11/LGSE05ENFR_RULES_FR_20260421_compressed.pdf",
-    "note": "官方产品页链接的法文规则书。用于核对木偶师、智慧猴、巨人、强大的狼母等25周年版角色的技能机制、触发时机、限制及夜间行动顺序。"
+    "note": "官方25周年版法文规则书。第1页物料表列出28枚角色徽章及角色分布；第4—9页列出角色规则；第10—14页为四个场景；第15—16页有夜间顺序和结算说明。用于核验17种角色类型、28枚徽章及四个新角色。",
+    "verifiedAt": "2026-12-05",
+    "verifiedPages": "1,4-9,10-14,15-16"
   },
   {
     "id": "zygomatic-content-rights",
@@ -330,7 +334,8 @@
     "name": "Asmodee France：《Le Village》官方产品页",
     "type": "官方产品资料（规则与组件数量交叉核对）",
     "url": "https://www.asmodee.fr/product/loups-garous-les-le-village-ext/",
-    "note": "官方页面说明《村庄》扩展引入建筑与职业，并将乌鸦、纵火狂列为两个新增特殊角色；产品页列出14张建筑卡、9种角色标记和2个特殊角色。该页用于核对版本说明，不作为用户要求的非官方图片来源。"
+    "note": "Asmodee France官方产品页列出14张建筑卡、9枚角色标记和2个新增特殊角色；Zygomatic当前产品页另列29枚可见角色标记、2张角色贴纸和2枚额外标记。不同官方页面的组件清单分别记录，不强行统一。",
+    "verifiedAt": "2026-12-05"
   },
   {
     "id": "jeuxavolonte-village-rulebook",
@@ -410,7 +415,7 @@
     "name": "Asmodee France：《Personnages》官方产品页",
     "type": "官方出版方产品页",
     "url": "https://www.asmodee.fr/product/loups-garous-personnages-ext/",
-    "note": "官方当前产品页明确标注16个新增隐藏身份、22张角色卡；并说明《新月》拥有者可获得2张奖励角色卡。此处用于记录当前商品页口径，不与《盟约》2014年规则书的17个新角色/24张卡统计强行合并。",
+    "note": "Asmodee France官方产品页称16个新增隐藏身份、22张角色卡，并另说明有2张《新月》奖励角色卡；Zygomatic当前产品页将组件概述为24张角色牌。该差异按来源保留。",
     "verifiedAt": "2026-12-05"
   },
   {
@@ -427,7 +432,7 @@
     "name": "Asmodee France：《Nouvelle Lune》官方产品页",
     "type": "官方出版方产品页",
     "url": "https://www.asmodee.fr/product/loups-garous-les-nouvelle-lune-ext/",
-    "note": "官方确认《新月》包含36张事件卡、5张角色卡；列出白痴、长老、替罪羊、守卫和吹笛者。",
+    "note": "Asmodee France官方产品页列出36张事件卡、5张角色卡和规则书；Zygomatic当前产品页称5枚角色贴纸，两个官方页面的组件术语分别保留。",
     "verifiedAt": "2026-12-05"
   },
   {
@@ -435,7 +440,7 @@
     "name": "Asmodee France：《Le Pacte》官方产品页",
     "type": "官方出版方产品页（合集）",
     "url": "https://www.asmodee.fr/product/loups-garous-les-le-pacte/",
-    "note": "官方说明《盟约》汇集基础版、新月、村庄与Personnages；产品页列出33种不同角色、47张角色卡、29枚可见角色标记、14栋建筑和36张事件卡。合集内容不作为新增角色重复计数。",
+    "note": "官方产品页说明《Le Pacte》整合基础版、新月、村庄与Personnages；列出33种不同角色、47张角色卡、29枚可见角色标记、36张事件卡、14栋建筑和2个收纳袋。",
     "verifiedAt": "2026-12-05"
   },
   {
@@ -489,5 +494,29 @@
     "note": "Asmodee官方CDN商品图，盒背列出Best Of角色清单，并标注盒装内容为1本规则、28张卡、1枚勋章和1条绳带。用于与法文规则书第3页的角色组成表交叉核对。本站只链接来源，不复制或托管。",
     "verifiedAt": "2026-12-05",
     "rightsStatus": "official-source-link-only"
+  },
+  {
+    "id": "zygomatic-newmoon-official",
+    "name": "Zygomatic 官方：《Nouvelle Lune》产品与组件页",
+    "type": "官方出版方产品页",
+    "url": "https://www.zygomatic-games.com/fr/game/les-loups-garous-de-thiercelieux-nouvelle-lune/",
+    "note": "官方组件清单列出36张事件卡、5枚角色贴纸和1本规则书。与Asmodee France页面使用“5张角色卡”的表述并列保留，不把贴纸/卡片术语差异自行解释。",
+    "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "zygomatic-village-official",
+    "name": "Zygomatic 官方：《Le Village》产品与组件页",
+    "type": "官方出版方产品页",
+    "url": "https://www.zygomatic-games.com/fr/game/les-loups-garous-de-thiercelieux-le-village/",
+    "note": "官方组件清单列出29枚可见角色标记、14张建筑卡、2张角色贴纸、2枚额外标记和1本规则书。当前页面介绍的两个特殊角色为乌鸦和纵火狂；2009版历史规则书另列白狼，须区分历史规则书记录与当前商品组件清单。",
+    "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "zygomatic-personnages-official",
+    "name": "Zygomatic 官方：《Personnages》产品与组件页",
+    "type": "官方出版方产品页",
+    "url": "https://www.zygomatic-games.com/fr/game/les-loups-garous-de-thiercelieux-personnages/",
+    "note": "官方当前产品页列出24张角色牌和1本规则书；角色归属仍以对应规则书及奖励卡说明区分。",
+    "verifiedAt": "2026-12-05"
   }
 ]

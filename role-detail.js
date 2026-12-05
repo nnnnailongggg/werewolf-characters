@@ -12,21 +12,39 @@ function section(title, content, wide = false) {
     '<p>' + escapeHTML(hasContent ? content : '待补充：目前没有足够可靠的原始规则资料，暂不推测。') + '</p></section>';
 }
 
+function imageCropStyle(art) {
+  const rect = art.cropRect;
+  if (rect && Number(rect.w) > 0 && Number(rect.h) > 0) {
+    return 'left:' + (-Number(rect.x || 0) / Number(rect.w) * 100) + '%;top:' +
+      (-Number(rect.y || 0) / Number(rect.h) * 100) + '%;width:' + (100 / Number(rect.w)) +
+      '%;height:' + (100 / Number(rect.h)) + '%';
+  }
+  return 'left:' + (-(Number(art.cropX) || 0) * 100) + '%;top:' +
+    (-(Number(art.cropY) || 0) * 100) + '%';
+}
+
 function imageReferencePanel(detail, sources) {
   const refs = (detail.imageSourceIds || [])
     .map((id) => sources.find((item) => item.id === id))
     .filter(Boolean);
   const links = refs.map((source) => {
-    const rights = source.rightsStatus === "cc-by-sa-4.0" ? "CC BY-SA 4.0" : "展示许可未确认 · 来源外链";
-    return '<a class="image-source-item" href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">' +
-      '<span>' + escapeHTML(source.name) + '</span><small>' + escapeHTML(rights) + ' ↗</small></a>';
+    const rights = source.rightsStatus === "cc-by-sa-4.0"
+      ? "CC BY-SA 4.0 · 按署名与相同方式共享"
+      : "第三方来源 · 展示许可未核验";
+    return '<div class="image-source-item">' +
+      '<span>' + escapeHTML(source.name) + '</span>' +
+      '<small>' + escapeHTML(rights) + '</small>' +
+      '<div class="image-source-actions">' +
+        '<a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">来源页面 ↗</a>' +
+        (source.imageUrl ? '<a href="' + escapeHTML(source.imageUrl) + '" target="_blank" rel="noopener noreferrer">直接打开原图 ↗</a>' : '') +
+      '</div></div>';
   }).join("");
   const rolePage = detail.communityImagePage
-    ? '<a class="image-source-item" href="' + escapeHTML(detail.communityImagePage) + '" target="_blank" rel="noopener noreferrer"><span>查看该角色的非官方社区参考页</span><small>页面内媒体许可需单独核对 ↗</small></a>'
+    ? '<a class="image-source-item" href="' + escapeHTML(detail.communityImagePage) + '" target="_blank" rel="noopener noreferrer"><span>查看该角色的非官方社区参考页</span><small>页面内图片许可需单独核对 ↗</small></a>'
     : "";
   if (!links && !rolePage) return "";
-  return '<section class="image-reference-panel"><h3>非官方图片来源线索 <small>IMAGE REFERENCES</small></h3>' +
-    '<p>以下页面可用于核对原版卡面外观。当前仅提供来源链接；未确认图片许可的素材不会被本站复制、托管或直接展示。</p>' +
+  return '<section class="image-reference-panel"><h3>原版图片来源 <small>IMAGE REFERENCES</small></h3>' +
+    '<p>以下是非官方社区、玩家实拍或第三方零售商的原版图像线索。本站只提供站外来源页和原图链接，不下载、不托管未获许可的图片。</p>' +
     '<div class="image-source-list">' + links + rolePage + '</div></section>';
 }
 
@@ -34,27 +52,21 @@ function imageView(role, detail, sources) {
   const art = detail.cardImage;
   const referencePanel = imageReferencePanel(detail, sources);
   if (!art || !art.src) {
-    const hasRefs = Boolean(referencePanel);
-    return '<div class="detail-art missing"><strong>原版卡图待实装</strong><small>' +
-      (hasRefs ? '已找到非官方图片来源线索' : 'ORIGINAL CARD IMAGE PENDING') + '</small></div>' +
-      '<p class="detail-image-note">' +
-      (hasRefs
-        ? '已找到玩家社区、桌游媒体和零售商提供的原版卡图线索，但这些页面没有明确授予本站公开展示权，因此目前以外链方式供核对。'
-        : '尚未找到可核验的原版卡图。本站不会用 AI 绘图或自制卡面冒充原版。') +
-      '</p>' + referencePanel;
+    const title = detail.imageLabel || (referencePanel ? "原版图像来源已找到" : "原版卡图待补");
+    return '<div class="detail-art missing"><strong>' + escapeHTML(title) + '</strong><small>ORIGINAL IMAGE REFERENCE</small></div>' +
+      '<p class="detail-image-note">' + escapeHTML(detail.imageNote || '尚未找到可核验的原版卡图。本站不会用 AI 绘图或自制卡面冒充原版。') + '</p>' +
+      referencePanel;
   }
   if (!["licensed", "permission-granted", "user-provided-authorized"].includes(art.rightsStatus)) {
     const source = sources.find((item) => item.id === art.sourceId);
-    return '<div class="detail-art missing"><strong>原版卡图来源已找到</strong><small>公开展示授权待确认</small></div>' +
-      '<p class="detail-image-note">已登记原版卡图出处；因公开展示授权尚未确认，本站暂不直接嵌入图片。' +
-      (source ? ' <a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">前往来源页面查看原图 ↗</a>' : '') +
+    return '<div class="detail-art missing"><strong>原版卡面来源已找到</strong><small>站外查看原图</small></div>' +
+      '<p class="detail-image-note">' + escapeHTML(detail.imageNote || art.credit || '图片保留在第三方来源网站，本站不复制或托管。') +
+      (source ? ' <a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">前往来源页面 ↗</a>' : '') +
       '</p>' + referencePanel;
   }
-  const left = -(Number(art.cropX) || 0) * 100;
-  const top = -(Number(art.cropY) || 0) * 100;
   const source = sources.find((item) => item.id === art.sourceId);
   return '<a class="detail-art" href="' + escapeHTML(art.src) + '" target="_blank" rel="noopener noreferrer" aria-label="打开原图">' +
-    '<img src="' + escapeHTML(art.src) + '" alt="' + escapeHTML(role.name) + '原版卡面" referrerpolicy="no-referrer" style="left:' + left + '%;top:' + top + '%"></a>' +
+    '<img src="' + escapeHTML(art.src) + '" alt="' + escapeHTML(role.name) + '原版卡面" referrerpolicy="no-referrer" style="' + imageCropStyle(art) + '"></a>' +
     '<p class="detail-image-note">' + escapeHTML(art.credit || '原版卡面图，版权归原权利人。') +
     (source ? ' <a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">查看图片来源 ↗</a>' : '') + '</p>' +
     referencePanel;

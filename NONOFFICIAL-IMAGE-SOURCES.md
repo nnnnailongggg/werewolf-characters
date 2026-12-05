@@ -240,3 +240,24 @@
 - 《Personnages》主角色映射按现有角色谱系处理为15个首次引入主角色+白狼跨盒装再收录；另有吉普赛人与公告员两张《新月》奖励卡/职位。
 - Asmodee France当前商品页称16个新增隐藏身份、22张角色卡并另说明2张奖励卡；Asmodee美国商品页称24张卡和16个新角色。该统计差异保留，不自行统一。
 - 公告员为公开附加职位，不计入秘密身份；白狼首次归属仍为《村庄》，不重复计数。
+
+
+## M1.18 白狼与公告员专项图像线索（2026-12-05）
+
+### 白狼（White Werewolf）
+- 《村庄》2009规则书镜像：https://www.jeuxavolonte.asso.fr/regles/les_loups_garous_de_thiercelieux_le_village.pdf#page=8 ，第8页展示白狼首次归属版本的原版插图。
+- 《The Pact》规则书镜像：https://cdn.1j1ju.com/medias/5f/6f/6b-the-werewolves-of-millers-hollow-the-pact-rulebook.pdf#page=8 ，印刷第8页展示白狼图案，印刷第15页说明规则。
+- 《Personnages》规则书镜像：https://cdn.1j1ju.com/medias/14/fc/6d-the-werewolves-of-millers-hollow-characters-rulebook.pdf#page=19 ，第3页24卡目录中可见白狼卡图，印刷第19页再次介绍。
+- BGG玩家合照（All Cards）：https://boardgamegeek.com/image/3644270/the-werewolves-of-millers-hollow-the-village ，Robert Aehnelt于2017-07-19上传，1200×789，页面标注© All rights reserved；白狼卡是否能清晰独立辨认待核。
+- Okkazeo整盒实拍：https://www.okkazeo.com/annonces/1394595/les-loups-garous-de-thiercelieux-le-village ，整盒组件实拍，白狼单卡是否可辨认待核。
+
+### 公告员（Town Crier / Garde Champêtre）
+- 《Personnages》规则书镜像：https://cdn.1j1ju.com/medias/14/fc/6d-the-werewolves-of-millers-hollow-characters-rulebook.pdf#page=26 ，印刷第26页展示盾形徽章与鼓图案。
+- 《The Pact》规则书镜像：https://cdn.1j1ju.com/medias/5f/6f/6b-the-werewolves-of-millers-hollow-the-pact-rulebook.pdf#page=23 ，印刷第23页展示同一徽章。
+- 法文《新月》规则书镜像：https://www.papj.fr/contentpapj/uploads/2021/05/Regle-du-jeu-Les-loups-Garous.pdf#page=32 ，PDF第32页（印刷第23页）展示Garde Champêtre徽章。
+- Tric Trac TV角色介绍：https://www.trictrac.tv/video/Le_Garde_Champetre_mais_qu_est_ce_que_donc ，用于核对角色设定；没有提取为实体卡扫描。
+
+### 使用与授权说明
+- 上述规则书页面提供的是原版角色插图/徽章，不是单张实体卡正面扫描。
+- BGG照片保留所有权利；Okkazeo照片公开展示许可未确认。
+- 本站只提供来源页链接，不下载、热链、托管或重绘这些图像。

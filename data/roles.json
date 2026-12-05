@@ -3,7 +3,9 @@
     "id": "role1-1",
     "name": "村民",
     "aliases": [
-      "Simple Villager"
+      "Simple Villager",
+      "Les Villageois",
+      "Simple Villageois"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "基础版",
@@ -24,7 +26,9 @@
     "id": "role2-2",
     "name": "狼人",
     "aliases": [
-      "Werewolf"
+      "Werewolf",
+      "Les Loups-Garous",
+      "Loup-Garou"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "基础版",
@@ -45,7 +49,8 @@
     "id": "role3-3",
     "name": "预言家",
     "aliases": [
-      "Seer"
+      "Seer",
+      "La Voyante"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "基础版",
@@ -66,7 +71,8 @@
     "id": "role4-4",
     "name": "女巫",
     "aliases": [
-      "Witch"
+      "Witch",
+      "La Sorcière"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "基础版",
@@ -87,7 +93,8 @@
     "id": "role5-5",
     "name": "猎人",
     "aliases": [
-      "Hunter"
+      "Hunter",
+      "Le Chasseur"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "基础版",
@@ -108,7 +115,8 @@
     "id": "role6-6",
     "name": "爱神／丘比特",
     "aliases": [
-      "Cupid"
+      "Cupid",
+      "Cupidon"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "基础版",
@@ -150,7 +158,8 @@
     "id": "role8-8",
     "name": "小女孩",
     "aliases": [
-      "Little Girl"
+      "Little Girl",
+      "La Petite Fille"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "基础版",
@@ -258,7 +267,8 @@
     "id": "role13-13",
     "name": "长老",
     "aliases": [
-      "Elder"
+      "Elder",
+      "L'Ancien"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "新月扩展",
@@ -280,7 +290,8 @@
     "id": "role14-14",
     "name": "吹笛者",
     "aliases": [
-      "Piper"
+      "Piper",
+      "Le Joueur de Flûte"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "新月扩展",
@@ -352,7 +363,8 @@
       "White Werewolf",
       "White Wolf",
       "Loup-Garou blanc",
-      "白狼人"
+      "白狼人",
+      "Le Loup-Garou Blanc"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "村庄扩展/特殊角色",
@@ -565,7 +577,8 @@
     "id": "role26-26",
     "name": "两姐妹",
     "aliases": [
-      "Two Sisters"
+      "Two Sisters",
+      "Les Deux Sœurs"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "特殊身份扩展/角色扩展",
@@ -615,7 +628,8 @@
     "id": "role28-28",
     "name": "天使",
     "aliases": [
-      "Angel"
+      "Angel",
+      "L'Ange"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "特殊身份扩展/角色扩展",
@@ -665,7 +679,8 @@
     "id": "role30-30",
     "name": "锈剑骑士",
     "aliases": [
-      "Knight with the Rusty Sword"
+      "Knight with the Rusty Sword",
+      "Le Chevalier à l'Épée Rouillée"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "特殊身份扩展/角色扩展",
@@ -690,7 +705,8 @@
     "id": "role31-31",
     "name": "狐狸",
     "aliases": [
-      "Fox"
+      "Fox",
+      "Le Renard"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "特殊身份扩展/角色扩展",
@@ -715,7 +731,8 @@
     "id": "role32-32",
     "name": "驯熊人",
     "aliases": [
-      "Bear Tamer"
+      "Bear Tamer",
+      "Le Montreur d'Ours"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "特殊身份扩展/角色扩展",
@@ -815,7 +832,8 @@
     "id": "role36-36",
     "name": "野孩子",
     "aliases": [
-      "Wild Child"
+      "Wild Child",
+      "L'Enfant Sauvage"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "特殊身份扩展/角色扩展",
@@ -840,7 +858,8 @@
     "id": "role37-37",
     "name": "狼犬／狼狗",
     "aliases": [
-      "Wolf Hound"
+      "Wolf Hound",
+      "Le Chien-Loup"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "特殊身份扩展/角色扩展",
@@ -865,7 +884,9 @@
     "id": "role38-38",
     "name": "大野狼",
     "aliases": [
-      "Big Bad Wolf"
+      "Big Bad Wolf",
+      "Le Grand-Méchant-Loup",
+      "Grand Méchant Loup"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "特殊身份扩展/角色扩展",
@@ -890,7 +911,9 @@
     "id": "role39-39",
     "name": "狼教父／受诅咒的狼教父",
     "aliases": [
-      "Cursed Wolf-Father"
+      "Cursed Wolf-Father",
+      "L'Infect Père des Loups",
+      "Infect Father of the Wolves"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "特殊身份扩展/角色扩展",

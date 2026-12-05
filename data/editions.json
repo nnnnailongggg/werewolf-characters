@@ -332,10 +332,30 @@
       "type": "精选合集",
       "category": "compilation",
       "summary": "从基础版和扩展中精选经典身份，适合单独游玩；不构成新的独立扩展角色集合。",
-      "roleIds": [],
+      "roleIds": [
+        "role2-2",
+        "role39-39",
+        "role38-38",
+        "role1-1",
+        "role6-6",
+        "role3-3",
+        "role26-26",
+        "role8-8",
+        "role31-31",
+        "role30-30",
+        "role13-13",
+        "role4-4",
+        "role32-32",
+        "role5-5",
+        "role36-36",
+        "role37-37",
+        "role17-17",
+        "role14-14",
+        "role28-28"
+      ],
       "claims": [
         {
-          "label": "Asmodee France产品页",
+          "label": "Asmodee France官方产品页",
           "value": "28张卡、19种不同角色、队长勋章",
           "sourceIds": [
             "asmodee-fr-bestof"
@@ -347,13 +367,100 @@
           "sourceIds": [
             "zygomatic-bestof-official"
           ]
+        },
+        {
+          "label": "法文规则书第3页（第三方镜像）",
+          "value": "列出19种角色；按逐项数量合计28张角色牌；另提及1张自定义空白卡，是否计入28张总数未明确",
+          "sourceIds": [
+            "playin-bestof-rulebook-mirror"
+          ]
+        },
+        {
+          "label": "Asmodee官方商品组件图",
+          "value": "可核对Best Of版角色徽章组件外形；为整套组件合照，非19张独立卡面",
+          "sourceIds": [
+            "asmodee-bestof-components",
+            "asmodee-bestof-box-back"
+          ]
         }
       ],
       "sourceIds": [
         "asmodee-fr-bestof",
-        "zygomatic-bestof-official"
+        "zygomatic-bestof-official",
+        "playin-bestof-rulebook-mirror",
+        "asmodee-bestof-components",
+        "asmodee-bestof-box-back"
       ],
-      "notes": "当前尚未把19种精选角色逐一映射到角色ID，因此不展示猜测性的角色名单。"
+      "notes": "19种角色已依据《Best Of》法文规则书第3页逐项映射到现有角色ID，分为狼人阵营、村民阵营、模糊阵营和独立角色。角色数量明细合计28张：3张普通狼人、7张普通村民、2张姐妹牌，其余各1张。规则书同页另提及1张自定义空白角色卡，但未说明它是否包含在28张总数内；Asmodee官方盒背图则标注28张卡、1枚勋章和1条绳带，因此本站不把空白卡另加到盒装总卡数。Best Of是精选合集，不构成19种新角色。",
+      "roleGroups": [
+        {
+          "label": "狼人阵营 / Les Loups-Garous",
+          "cardCount": 5,
+          "ids": [
+            "role2-2",
+            "role39-39",
+            "role38-38"
+          ]
+        },
+        {
+          "label": "村民阵营 / Les Villageois",
+          "cardCount": 18,
+          "ids": [
+            "role1-1",
+            "role6-6",
+            "role3-3",
+            "role26-26",
+            "role8-8",
+            "role31-31",
+            "role30-30",
+            "role13-13",
+            "role4-4",
+            "role32-32",
+            "role5-5"
+          ]
+        },
+        {
+          "label": "模糊阵营 / Les Ambigus",
+          "cardCount": 2,
+          "ids": [
+            "role36-36",
+            "role37-37"
+          ]
+        },
+        {
+          "label": "独立角色 / Les Solitaires",
+          "cardCount": 3,
+          "ids": [
+            "role17-17",
+            "role14-14",
+            "role28-28"
+          ]
+        }
+      ],
+      "cardCounts": {
+        "role2-2": 3,
+        "role39-39": 1,
+        "role38-38": 1,
+        "role1-1": 7,
+        "role6-6": 1,
+        "role3-3": 1,
+        "role26-26": 2,
+        "role8-8": 1,
+        "role31-31": 1,
+        "role30-30": 1,
+        "role13-13": 1,
+        "role4-4": 1,
+        "role32-32": 1,
+        "role5-5": 1,
+        "role36-36": 1,
+        "role37-37": 1,
+        "role17-17": 1,
+        "role14-14": 1,
+        "role28-28": 1
+      },
+      "roleCardCount": 28,
+      "distinctRoleCount": 19,
+      "customBlankCardMentioned": 1
     },
     {
       "id": "miller-25th-2026",

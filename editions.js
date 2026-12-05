@@ -6,11 +6,12 @@ let editions = [];
 let roles = [];
 let sources = [];
 
-function roleLink(id) {
+function roleLink(id, cardCount) {
  const role = roles.find((item) => item.id === id);
  if (!role) return "";
  return '<a class="edition-role-link" href="role.html?id=' + encodeURIComponent(id) + '">' +
-   '<span>' + escapeHTML(role.name) + '</span><small>' + escapeHTML(role.kind || "角色") + '</small></a>';
+   '<span>' + escapeHTML(role.name) + '</span><small>' + escapeHTML(role.kind || "角色") + '</small>' +
+   (Number.isInteger(cardCount) ? '<em>×' + cardCount + '</em>' : '') + '</a>';
 }
 function sourceLink(id) {
  const source = sources.find((item) => item.id === id);
@@ -21,9 +22,19 @@ function sourceLink(id) {
 function renderRoleGroups(item) {
  if (!item.roleGroups?.length) return '<div class="edition-unmapped">角色清单尚未逐项映射，暂不展示猜测名单。</div>';
  return item.roleGroups.map((group) =>
-  '<div class="edition-role-group"><strong>' + escapeHTML(group.label) + '</strong><div class="edition-role-list">' +
-  group.ids.map(roleLink).join("") + '</div></div>'
+  '<div class="edition-role-group"><strong>' + escapeHTML(group.label) +
+  (Number.isInteger(group.cardCount) ? '<small>' + group.ids.length + '种角色 · ' + group.cardCount + '张</small>' : '') +
+  '</strong><div class="edition-role-list">' +
+  group.ids.map((id) => roleLink(id, item.cardCounts?.[id])).join("") + '</div></div>'
  ).join("");
+}
+function renderCardComposition(item) {
+ if (!Number.isInteger(item.distinctRoleCount) || !Number.isInteger(item.roleCardCount)) return "";
+ return '<div class="edition-composition">' +
+  '<div><span>不同角色</span><strong>' + item.distinctRoleCount + '<small>种</small></strong></div>' +
+  '<div><span>角色牌数量</span><strong>' + item.roleCardCount + '<small>张</small></strong></div>' +
+  (item.customBlankCardMentioned ? '<p>规则书另提到' + item.customBlankCardMentioned + '张自定义空白角色卡；是否计入盒装28张总数尚未明确。</p>' : '') +
+ '</div>';
 }
 function renderClaims(item) {
  return (item.claims || []).map((claim) =>
@@ -40,6 +51,7 @@ function renderCard(item) {
   '<p class="edition-original">' + escapeHTML(item.originalName || "") + '</p>' +
   '<p class="edition-summary">' + escapeHTML(item.summary) + '</p>' +
   '<div class="edition-claims">' + renderClaims(item) + '</div>' +
+  renderCardComposition(item) +
   '<div class="edition-roles"><strong>角色收录关系</strong>' + renderRoleGroups(item) + '</div>' +
   (included.length ? '<div class="edition-includes"><strong>整合内容</strong><span>' + included.map((ed)=>escapeHTML(ed.name)).join(" + ") + '</span></div>' : '') +
   '<div class="edition-card-notes"><strong>版本说明</strong><p>' + escapeHTML(item.notes || "") + '</p></div>' +

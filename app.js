@@ -33,6 +33,9 @@ function imageMarkup(role) {
   if (!art || !art.src) {
     return '<div class="card-art missing" aria-label="原版卡图待补"><span>原版卡图</span><small>待补</small></div>';
   }
+  if (!["licensed", "permission-granted", "user-provided-authorized"].includes(art.rightsStatus)) {
+    return '<div class="card-art missing" aria-label="原版卡图来源已找到，公开展示授权待确认"><span>原版卡图</span><small>来源已找到 · 授权待确认</small></div>';
+  }
   const left = -(Number(art.cropX) || 0) * 100;
   const top = -(Number(art.cropY) || 0) * 100;
   return '<div class="card-art" aria-label="' + escapeHTML(role.name) + '原版卡面">' +

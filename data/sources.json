@@ -148,5 +148,33 @@
     "type": "行业媒体",
     "url": "https://www.tabletopgaming.co.uk/news/the-werewolves-of-millers-hollow-25th-anniversary-edition-four-new-roles/",
     "note": "仅用于核对周年版四个新增角色的公开定位；完整技能仍以正式规则书为准。"
+  },
+  {
+    "id": "zygomatic-base-official",
+    "name": "Zygomatic 官方：米勒山谷狼人基础版产品页",
+    "type": "官方出版方产品页与规则书",
+    "url": "https://www.zygomatic-games.com/fr/game/les-loups-garous-de-thiercelieux/",
+    "note": "官方产品页确认基础版包含24张角色牌和1本规则书，并提供法文规则下载。基础版角色机制以对应版本规则书为准。"
+  },
+  {
+    "id": "zygomatic-25-official",
+    "name": "Zygomatic 官方：米勒山谷狼人25周年版产品页",
+    "type": "官方出版方产品页",
+    "url": "https://www.zygomatic-games.com/fr/game/les-loups-garous-de-thiercelieux-edition-25-ans/",
+    "note": "官方确认25周年版包含28个角色标记、4个新角色、4个新场景及1本规则书。"
+  },
+  {
+    "id": "zygomatic-25-rulebook",
+    "name": "Zygomatic 官方：25周年版法文完整规则书",
+    "type": "官方原始规则书 PDF",
+    "url": "https://cdn.svc.asmodee.net/production-zygomatic/uploads/2026/11/LGSE05ENFR_RULES_FR_20260421_compressed.pdf",
+    "note": "官方产品页链接的法文规则书。用于核对木偶师、智慧猴、巨人、强大的狼母等25周年版角色的技能机制、触发时机、限制及夜间行动顺序。"
+  },
+  {
+    "id": "zygomatic-content-rights",
+    "name": "Zygomatic / Asmodee 官方网站使用条款",
+    "type": "版权与内容使用边界",
+    "url": "https://www.zygomatic-games.com/fr/conditions-generales-dutilisation/",
+    "note": "官方条款说明网站文字、图形及视觉内容的知识产权属于Asmodee或相应权利人，复制或展示须取得事先授权；自动文本与数据挖掘亦受条款限制。本站仅登记卡图出处，未获许可不嵌入或托管卡图。"
   }
 ]

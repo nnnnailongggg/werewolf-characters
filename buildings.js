@@ -18,6 +18,43 @@ function sourceLinks(ids = []) {
   }).join("");
 }
 
+function renderCompatibilityMatrix(matrix) {
+ const labels = {
+  allowed:"允许叠加",incompatible:"不可同人兼任", "state-transition":"状态转换",
+  "not-supported":"规则未提供",conditional:"条件限制",blocked:"不能作用",restores:"恢复能力",
+  transfer:"转让/接管","special-resolution":"特殊结算"
+ };
+ const renderRows = (items) => (items || []).map((item) => {
+  const links = (item.sourceIds || []).map(id => sources.find(s=>s.id===id)).filter(Boolean).map(s =>
+   '<a href="' + escapeHTML(s.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHTML(s.name) + ' ↗</a>'
+  ).join("");
+  return '<article class="compatibility-row"><div class="compatibility-row-top"><strong>' +
+   escapeHTML(item.label) + '</strong><span class="compatibility-status status-' + escapeHTML(item.status) + '">' +
+   escapeHTML(labels[item.status] || item.status) + '</span></div><p>' + escapeHTML(item.rule) + '</p>' +
+   (item.example ? '<div class="compatibility-example"><b>示例</b> ' + escapeHTML(item.example) + '</div>' : '') +
+   '<div class="compatibility-source"><small>' + escapeHTML(item.pages || "") + '</small>' + links + '</div></article>';
+ }).join("");
+ const transitions=(matrix.honorificTransitions||[]).map((item,index)=>
+  '<article class="compatibility-transition"><span>POSITION / ' + String(index+1).padStart(2,"0") +
+  '</span><p>' + escapeHTML(item.rule) + '</p>' +
+  (item.sourceIds||[]).map(id=>sources.find(s=>s.id===id)).filter(Boolean).map(s=>
+   '<a href="' + escapeHTML(s.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHTML(s.name) + ' ↗</a>'
+  ).join("") + '</article>'
+ ).join("");
+ const unresolved=(matrix.unresolved||[]).map(item=>
+  '<article class="compatibility-unresolved"><strong>' + escapeHTML(item.label) + '</strong><p>' +
+  escapeHTML(item.note) + '</p></article>'
+ ).join("");
+ $("#identity-compatibility-list").innerHTML =
+  '<div class="compatibility-group"><header><h3>身份叠加规则</h3><span>STACKING RULES</span></header><div class="compatibility-grid">' +
+  renderRows(matrix.stackingRules) + '</div></div>' +
+  '<div class="compatibility-group"><header><h3>特殊能力互动</h3><span>ROLE INTERACTIONS</span></header><div class="compatibility-grid">' +
+  renderRows(matrix.interactions) + '</div></div>' +
+  '<div class="compatibility-group"><header><h3>警长与公告员职位变更</h3><span>HONORIFIC TRANSITIONS</span></header><div class="compatibility-transition-grid">' +
+  transitions + '</div></div>' +
+  '<div class="compatibility-group"><header><h3>规则书未明确的配对</h3><span>UNRESOLVED / NO GUESSING</span></header><div class="compatibility-unresolved-grid">' +
+  unresolved + '</div></div>';
+}
 function renderIdentitySystem() {
  const model = data.identityModel || {};
  const layers = model.layers || [];
@@ -134,16 +171,16 @@ function renderEditionNotes() {
 
 async function init() {
   try {
-    const [dataResponse,sourceResponse,roleResponse] = await Promise.all([
-      fetch("data/buildings.json"),fetch("data/sources.json"),fetch("data/roles.json")
+    const [dataResponse,sourceResponse,roleResponse,compatibilityResponse] = await Promise.all([
+      fetch("data/buildings.json"),fetch("data/sources.json"),fetch("data/roles.json"),fetch("data/identity-compatibility.json")
     ]);
-    if (![dataResponse,sourceResponse,roleResponse].every((response)=>response.ok)) throw new Error("村庄扩展资料加载失败");
-    data=await dataResponse.json(); sources=await sourceResponse.json(); roles=await roleResponse.json();
+    if (![dataResponse,sourceResponse,roleResponse,compatibilityResponse].every((response)=>response.ok)) throw new Error("村庄扩展资料加载失败");
+    data=await dataResponse.json(); sources=await sourceResponse.json(); roles=await roleResponse.json(); const compatibility=await compatibilityResponse.json();
     $("#stat-building-cards").textContent=data.counts.buildingCards;
     $("#stat-building-types").textContent=data.counts.buildingTypes;
     $("#stat-visible-tokens").textContent=data.counts.visibleRoleTokens;
     $("#stat-special-roles").textContent=data.counts.specialCharactersIn2009Rulebook;
-    renderIdentitySystem();renderBuildings();renderVagabond();renderTokens();renderSpecialRoles();renderImageSources();renderEditionNotes();
+    renderIdentitySystem();renderCompatibilityMatrix(compatibility);renderBuildings();renderVagabond();renderTokens();renderSpecialRoles();renderImageSources();renderEditionNotes();
     $("#building-search").addEventListener("input",renderBuildings);
     $("#building-power").addEventListener("change",renderBuildings);
   } catch(error) {

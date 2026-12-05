@@ -12,6 +12,7 @@ const mediaLabels = {
   "community-wiki-index":"玩家维护百科索引",
   "tournament-video-index":"赛事视频索引",
   "jcms-role-card-gallery":"京城大师赛社区身份牌图像集",
+  "unclassified-component-photo":"未分类实物组件照片",
   "ai-generated-role-illustration-gallery":"生成式身份插画图库（非实体卡面）",
   "academic-card-sheet":"学术论文中的卡图拼图",
   "player-photo-sticker-sheet":"玩家实拍角色贴纸",
@@ -29,6 +30,7 @@ const isOfficial = (source) => String(source.rightsStatus || "").startsWith("off
   source.rightsStatus === "third-party-hosted-official-rulebook";
 function rightsInfo(source) {
   const status = String(source.rightsStatus || "unknown");
+  if (status === "bgg-no-rights-reserved-photo-underlying-art-unverified") return {key:"unverified",label:"照片标注 No Rights Reserved · 卡面待核验",detail:"BGG的No Rights Reserved是上传者对其上传内容的权利声明；但上传者是否拥有卡面插画权利仍需核实。本站暂只保留来源链接。"};
   if (authorizedStatuses.has(status)) return {key:"approved",label:"已确认授权",detail:"已记录明确授权状态；展示前仍需核对授权范围与署名要求。"};
   if (status.startsWith("official-")) return {key:"official",label:"官方规则与产品资料",detail:"用于核对角色、版本或规则；官方来源不等于图片素材可自由转载。"};
   if (status === "third-party-hosted-official-rulebook") return {key:"official",label:"第三方托管官方规则书",detail:"内容仍属于官方规则书素材，不因第三方托管而变成开放素材。"};

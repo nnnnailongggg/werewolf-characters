@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-05",
-  "description": "原版实体卡图候选收集队列。来源页面公开可访问不代表允许本站转载；No Rights Reserved照片声明也不自动覆盖卡面插画版权。所有候选在完成权利核验前只保留来源链接。",
+  "description": "原版实体卡图候选收集队列。开放许可的场景照片不等于其中卡面插画可单独复用；未确认公开展示许可的拼图和玩家照片只保留来源链接。",
   "items": [
     {
       "id": "base-bgg-78006",
@@ -130,6 +130,70 @@
       "mappingStatus": "图像页未提供内容说明；是否包含实体角色卡尚待识别",
       "rightsStatus": "bgg-no-rights-reserved-photo-underlying-art-unverified",
       "nextAction": "先核对原图内容，再确认照片与卡面插画的权利范围；完成前只保留来源链接。"
+    },
+    {
+      "id": "base-jeux2colo-card-grid",
+      "sourceId": "jeux2colo-base-card-grid",
+      "title": "基础版角色卡分布图（Jeux2colo）",
+      "category": "role-card-grid",
+      "categoryLabel": "原版卡面拼图 · 非官方教学页面",
+      "status": "reference-only",
+      "statusLabel": "卡面可辨认 · 仅来源外链",
+      "statusTone": "reference",
+      "uploader": "Jeux2colo页面维护者",
+      "uploadedAt": "未注明",
+      "originalResolution": "网页图片，原始规格未核验",
+      "mappingStatus": "可辨认基础版角色卡及数量；不是逐张独立扫描",
+      "rightsStatus": "unverified",
+      "nextAction": "用于识别基础版角色卡面；如需公开嵌入或托管，须另行确认图片权利。"
+    },
+    {
+      "id": "base-ludum-card-grid",
+      "sourceId": "ludum-base-card-grid",
+      "title": "基础版原版角色卡拼图（Ludum）",
+      "category": "role-card-grid",
+      "categoryLabel": "原版卡面拼图 · 第三方零售商",
+      "status": "reference-only",
+      "statusLabel": "卡面可辨认 · 仅来源外链",
+      "statusTone": "reference",
+      "uploader": "Ludum页面/图片提供者待核验",
+      "uploadedAt": "未注明",
+      "originalResolution": "网页图片，原始规格未核验",
+      "mappingStatus": "展示多张基础版角色卡正面；不是逐张独立扫描",
+      "rightsStatus": "unverified",
+      "nextAction": "用于核对角色插画与卡面；图片权利未明确，不能直接嵌入或托管。"
+    },
+    {
+      "id": "commons-paterm-gameplay-photo",
+      "sourceId": "commons-game-cards-photo",
+      "title": "玩家手持狼人杀角色卡照片（Wikimedia Commons）",
+      "category": "open-license-context-photo",
+      "categoryLabel": "CC BY-SA 4.0 · 场景照片参考",
+      "status": "open-license-context-only",
+      "statusLabel": "照片许可可核验 · 非独立卡图",
+      "statusTone": "reference",
+      "uploader": "Paterm",
+      "uploadedAt": "2011-07-17",
+      "originalResolution": "3462×2848 px",
+      "mappingStatus": "多张卡牌正面局部可见；不是完整、独立的角色卡扫描",
+      "rightsStatus": "cc-by-sa-4.0",
+      "nextAction": "照片本身如需复用须署名Paterm并遵守CC BY-SA 4.0；不可裁切拆分成角色卡图，卡面插画权利需单独核验。"
+    },
+    {
+      "id": "base-onejour1jeu-card-spread",
+      "sourceId": "onejour1jeu-base-card-spread",
+      "title": "基础版卡牌桌面实拍（1jour-1jeu）",
+      "category": "player-card-photo",
+      "categoryLabel": "玩家实拍 · 许可待核验",
+      "status": "reference-only",
+      "statusLabel": "原版卡面可辨认 · 仅来源外链",
+      "statusTone": "reference",
+      "uploader": "页面上传者/拍摄者待核验",
+      "uploadedAt": "2012-06-14（图片水印日期）",
+      "originalResolution": "网页图片，原始规格未核验",
+      "mappingStatus": "多张卡牌正面和卡背同框；带有日期标记，不是逐张独立扫描",
+      "rightsStatus": "unverified",
+      "nextAction": "作为卡面识别与版本比对线索；上传者和公开展示许可未确认，只保留来源页与原图外链。"
     }
   ]
 }

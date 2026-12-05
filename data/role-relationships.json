@@ -1,0 +1,1129 @@
+{
+  "schemaVersion": 1,
+  "title": "角色关联知识图谱",
+  "scope": "仅收录目前已有官方规则书页码或明确官方规则依据的角色、建筑、职位、模块与机制关系。图谱是规则关系索引，不代表所有组合均经过平衡测试。",
+  "nodeTypes": [
+    {
+      "id": "secret-role",
+      "label": "秘密身份"
+    },
+    {
+      "id": "public-profession",
+      "label": "公开建筑职业"
+    },
+    {
+      "id": "honorific-position",
+      "label": "荣誉职位"
+    },
+    {
+      "id": "player-state",
+      "label": "公开状态"
+    },
+    {
+      "id": "building",
+      "label": "建筑组件"
+    },
+    {
+      "id": "game-mechanic",
+      "label": "游戏机制"
+    },
+    {
+      "id": "expansion-module",
+      "label": "扩展模块"
+    }
+  ],
+  "groups": [
+    {
+      "id": "identity",
+      "label": "身份叠加"
+    },
+    {
+      "id": "building",
+      "label": "职业与建筑"
+    },
+    {
+      "id": "office",
+      "label": "公共职位"
+    },
+    {
+      "id": "state",
+      "label": "流浪汉与建筑流转"
+    },
+    {
+      "id": "ability",
+      "label": "特殊能力互动"
+    },
+    {
+      "id": "protection",
+      "label": "保护与免疫"
+    },
+    {
+      "id": "module",
+      "label": "扩展依赖"
+    }
+  ],
+  "statusLabels": {
+    "verified": "规则已核验",
+    "example": "官方组合示例",
+    "conditional": "条件限制",
+    "blocked": "明确禁止/不能作用",
+    "transition": "状态转换",
+    "special": "特殊结算"
+  },
+  "nodes": [
+    {
+      "id": "role2-2",
+      "label": "狼人",
+      "type": "secret-role",
+      "roleId": "role2-2",
+      "subtitle": "基础版 · 狼人",
+      "href": "role.html?id=role2-2"
+    },
+    {
+      "id": "role3-3",
+      "label": "预言家",
+      "type": "secret-role",
+      "roleId": "role3-3",
+      "subtitle": "基础版 · 神职",
+      "href": "role.html?id=role3-3"
+    },
+    {
+      "id": "role4-4",
+      "label": "女巫",
+      "type": "secret-role",
+      "roleId": "role4-4",
+      "subtitle": "基础版 · 神职",
+      "href": "role.html?id=role4-4"
+    },
+    {
+      "id": "role9-9",
+      "label": "警长",
+      "type": "honorific-position",
+      "roleId": "role9-9",
+      "subtitle": "公共职位/竞选身份 · 公共职位",
+      "href": "role.html?id=role9-9"
+    },
+    {
+      "id": "role15-15",
+      "label": "纵火狂",
+      "type": "secret-role",
+      "roleId": "role15-15",
+      "subtitle": "村庄扩展/特殊角色 · 特殊身份牌",
+      "href": "role.html?id=role15-15"
+    },
+    {
+      "id": "role16-16",
+      "label": "乌鸦",
+      "type": "secret-role",
+      "roleId": "role16-16",
+      "subtitle": "村庄扩展/特殊角色 · 特殊身份牌",
+      "href": "role.html?id=role16-16"
+    },
+    {
+      "id": "role18-18",
+      "label": "农夫",
+      "type": "public-profession",
+      "roleId": "role18-18",
+      "subtitle": "村庄扩展/公开职业与建筑机制 · 公开职业",
+      "href": "role.html?id=role18-18"
+    },
+    {
+      "id": "role19-19",
+      "label": "教师",
+      "type": "public-profession",
+      "roleId": "role19-19",
+      "subtitle": "村庄扩展/公开职业与建筑机制 · 公开职业",
+      "href": "role.html?id=role19-19"
+    },
+    {
+      "id": "role20-20",
+      "label": "执达吏",
+      "type": "public-profession",
+      "roleId": "role20-20",
+      "subtitle": "村庄扩展/公开职业与建筑机制 · 公开职业",
+      "href": "role.html?id=role20-20"
+    },
+    {
+      "id": "role21-21",
+      "label": "酒馆老板",
+      "type": "public-profession",
+      "roleId": "role21-21",
+      "subtitle": "村庄扩展/公开职业与建筑机制 · 公开职业",
+      "href": "role.html?id=role21-21"
+    },
+    {
+      "id": "role22-22",
+      "label": "面包师",
+      "type": "public-profession",
+      "roleId": "role22-22",
+      "subtitle": "村庄扩展/公开职业与建筑机制 · 公开职业",
+      "href": "role.html?id=role22-22"
+    },
+    {
+      "id": "role23-23",
+      "label": "理发师",
+      "type": "public-profession",
+      "roleId": "role23-23",
+      "subtitle": "村庄扩展/公开职业与建筑机制 · 公开职业",
+      "href": "role.html?id=role23-23"
+    },
+    {
+      "id": "role24-24",
+      "label": "流浪汉",
+      "type": "player-state",
+      "roleId": "role24-24",
+      "subtitle": "村庄扩展/公开职业与建筑机制 · 公开身份标记",
+      "href": "role.html?id=role24-24"
+    },
+    {
+      "id": "role41-41",
+      "label": "公告员",
+      "type": "honorific-position",
+      "roleId": "role41-41",
+      "subtitle": "新月扩展/奖励职位 · 公开职位",
+      "href": "role.html?id=role41-41"
+    },
+    {
+      "id": "role181-181",
+      "label": "告解神父",
+      "type": "public-profession",
+      "roleId": "role181-181",
+      "subtitle": "村庄扩展/公开职业与建筑机制 · 公开职业",
+      "href": "role.html?id=role181-181"
+    },
+    {
+      "id": "role182-182",
+      "label": "接骨师",
+      "type": "public-profession",
+      "roleId": "role182-182",
+      "subtitle": "村庄扩展/公开职业与建筑机制 · 公开职业",
+      "href": "role.html?id=role182-182"
+    },
+    {
+      "id": "role183-183",
+      "label": "庄园主",
+      "type": "public-profession",
+      "roleId": "role183-183",
+      "subtitle": "村庄扩展/公开职业与建筑机制 · 公开职业",
+      "href": "role.html?id=role183-183"
+    },
+    {
+      "id": "building-farm",
+      "label": "农场",
+      "type": "building",
+      "buildingId": "farm",
+      "roleId": "role18-18",
+      "subtitle": "农夫 · 永久",
+      "href": "buildings.html#buildings"
+    },
+    {
+      "id": "building-confessor",
+      "label": "教堂",
+      "type": "building",
+      "buildingId": "confessor",
+      "roleId": "role181-181",
+      "subtitle": "告解神父 · 一次性",
+      "href": "buildings.html#buildings"
+    },
+    {
+      "id": "building-bonesetter",
+      "label": "棚屋",
+      "type": "building",
+      "buildingId": "bonesetter",
+      "roleId": "role182-182",
+      "subtitle": "接骨师 · 一次性",
+      "href": "buildings.html#buildings"
+    },
+    {
+      "id": "building-teacher",
+      "label": "学校",
+      "type": "building",
+      "buildingId": "teacher",
+      "roleId": "role19-19",
+      "subtitle": "教师 · 永久",
+      "href": "buildings.html#buildings"
+    },
+    {
+      "id": "building-baker",
+      "label": "面包店",
+      "type": "building",
+      "buildingId": "baker",
+      "roleId": "role22-22",
+      "subtitle": "面包师 · 永久",
+      "href": "buildings.html#buildings"
+    },
+    {
+      "id": "building-barber",
+      "label": "理发店",
+      "type": "building",
+      "buildingId": "barber",
+      "roleId": "role23-23",
+      "subtitle": "理发师 · 一次性",
+      "href": "buildings.html#buildings"
+    },
+    {
+      "id": "building-bailiff",
+      "label": "执达吏宅邸",
+      "type": "building",
+      "buildingId": "bailiff",
+      "roleId": "role20-20",
+      "subtitle": "执达吏 · 永久",
+      "href": "buildings.html#buildings"
+    },
+    {
+      "id": "building-tavern",
+      "label": "酒馆",
+      "type": "building",
+      "buildingId": "tavern",
+      "roleId": "role21-21",
+      "subtitle": "酒馆老板 · 永久（条件性）",
+      "href": "buildings.html#buildings"
+    },
+    {
+      "id": "building-chatelain",
+      "label": "庄园",
+      "type": "building",
+      "buildingId": "chatelain",
+      "roleId": "role183-183",
+      "subtitle": "庄园主 · 一次性",
+      "href": "buildings.html#buildings"
+    },
+    {
+      "id": "mechanic-wolf-attack",
+      "label": "狼人袭击",
+      "type": "game-mechanic",
+      "subtitle": "夜间行动机制",
+      "href": "buildings.html#identity-system"
+    },
+    {
+      "id": "mechanic-village-vote",
+      "label": "村民投票淘汰",
+      "type": "game-mechanic",
+      "subtitle": "白天表决机制",
+      "href": "buildings.html#identity-system"
+    },
+    {
+      "id": "mechanic-special-powers",
+      "label": "其他特殊能力",
+      "type": "game-mechanic",
+      "subtitle": "狼袭与投票之外的能力",
+      "href": "buildings.html#identity-system"
+    },
+    {
+      "id": "module-new-moon-events",
+      "label": "《新月》事件卡",
+      "type": "expansion-module",
+      "subtitle": "《新月》扩展模块",
+      "href": "editions.html#edition-comparisons"
+    }
+  ],
+  "edges": [
+    {
+      "id": "stack-witch-tavern",
+      "source": "role4-4",
+      "target": "role21-21",
+      "group": "identity",
+      "type": "stacked-with",
+      "label": "官方叠加示例",
+      "description": "《The Pact》第7页示例：女巫 / 酒馆老板 / 警长。秘密身份与公开建筑职业可以叠加，秘密身份仍决定胜利目标。",
+      "status": "example",
+      "pages": "p.7",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "both",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "stack-witch-sheriff",
+      "source": "role4-4",
+      "target": "role9-9",
+      "group": "identity",
+      "type": "stacked-with",
+      "label": "官方叠加示例",
+      "description": "同一官方示例中，女巫玩家还担任警长；警长职位是额外公共职位，不替代秘密身份。",
+      "status": "example",
+      "pages": "p.7",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "both",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "stack-seer-barber",
+      "source": "role3-3",
+      "target": "role23-23",
+      "group": "identity",
+      "type": "stacked-with",
+      "label": "官方叠加示例",
+      "description": "《The Pact》第7页示例：预言家 / 理发师 / 公告员。秘密身份与建筑职业可以叠加。",
+      "status": "example",
+      "pages": "p.7",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "both",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "stack-seer-crier",
+      "source": "role3-3",
+      "target": "role41-41",
+      "group": "identity",
+      "type": "stacked-with",
+      "label": "官方叠加示例",
+      "description": "同一官方示例中，预言家玩家还担任公告员；公告员是额外公开职位，依赖《新月》事件卡。",
+      "status": "example",
+      "pages": "p.7",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "both",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "profession-building-farm",
+      "source": "role18-18",
+      "target": "building-farm",
+      "group": "building",
+      "type": "occupies-building",
+      "label": "对应建筑",
+      "description": "《村庄》公开职业“农夫”对应建筑“农场”；建筑能力为永久。",
+      "status": "verified",
+      "pages": "pp.16–17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "profession-building-confessor",
+      "source": "role181-181",
+      "target": "building-confessor",
+      "group": "building",
+      "type": "occupies-building",
+      "label": "对应建筑",
+      "description": "《村庄》公开职业“告解神父”对应建筑“教堂”；建筑能力为一次性。",
+      "status": "verified",
+      "pages": "pp.16–17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "profession-building-bonesetter",
+      "source": "role182-182",
+      "target": "building-bonesetter",
+      "group": "building",
+      "type": "occupies-building",
+      "label": "对应建筑",
+      "description": "《村庄》公开职业“接骨师”对应建筑“棚屋”；建筑能力为一次性。",
+      "status": "verified",
+      "pages": "pp.16–17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "profession-building-teacher",
+      "source": "role19-19",
+      "target": "building-teacher",
+      "group": "building",
+      "type": "occupies-building",
+      "label": "对应建筑",
+      "description": "《村庄》公开职业“教师”对应建筑“学校”；建筑能力为永久。",
+      "status": "verified",
+      "pages": "pp.16–17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "profession-building-baker",
+      "source": "role22-22",
+      "target": "building-baker",
+      "group": "building",
+      "type": "occupies-building",
+      "label": "对应建筑",
+      "description": "《村庄》公开职业“面包师”对应建筑“面包店”；建筑能力为永久。",
+      "status": "verified",
+      "pages": "pp.16–17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "profession-building-barber",
+      "source": "role23-23",
+      "target": "building-barber",
+      "group": "building",
+      "type": "occupies-building",
+      "label": "对应建筑",
+      "description": "《村庄》公开职业“理发师”对应建筑“理发店”；建筑能力为一次性。",
+      "status": "verified",
+      "pages": "pp.16–17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "profession-building-bailiff",
+      "source": "role20-20",
+      "target": "building-bailiff",
+      "group": "building",
+      "type": "occupies-building",
+      "label": "对应建筑",
+      "description": "《村庄》公开职业“执达吏”对应建筑“执达吏宅邸”；建筑能力为永久。",
+      "status": "verified",
+      "pages": "pp.16–17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "profession-building-tavern",
+      "source": "role21-21",
+      "target": "building-tavern",
+      "group": "building",
+      "type": "occupies-building",
+      "label": "对应建筑",
+      "description": "《村庄》公开职业“酒馆老板”对应建筑“酒馆”；建筑能力为永久（条件性）。",
+      "status": "verified",
+      "pages": "pp.16–17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "profession-building-chatelain",
+      "source": "role183-183",
+      "target": "building-chatelain",
+      "group": "building",
+      "type": "occupies-building",
+      "label": "对应建筑",
+      "description": "《村庄》公开职业“庄园主”对应建筑“庄园”；建筑能力为一次性。",
+      "status": "verified",
+      "pages": "pp.16–17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "farmers-elect-sheriff",
+      "source": "role18-18",
+      "target": "role9-9",
+      "group": "office",
+      "type": "elects-sheriff",
+      "label": "农夫群体选举警长",
+      "description": "启用农场时，从第二轮开始由农夫群体内部选举警长；警长继任者也必须是存活农夫。最后一名农夫出局后不再有警长。",
+      "status": "conditional",
+      "pages": "p.16",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "sheriff-appoints-crier",
+      "source": "role9-9",
+      "target": "role41-41",
+      "group": "office",
+      "type": "appoints",
+      "label": "任命公告员",
+      "description": "警长可以把公告员职位授予另一名玩家，不能授予自己；公告员从任命后的次日清晨开始宣读事件卡。",
+      "status": "verified",
+      "pages": "p.23",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "sheriff-crier-distinct",
+      "source": "role9-9",
+      "target": "role41-41",
+      "group": "office",
+      "type": "cannot-share-holder",
+      "label": "不得由同一玩家兼任",
+      "description": "公告员当选警长时，必须把公告员职位转交给另一名村民。警长与公告员必须由不同玩家担任。",
+      "status": "blocked",
+      "pages": "p.23",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "both",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "crier-requires-newmoon",
+      "source": "role41-41",
+      "target": "module-new-moon-events",
+      "group": "module",
+      "type": "requires-module",
+      "label": "依赖《新月》事件卡",
+      "description": "公告员职位使用《新月》事件卡；主持人预先提供非灵媒事件卡。未启用该模块时不应启用公告员能力。",
+      "status": "conditional",
+      "pages": "p.23",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en",
+        "asmodee-newmoon-rulebook-en-legacy"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "bailiff-assigns-vagabond",
+      "source": "role20-20",
+      "target": "role24-24",
+      "group": "state",
+      "type": "assigns-vagabond",
+      "label": "执达吏分配空置建筑",
+      "description": "住户被淘汰后建筑空置，执达吏可以指定流浪汉接管；流浪汉可以拒绝入住。执达吏出局后不再分配。",
+      "status": "conditional",
+      "pages": "p.17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "vagabond-inherits-farm",
+      "source": "role24-24",
+      "target": "building-farm",
+      "group": "state",
+      "type": "may-inherit-building",
+      "label": "可接管空置建筑",
+      "description": "流浪汉没有自己的建筑；执达吏可将空置的“农场”分配给流浪汉。接管时交回行囊标记并领取对应职业标记；若该建筑的一次性能力此前已使用，接管后能力恢复。",
+      "status": "transition",
+      "pages": "pp.16–17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "pyromaniac-burns-farm",
+      "source": "role15-15",
+      "target": "building-farm",
+      "group": "ability",
+      "type": "may-burn-building",
+      "label": "可点燃并摧毁建筑",
+      "description": "纵火狂每局一次可以点燃该建筑；次日建筑永久移除，原住户转为流浪汉。",
+      "status": "special",
+      "pages": "p.18",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "vagabond-inherits-confessor",
+      "source": "role24-24",
+      "target": "building-confessor",
+      "group": "state",
+      "type": "may-inherit-building",
+      "label": "可接管空置建筑",
+      "description": "流浪汉没有自己的建筑；执达吏可将空置的“教堂”分配给流浪汉。接管时交回行囊标记并领取对应职业标记；若该建筑的一次性能力此前已使用，接管后能力恢复。",
+      "status": "transition",
+      "pages": "pp.16–17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "pyromaniac-burns-confessor",
+      "source": "role15-15",
+      "target": "building-confessor",
+      "group": "ability",
+      "type": "may-burn-building",
+      "label": "可点燃并摧毁建筑",
+      "description": "纵火狂每局一次可以点燃该建筑；次日建筑永久移除，原住户转为流浪汉。",
+      "status": "special",
+      "pages": "p.18",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "vagabond-inherits-bonesetter",
+      "source": "role24-24",
+      "target": "building-bonesetter",
+      "group": "state",
+      "type": "may-inherit-building",
+      "label": "可接管空置建筑",
+      "description": "流浪汉没有自己的建筑；执达吏可将空置的“棚屋”分配给流浪汉。接管时交回行囊标记并领取对应职业标记；若该建筑的一次性能力此前已使用，接管后能力恢复。",
+      "status": "transition",
+      "pages": "pp.16–17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "pyromaniac-burns-bonesetter",
+      "source": "role15-15",
+      "target": "building-bonesetter",
+      "group": "ability",
+      "type": "may-burn-building",
+      "label": "可点燃并摧毁建筑",
+      "description": "纵火狂每局一次可以点燃该建筑；次日建筑永久移除，原住户转为流浪汉。",
+      "status": "special",
+      "pages": "p.18",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "vagabond-inherits-teacher",
+      "source": "role24-24",
+      "target": "building-teacher",
+      "group": "state",
+      "type": "may-inherit-building",
+      "label": "可接管空置建筑",
+      "description": "流浪汉没有自己的建筑；执达吏可将空置的“学校”分配给流浪汉。接管时交回行囊标记并领取对应职业标记；若该建筑的一次性能力此前已使用，接管后能力恢复。",
+      "status": "transition",
+      "pages": "pp.16–17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "pyromaniac-burns-teacher",
+      "source": "role15-15",
+      "target": "building-teacher",
+      "group": "ability",
+      "type": "may-burn-building",
+      "label": "可点燃并摧毁建筑",
+      "description": "纵火狂每局一次可以点燃该建筑；次日建筑永久移除，原住户转为流浪汉。",
+      "status": "special",
+      "pages": "p.18",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "vagabond-inherits-baker",
+      "source": "role24-24",
+      "target": "building-baker",
+      "group": "state",
+      "type": "may-inherit-building",
+      "label": "可接管空置建筑",
+      "description": "流浪汉没有自己的建筑；执达吏可将空置的“面包店”分配给流浪汉。接管时交回行囊标记并领取对应职业标记；若该建筑的一次性能力此前已使用，接管后能力恢复。",
+      "status": "transition",
+      "pages": "pp.16–17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "pyromaniac-burns-baker",
+      "source": "role15-15",
+      "target": "building-baker",
+      "group": "ability",
+      "type": "may-burn-building",
+      "label": "可点燃并摧毁建筑",
+      "description": "纵火狂每局一次可以点燃该建筑；次日建筑永久移除，原住户转为流浪汉。",
+      "status": "special",
+      "pages": "p.18",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "vagabond-inherits-barber",
+      "source": "role24-24",
+      "target": "building-barber",
+      "group": "state",
+      "type": "may-inherit-building",
+      "label": "可接管空置建筑",
+      "description": "流浪汉没有自己的建筑；执达吏可将空置的“理发店”分配给流浪汉。接管时交回行囊标记并领取对应职业标记；若该建筑的一次性能力此前已使用，接管后能力恢复。",
+      "status": "transition",
+      "pages": "pp.16–17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "pyromaniac-burns-barber",
+      "source": "role15-15",
+      "target": "building-barber",
+      "group": "ability",
+      "type": "may-burn-building",
+      "label": "可点燃并摧毁建筑",
+      "description": "纵火狂每局一次可以点燃该建筑；次日建筑永久移除，原住户转为流浪汉。",
+      "status": "special",
+      "pages": "p.18",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "vagabond-inherits-bailiff",
+      "source": "role24-24",
+      "target": "building-bailiff",
+      "group": "state",
+      "type": "may-inherit-building",
+      "label": "可接管空置建筑",
+      "description": "流浪汉没有自己的建筑；执达吏可将空置的“执达吏宅邸”分配给流浪汉。接管时交回行囊标记并领取对应职业标记；若该建筑的一次性能力此前已使用，接管后能力恢复。",
+      "status": "transition",
+      "pages": "pp.16–17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "pyromaniac-burns-bailiff",
+      "source": "role15-15",
+      "target": "building-bailiff",
+      "group": "ability",
+      "type": "may-burn-building",
+      "label": "可点燃并摧毁建筑",
+      "description": "纵火狂每局一次可以点燃该建筑；次日建筑永久移除，原住户转为流浪汉。",
+      "status": "special",
+      "pages": "p.18",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "vagabond-inherits-tavern",
+      "source": "role24-24",
+      "target": "building-tavern",
+      "group": "state",
+      "type": "may-inherit-building",
+      "label": "可接管空置建筑",
+      "description": "流浪汉没有自己的建筑；执达吏可将空置的“酒馆”分配给流浪汉。接管时交回行囊标记并领取对应职业标记；若该建筑的一次性能力此前已使用，接管后能力恢复。",
+      "status": "transition",
+      "pages": "pp.16–17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "pyromaniac-burns-tavern",
+      "source": "role15-15",
+      "target": "building-tavern",
+      "group": "ability",
+      "type": "may-burn-building",
+      "label": "可点燃并摧毁建筑",
+      "description": "纵火狂每局一次可以点燃该建筑；次日建筑永久移除，原住户转为流浪汉。",
+      "status": "special",
+      "pages": "p.18",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "vagabond-inherits-chatelain",
+      "source": "role24-24",
+      "target": "building-chatelain",
+      "group": "state",
+      "type": "may-inherit-building",
+      "label": "可接管空置建筑",
+      "description": "流浪汉没有自己的建筑；执达吏可将空置的“庄园”分配给流浪汉。接管时交回行囊标记并领取对应职业标记；若该建筑的一次性能力此前已使用，接管后能力恢复。",
+      "status": "transition",
+      "pages": "pp.16–17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "pyromaniac-burns-chatelain",
+      "source": "role15-15",
+      "target": "building-chatelain",
+      "group": "ability",
+      "type": "may-burn-building",
+      "label": "可点燃并摧毁建筑",
+      "description": "纵火狂每局一次可以点燃该建筑；次日建筑永久移除，原住户转为流浪汉。",
+      "status": "special",
+      "pages": "p.18",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "pyromaniac-turns-resident-vagabond",
+      "source": "role15-15",
+      "target": "role24-24",
+      "group": "state",
+      "type": "turns-resident-into-vagabond",
+      "label": "住户转为流浪汉",
+      "description": "纵火狂摧毁建筑后，原住户不会直接出局，而是转为流浪汉。",
+      "status": "special",
+      "pages": "p.18",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "pyromaniac-modifies-wolf-attack",
+      "source": "role15-15",
+      "target": "mechanic-wolf-attack",
+      "group": "ability",
+      "type": "modifies-attack-resolution",
+      "label": "改变狼袭结算",
+      "description": "如果被点燃的建筑正是当晚狼队目标所在建筑，目标获救；目标右侧第一名狼人被烧死，狼队当晚不再产生受害者。",
+      "status": "special",
+      "pages": "p.18",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "teacher-cannot-ban-vagabond",
+      "source": "role19-19",
+      "target": "role24-24",
+      "group": "ability",
+      "type": "cannot-restrict-vote",
+      "label": "不能禁止流浪汉投票",
+      "description": "教师不能禁止流浪汉投票；这是教师能力的明确目标限制。",
+      "status": "blocked",
+      "pages": "p.16",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "teacher-can-ban-tavern",
+      "source": "role19-19",
+      "target": "role21-21",
+      "group": "ability",
+      "type": "can-restrict-vote",
+      "label": "可以禁止酒馆老板投票",
+      "description": "教师可以禁止酒馆老板本轮投票；酒馆老板的保护不等于免疫所有特殊能力。",
+      "status": "verified",
+      "pages": "p.16",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "barber-cannot-target-vagabond",
+      "source": "role23-23",
+      "target": "role24-24",
+      "group": "ability",
+      "type": "cannot-target",
+      "label": "不能选择流浪汉为目标",
+      "description": "理发师不能选择流浪汉作为白天处决目标。",
+      "status": "blocked",
+      "pages": "p.17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "barber-targets-wolf",
+      "source": "role23-23",
+      "target": "role2-2",
+      "group": "ability",
+      "type": "conditional-target",
+      "label": "对狼人目标的特殊结算",
+      "description": "理发师可以选择狼人；若目标是狼人，理发师存活；若目标不是狼人，理发师立即出局。",
+      "status": "conditional",
+      "pages": "p.17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "raven-cannot-target-vagabond",
+      "source": "role16-16",
+      "target": "role24-24",
+      "group": "ability",
+      "type": "cannot-target",
+      "label": "不能指定流浪汉",
+      "description": "乌鸦 / Scandalmonger不能指定流浪汉作为匿名告示目标。",
+      "status": "blocked",
+      "pages": "p.19",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "raven-can-mark-tavern",
+      "source": "role16-16",
+      "target": "building-tavern",
+      "group": "ability",
+      "type": "can-place-notice",
+      "label": "可以把匿名告示放在酒馆",
+      "description": "乌鸦可以把匿名告示放在酒馆，即使酒馆老板尚未参与导致玩家出局的投票。",
+      "status": "verified",
+      "pages": "p.19",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "tavern-protected-from-wolf",
+      "source": "role21-21",
+      "target": "mechanic-wolf-attack",
+      "group": "protection",
+      "type": "protected-from",
+      "label": "免疫狼人袭击",
+      "description": "狼人不能袭击酒馆老板。",
+      "status": "verified",
+      "pages": "p.17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "tavern-protected-from-vote",
+      "source": "role21-21",
+      "target": "mechanic-village-vote",
+      "group": "protection",
+      "type": "protected-from",
+      "label": "免疫村民投票淘汰",
+      "description": "村民不能通过投票淘汰酒馆老板；其保护有专门失效条件。",
+      "status": "conditional",
+      "pages": "p.17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "tavern-not-protected-from-special",
+      "source": "role21-21",
+      "target": "mechanic-special-powers",
+      "group": "protection",
+      "type": "not-protected-from",
+      "label": "不免疫其他特殊能力",
+      "description": "规则书说明其他特殊能力仍可能作用于酒馆老板，因此不能把其保护理解为绝对免疫。",
+      "status": "conditional",
+      "pages": "p.17",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "bonesetter-restores-role181-181",
+      "source": "role182-182",
+      "target": "role181-181",
+      "group": "ability",
+      "type": "restores-used-power",
+      "label": "恢复已使用的一次性建筑能力",
+      "description": "接骨师可以恢复另一名玩家已经使用过的告解神父一次性建筑能力；这不是复活角色或恢复秘密身份技能。",
+      "status": "verified",
+      "pages": "p.16",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "bonesetter-restores-role23-23",
+      "source": "role182-182",
+      "target": "role23-23",
+      "group": "ability",
+      "type": "restores-used-power",
+      "label": "恢复已使用的一次性建筑能力",
+      "description": "接骨师可以恢复另一名玩家已经使用过的理发师一次性建筑能力；这不是复活角色或恢复秘密身份技能。",
+      "status": "verified",
+      "pages": "p.16",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    },
+    {
+      "id": "bonesetter-restores-role183-183",
+      "source": "role182-182",
+      "target": "role183-183",
+      "group": "ability",
+      "type": "restores-used-power",
+      "label": "恢复已使用的一次性建筑能力",
+      "description": "接骨师可以恢复另一名玩家已经使用过的庄园主一次性建筑能力；这不是复活角色或恢复秘密身份技能。",
+      "status": "verified",
+      "pages": "p.16",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en"
+      ],
+      "direction": "directed",
+      "editionScope": "《村庄》扩展 / 《The Pact》整合规则"
+    }
+  ],
+  "sourceIds": [
+    "asmodee-pact-rulebook-en",
+    "asmodee-pact-rulebook",
+    "asmodee-newmoon-rulebook-en-legacy",
+    "jeuxavolonte-village-rulebook"
+  ]
+}

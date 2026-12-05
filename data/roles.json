@@ -239,7 +239,8 @@
     "summary": "由玩家竞选产生，通常拥有额外投票权或主持权；并非基础发牌身份。",
     "status": "已区分身份牌与公共职位",
     "sourceIds": [
-      "wikimedia-miller"
+      "wikimedia-miller",
+      "bgg-base-all-cards-user"
     ],
     "related": [],
     "notes": "警长不应与国内扩展中的同名特殊角色自动合并。",

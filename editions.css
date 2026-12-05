@@ -102,3 +102,26 @@
 .edition-inventory-row a{color:#9a7b4d;text-decoration:none;border-bottom:1px solid #d9c9a8}
 .edition-role-link small{line-height:1.5}
 @media(max-width:760px){.edition-inventory-list{grid-template-columns:1fr}}
+
+/* M1.21.1 — source-ordered inventory of the 47 physical character cards */
+.edition-card-manifest{padding:16px 0;border-bottom:1px solid #e3dfd4}
+.edition-card-manifest-heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:9px}
+.edition-card-manifest-heading>strong{font:600 11px var(--mono);letter-spacing:.06em;color:var(--green)}
+.edition-card-manifest-heading>span{font:9px var(--mono);color:#9a8f7c;white-space:nowrap}
+.edition-card-manifest-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}
+.edition-card-manifest-group{padding:12px 0;border-top:1px solid #eeeae1;min-width:0}
+.edition-card-manifest-group>header{display:flex;justify-content:space-between;align-items:start;gap:8px}
+.edition-card-manifest-group>header strong{font:600 12px var(--serif);color:#59675a}
+.edition-card-manifest-group>header strong small{display:block;margin-top:3px;font:9px var(--mono);font-weight:400;color:#a19886}
+.edition-card-manifest-group>header em{font:9px var(--mono);font-style:normal;color:#94764b;white-space:nowrap}
+.edition-card-manifest-list{display:flex;flex-direction:column;margin-top:6px}
+.edition-card-manifest-item{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid #f0ede5;text-decoration:none}
+.edition-card-manifest-item b{font:11px var(--serif);font-weight:600;color:var(--green)}
+.edition-card-manifest-item small{display:block;margin-top:2px;font:9px/1.5 var(--sans);color:#999181;overflow-wrap:anywhere}
+.edition-card-manifest-item em{font:10px var(--mono);font-style:normal;color:#98794b;white-space:nowrap}
+.edition-card-manifest-item:hover b{color:#a0783e}
+.edition-card-manifest-excluded{display:flex;flex-direction:column;gap:4px;margin-top:12px;padding:10px 12px;background:#f1eee5}
+.edition-card-manifest-excluded strong{font:600 10px var(--sans);color:#6c685b}
+.edition-card-manifest-excluded span{font:10px/1.65 var(--sans);color:#8e8879}
+.edition-card-manifest-sources{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:12px}
+@media(max-width:760px){.edition-card-manifest-grid{grid-template-columns:1fr}.edition-card-manifest-heading{align-items:start;flex-direction:column;gap:4px}}

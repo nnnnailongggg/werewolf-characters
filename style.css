@@ -400,6 +400,16 @@
 .rulebook-verification-meta span{font:9px var(--mono);color:#9a907e}
 .rulebook-verification-meta a{font:10px var(--sans);color:#8b7045;border-bottom:1px solid #c8b48c;padding-bottom:2px}
 @media(max-width:760px){.rulebook-verification-panel{padding:12px}.rulebook-verification-top{align-items:start;flex-direction:column;gap:4px}}
+/* M1.23.1 — disclose community-sourced role rules separately from official verification */
+.community-verification-panel{margin:18px 0 22px;padding:14px 16px;border:1px solid #e1d8c8;background:#faf8f2}
+.community-verification-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.community-verification-top strong{font:600 12px var(--serif);color:#766447}
+.community-verification-top span{font:8px var(--mono);letter-spacing:.07em;color:#a08e6d}
+.community-verification-panel>p{margin:8px 0;color:#77776e;font:10px/1.8 var(--sans)}
+.community-verification-sources{display:flex;flex-wrap:wrap;gap:7px 12px}
+.community-verification-sources a{font:9px var(--sans);color:#8b7045;text-decoration:none;border-bottom:1px solid #d4c5a5;padding-bottom:2px}
+@media(max-width:760px){.community-verification-panel{padding:12px}.community-verification-top{align-items:flex-start;flex-direction:column;gap:5px}}
+
 
 /* M1.22.4 — role relationship cards */
 .role-relations-section{margin-top:34px;padding-top:24px;border-top:1px solid var(--line)}

@@ -136,6 +136,22 @@ function rulebookVerificationPanel(detail, sources) {
     (source ? '<a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">打开官方规则书 ↗</a>' : '') +
     '</div></section>';
 }
+
+function communityVerificationPanel(detail, sources) {
+  const audit = detail.communityVerification;
+  if (!audit || audit.status !== "community-reported") return "";
+  const refs = (audit.sourceIds || [])
+    .map((id) => sources.find((item) => item.id === id))
+    .filter(Boolean);
+  return '<section class="community-verification-panel">' +
+    '<div class="community-verification-top"><strong>社区资料记载</strong><span>COMMUNITY REPORTED · NOT OFFICIAL</span></div>' +
+    '<p>' + escapeHTML(audit.note || "本条依据社区整理资料记录，不等同于出版方官方规则书核验。") + '</p>' +
+    (refs.length ? '<div class="community-verification-sources">' + refs.map((source) =>
+      '<a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">' +
+      escapeHTML(source.name) + ' ↗</a>'
+    ).join("") + '</div>' : '') +
+    '</section>';
+}
 function imageView(role, detail, sources) {
   const art = detail.cardImage || null;
   const source = art && art.sourceId ? sources.find((item) => item.id === art.sourceId) : null;
@@ -317,6 +333,7 @@ function render(role, detail, allRoles, sources, editions, relationData, originA
         '</div>' +
         '<p class="detail-intro">' + escapeHTML(overview) + '</p>' +
         rulebookVerificationPanel(detail, sources) +
+        communityVerificationPanel(detail, sources) +
         '<div class="detail-sections">' + fields.join("") + '</div>' +
         '<div class="detail-rule-note"><strong>阅读提示：</strong>角色技能可能因发行版本、赛事板型、平台规则或房规而变化。本档案将来源和版本分开记录；“待核验”表示尚未找到足够可靠的规则依据，不代表角色没有技能。</div>' +
         '<div class="detail-actions"><button class="detail-favorite ' + (favorite ? "saved" : "") + '" id="detail-favorite">' + (favorite ? "★ 已收藏" : "☆ 加入收藏") + '</button><a class="detail-back" href="./#catalog">返回角色列表 ↗</a></div>' +

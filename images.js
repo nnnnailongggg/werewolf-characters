@@ -201,6 +201,47 @@ function renderBaseCardReference(reference, roles, sources) {
       '”。此处是文字识别索引，不是卡图展示；来源许可未确认前不嵌入、下载或托管原图。</p>';
 }
 
+
+function renderNewMoonCardReference(reference, roles, sources) {
+  const container = $("#new-moon-card-reference-content");
+  if (!container) return;
+  const sourceById = new Map(sources.map(source => [source.id,source]));
+  const roleById = new Map(roles.map(role => [role.id,role]));
+  const cards = (reference.cards || []).map(card => {
+    const role = roleById.get(card.roleId);
+    const link = role
+      ? '<a href="role.html?id=' + encodeURIComponent(role.id) + '">打开角色档案 ↗</a>'
+      : '<span>角色档案待关联</span>';
+    return '<article class="base-card-map-item">' +
+      '<span class="base-card-map-index">' + String(card.sequence).padStart(2,"0") + '</span>' +
+      '<div class="base-card-map-copy">' +
+        '<h3>' + escapeHTML(card.name) + '<small>' + escapeHTML(card.englishName || "") + '</small></h3>' +
+        '<p>' + escapeHTML(card.kind) + ' · ' + escapeHTML(card.note || "") + '</p>' +
+        link +
+      '</div></article>';
+  }).join("");
+  const photoLinks = (reference.photos || []).map(photo => {
+    const source = sourceById.get(photo.sourceId);
+    if (!source) return "";
+    const page = safeUrl(source.url);
+    const image = safeUrl(source.imageUrl);
+    return '<div class="base-card-map-copy"><h3>' + escapeHTML(photo.label) + '</h3>' +
+      '<p>' + escapeHTML(photo.role) + ' · ' + escapeHTML(photo.rights) + '</p>' +
+      (page ? '<a href="' + escapeHTML(page) + '" target="_blank" rel="noopener noreferrer">打开来源页面 ↗</a>' : '') +
+      (image ? ' <a href="' + escapeHTML(image) + '" target="_blank" rel="noopener noreferrer">站外查看实拍图 ↗</a>' : '') +
+      '</div>';
+  }).join("");
+  container.innerHTML =
+    '<div class="base-card-reference-note"><p><strong>组件形态：</strong>' +
+      escapeHTML(reference.cardForm || "") + '<br>' +
+      escapeHTML(reference.note || "") + '<br>' +
+      '<strong>图注：</strong>' + escapeHTML(reference.caption || "") + '</p></div>' +
+    '<div class="base-card-map-grid">' + cards + '</div>' +
+    '<div class="base-card-reference-note">' + photoLinks + '</div>' +
+    '<p class="base-card-reference-foot">顺序依据：BGG上传者图注“' + escapeHTML(reference.caption || "") +
+      '”。此处只提供文字映射和站外来源，不嵌入、下载或托管未获许可的照片。</p>';
+}
+
 async function init() {
   try {
     const responses = await Promise.all([
@@ -208,15 +249,17 @@ async function init() {
       fetch("data/sources.json"),
       fetch("data/role-details.json"),
       fetch("data/image-intake.json"),
-      fetch("data/base-card-reference.json")
+      fetch("data/base-card-reference.json"),
+      fetch("data/new-moon-card-reference.json")
     ]);
     if (responses.some(response => !response.ok)) throw new Error("图片资源数据读取失败");
-    const [roles,sources,details,intake,baseCardReference] = await Promise.all(responses.map(response => response.json()));
+    const [roles,sources,details,intake,baseCardReference,newMoonCardReference] = await Promise.all(responses.map(response => response.json()));
     inventory = buildInventory(roles,details,sources);
     renderStats(inventory,roles,details);
     render();
     renderIntake(intake.items || [],sources);
     renderBaseCardReference(baseCardReference,roles,sources);
+    renderNewMoonCardReference(newMoonCardReference,roles,sources);
   } catch (error) {
     $("#image-result-count").textContent = "图片来源数据加载失败，请刷新页面重试。";
     $("#image-source-grid").innerHTML = "";

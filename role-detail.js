@@ -20,7 +20,7 @@ function imageView(role, detail, sources) {
   }
   if (!["licensed", "permission-granted", "user-provided-authorized"].includes(art.rightsStatus)) {
     const source = sources.find((item) => item.id === art.sourceId);
-    return '<div class="detail-art missing"><strong>原版卡图来源已找到</strong><small>PUBLIC DISPLAY PERMISSION PENDING</small></div>' +
+    return '<div class="detail-art missing"><strong>原版卡图来源已找到</strong><small>公开展示授权待确认</small></div>' +
       '<p class="detail-image-note">已登记原版卡图出处；因公开展示授权尚未确认，本站暂不直接嵌入图片。' +
       (source ? ' <a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">前往来源页面查看原图 ↗</a>' : '') +
       '</p>';

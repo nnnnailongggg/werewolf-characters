@@ -50,3 +50,23 @@
 - 零售商商品图可能由出版方提供，也可能来自零售商自行拍摄；仅凭网页来源无法确认。
 - 在明确许可或可核验开放许可之前，网站只登记来源页面链接，不直接复制、托管或嵌入图片。
 - 任何未来采用的图片都必须核验：角色身份、产品扩展、版次、语言、是否完整卡面、上传者、来源URL、许可状态。
+
+
+## M1.9 补充检索（2026-12-05）
+
+### 6. 学术论文：基础版九张角色卡图像
+- 页面：https://www.lyceelecorbusier.eu/memoires/2018/2018-P-Viguier.pdf#page=72
+- PDF第72页展示基础版九张角色卡图像拼图，可辅助辨认原版卡面。
+- 不是逐张独立高清扫描；页面未提供可核验的开放许可。
+- 判断：新增为非官方图片线索，网站只保留PDF页外链，不嵌入、不托管。已关联基础版8个角色详情档案。
+
+### 7. Université de Versailles-Saint-Quentin：桌游目录卡牌拼图
+- 页面：https://www.uvsq.fr/medias/fichier/catalogue-de-jeux_1559126722800-pdf?ID_FICHE=182615&INLINE=FALSE#page=3
+- 大学桌游目录第3页展示《Les Loups Garous de Thiercelieux》多张角色卡拼图。
+- 页面未提供可核验的开放许可，图片并非逐张独立扫描。
+- 判断：仅作辅助识别线索，不嵌入、不托管；暂不关联具体角色，避免误判卡面与版本。
+
+### 8. 规则书扫描页的版权边界
+- Jeux à Volonté规则书镜像：https://www.jeuxavolonte.asso.fr/regles/les_loups_garous_de_thiercelieux.pdf#page=5
+- 该PDF的版权说明指出卡牌和插画归原作者/权利人所有，未经书面同意不得使用。
+- 判断：虽然托管在非官方站点，但内容仍是受版权保护的官方游戏素材；不作为可自由使用的图源。

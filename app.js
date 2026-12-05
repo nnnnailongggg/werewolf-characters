@@ -175,7 +175,7 @@ function renderStats() {
   $("#stat-roles").textContent = catalogRoles().length;
   $("#stat-sources").textContent = sources.length;
   $("#stat-groups").textContent = new Set(catalogRoles().map((role) => role.sourceGroup)).size;
-  $("#stat-pending").textContent = roles.filter((role) => (role.status || "").includes("待")).length;
+  $("#stat-pending").textContent = catalogRoles().filter((role) => (role.status || "").includes("待")).length;
 }
 
 function renderVersions() {

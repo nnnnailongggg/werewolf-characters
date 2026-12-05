@@ -754,7 +754,10 @@
       "asmodee-characters-rulebook-en",
       "asmodee-pact-rulebook",
       "playin-bestof-rulebook-mirror",
-      "zygomatic-bestof-official"
+      "zygomatic-bestof-official",
+      "1jour1jeu-pact-rulebook-mirror",
+      "1jour1jeu-characters-rulebook-mirror",
+      "royaljouet-personnages-inventory"
     ],
     "imageSourceIds": [
       "yumpu-village-role-page",
@@ -767,22 +770,31 @@
       "asmodee-characters-rulebook-en",
       "zygomatic-bestof-official",
       "idealo-characters-card-spread",
-      "ubuy-characters-card-grid"
+      "ubuy-characters-card-grid",
+      "1jour1jeu-pact-rulebook-mirror",
+      "1jour1jeu-characters-rulebook-mirror"
     ],
-    "imageNote": "白狼首次归属《村庄》。主预览展示《Le Pacte》规则书中的白狼卡面；下方另提供《Characters》规则书第19页的跨盒装再收录插图。 Best Of官方组件合照可从下方来源打开；该图展示28枚角色牌块，不是单张独立扫描。",
+    "imageNote": "白狼首次归属《村庄》2009，2012《Personnages》再次收录，2014《The Pact》继续收录。当前可核对的是规则书插图与玩家整盒/卡牌合照线索；尚未取得可独立确认的白狼单张实体卡正面高清照片。",
     "bestOfRulebookPage": 19,
     "imagePreview": {
-      "sourceId": "asmodee-pact-rulebook",
+      "sourceId": "village-white-wolf-rulebook",
       "page": 8,
-      "label": "白狼原版角色插图",
-      "note": "Asmodee官方《Le Pacte》规则书第8页展示白狼卡面插图；角色规则说明见第15页。白狼首次归属仍为《村庄》。"
+      "label": "《村庄》2009版白狼原版插图",
+      "note": "第三方规则书镜像中的2009版白狼原版插图；这是规则书插图，不是独立实体卡正面扫描。"
     },
     "imagePreviewOverview": {
-      "sourceId": "asmodee-characters-rulebook-en",
+      "sourceId": "1jour1jeu-characters-rulebook-mirror",
       "page": 19,
-      "label": "《Characters》版白狼再收录插图"
+      "label": "《Personnages》版白狼再收录插图",
+      "note": "2012版扩展规则书再次收录白狼；第3页24卡目录也能看到白狼卡图。该页是规则书角色插图，不是单张卡牌扫描。"
     },
-    "imageResearchStatus": "已接入《Le Pacte》官方白狼卡面，并提供《Characters》规则书再收录版本入口；另有Best Of官方28枚角色牌块组件合照"
+    "imageResearchStatus": "2009《村庄》、2012《Personnages》与2014《The Pact》三版规则书插图已建立交叉映射；BGG与Okkazeo玩家实拍线索已登记，独立实体卡正面仍待核验",
+    "imagePreviewPact": {
+      "sourceId": "1jour1jeu-pact-rulebook-mirror",
+      "page": 8,
+      "label": "《The Pact》合集版白狼插图",
+      "note": "2014年合集规则书第8页再次展示白狼插图；规则说明见第15页。"
+    }
   },
   "role18-18": {
     "overview": "农夫是《村庄》扩展的公开职业，拥有农场建筑和奶牛标记。农夫群体内部选举队长，秘密身份仍然独立存在。",
@@ -1627,22 +1639,41 @@
       "asmodee-pact-rulebook",
       "asmodee-fr-newmoon",
       "asmodee-newmoon",
-      "zygomatic-personnages-official"
+      "zygomatic-personnages-official",
+      "1jour1jeu-pact-rulebook-mirror",
+      "1jour1jeu-characters-rulebook-mirror",
+      "papj-newmoon-rulebook-mirror",
+      "trictrac-town-crier-video"
     ],
     "imageSourceIds": [
       "characters-rulebook-town-crier",
       "newmoon-bgg-role-markers",
       "asmodee-characters-rulebook-en",
-      "zygomatic-personnages-official"
+      "zygomatic-personnages-official",
+      "1jour1jeu-pact-rulebook-mirror",
+      "1jour1jeu-characters-rulebook-mirror",
+      "papj-newmoon-rulebook-mirror"
     ],
     "imagePreview": {
-      "sourceId": "asmodee-characters-rulebook-en",
+      "sourceId": "1jour1jeu-characters-rulebook-mirror",
       "page": 26,
-      "label": "官方《Characters》原版角色插图",
-      "note": "Asmodee官方2021英文规则书第26页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
+      "label": "《Personnages》公告员奖励职位徽章",
+      "note": "2012版扩展规则书印刷第26页展示Town Crier徽章；这是规则书插图，不是独立实体卡扫描。"
     },
-    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开",
-    "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。"
+    "imageResearchStatus": "三份第三方托管规则书镜像中的公告员徽章已交叉核对；Tric Trac角色介绍视频已登记；独立实体奖励卡正面仍待补",
+    "imageNote": "公告员是公开附加职位。当前已找到2012《Personnages》、2014《The Pact》及法文《新月》规则书中的原版徽章插图；这些不是独立实体卡正面扫描。尚待寻找玩家实拍的单张奖励职位卡。",
+    "imagePreviewOverview": {
+      "sourceId": "1jour1jeu-pact-rulebook-mirror",
+      "page": 23,
+      "label": "《The Pact》公告员徽章再收录",
+      "note": "2014版合集规则书印刷第23页展示相同盾形徽章与鼓图案。"
+    },
+    "imagePreviewNewMoon": {
+      "sourceId": "papj-newmoon-rulebook-mirror",
+      "page": 32,
+      "label": "法文《新月》规则书公告员徽章",
+      "note": "第三方收藏者托管的法文规则书PDF第32页（印刷页23）展示Garde Champêtre徽章与职位说明。"
+    }
   },
   "role42-42": {
     "overview": "白狼人（White Werewolf）与普通狼人共同参与夜间袭击，但隔一夜可以单独袭击一名狼人。它的目标不是帮助狼队获胜，而是成为唯一幸存者。",

@@ -1001,5 +1001,40 @@
     "note": "《狼人杀官方》2020-11-05公告介绍12人“永序之轮”及蚀时狼妃：每晚率先行动，封锁一名玩家，当晚好人阵营对其使用的查验、毒药、守护技能均视为对施法者使用，每局仅生效一次。该页面是官方新闻公告而非完整规则书，因此不计入官方规则书核验数量。",
     "authorityLevel": "publisher-announcement",
     "publishedAt": "2020-11-05"
+  },
+  {
+    "id": "langrensha-official-yongxu",
+    "name": "虎牙官方资讯：《狼人杀官方》永序之轮主播表演赛",
+    "url": "https://blog.huya.com/news/24183",
+    "type": "官方资讯/活动规则介绍",
+    "note": "2020-11-04介绍《狼人杀官方》12人永序之轮上线，明确定序王子在当天第一次放逐投票后回溯重投、额外发言及每局一次；属于活动资讯，不是完整规则书。"
+  },
+  {
+    "id": "taptap-ordered-prince",
+    "name": "TapTap：《狼人杀官方》定序王子规则问答",
+    "url": "https://www.taptap.cn/moment/212234112214240646",
+    "type": "玩家论坛/规则问答",
+    "note": "2021-11-23玩家整理定序王子技能及Q&A，补充只能在当天第一次放逐投票后发动、发动后狼人不能自爆、警长无需移交警徽等；非官方规则书。"
+  },
+  {
+    "id": "wikiversity-mechanical-wolf",
+    "name": "维基学院：机械狼角色页",
+    "url": "https://vs.100ke.info/zh-cn/狼人殺/遊戲角色/機械狼",
+    "type": "社区百科/节目角色资料",
+    "note": "记录凹呜狼人杀机械狼学习技能、与狼队互不相认及其他狼人出局后继承狼刀；属于社区百科，规则按具体板型核验。"
+  },
+  {
+    "id": "langrensha-mechanical-wolf",
+    "name": "口袋狼人杀：机械狼怎么玩",
+    "url": "https://www.langrensha.net/strategy/meachanical_wolf.html",
+    "type": "平台攻略/角色介绍",
+    "note": "2026-03-04角色攻略，记录机械狼仅学习一次、学习不同身份获得技能、其他狼人全部出局后获得狼刀；平台攻略非完整规则书。"
+  },
+  {
+    "id": "yxrb-warwolf",
+    "name": "游戏日报：战旗LyingMan直播局全新身份",
+    "url": "https://news.yxrb.net/liebao/2018/0125/45272.html",
+    "type": "媒体报道/节目板型资料",
+    "note": "2018-01-25报道战旗LyingMan原创角色战狼与名媛，记载战狼免疫技能伤害、只能抗推出局且不能自刀；属于节目版本，不等于其他战狼变体。"
   }
 ]

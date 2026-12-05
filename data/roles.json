@@ -3272,17 +3272,19 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "村民",
+    "faction": "村民/神职",
     "kind": "角色",
-    "summary": "在投票后发动一次回溯并重开投票。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "每个白天首次放逐投票后可翻牌重置投票，并在重投前额外发言；每局一次。",
+    "status": "官方活动资讯与社区资料交叉核对；细则以《永序之轮》具体版本为准",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "langrensha-official-yongxu",
+      "taptap-ordered-prince"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role128-128",
@@ -3295,16 +3297,18 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "学习其他玩家技能并在后续回合使用。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "可在夜间学习一名玩家的技能；普通狼人全部出局后，机械狼可能继承狼刀，细则依板型而异。",
+    "status": "社区百科、平台攻略与赛事板型资料交叉记录；同名版本细节仍有差异",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "jingcheng-bilibili-20261127"
+      "jingcheng-guide",
+      "wikiversity-mechanical-wolf",
+      "langrensha-mechanical-wolf"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role129-129",
@@ -3315,18 +3319,18 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "村民",
+    "faction": "村民/神职",
     "kind": "角色",
-    "summary": "查验玩家的具体身份，而非仅阵营。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "夜间查验一名玩家的具体身份；与机械狼同局时，查验结果可能显示其学习的身份。",
+    "status": "社区与赛事板型资料交叉记录；具体反馈按对应版型",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "jingcheng-bilibili-20261127"
+      "jingcheng-guide"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role130-130",
@@ -3339,15 +3343,15 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "对部分神职伤害具有抗性。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "对神职技能伤害具有特殊抗性；可死亡方式在Bilibili整理与LyingMan节目版本中存在差异。",
+    "status": "社区与节目资料记录；保留战狼不同版本的死亡条件差异",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "yxrb-warwolf"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中低"
   },
   {
     "id": "role131-131",
@@ -3358,17 +3362,17 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "村民",
+    "faction": "村民/神职",
     "kind": "角色",
-    "summary": "标记玩家并形成死亡连带或延迟结算。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "夜间标记一名玩家；目标被狼刀或放逐时命官可能连带出局，目标存活时则可能在投票后延迟出局。",
+    "status": "两份社区资料记录核心机制；其他死亡方式的结算按来源版本",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role132-132",
@@ -3381,15 +3385,15 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "可吞噬目标并改变其后续投票/放逐状态。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "每晚可吞噬一名玩家，使其次日免疫一次放逐；部分资料另记对投票给天狗的神职施加惩罚。",
+    "status": "两份社区资料交叉核对核心技能；附加惩罚保留为单一来源版本",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role133-133",
@@ -3400,13 +3404,12 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "村民/特殊",
+    "faction": "村民/神职",
     "kind": "角色",
-    "summary": "可触发一次日夜流程转换。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "入夜后可率先发动一次日夜颠倒，提前进入白天放逐投票并跳过发言。",
+    "status": "目前仅见单一玩家整理资料；技能流程待其他来源核验",
     "sourceIds": [
-      "bilibili-roles",
-      "werewolf-community"
+      "bilibili-roles"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -3423,15 +3426,15 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "在特定狼队死亡条件下触发隐身或保护效果。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "普通狼人非自爆出局后可进入隐身状态；狼外婆死亡后，剩余狼人可能获得夜间防护。",
+    "status": "两份社区资料交叉记录；具体防护范围以采用版本为准",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role135-135",
@@ -3444,15 +3447,15 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "对两名玩家的致命效果进行置换。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "夜间选择两名玩家进行死亡置换；被置换目标在指定结算窗口内受到致命伤害时，死亡结果可能转移。",
+    "status": "两份社区资料记录核心机制；双方同夜死亡时的处理存在补充规则",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role136-136",
@@ -3463,17 +3466,17 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "村民",
+    "faction": "村民/神职",
     "kind": "角色",
-    "summary": "召集玩家进行一次裁决，依裁决结果淘汰目标。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "夜间邀请两名玩家共同裁决一名目标；裁决一致则目标当夜出局，每局一次。",
+    "status": "两份社区资料交叉核对核心机制；猎人后续技能按社区规则补充",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role137-137",
@@ -3484,17 +3487,17 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "村民",
+    "faction": "村民/神职",
     "kind": "角色",
-    "summary": "可创造一次平安夜，并具有有限防护。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "可发动一次平安夜，使当夜死亡技能失效；自身另有一次夜间伤害抵御。",
+    "status": "两份社区资料记录核心技能；平安夜是否消耗女巫解药等细节依版本",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role138-138",
@@ -3507,15 +3510,15 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "与特定角色形成技能状态联动。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "不与普通狼人共同睁眼，普通狼人全部出局后可能获得狼刀；与九天圣人共享纯阳、至阴状态机制。",
+    "status": "两份社区资料交叉记录；与九天圣人的状态联动需按版本结算",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role139-139",
@@ -3526,17 +3529,17 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "村民",
+    "faction": "村民/神职",
     "kind": "角色",
-    "summary": "以不同状态为目标提供夜间或白天保护。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "拥有纯阳、至阴两种状态，分别使目标免疫白天或夜间伤害；使用次数与连续发动限制存在版本差异。",
+    "status": "两份社区资料交叉记录；技能次数及与帝尊魔皇的联动按版本",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role140-140",

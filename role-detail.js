@@ -229,12 +229,13 @@ function renderRoleRelationships(role, relationData, allRoles, sources) {
  const nodeLink = (node) => {
   if (!node) return "";
   const href = node.type === "building" ? "buildings.html#buildings"
+   : node.type === "edition" ? "editions.html#edition-" + encodeURIComponent(node.editionId)
    : node.roleId ? "role.html?id=" + encodeURIComponent(node.roleId)
    : node.type === "expansion-module" ? "editions.html#edition-comparisons"
    : "relations.html?node=" + encodeURIComponent(node.id);
   return '<a href="' + escapeHTML(href) + '">' + escapeHTML(node.label) + ' ↗</a>';
  };
- const statusLabels = {verified:"规则已核验",example:"官方组合示例",conditional:"条件限制",blocked:"明确禁止/不能作用",transition:"状态转换",special:"特殊结算"};
+ const statusLabels = {verified:"规则已核验",example:"官方组合示例",conditional:"条件限制",blocked:"明确禁止/不能作用",transition:"状态转换",special:"特殊结算",catalogued:"版本收录已核验"};
  const cards = edges.map((edge) => {
   const from = nodes.get(edge.source), to = nodes.get(edge.target);
   const isSource = edge.source === role.id;

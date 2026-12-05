@@ -4,11 +4,11 @@ const escapeHTML = (value = "") => String(value).replace(/[&<>"']/g, (char) => (
 }[char]));
 const nodeTypeLabels = {
  "secret-role":"秘密身份","public-profession":"公开建筑职业","honorific-position":"荣誉职位",
- "player-state":"公开状态","building":"建筑组件","game-mechanic":"游戏机制","expansion-module":"扩展模块","edition":"版本 / 盒装"
+ "player-state":"公开状态","building":"建筑组件","game-mechanic":"游戏机制","expansion-module":"扩展模块","edition":"版本 / 盒装","role-record":"角色档案","role-collection":"资料子集","role-source-group":"资料体系"
 };
 const groupLabels = {
  identity:"身份叠加",building:"职业与建筑",office:"公共职位",state:"流浪汉与建筑流转",
- ability:"特殊能力互动",protection:"保护与免疫",module:"扩展依赖",edition:"版本收录"
+ ability:"特殊能力互动",protection:"保护与免疫",module:"扩展依赖",edition:"版本收录",provenance:"角色资料归档","provenance-hierarchy":"资料体系分类"
 };
 const statusLabels = {
  verified:"规则已核验",example:"官方组合示例",conditional:"条件限制",blocked:"明确禁止/不能作用",
@@ -16,7 +16,7 @@ const statusLabels = {
 };
 const typeColors = {
  "secret-role":"#b58b63","public-profession":"#71856d","honorific-position":"#9b8358",
- "player-state":"#7f8d9a","building":"#b19c76","game-mechanic":"#8b8376","expansion-module":"#9b7c8d","edition":"#667f88"
+ "player-state":"#7f8d9a","building":"#b19c76","game-mechanic":"#8b8376","expansion-module":"#9b7c8d","edition":"#667f88","role-record":"#a08b73","role-collection":"#7b8790","role-source-group":"#586e75"
 };
 let graphData, roles=[], details={}, sources=[], buildings=[];
 let selectedNodeId="role24-24";
@@ -31,6 +31,12 @@ function nodeHref(node){
  return "relations.html?node="+encodeURIComponent(node.id);
 }
 function nodeDescription(node){
+ if(node.type==="role-source-group"){
+  return node.roleCount+"条角色档案、"+node.collectionCount+"个资料子集。该节点只表示本站当前数据库的资料分组，不代表统一规则体系或官方发行系列。";
+ }
+ if(node.type==="role-collection"){
+  return node.roleCount+"条角色档案归入“"+node.sourcePack+"”，上级资料体系为“"+node.sourceGroup+"”。这是数据库归档分类，不代表官方版本或技能兼容。";
+ }
  if(node.type==="edition"){
   const count=graphData.edges.filter(edge=>edge.target===node.id).length;
   const year=node.year?node.year+"年":"年份未单列";
@@ -137,7 +143,7 @@ function renderGraph(){
    '<rect x="'+p.x+'" y="'+p.y+'" width="'+p.w+'" height="'+p.h+'" rx="2" fill="'+bg+'" stroke="'+stroke+'"/>' +
    '<rect x="'+p.x+'" y="'+p.y+'" width="4" height="'+p.h+'" fill="'+fill+'" stroke="none"/>' +
    '<text class="graph-node-type" x="'+(p.x+14)+'" y="'+(p.y+15)+'">'+escapeHTML(nodeTypeLabels[node.type]||node.type)+'</text>' +
-   '<text class="graph-node-title" x="'+(p.x+14)+'" y="'+(p.y+34)+'">'+escapeHTML(node.label)+'</text>' +
+   '<text class="graph-node-title" x="'+(p.x+14)+'" y="'+(p.y+34)+'">'+escapeHTML(Array.from(node.label).length>14?Array.from(node.label).slice(0,13).join("")+"…":node.label)+'</text>' +
    '<text class="graph-node-subtitle" x="'+(p.x+14)+'" y="'+(p.y+48)+'">'+escapeHTML((node.subtitle||"").slice(0,30))+'</text>' +
    '</g>';
  };

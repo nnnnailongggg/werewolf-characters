@@ -386,6 +386,38 @@
       "mappingStatus": "与《Personnages》版相同的盾形徽章和鼓图案；不是独立实体奖励卡扫描",
       "rightsStatus": "unverified",
       "nextAction": "寻找同一徽章的实物卡/组件近照，核对卡片尺寸与边框。"
+    },
+    {
+      "id": "pact-tabletopfinder-card-spread",
+      "sourceId": "tabletopfinder-pact-card-spread",
+      "title": "《The Pact》多卡实拍与组件图组（TableTopFinder）",
+      "category": "physical-card-photo",
+      "categoryLabel": "第三方多卡实拍／图组",
+      "status": "reference-only",
+      "statusLabel": "图组线索已发现 · 仅来源外链",
+      "statusTone": "reference",
+      "uploader": "页面未注明",
+      "uploadedAt": "未注明",
+      "originalResolution": "原图规格未核验",
+      "mappingStatus": "页面展示多卡排列照片与整套组件照片；尚未逐张映射33种角色，语言与印次待核验",
+      "rightsStatus": "unknown",
+      "nextAction": "逐张对照《The Pact》角色目录核验卡面；查明摄影者及卡面插画权利。完成前只保留来源链接。"
+    },
+    {
+      "id": "bestof-fandom-card-comparison",
+      "sourceId": "fandom-bestof-card-comparison",
+      "title": "《Best Of》实体卡面与基础版对照图（社区百科线索）",
+      "category": "physical-card-photo",
+      "categoryLabel": "社区卡面比较图线索",
+      "status": "reference-only",
+      "statusLabel": "社区图片线索 · 权利待核验",
+      "statusTone": "reference",
+      "uploader": "原上传者／摄影者未核验",
+      "uploadedAt": "未注明",
+      "originalResolution": "原图规格未核验",
+      "mappingStatus": "页面索引显示Best Of卡面展示与基础版对照图段落；具体图片文件、19种角色对应关系及印次尚未逐项核验",
+      "rightsStatus": "unverified-nontext",
+      "nextAction": "逐张检查Fandom文件说明页、原始上传者和图片许可，再与Best Of规则书19种角色映射核对。完成前只保留来源链接。"
     }
   ]
 }

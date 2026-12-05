@@ -39,7 +39,7 @@ function persistSaved() {
 }
 
 function isOfficialImageSource(source = {}) {
-  const combined = [source.id, source.name, source.type, source.mediaType].filter(Boolean).join(" ");
+  const combined = [source.id, source.name, source.type, source.mediaType].filter(Boolean).join(" ").replace(/非官方/g, "");
   return String(source.rightsStatus || "").startsWith("official-") ||
     /官方|出版方|规则书|rulebook/i.test(combined);
 }

@@ -866,5 +866,21 @@
     "displayPolicy": "external-pdf-embed-and-link",
     "verifiedAt": "2026-12-05",
     "verifiedPages": "4,6-7,16-19,24"
+  },
+  {
+    "id": "asmodee-fr-extension-catalog",
+    "name": "Asmodee France：米勒山谷狼人官方扩展目录",
+    "type": "出版方官方产品目录",
+    "url": "https://www.asmodee.fr/gamme/les-loups-garous-de-thiercelieux-extensions/",
+    "note": "Asmodee France当前官方扩展目录列出Personnages、Le Village、Nouvelle Lune三项独立扩展。该页面用于确认当前目录口径，不据此推断所有地区、历史或衍生产品的完整发行史。",
+    "authorityLevel": "official-publisher"
+  },
+  {
+    "id": "langrensha-roles-2021",
+    "name": "狼人杀：狼人杀到底有多少角色？（2021社区整理）",
+    "type": "社区角色汇编",
+    "url": "https://www.langrensha.net/strategy/2021062502.html",
+    "note": "2021-06-25社区文章按三扩、四扩、五扩、六扩等称谓整理角色，并附技能摘要。仅证明该文章采用这些社区编号口径，不是出版方目录或原始盒装规则书；技能与版本归属须逐项核验。",
+    "authorityLevel": "community-compilation"
   }
 ]

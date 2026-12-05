@@ -627,5 +627,15 @@
     "mediaType": "tournament-video-index",
     "rightsStatus": "unverified",
     "displayPolicy": "source-link-only"
+  },
+  {
+    "id": "zfyou-jcms-role-card-gallery",
+    "name": "狼人杀入坑指南：京城大师赛身份牌图鉴（42张）",
+    "type": "第三方社区身份牌图鉴",
+    "url": "https://zf-you.github.io/werewolf-guide/pages/roles.html",
+    "note": "第三方玩家维护的京城大师赛版型与身份指南。公开页面展示42种身份牌图像；其GitHub仓库 images/identities 目录含42个480×680图像文件。仓库未提供这些图片素材的开放许可文件（仅有Lucide图标许可说明），因此本站只保留图鉴页面外链，不复制、下载、托管或直接嵌入。",
+    "mediaType": "jcms-role-card-gallery",
+    "rightsStatus": "unverified",
+    "displayPolicy": "source-link-only"
   }
 ]

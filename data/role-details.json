@@ -591,14 +591,26 @@
     "sourceIds": [
       "jeuxavolonte-village-rulebook",
       "asmodee-fr-village",
-      "asmodee-village"
+      "asmodee-village",
+      "asmodee-pact-rulebook",
+      "zygomatic-village-official"
     ],
     "imageSourceIds": [
       "yumpu-village-role-page",
       "bgg-village-all-cards-user",
       "okkazeo-village-player-photo",
-      "tabletopfinder-village-components"
-    ]
+      "tabletopfinder-village-components",
+      "asmodee-pact-rulebook",
+      "zygomatic-village-official"
+    ],
+    "imagePreview": {
+      "sourceId": "asmodee-pact-rulebook",
+      "page": 18,
+      "label": "《村庄》角色原版卡面与标记",
+      "note": "Asmodee官方《Le Pacte》规则书第18页中的《村庄》角色卡与对应标记插图。该合集收录图像用于核对角色外观，不改变其《村庄》首次归属。"
+    },
+    "imageResearchStatus": "已接入官方《Le Pacte》规则书中的《村庄》角色插图",
+    "imageNote": "展示的是官方《Le Pacte》规则书中的《村庄》角色卡与标记插图，不是单张独立高清扫描；角色首次归属仍为《村庄》。"
   },
   "role16-16": {
     "overview": "乌鸦每夜结束时秘密指认一名玩家，将匿名告示贴在其住宅上，使该玩家下一次投票多承受两票。",
@@ -610,14 +622,26 @@
     "sourceIds": [
       "jeuxavolonte-village-rulebook",
       "asmodee-fr-village",
-      "asmodee-village"
+      "asmodee-village",
+      "asmodee-pact-rulebook",
+      "zygomatic-village-official"
     ],
     "imageSourceIds": [
       "yumpu-village-role-page",
       "bgg-village-all-cards-user",
       "okkazeo-village-player-photo",
-      "tabletopfinder-village-components"
-    ]
+      "tabletopfinder-village-components",
+      "asmodee-pact-rulebook",
+      "zygomatic-village-official"
+    ],
+    "imagePreview": {
+      "sourceId": "asmodee-pact-rulebook",
+      "page": 19,
+      "label": "《村庄》角色原版卡面与标记",
+      "note": "Asmodee官方《Le Pacte》规则书第19页中的《村庄》角色卡与对应标记插图。该合集收录图像用于核对角色外观，不改变其《村庄》首次归属。"
+    },
+    "imageResearchStatus": "已接入官方《Le Pacte》规则书中的《村庄》角色插图",
+    "imageNote": "展示的是官方《Le Pacte》规则书中的《村庄》角色卡与标记插图，不是单张独立高清扫描；角色首次归属仍为《村庄》。"
   },
   "role17-17": {
     "overview": "白狼表面上与普通狼人协作，实际拥有独立的唯一幸存者目标。",
@@ -640,10 +664,24 @@
       "okkazeo-village-player-photo",
       "tabletopfinder-village-components",
       "asmodee-bestof-components",
-      "asmodee-bestof-box-back"
+      "asmodee-bestof-box-back",
+      "asmodee-pact-rulebook",
+      "asmodee-characters-rulebook-en"
     ],
-    "imageNote": "另有Asmodee官方Best Of整套角色徽章组件图，可核对该角色在精选版中的组件外形；该图为整套合照，不是单张独立卡面，本站仅提供来源链接。",
-    "bestOfRulebookPage": 19
+    "imageNote": "白狼首次归属《村庄》。主预览展示《Le Pacte》规则书中的白狼卡面；下方另提供《Characters》规则书第19页的跨盒装再收录插图。",
+    "bestOfRulebookPage": 19,
+    "imagePreview": {
+      "sourceId": "asmodee-pact-rulebook",
+      "page": 8,
+      "label": "白狼原版角色插图",
+      "note": "Asmodee官方《Le Pacte》规则书第8页展示白狼卡面插图；角色规则说明见第15页。白狼首次归属仍为《村庄》。"
+    },
+    "imagePreviewOverview": {
+      "sourceId": "asmodee-characters-rulebook-en",
+      "page": 19,
+      "label": "《Characters》版白狼再收录插图"
+    },
+    "imageResearchStatus": "已接入《Le Pacte》官方白狼卡面，并提供《Characters》规则书再收录版本入口"
   },
   "role18-18": {
     "overview": "农夫是《村庄》扩展的公开职业，拥有农场建筑和奶牛标记。农夫群体内部选举队长，秘密身份仍然独立存在。",
@@ -784,7 +822,8 @@
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
       "toycenter-characters-gallery",
-      "asmodee-characters-rulebook-en"
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -797,9 +836,18 @@
     },
     "imageSourceIds": [
       "playin-characters-montage-2",
-      "toycenter-characters-gallery"
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
     ],
-    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第3行第1列。图片仍由来源网站提供，本站不下载、不托管。"
+    "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。",
+    "imagePreview": {
+      "sourceId": "asmodee-characters-rulebook-en",
+      "page": 4,
+      "label": "官方《Characters》原版角色插图",
+      "note": "Asmodee官方2021英文规则书第4页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
+    },
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开"
   },
   "role26-26": {
     "overview": "两姐妹是村民阵营的协作身份。她们在第一夜互相确认，建立一条可信的信息联系。",
@@ -813,7 +861,8 @@
       "trictrac-characters-article",
       "toycenter-characters-gallery",
       "asmodee-characters-rulebook-en",
-      "playin-bestof-rulebook-mirror"
+      "playin-bestof-rulebook-mirror",
+      "zygomatic-personnages-official"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -828,10 +877,19 @@
       "playin-characters-montage-1",
       "toycenter-characters-gallery",
       "asmodee-bestof-components",
-      "asmodee-bestof-box-back"
+      "asmodee-bestof-box-back",
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
     ],
-    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第2行第3列。图片仍由来源网站提供，本站不下载、不托管。 另有Asmodee官方Best Of整套角色徽章组件图，可核对该角色在精选版中的组件外形；该图为整套合照，不是单张独立卡面，本站仅提供来源链接。",
-    "bestOfRulebookPage": 10
+    "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。",
+    "bestOfRulebookPage": 10,
+    "imagePreview": {
+      "sourceId": "asmodee-characters-rulebook-en",
+      "page": 5,
+      "label": "官方《Characters》原版角色插图",
+      "note": "Asmodee官方2021英文规则书第5页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
+    },
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开"
   },
   "role27-27": {
     "overview": "三兄弟是村民阵营的协作身份。三名玩家在第一夜互相确认，获得可靠的队友信息。",
@@ -844,7 +902,8 @@
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
       "toycenter-characters-gallery",
-      "asmodee-characters-rulebook-en"
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -857,9 +916,18 @@
     },
     "imageSourceIds": [
       "playin-characters-montage-2",
-      "toycenter-characters-gallery"
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
     ],
-    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第2行第3列。图片仍由来源网站提供，本站不下载、不托管。"
+    "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。",
+    "imagePreview": {
+      "sourceId": "asmodee-characters-rulebook-en",
+      "page": 6,
+      "label": "官方《Characters》原版角色插图",
+      "note": "Asmodee官方2021英文规则书第6页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
+    },
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开"
   },
   "role28-28": {
     "overview": "天使拥有独立的快速胜利目标。若它在游戏第一个淘汰节点被村民投票、狼人袭击或女巫毒药淘汰，就立即赢得本局。",
@@ -873,7 +941,8 @@
       "trictrac-characters-article",
       "toycenter-characters-gallery",
       "asmodee-characters-rulebook-en",
-      "playin-bestof-rulebook-mirror"
+      "playin-bestof-rulebook-mirror",
+      "zygomatic-personnages-official"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -888,10 +957,19 @@
       "playin-characters-montage-1",
       "toycenter-characters-gallery",
       "asmodee-bestof-components",
-      "asmodee-bestof-box-back"
+      "asmodee-bestof-box-back",
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
     ],
-    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第1行第2列。图片仍由来源网站提供，本站不下载、不托管。 另有Asmodee官方Best Of整套角色徽章组件图，可核对该角色在精选版中的组件外形；该图为整套合照，不是单张独立卡面，本站仅提供来源链接。",
-    "bestOfRulebookPage": 20
+    "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。",
+    "bestOfRulebookPage": 20,
+    "imagePreview": {
+      "sourceId": "asmodee-characters-rulebook-en",
+      "page": 7,
+      "label": "官方《Characters》原版角色插图",
+      "note": "Asmodee官方2021英文规则书第7页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
+    },
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开"
   },
   "role29-29": {
     "overview": "口吃法官可以在一次白天投票中启动第二轮连续投票，从而让村庄在同一天淘汰两名玩家。",
@@ -904,7 +982,8 @@
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
       "toycenter-characters-gallery",
-      "asmodee-characters-rulebook-en"
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -917,9 +996,18 @@
     },
     "imageSourceIds": [
       "playin-characters-montage-2",
-      "toycenter-characters-gallery"
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
     ],
-    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第1行第2列。图片仍由来源网站提供，本站不下载、不托管。"
+    "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。",
+    "imagePreview": {
+      "sourceId": "asmodee-characters-rulebook-en",
+      "page": 8,
+      "label": "官方《Characters》原版角色插图",
+      "note": "Asmodee官方2021英文规则书第8页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
+    },
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开"
   },
   "role30-30": {
     "overview": "锈剑骑士被狼人袭击时，会让参与袭击的狼人感染锈病。距离骑士左侧最近的袭击狼人会在下一夜开始时因病出局。",
@@ -933,7 +1021,8 @@
       "trictrac-characters-article",
       "toycenter-characters-gallery",
       "asmodee-characters-rulebook-en",
-      "playin-bestof-rulebook-mirror"
+      "playin-bestof-rulebook-mirror",
+      "zygomatic-personnages-official"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -948,10 +1037,19 @@
       "playin-characters-montage-1",
       "toycenter-characters-gallery",
       "asmodee-bestof-components",
-      "asmodee-bestof-box-back"
+      "asmodee-bestof-box-back",
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
     ],
-    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第1行第3列。图片仍由来源网站提供，本站不下载、不托管。 另有Asmodee官方Best Of整套角色徽章组件图，可核对该角色在精选版中的组件外形；该图为整套合照，不是单张独立卡面，本站仅提供来源链接。",
-    "bestOfRulebookPage": 12
+    "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。",
+    "bestOfRulebookPage": 12,
+    "imagePreview": {
+      "sourceId": "asmodee-characters-rulebook-en",
+      "page": 9,
+      "label": "官方《Characters》原版角色插图",
+      "note": "Asmodee官方2021英文规则书第9页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
+    },
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开"
   },
   "role31-31": {
     "overview": "狐狸通过检查相邻三名玩家的组合来寻找狼人。只要组合中存在狼人，它就可以在后续夜晚继续使用能力。",
@@ -965,7 +1063,8 @@
       "trictrac-characters-article",
       "toycenter-characters-gallery",
       "asmodee-characters-rulebook-en",
-      "playin-bestof-rulebook-mirror"
+      "playin-bestof-rulebook-mirror",
+      "zygomatic-personnages-official"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -980,10 +1079,19 @@
       "playin-characters-montage-2",
       "toycenter-characters-gallery",
       "asmodee-bestof-components",
-      "asmodee-bestof-box-back"
+      "asmodee-bestof-box-back",
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
     ],
-    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第2行第1列。图片仍由来源网站提供，本站不下载、不托管。 另有Asmodee官方Best Of整套角色徽章组件图，可核对该角色在精选版中的组件外形；该图为整套合照，不是单张独立卡面，本站仅提供来源链接。",
-    "bestOfRulebookPage": 11
+    "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。",
+    "bestOfRulebookPage": 11,
+    "imagePreview": {
+      "sourceId": "asmodee-characters-rulebook-en",
+      "page": 13,
+      "label": "官方《Characters》原版角色插图",
+      "note": "Asmodee官方2021英文规则书第13页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
+    },
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开"
   },
   "role32-32": {
     "overview": "驯熊人通过熊的反应向村庄提供邻座信息。只要其仍在场的两名邻居中至少有一名狼人，清晨主持人就会发出熊吼提示。",
@@ -997,7 +1105,8 @@
       "trictrac-characters-article",
       "toycenter-characters-gallery",
       "asmodee-characters-rulebook-en",
-      "playin-bestof-rulebook-mirror"
+      "playin-bestof-rulebook-mirror",
+      "zygomatic-personnages-official"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -1012,10 +1121,19 @@
       "playin-characters-montage-2",
       "toycenter-characters-gallery",
       "asmodee-bestof-components",
-      "asmodee-bestof-box-back"
+      "asmodee-bestof-box-back",
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
     ],
-    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第1行第3列。图片仍由来源网站提供，本站不下载、不托管。 另有Asmodee官方Best Of整套角色徽章组件图，可核对该角色在精选版中的组件外形；该图为整套合照，不是单张独立卡面，本站仅提供来源链接。",
-    "bestOfRulebookPage": 14
+    "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。",
+    "bestOfRulebookPage": 14,
+    "imagePreview": {
+      "sourceId": "asmodee-characters-rulebook-en",
+      "page": 14,
+      "label": "官方《Characters》原版角色插图",
+      "note": "Asmodee官方2021英文规则书第14页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
+    },
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开"
   },
   "role33-33": {
     "overview": "演员在开局前由主持人准备三张具有特殊能力的角色牌。每夜演员可以选择其中一张，临时使用该角色的能力。",
@@ -1028,7 +1146,8 @@
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
       "toycenter-characters-gallery",
-      "asmodee-characters-rulebook-en"
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -1041,9 +1160,18 @@
     },
     "imageSourceIds": [
       "playin-characters-montage-1",
-      "toycenter-characters-gallery"
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
     ],
-    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第2行第2列。图片仍由来源网站提供，本站不下载、不托管。"
+    "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。",
+    "imagePreview": {
+      "sourceId": "asmodee-characters-rulebook-en",
+      "page": 10,
+      "label": "官方《Characters》原版角色插图",
+      "note": "Asmodee官方2021英文规则书第10页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
+    },
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开"
   },
   "role34-34": {
     "overview": "忠诚的仆人可以在村庄投票淘汰玩家、但其身份牌尚未公开的短暂窗口中，放弃自己的角色并接管被淘汰者的角色。",
@@ -1056,7 +1184,8 @@
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
       "toycenter-characters-gallery",
-      "asmodee-characters-rulebook-en"
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -1069,9 +1198,18 @@
     },
     "imageSourceIds": [
       "playin-characters-montage-2",
-      "toycenter-characters-gallery"
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
     ],
-    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第2行第2列。图片仍由来源网站提供，本站不下载、不托管。"
+    "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。",
+    "imagePreview": {
+      "sourceId": "asmodee-characters-rulebook-en",
+      "page": 11,
+      "label": "官方《Characters》原版角色插图",
+      "note": "Asmodee官方2021英文规则书第11页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
+    },
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开"
   },
   "role35-35": {
     "overview": "心怀偏见的阴谋家是独立目标角色。开局前主持人按一个所有人都能理解的明显标准把村民分成两组，该角色需要消灭自己不属于的那一组。",
@@ -1084,7 +1222,8 @@
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
       "toycenter-characters-gallery",
-      "asmodee-characters-rulebook-en"
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -1097,9 +1236,18 @@
     },
     "imageSourceIds": [
       "playin-characters-montage-1",
-      "toycenter-characters-gallery"
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
     ],
-    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第1行第1列。图片仍由来源网站提供，本站不下载、不托管。"
+    "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。",
+    "imagePreview": {
+      "sourceId": "asmodee-characters-rulebook-en",
+      "page": 15,
+      "label": "官方《Characters》原版角色插图",
+      "note": "Asmodee官方2021英文规则书第15页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
+    },
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开"
   },
   "role36-36": {
     "overview": "野孩子开局选择一名玩家作为自己的榜样。只要榜样存活，野孩子属于村民；榜样一旦出局，野孩子从下一夜开始转为狼人。",
@@ -1113,7 +1261,8 @@
       "trictrac-characters-article",
       "toycenter-characters-gallery",
       "asmodee-characters-rulebook-en",
-      "playin-bestof-rulebook-mirror"
+      "playin-bestof-rulebook-mirror",
+      "zygomatic-personnages-official"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -1128,10 +1277,19 @@
       "playin-characters-montage-1",
       "toycenter-characters-gallery",
       "asmodee-bestof-components",
-      "asmodee-bestof-box-back"
+      "asmodee-bestof-box-back",
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
     ],
-    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第3行第1列。图片仍由来源网站提供，本站不下载、不托管。 另有Asmodee官方Best Of整套角色徽章组件图，可核对该角色在精选版中的组件外形；该图为整套合照，不是单张独立卡面，本站仅提供来源链接。",
-    "bestOfRulebookPage": 17
+    "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。",
+    "bestOfRulebookPage": 17,
+    "imagePreview": {
+      "sourceId": "asmodee-characters-rulebook-en",
+      "page": 16,
+      "label": "官方《Characters》原版角色插图",
+      "note": "Asmodee官方2021英文规则书第16页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
+    },
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开"
   },
   "role37-37": {
     "overview": "狼犬在第一夜作出一次性选择：成为普通村民，或加入狼人阵营。选择之后不能改变。",
@@ -1145,7 +1303,8 @@
       "trictrac-characters-article",
       "toycenter-characters-gallery",
       "asmodee-characters-rulebook-en",
-      "playin-bestof-rulebook-mirror"
+      "playin-bestof-rulebook-mirror",
+      "zygomatic-personnages-official"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -1160,10 +1319,19 @@
       "playin-characters-montage-1",
       "toycenter-characters-gallery",
       "asmodee-bestof-components",
-      "asmodee-bestof-box-back"
+      "asmodee-bestof-box-back",
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
     ],
-    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第2行第1列。图片仍由来源网站提供，本站不下载、不托管。 另有Asmodee官方Best Of整套角色徽章组件图，可核对该角色在精选版中的组件外形；该图为整套合照，不是单张独立卡面，本站仅提供来源链接。",
-    "bestOfRulebookPage": 18
+    "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。",
+    "bestOfRulebookPage": 18,
+    "imagePreview": {
+      "sourceId": "asmodee-characters-rulebook-en",
+      "page": 18,
+      "label": "官方《Characters》原版角色插图",
+      "note": "Asmodee官方2021英文规则书第18页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
+    },
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开"
   },
   "role38-38": {
     "overview": "大野狼除了参与普通狼队袭击，还可能在同一夜单独发动第二次袭击。额外袭击能力取决于其他狼人阵营角色是否已经出局。",
@@ -1177,7 +1345,8 @@
       "trictrac-characters-article",
       "toycenter-characters-gallery",
       "asmodee-characters-rulebook-en",
-      "playin-bestof-rulebook-mirror"
+      "playin-bestof-rulebook-mirror",
+      "zygomatic-personnages-official"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -1192,10 +1361,19 @@
       "playin-characters-montage-1",
       "toycenter-characters-gallery",
       "asmodee-bestof-components",
-      "asmodee-bestof-box-back"
+      "asmodee-bestof-box-back",
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
     ],
-    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第3行第2列。图片仍由来源网站提供，本站不下载、不托管。 另有Asmodee官方Best Of整套角色徽章组件图，可核对该角色在精选版中的组件外形；该图为整套合照，不是单张独立卡面，本站仅提供来源链接。",
-    "bestOfRulebookPage": 8
+    "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。",
+    "bestOfRulebookPage": 8,
+    "imagePreview": {
+      "sourceId": "asmodee-characters-rulebook-en",
+      "page": 19,
+      "label": "官方《Characters》原版角色插图",
+      "note": "Asmodee官方2021英文规则书第19页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
+    },
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开"
   },
   "role39-39": {
     "overview": "狼教父除了参与普通狼队袭击，还拥有一次感染能力。感染目标不会在当夜直接出局，而是秘密转化为普通狼人。",
@@ -1209,7 +1387,8 @@
       "trictrac-characters-article",
       "toycenter-characters-gallery",
       "asmodee-characters-rulebook-en",
-      "playin-bestof-rulebook-mirror"
+      "playin-bestof-rulebook-mirror",
+      "zygomatic-personnages-official"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -1224,10 +1403,19 @@
       "playin-characters-montage-2",
       "toycenter-characters-gallery",
       "asmodee-bestof-components",
-      "asmodee-bestof-box-back"
+      "asmodee-bestof-box-back",
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
     ],
-    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第1行第1列。图片仍由来源网站提供，本站不下载、不托管。 另有Asmodee官方Best Of整套角色徽章组件图，可核对该角色在精选版中的组件外形；该图为整套合照，不是单张独立卡面，本站仅提供来源链接。",
-    "bestOfRulebookPage": 8
+    "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。",
+    "bestOfRulebookPage": 8,
+    "imagePreview": {
+      "sourceId": "asmodee-characters-rulebook-en",
+      "page": 20,
+      "label": "官方《Characters》原版角色插图",
+      "note": "Asmodee官方2021英文规则书第20页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
+    },
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开"
   },
   "role40-40": {
     "overview": "吉普赛人是《新月》事件卡体系的奖励角色，必须配合灵媒（Spiritualism）事件卡使用；不是《Personnages》16个主角色之一。",
@@ -1240,12 +1428,23 @@
       "asmodee-characters-rulebook-en",
       "asmodee-pact-rulebook",
       "asmodee-fr-newmoon",
-      "asmodee-newmoon"
+      "asmodee-newmoon",
+      "zygomatic-personnages-official"
     ],
     "imageSourceIds": [
       "playin-characters-montage-1",
-      "toycenter-characters-gallery"
-    ]
+      "toycenter-characters-gallery",
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
+    ],
+    "imagePreview": {
+      "sourceId": "asmodee-characters-rulebook-en",
+      "page": 25,
+      "label": "官方《Characters》原版角色插图",
+      "note": "Asmodee官方2021英文规则书第25页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
+    },
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开",
+    "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。"
   },
   "role41-41": {
     "overview": "公告员是《新月》事件卡体系中的公开附加职位，由警长公开授予另一名玩家；它不是秘密身份牌，也不改变该玩家原有阵营。",
@@ -1258,12 +1457,23 @@
       "asmodee-characters-rulebook-en",
       "asmodee-pact-rulebook",
       "asmodee-fr-newmoon",
-      "asmodee-newmoon"
+      "asmodee-newmoon",
+      "zygomatic-personnages-official"
     ],
     "imageSourceIds": [
       "characters-rulebook-town-crier",
-      "newmoon-bgg-role-markers"
-    ]
+      "newmoon-bgg-role-markers",
+      "asmodee-characters-rulebook-en",
+      "zygomatic-personnages-official"
+    ],
+    "imagePreview": {
+      "sourceId": "asmodee-characters-rulebook-en",
+      "page": 26,
+      "label": "官方《Characters》原版角色插图",
+      "note": "Asmodee官方2021英文规则书第26页中的原版角色插图；这是规则书插图页，不是单张实体角色卡扫描。"
+    },
+    "imageResearchStatus": "已接入Asmodee官方《Characters》规则书逐角色插图页；Zygomatic官方样卡合照可从来源打开",
+    "imageNote": "当前展示的是出版方官方规则书中的原版角色插图，不是单张独立实体卡扫描。Zygomatic官方商品图库还提供多张样卡合照，见下方来源链接；第三方Playin拼图仍只提供外链。"
   },
   "role42-42": {
     "overview": "白狼人（White Werewolf）与普通狼人共同参与夜间袭击，但隔一夜可以单独袭击一名狼人。它的目标不是帮助狼队获胜，而是成为唯一幸存者。",

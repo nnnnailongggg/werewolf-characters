@@ -171,17 +171,22 @@
     "name": "Zygomatic 官方：米勒山谷狼人25周年版产品页",
     "type": "官方出版方产品页",
     "url": "https://www.zygomatic-games.com/fr/game/les-loups-garous-de-thiercelieux-edition-25-ans/",
-    "note": "官方产品页确认25周年特别版有28枚角色徽章、4个新角色、4个场景及1本规则书；28是徽章总数，不是28种新角色。",
-    "verifiedAt": "2026-12-05"
+    "note": "官方产品页确认25周年版有28枚角色徽章、4个新角色和4个场景；官方商品图库含多枚徽章实拍合照。图片用于查看真实组件形态，不等于逐张独立扫描；本站只提供出版方原图链接。",
+    "verifiedAt": "2026-12-05",
+    "imageUrl": "https://cdn.svc.asmodee.net/production-zygomatic/uploads/image-converter/2026/11/Werewolves-of-Millers-Hollow-25th-Anniversary-Featured-Image.webp",
+    "rightsStatus": "official-source-link-only",
+    "displayPolicy": "source-link-only"
   },
   {
     "id": "zygomatic-25-rulebook",
     "name": "Zygomatic 官方：25周年版法文完整规则书",
     "type": "官方原始规则书 PDF",
     "url": "https://cdn.svc.asmodee.net/production-zygomatic/uploads/2026/11/LGSE05ENFR_RULES_FR_20260421_compressed.pdf",
-    "note": "官方25周年版法文规则书。第1页物料表列出28枚角色徽章及角色分布；第4—9页列出角色规则；第10—14页为四个场景；第15—16页有夜间顺序和结算说明。用于核验17种角色类型、28枚徽章及四个新角色。",
+    "note": "Zygomatic官方25周年版法文规则书PDF。第1页物料表列28枚角色徽章；第4—9页为角色规则与插图；第10—14页为四个场景；第15—16页为夜间顺序和结算。官方PDF页面在线预览，不下载、不托管。",
     "verifiedAt": "2026-12-05",
-    "verifiedPages": "1,4-9,10-14,15-16"
+    "verifiedPages": "1,4-9,10-14,15-16",
+    "rightsStatus": "official-publisher-pdf-embed",
+    "displayPolicy": "external-pdf-embed-and-link"
   },
   {
     "id": "zygomatic-content-rights",
@@ -461,8 +466,11 @@
     "name": "Zygomatic 官方：《Best Of》产品页",
     "type": "官方出版方产品页",
     "url": "https://www.zygomatic-games.com/fr/game/les-loups-garous-de-thiercelieux-best-of/",
-    "note": "官方确认Best Of包含28枚角色牌、队长勋章和规则书；用于与Asmodee France的19种不同角色口径交叉核对。",
-    "verifiedAt": "2026-12-05"
+    "note": "Zygomatic官方Best Of产品页确认28枚角色牌块及队长勋章；官方商品组件照片展示28枚盾形角色牌块和队长勋章。该图为整套组件合照，不是单张独立扫描；本站仅提供出版方原图链接。",
+    "verifiedAt": "2026-12-05",
+    "imageUrl": "https://cdn.svc.asmodee.net/production-zygomatic/uploads/image-converter/2025/10/eclate-bestof.webp",
+    "rightsStatus": "official-source-link-only",
+    "displayPolicy": "source-link-only"
   },
   {
     "id": "asmodee-fr-25th",
@@ -555,6 +563,17 @@
     "url": "https://www.zygomatic-games.com/fr/game/les-loups-garous-de-thiercelieux-nouvelle-lune/",
     "imageUrl": "https://cdn.svc.asmodee.net/production-zygomatic/uploads/image-converter/2026/05/Loups-Garous-de-Thiercelieux-Nouvelle-Lune-contenu-du-jeu.webp",
     "note": "官方商品组件照片，展示五枚圆形角色贴纸、事件卡与其他组件；用于确认新月角色是贴纸组件，不是五张独立长方形角色卡。本站只链接出版方原图，不复制或托管。",
+    "rightsStatus": "official-source-link-only",
+    "displayPolicy": "source-link-only",
+    "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "zygomatic-25-wise-monkey-photo",
+    "name": "Zygomatic 官方：25周年版智慧猴徽章近照",
+    "type": "官方出版方商品组件图",
+    "url": "https://www.zygomatic-games.com/fr/game/les-loups-garous-de-thiercelieux-edition-25-ans/",
+    "imageUrl": "https://cdn.svc.asmodee.net/production-zygomatic/uploads/image-converter/2026/11/Werewolves-of-Millers-Hollow-25th-Anniversary-Gallery-4.webp",
+    "note": "官方商品图库中的智慧猴徽章近照，可用于核对该新增角色的真实组件外形；本站只提供出版方原图链接，不复制或托管。",
     "rightsStatus": "official-source-link-only",
     "displayPolicy": "source-link-only",
     "verifiedAt": "2026-12-05"

@@ -665,7 +665,8 @@
     "uploader": "Lenka Komanicka (@Games Keep)",
     "uploadedAt": "2015-04-22",
     "originalResolution": "3264×2448",
-    "license": "BGG No Rights Reserved（上传者声明；卡面插画权利待核验）"
+    "license": "BGG No Rights Reserved（上传者声明；卡面插画权利待核验）",
+    "licenseUrl": "https://boardgamegeek.com/licenses"
   },
   {
     "id": "bgg-pact-gameskeep-2497144",
@@ -679,7 +680,8 @@
     "uploader": "Lenka Komanicka (@Games Keep)",
     "uploadedAt": "2015-04-22",
     "originalResolution": "3264×2127",
-    "license": "BGG No Rights Reserved（上传者声明；卡面插画权利待核验）"
+    "license": "BGG No Rights Reserved（上传者声明；卡面插画权利待核验）",
+    "licenseUrl": "https://boardgamegeek.com/licenses"
   },
   {
     "id": "bgg-pact-gameskeep-2497145",
@@ -693,6 +695,7 @@
     "uploader": "Lenka Komanicka (@Games Keep)",
     "uploadedAt": "2015-04-22",
     "originalResolution": "3264×2448",
-    "license": "BGG No Rights Reserved（上传者声明；卡面插画权利待核验）"
+    "license": "BGG No Rights Reserved（上传者声明；卡面插画权利待核验）",
+    "licenseUrl": "https://boardgamegeek.com/licenses"
   }
 ]

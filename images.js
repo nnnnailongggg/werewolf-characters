@@ -167,20 +167,56 @@ function render() {
   $("#image-empty").hidden = filtered.length !== 0;
   $("#image-result-count").textContent = "显示 " + filtered.length + " / " + inventory.length + " 组来源";
 }
+
+function renderBaseCardReference(reference, roles, sources) {
+  const container = $("#base-card-reference-content");
+  if (!container) return;
+  const source = sources.find(item => item.id === reference.referenceSourceId);
+  const sourceUrl = safeUrl(source && source.url);
+  const roleById = new Map(roles.map(role => [role.id, role]));
+  const cards = (reference.cards || []).map((card) => {
+    const role = roleById.get(card.roleId);
+    const link = role
+      ? '<a href="role.html?id=' + encodeURIComponent(role.id) + '">打开角色档案 ↗</a>'
+      : '<span>角色档案待关联</span>';
+    return '<article class="base-card-map-item">' +
+      '<span class="base-card-map-index">' + String(card.sequence).padStart(2,"0") + '</span>' +
+      '<div class="base-card-map-copy">' +
+        '<h3>' + escapeHTML(card.name) + '<small>' + escapeHTML(card.englishName || "") + '</small></h3>' +
+        '<p>' + escapeHTML(card.kind) + ' · ' + escapeHTML(card.note || "") + '</p>' +
+        link +
+      '</div></article>';
+  }).join("");
+  container.innerHTML =
+    '<div class="base-card-reference-note"><p><strong>来源照片：</strong>' +
+      escapeHTML(reference.uploader || "未注明") + ' · ' +
+      escapeHTML(reference.uploadedAt || "日期未注明") + ' · ' +
+      escapeHTML(reference.originalResolution || "尺寸未核验") + '。' +
+      escapeHTML(reference.languageEditionStatus || "") + '<br>' +
+      escapeHTML(reference.note || "") + '</p>' +
+      (sourceUrl ? '<a href="' + escapeHTML(sourceUrl) + '" target="_blank" rel="noopener noreferrer">查看原始九卡照片 ↗</a>' : '') +
+    '</div>' +
+    '<div class="base-card-map-grid">' + cards + '</div>' +
+    '<p class="base-card-reference-foot">映射依据：上传者图注“' + escapeHTML(reference.caption || "") +
+      '”。此处是文字识别索引，不是卡图展示；来源许可未确认前不嵌入、下载或托管原图。</p>';
+}
+
 async function init() {
   try {
     const responses = await Promise.all([
       fetch("data/roles.json"),
       fetch("data/sources.json"),
       fetch("data/role-details.json"),
-      fetch("data/image-intake.json")
+      fetch("data/image-intake.json"),
+      fetch("data/base-card-reference.json")
     ]);
     if (responses.some(response => !response.ok)) throw new Error("图片资源数据读取失败");
-    const [roles,sources,details,intake] = await Promise.all(responses.map(response => response.json()));
+    const [roles,sources,details,intake,baseCardReference] = await Promise.all(responses.map(response => response.json()));
     inventory = buildInventory(roles,details,sources);
     renderStats(inventory,roles,details);
     render();
     renderIntake(intake.items || [],sources);
+    renderBaseCardReference(baseCardReference,roles,sources);
   } catch (error) {
     $("#image-result-count").textContent = "图片来源数据加载失败，请刷新页面重试。";
     $("#image-source-grid").innerHTML = "";

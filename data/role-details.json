@@ -2556,5 +2556,10 @@
     "imageSourceIds": [
       "zfyou-jcms-role-card-gallery"
     ]
+  },
+  "role9-9": {
+    "imageSourceIds": [
+      "bgg-base-all-cards-user"
+    ]
   }
 }

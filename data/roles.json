@@ -438,21 +438,24 @@
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "村庄扩展/特殊角色",
-    "version": "2009版《村庄》规则书；后续再版随盒情况待核验",
+    "version": "2009版《村庄》首次收录；2012版《Personnages》及2014版《The Pact》再收录；后续再版随盒情况仍需区分",
     "faction": "独立/唯一幸存者",
     "kind": "特殊身份牌",
     "summary": "每夜参与普通狼人袭击；隔一夜可单独淘汰一名狼人，目标是成为村庄唯一幸存者。",
-    "status": "2009版《村庄》规则书已核验；白狼在后续再版中的随盒配置存在差异",
+    "status": "2009版《村庄》首次收录及2012版《Personnages》再收录已核验；当前不同再版随盒配置仍需区分",
     "sourceIds": [
       "jeuxavolonte-village-rulebook",
       "asmodee-fr-village",
       "asmodee-village",
-      "asmodee-characters-rulebook-en"
+      "asmodee-characters-rulebook-en",
+      "1jour1jeu-pact-rulebook-mirror",
+      "1jour1jeu-characters-rulebook-mirror",
+      "royaljouet-personnages-inventory"
     ],
     "related": [
       "role42-42"
     ],
-    "notes": "白狼与国内狼人杀“白狼王”不是同一身份。2009版规则书列有白狼角色牌；Asmodee法国现行商品页仅列乌鸦和纵火狂两张新增特殊角色，白狼可能涉及旧版或大盒套装差异。 2009版《村庄》规则书将其列为村庄角色；2021版官方《Characters》规则书也收录白狼角色，属于跨盒装再收录，不应重复计为新角色。 《Personnages》官方规则书第19页也再次收录白狼；本项目按首次归属保留《村庄》2009，不重复计作该扩展首次新增角色。",
+    "notes": "白狼与国内狼人杀“白狼王”不是同一身份。2009版规则书列有白狼角色牌；Asmodee法国现行商品页仅列乌鸦和纵火狂两张新增特殊角色，白狼可能涉及旧版或大盒套装差异。 2009版《村庄》规则书将其列为村庄角色；2021版官方《Characters》规则书也收录白狼角色，属于跨盒装再收录，不应重复计为新角色。 《Personnages》官方规则书第19页也再次收录白狼；本项目按首次归属保留《村庄》2009，不重复计作该扩展首次新增角色。 进一步核验：2012版《Personnages》规则书第3页24张卡牌目录中可见白狼插画，第19页再次介绍白狼；因此它确实在《Personnages》盒装中跨版本再收录，不只是规则书提及。2014版《The Pact》规则书第8页再次展示白狼插图。以上均为规则书插图/目录证据，不等于独立高清实体卡正面扫描。",
     "confidence": "高",
     "millerLineage": {
       "firstAppearanceEditionId": "miller-village-2009"
@@ -1140,20 +1143,25 @@
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "新月扩展/奖励职位",
-    "version": "《新月》事件卡配套奖励职位；《Personnages》盒装附赠卡",
+    "version": "《Personnages》盒装附带的《新月》奖励职位卡；《The Pact》合集继续收录",
     "faction": "公共职位（叠加于秘密身份）",
     "kind": "公开职位",
     "summary": "警长可公开任命另一名玩家担任公告员；公告员在清晨宣读一张事件卡并执行其效果。",
-    "status": "2021版官方《Characters》规则书已核验；公开职位，不是独立秘密身份",
+    "status": "公开职位身份与规则已核验；规则书原版徽章图已定位；独立实体卡正面扫描待补",
     "sourceIds": [
       "asmodee-newmoon",
       "asmodee-fr-newmoon",
       "asmodee-characters-rulebook-en",
       "asmodee-pact-rulebook",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "1jour1jeu-pact-rulebook-mirror",
+      "1jour1jeu-characters-rulebook-mirror",
+      "papj-newmoon-rulebook-mirror",
+      "trictrac-town-crier-video",
+      "royaljouet-personnages-inventory"
     ],
     "related": [],
-    "notes": "公告员是警长授予的公开附加职位，不是独立秘密身份牌；不能与警长由同一玩家兼任。需要《新月》事件卡。实体奖励卡归入《Personnages》收录；其规则机制依赖《新月》事件卡体系，不代表该奖励卡本身装在《新月》五枚角色贴纸/角色卡组件内。",
+    "notes": "公告员是警长授予的公开附加职位，不是独立秘密身份牌；不能与警长由同一玩家兼任。需要《新月》事件卡。实体奖励卡归入《Personnages》收录；其规则机制依赖《新月》事件卡体系，不代表该奖励卡本身装在《新月》五枚角色贴纸/角色卡组件内。 图像核验：2012版《Personnages》规则书第26页、2014版《The Pact》规则书第23页及法文《新月》规则书印刷第23页均展示同一盾形徽章与鼓图案。该图是公开职位标识的规则书插图；虽然组件清单将Town Crier列为1张奖励卡，但目前尚未取得可独立核验的实体卡正面照片。",
     "confidence": "高",
     "millerLineage": {
       "firstAppearanceEditionId": "miller-personnages-2012",

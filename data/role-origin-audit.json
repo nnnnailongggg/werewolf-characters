@@ -1,0 +1,959 @@
+{
+  "schemaVersion": 1,
+  "title": "角色来源与扩展编号审计",
+  "reviewedAt": "2026-12-05",
+  "scope": "本审计聚焦米勒山谷官方扩展与国内社区整理中“三扩至六扩”的编号差异，并专项核验狼兄、狼弟和狼兄弟组合记录。",
+  "principles": [
+    "出版方官方目录优先于玩家整理目录；社区编号仅记录为来源称谓，不自动等同于官方盒装。",
+    "相同名称或相近描述只建立疑似对应关系；没有完整规则/卡牌证据时不合并角色ID。",
+    "节目/赛事板型角色按具体节目、赛季或版型记录，不推断为米勒山谷官方扩展。",
+    "组合关系记录不等于独立身份卡，不重复计入角色卡种类。"
+  ],
+  "officialLine": {
+    "title": "米勒山谷狼人官方扩展产品线（Asmodee France当前目录）",
+    "officialExpansionCount": 3,
+    "expansionEditionIds": [
+      "miller-new-moon-2006",
+      "miller-village-2009",
+      "miller-personnages-2012"
+    ],
+    "sourceIds": [
+      "asmodee-fr-extension-catalog"
+    ],
+    "note": "当前出版方扩展目录列出《新月》《村庄》《特殊身份》三项独立扩展。这里记录的是官方目录口径，不将国内社区所称三扩至六扩自动映射为官方盒装。",
+    "personnages": {
+      "editionId": "miller-personnages-2012",
+      "newHiddenRoleCount": 16,
+      "characterCardCount": 22,
+      "bonusCharacterCardCount": 2,
+      "sourceIds": [
+        "asmodee-fr-personnages",
+        "asmodee-characters-rulebook-en"
+      ],
+      "note": "Asmodee产品页明确写出16个新增秘密身份、22张角色卡，并说明《新月》持有者另有2张奖励角色卡。卡牌张数、独立身份数和奖励卡必须分开统计。"
+    },
+    "productTypes": [
+      {
+        "editionId": "miller-pact-2014",
+        "label": "整合套装",
+        "note": "《盟约》将基础版与既有扩展整合，不是第四个编号扩展。"
+      },
+      {
+        "editionId": "miller-best-of",
+        "label": "精选合集",
+        "note": "精选再收录既有角色，不按新扩展计数。"
+      },
+      {
+        "editionId": "miller-25th-2026",
+        "label": "周年特别版",
+        "note": "周年版新增角色单独记录，不并入社区四至六扩编号。"
+      }
+    ]
+  },
+  "communityClaims": [
+    {
+      "id": "community-three",
+      "label": "社区资料所称三扩",
+      "claimedLabel": "三扩",
+      "roleIds": [
+        "role47-47",
+        "role48-48",
+        "role49-49",
+        "role50-50",
+        "role51-51",
+        "role52-52",
+        "role53-53",
+        "role54-54",
+        "role55-55",
+        "role56-56",
+        "role57-57",
+        "role58-58",
+        "role59-59",
+        "role60-60",
+        "role61-61",
+        "role62-62",
+        "role63-63"
+      ],
+      "sourceIds": [
+        "wikiversity-roles",
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ],
+      "status": "社区称谓；非官方盒装确认",
+      "note": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。"
+    },
+    {
+      "id": "community-four",
+      "label": "社区资料所称四扩",
+      "claimedLabel": "四扩",
+      "roleIds": [
+        "role64-64",
+        "role65-65",
+        "role66-66",
+        "role67-67",
+        "role68-68",
+        "role71-71",
+        "role72-72",
+        "role73-73"
+      ],
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ],
+      "status": "社区称谓；非官方盒装确认",
+      "note": "“四扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
+    },
+    {
+      "id": "community-five",
+      "label": "社区资料所称五扩",
+      "claimedLabel": "五扩",
+      "roleIds": [
+        "role75-75",
+        "role76-76",
+        "role77-77"
+      ],
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ],
+      "status": "社区称谓；非官方盒装确认",
+      "note": "“五扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
+    },
+    {
+      "id": "community-six",
+      "label": "社区资料所称六扩",
+      "claimedLabel": "六扩",
+      "roleIds": [
+        "role79-79",
+        "role80-80",
+        "role81-81",
+        "role82-82",
+        "role83-83",
+        "role84-84",
+        "role85-85",
+        "role86-86",
+        "role87-87"
+      ],
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ],
+      "status": "社区称谓；非官方盒装确认",
+      "note": "“六扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。"
+    },
+    {
+      "id": "program-format-wolf-brothers",
+      "label": "节目/赛事板型：狼兄与狼弟",
+      "claimedLabel": "旧归档四扩",
+      "roleIds": [
+        "role69-69",
+        "role70-70"
+      ],
+      "sourceIds": [
+        "wolfbrothers",
+        "wikiversity-roles"
+      ],
+      "status": "特定节目/赛事板型有记录",
+      "note": "条目列出凹呜狼人杀、Panda Kill、GodLie等出现记录；具体规则以对应节目/赛事板型为准。"
+    },
+    {
+      "id": "composite-wolf-brothers",
+      "label": "狼兄弟组合关系",
+      "claimedLabel": "组合角色",
+      "roleIds": [
+        "role74-74"
+      ],
+      "sourceIds": [
+        "wolfbrothers",
+        "wikiversity-roles"
+      ],
+      "status": "组合关系；不是独立身份卡",
+      "note": "role74仅描述role69狼兄与role70狼弟的组合，不应作为第三张身份卡计数。"
+    },
+    {
+      "id": "single-source-sheriff",
+      "label": "警长（五扩身份）单一来源记录",
+      "claimedLabel": "五扩",
+      "roleIds": [
+        "role78-78"
+      ],
+      "sourceIds": [
+        "bilibili-roles"
+      ],
+      "status": "单一来源；职位/身份牌性质待核验",
+      "note": "当前没有第二来源证明其为独立秘密身份牌；应与基础版警长公共职位role9区分。"
+    }
+  ],
+  "roleAudits": [
+    {
+      "roleId": "role47-47",
+      "label": "社区资料所称三扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "三扩",
+      "note": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。",
+      "sourceIds": [
+        "bilibili-roles",
+        "wikiversity-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role48-48",
+      "label": "社区资料所称三扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "三扩",
+      "note": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。",
+      "sourceIds": [
+        "bilibili-roles",
+        "wikiversity-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role49-49",
+      "label": "社区资料所称三扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "三扩",
+      "note": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。",
+      "sourceIds": [
+        "bilibili-roles",
+        "wikiversity-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role50-50",
+      "label": "社区资料所称三扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "三扩",
+      "note": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。",
+      "sourceIds": [
+        "bilibili-roles",
+        "wikiversity-roles",
+        "downjoy-lrsgf-database",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role51-51",
+      "label": "社区资料所称三扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "三扩",
+      "note": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。",
+      "sourceIds": [
+        "bilibili-roles",
+        "wikiversity-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role52-52",
+      "label": "社区资料所称三扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "三扩",
+      "note": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。",
+      "sourceIds": [
+        "bilibili-roles",
+        "wikiversity-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role53-53",
+      "label": "社区资料所称三扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "三扩",
+      "note": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。",
+      "sourceIds": [
+        "bilibili-roles",
+        "wikiversity-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role54-54",
+      "label": "社区资料所称三扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "三扩",
+      "note": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。",
+      "sourceIds": [
+        "bilibili-roles",
+        "wikiversity-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role55-55",
+      "label": "社区资料所称三扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "三扩",
+      "note": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。",
+      "sourceIds": [
+        "bilibili-roles",
+        "wikiversity-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role56-56",
+      "label": "社区资料所称三扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "三扩",
+      "note": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。",
+      "sourceIds": [
+        "bilibili-roles",
+        "wikiversity-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role57-57",
+      "label": "社区资料所称三扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "三扩",
+      "note": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。",
+      "sourceIds": [
+        "bilibili-roles",
+        "wikiversity-roles",
+        "downjoy-lrsgf-database",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role58-58",
+      "label": "社区资料所称三扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "三扩",
+      "note": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。",
+      "sourceIds": [
+        "bilibili-roles",
+        "wikiversity-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role59-59",
+      "label": "社区资料所称三扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "三扩",
+      "note": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。",
+      "sourceIds": [
+        "bilibili-roles",
+        "wikiversity-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role60-60",
+      "label": "社区资料所称三扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "三扩",
+      "note": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。",
+      "sourceIds": [
+        "bilibili-roles",
+        "wikiversity-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role61-61",
+      "label": "社区资料所称三扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "三扩",
+      "note": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。",
+      "sourceIds": [
+        "bilibili-roles",
+        "wikiversity-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role62-62",
+      "label": "社区资料所称三扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "三扩",
+      "note": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。",
+      "sourceIds": [
+        "bilibili-roles",
+        "wikiversity-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role63-63",
+      "label": "社区资料所称三扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "三扩",
+      "note": "该编号来自社区编辑/玩家整理。此组多条记录与官方《Personnages》或《新月》角色存在名称/概念对应，但不能仅凭社区列表将整组认定为官方盒装清单；逐项技能仍需原始卡牌核验。",
+      "sourceIds": [
+        "bilibili-roles",
+        "wikiversity-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role64-64",
+      "label": "社区资料所称四扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "四扩",
+      "note": "“四扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。",
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role65-65",
+      "label": "社区资料所称四扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "四扩",
+      "note": "“四扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。",
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role66-66",
+      "label": "社区资料所称四扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "四扩",
+      "note": "“四扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。",
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role67-67",
+      "label": "社区资料所称四扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "四扩",
+      "note": "“四扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。",
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role68-68",
+      "label": "社区资料所称四扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "四扩",
+      "note": "“四扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。",
+      "sourceIds": [
+        "bilibili-roles",
+        "downjoy-lrsgf-database",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role71-71",
+      "label": "社区资料所称四扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "四扩",
+      "note": "“四扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。",
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role72-72",
+      "label": "社区资料所称四扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "四扩",
+      "note": "“四扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。",
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role73-73",
+      "label": "社区资料所称四扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "四扩",
+      "note": "“四扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。",
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role69-69",
+      "label": "节目/赛事板型",
+      "classification": "program-format-role",
+      "status": "program-format-evidence",
+      "claimedLabel": "旧归档四扩",
+      "note": "独立角色条目记录凹呜狼人杀、Panda Kill、GodLie等节目/赛事板型及狼兄、狼弟的具体行动规则。该证据支持其作为特定板型角色收录，不支持把它认定为米勒山谷官方四扩。",
+      "sourceIds": [
+        "bilibili-roles",
+        "wolfbrothers",
+        "wikiversity-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role70-70",
+      "label": "节目/赛事板型",
+      "classification": "program-format-role",
+      "status": "program-format-evidence",
+      "claimedLabel": "旧归档四扩",
+      "note": "独立角色条目记录凹呜狼人杀、Panda Kill、GodLie等节目/赛事板型及狼兄、狼弟的具体行动规则。该证据支持其作为特定板型角色收录，不支持把它认定为米勒山谷官方四扩。",
+      "sourceIds": [
+        "bilibili-roles",
+        "wolfbrothers",
+        "wikiversity-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role74-74",
+      "label": "组合关系（非独立身份卡）",
+      "classification": "composite-record",
+      "status": "community-record",
+      "claimedLabel": "四扩/组合角色",
+      "note": "狼兄弟是狼兄（role69）与狼弟（role70）的组合关系记录，不是第三张独立身份卡；也不能与三兄弟（role53）混淆。",
+      "sourceIds": [
+        "bilibili-roles",
+        "wolfbrothers",
+        "wikiversity-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role75-75",
+      "label": "社区资料所称五扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "五扩",
+      "note": "“五扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。",
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role76-76",
+      "label": "社区资料所称五扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "五扩",
+      "note": "“五扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。",
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role77-77",
+      "label": "社区资料所称五扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "五扩",
+      "note": "“五扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。",
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role78-78",
+      "label": "社区资料所称五扩（单一来源）",
+      "classification": "community-claimed-expansion",
+      "status": "single-source-unverified",
+      "claimedLabel": "五扩",
+      "note": "目前只找到一份个人整理目录将其列为五扩身份；其记录类型为公共职位，是否存在独立身份牌、是否与基础版警长职位重复，尚未找到第二来源或原始卡牌证据。",
+      "sourceIds": [
+        "bilibili-roles"
+      ]
+    },
+    {
+      "roleId": "role79-79",
+      "label": "社区资料所称六扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "六扩",
+      "note": "“六扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。",
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role80-80",
+      "label": "社区资料所称六扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "六扩",
+      "note": "“六扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。",
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role81-81",
+      "label": "社区资料所称六扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "六扩",
+      "note": "“六扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。",
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role82-82",
+      "label": "社区资料所称六扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "六扩",
+      "note": "“六扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。",
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role83-83",
+      "label": "社区资料所称六扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "六扩",
+      "note": "“六扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。",
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role84-84",
+      "label": "社区资料所称六扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "六扩",
+      "note": "“六扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。",
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role85-85",
+      "label": "社区资料所称六扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "六扩",
+      "note": "“六扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。",
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role86-86",
+      "label": "社区资料所称六扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "六扩",
+      "note": "“六扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。",
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ]
+    },
+    {
+      "roleId": "role87-87",
+      "label": "社区资料所称六扩",
+      "classification": "community-claimed-expansion",
+      "status": "community-claim",
+      "claimedLabel": "六扩",
+      "note": "“六扩”是社区整理文章采用的编号称谓，目前未找到出版方官方目录、对应原始盒装或规则书来证明它是统一官方扩展。",
+      "sourceIds": [
+        "bilibili-roles",
+        "langrensha-roles-2021"
+      ]
+    }
+  ],
+  "identityMappings": [
+    {
+      "fromRoleId": "role47-47",
+      "toRoleId": "role37-37",
+      "label": "可能为同一角色的社区译名/异版记录",
+      "note": "狼狗与官方《Personnages》狼犬（Chien-loup）名称和概念相近；尚未逐项核对卡面与完整规则，不合并。",
+      "sourceIds": [
+        "wikiversity-roles",
+        "asmodee-characters-rulebook-en",
+        "langrensha-roles-2021"
+      ],
+      "status": "candidate",
+      "relation": "possible-equivalent"
+    },
+    {
+      "fromRoleId": "role48-48",
+      "toRoleId": "role38-38",
+      "label": "可能对应官方大野狼",
+      "note": "名称相同且均出现在扩展角色资料中；仍保留不同来源档案，技能细节需逐条比对。",
+      "sourceIds": [
+        "wikiversity-roles",
+        "asmodee-characters-rulebook-en",
+        "langrensha-roles-2021"
+      ],
+      "status": "candidate",
+      "relation": "possible-equivalent"
+    },
+    {
+      "fromRoleId": "role50-50",
+      "toRoleId": "role36-36",
+      "label": "可能对应官方野孩子",
+      "note": "名称相同；不同来源版本的技能与触发细节仍需对照。",
+      "sourceIds": [
+        "wikiversity-roles",
+        "asmodee-characters-rulebook-en",
+        "langrensha-roles-2021"
+      ],
+      "status": "candidate",
+      "relation": "possible-equivalent"
+    },
+    {
+      "fromRoleId": "role51-51",
+      "toRoleId": "role25-25",
+      "label": "可能对应官方高级村民",
+      "note": "“村民中的村民/高级村民”存在译名与概念对应线索，暂不合并。",
+      "sourceIds": [
+        "wikiversity-roles",
+        "asmodee-characters-rulebook-en",
+        "langrensha-roles-2021"
+      ],
+      "status": "candidate",
+      "relation": "possible-equivalent"
+    },
+    {
+      "fromRoleId": "role52-52",
+      "toRoleId": "role26-26",
+      "label": "可能对应官方两姐妹",
+      "note": "名称相同；须核对投票约束与沟通规则是否一致。",
+      "sourceIds": [
+        "wikiversity-roles",
+        "asmodee-characters-rulebook-en",
+        "langrensha-roles-2021"
+      ],
+      "status": "candidate",
+      "relation": "possible-equivalent"
+    },
+    {
+      "fromRoleId": "role53-53",
+      "toRoleId": "role27-27",
+      "label": "可能对应官方三兄弟",
+      "note": "名称相同；须核对沟通/投票规则是否一致。",
+      "sourceIds": [
+        "wikiversity-roles",
+        "asmodee-characters-rulebook-en",
+        "langrensha-roles-2021"
+      ],
+      "status": "candidate",
+      "relation": "possible-equivalent"
+    },
+    {
+      "fromRoleId": "role54-54",
+      "toRoleId": "role31-31",
+      "label": "可能对应官方狐狸",
+      "note": "名称相同；技能细节待逐项核验。",
+      "sourceIds": [
+        "wikiversity-roles",
+        "asmodee-characters-rulebook-en",
+        "langrensha-roles-2021"
+      ],
+      "status": "candidate",
+      "relation": "possible-equivalent"
+    },
+    {
+      "fromRoleId": "role55-55",
+      "toRoleId": "role29-29",
+      "label": "可能对应官方口吃法官",
+      "note": "名称相近；技能触发次数和投票流程需对照。",
+      "sourceIds": [
+        "wikiversity-roles",
+        "asmodee-characters-rulebook-en",
+        "langrensha-roles-2021"
+      ],
+      "status": "candidate",
+      "relation": "possible-equivalent"
+    },
+    {
+      "fromRoleId": "role56-56",
+      "toRoleId": "role40-40",
+      "label": "可能对应《新月》吉普赛人奖励角色",
+      "note": "“吉普赛娘/吉普赛人”存在译名对应线索；该角色应重点核对其《新月》奖励身份归属。",
+      "sourceIds": [
+        "wikiversity-roles",
+        "asmodee-newmoon-rulebook-en-legacy",
+        "asmodee-characters-rulebook-en",
+        "langrensha-roles-2021"
+      ],
+      "status": "candidate",
+      "relation": "possible-equivalent"
+    },
+    {
+      "fromRoleId": "role57-57",
+      "toRoleId": "role32-32",
+      "label": "可能对应官方驯熊人",
+      "note": "“驯熊师/驯熊人”名称相近；需核对阵营信息反馈与触发条件。",
+      "sourceIds": [
+        "wikiversity-roles",
+        "asmodee-characters-rulebook-en",
+        "langrensha-roles-2021"
+      ],
+      "status": "candidate",
+      "relation": "possible-equivalent"
+    },
+    {
+      "fromRoleId": "role58-58",
+      "toRoleId": "role30-30",
+      "label": "可能对应官方锈剑骑士",
+      "note": "名称相同；具体死亡结算与感染目标需对照。",
+      "sourceIds": [
+        "wikiversity-roles",
+        "asmodee-characters-rulebook-en",
+        "langrensha-roles-2021"
+      ],
+      "status": "candidate",
+      "relation": "possible-equivalent"
+    },
+    {
+      "fromRoleId": "role59-59",
+      "toRoleId": "role34-34",
+      "label": "可能对应官方忠诚的仆人",
+      "note": "“顺从的女仆/忠诚的仆人”存在译名对应线索；角色牌继承限制需核对。",
+      "sourceIds": [
+        "wikiversity-roles",
+        "asmodee-characters-rulebook-en",
+        "langrensha-roles-2021"
+      ],
+      "status": "candidate",
+      "relation": "possible-equivalent"
+    },
+    {
+      "fromRoleId": "role60-60",
+      "toRoleId": "role28-28",
+      "label": "可能对应官方天使",
+      "note": "名称相同；首日出局胜利条件需核对。",
+      "sourceIds": [
+        "wikiversity-roles",
+        "asmodee-characters-rulebook-en",
+        "langrensha-roles-2021"
+      ],
+      "status": "candidate",
+      "relation": "possible-equivalent"
+    },
+    {
+      "fromRoleId": "role61-61",
+      "toRoleId": "role35-35",
+      "label": "可能对应官方心怀偏见的阴谋家",
+      "note": "名称可能是不同译法；两组划分与独立胜利条件需核对。",
+      "sourceIds": [
+        "wikiversity-roles",
+        "asmodee-characters-rulebook-en",
+        "langrensha-roles-2021"
+      ],
+      "status": "candidate",
+      "relation": "possible-equivalent"
+    },
+    {
+      "fromRoleId": "role62-62",
+      "toRoleId": "role33-33",
+      "label": "可能对应官方演员/变脸者",
+      "note": "名称存在对应线索；复制能力的持续时间和角色池需核对。",
+      "sourceIds": [
+        "wikiversity-roles",
+        "asmodee-characters-rulebook-en",
+        "langrensha-roles-2021"
+      ],
+      "status": "candidate",
+      "relation": "possible-equivalent"
+    },
+    {
+      "fromRoleId": "role63-63",
+      "toRoleId": "role41-41",
+      "label": "可能对应公告员/执警职位",
+      "note": "两条资料均描述由警长任命并与《新月》事件卡有关的公开职位；仍需确认具体任免权和宣读机制，不合并。",
+      "sourceIds": [
+        "langrensha-roles-2021",
+        "asmodee-characters-rulebook-en"
+      ],
+      "status": "candidate",
+      "relation": "possible-equivalent"
+    },
+    {
+      "fromRoleId": "role78-78",
+      "toRoleId": "role9-9",
+      "label": "可能是警长公共职位的重复记录",
+      "note": "role78被社区列表列为“身份”，但数据类型是公共职位；role9是基础版警长职位。尚无证据证明存在一张独立秘密身份卡。",
+      "sourceIds": [
+        "bilibili-roles",
+        "bgg-base-all-cards-user"
+      ],
+      "status": "candidate",
+      "relation": "possible-equivalent"
+    },
+    {
+      "fromRoleId": "role80-80",
+      "toRoleId": "role22-22",
+      "label": "同名但技能机制不同",
+      "note": "社区六扩面包师通过面包标记影响狼队袭击目标；《村庄》面包师则在狼人入睡后短暂睁眼。不得合并。",
+      "sourceIds": [
+        "langrensha-roles-2021",
+        "jeuxavolonte-village-rulebook",
+        "asmodee-pact-rulebook-en"
+      ],
+      "status": "different-mechanism",
+      "relation": "same-name-different-mechanism"
+    }
+  ],
+  "wolfBrothers": {
+    "componentRoleIds": [
+      "role69-69",
+      "role70-70"
+    ],
+    "compositeRoleId": "role74-74",
+    "appearanceLabels": [
+      "凹呜狼人杀",
+      "Panda Kill",
+      "GodLie"
+    ],
+    "sourceIds": [
+      "wolfbrothers",
+      "wikiversity-roles"
+    ],
+    "summary": "首夜狼兄、狼弟互认；狼兄加入狼队行动，狼弟暂不入狼窝。狼兄被淘汰后，狼弟在特定版本中先于下一夜单独觉醒击杀，之后才加入狼队。不同节目/赛事板型的自刀、自爆、查验和觉醒结算可能不同。",
+    "distinction": "狼兄/狼弟是两个独立角色档案；狼兄弟（role74）是二者组合关系，不是第三张角色卡；三兄弟（role53）是另一种角色。"
+  }
+}

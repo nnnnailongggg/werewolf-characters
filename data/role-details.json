@@ -240,7 +240,26 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "wikiversity-roles"
-    ]
+    ],
+    "imageSourceIds": [
+      "newmoon-okkazeo-player-photo",
+      "newmoon-excalibur-role-icons",
+      "newmoon-bgg-role-markers"
+    ],
+    "cardImage": {
+      "src": "https://www.okkazeo.com/images/photos/annonces/661555d37964f4.62607698.jpg",
+      "cropRect": {
+        "x": 0.079,
+        "y": 0.052,
+        "w": 0.12,
+        "h": 0.12
+      },
+      "sourceId": "newmoon-okkazeo-player-photo",
+      "credit": "Okkazeo第三方用户实拍：《新月》五枚圆形角色贴纸。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    },
+    "imageNote": "《新月》这五个身份在该版中以圆形贴纸形式贴在基础版普通村民牌中央，并非独立长方形角色卡。当前找到第三方实拍图，可在下方打开原图查看；本站不下载、不托管。"
   },
   "role11-11": {
     "overview": "替罪羊在村庄投票出现平局时承担代价，代替平票玩家被淘汰；出局前还可以决定下一天谁有投票权。",
@@ -252,7 +271,26 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "wikiversity-roles"
-    ]
+    ],
+    "imageSourceIds": [
+      "newmoon-okkazeo-player-photo",
+      "newmoon-excalibur-role-icons",
+      "newmoon-bgg-role-markers"
+    ],
+    "cardImage": {
+      "src": "https://www.okkazeo.com/images/photos/annonces/661555d37964f4.62607698.jpg",
+      "cropRect": {
+        "x": 0.078,
+        "y": 0.286,
+        "w": 0.12,
+        "h": 0.12
+      },
+      "sourceId": "newmoon-okkazeo-player-photo",
+      "credit": "Okkazeo第三方用户实拍：《新月》五枚圆形角色贴纸。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    },
+    "imageNote": "《新月》这五个身份在该版中以圆形贴纸形式贴在基础版普通村民牌中央，并非独立长方形角色卡。当前找到第三方实拍图，可在下方打开原图查看；本站不下载、不托管。"
   },
   "role12-12": {
     "overview": "守卫在夜间保护一名玩家，使其免受当夜狼人袭击。守卫的保护是短暂的，并有连续保护限制。",
@@ -264,7 +302,26 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "wikiversity-roles"
-    ]
+    ],
+    "imageSourceIds": [
+      "newmoon-okkazeo-player-photo",
+      "newmoon-excalibur-role-icons",
+      "newmoon-bgg-role-markers"
+    ],
+    "cardImage": {
+      "src": "https://www.okkazeo.com/images/photos/annonces/661555d37964f4.62607698.jpg",
+      "cropRect": {
+        "x": 0.303,
+        "y": 0.286,
+        "w": 0.12,
+        "h": 0.12
+      },
+      "sourceId": "newmoon-okkazeo-player-photo",
+      "credit": "Okkazeo第三方用户实拍：《新月》五枚圆形角色贴纸。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    },
+    "imageNote": "《新月》这五个身份在该版中以圆形贴纸形式贴在基础版普通村民牌中央，并非独立长方形角色卡。当前找到第三方实拍图，可在下方打开原图查看；本站不下载、不托管。"
   },
   "role13-13": {
     "overview": "长老拥有额外生命，第一次被狼人袭击时不会出局，第二次遭到狼人袭击才会被淘汰。",
@@ -276,7 +333,26 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "wikiversity-roles"
-    ]
+    ],
+    "imageSourceIds": [
+      "newmoon-okkazeo-player-photo",
+      "newmoon-excalibur-role-icons",
+      "newmoon-bgg-role-markers"
+    ],
+    "cardImage": {
+      "src": "https://www.okkazeo.com/images/photos/annonces/661555d37964f4.62607698.jpg",
+      "cropRect": {
+        "x": 0.232,
+        "y": 0.052,
+        "w": 0.12,
+        "h": 0.12
+      },
+      "sourceId": "newmoon-okkazeo-player-photo",
+      "credit": "Okkazeo第三方用户实拍：《新月》五枚圆形角色贴纸。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    },
+    "imageNote": "《新月》这五个身份在该版中以圆形贴纸形式贴在基础版普通村民牌中央，并非独立长方形角色卡。当前找到第三方实拍图，可在下方打开原图查看；本站不下载、不托管。"
   },
   "role14-14": {
     "overview": "吹笛者是拥有独立目标的角色，通过夜间魅惑逐步控制其他玩家。被魅惑者会互相认识，但仍保留各自的角色能力。",
@@ -288,7 +364,26 @@
     "sourceIds": [
       "asmodee-pact-rulebook",
       "wikiversity-roles"
-    ]
+    ],
+    "imageSourceIds": [
+      "newmoon-okkazeo-player-photo",
+      "newmoon-excalibur-role-icons",
+      "newmoon-bgg-role-markers"
+    ],
+    "cardImage": {
+      "src": "https://www.okkazeo.com/images/photos/annonces/661555d37964f4.62607698.jpg",
+      "cropRect": {
+        "x": 0.162,
+        "y": 0.167,
+        "w": 0.12,
+        "h": 0.12
+      },
+      "sourceId": "newmoon-okkazeo-player-photo",
+      "credit": "Okkazeo第三方用户实拍：《新月》五枚圆形角色贴纸。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    },
+    "imageNote": "《新月》这五个身份在该版中以圆形贴纸形式贴在基础版普通村民牌中央，并非独立长方形角色卡。当前找到第三方实拍图，可在下方打开原图查看；本站不下载、不托管。"
   },
   "role15-15": {
     "overview": "纵火狂是《村庄》扩展中的角色，技能依赖建筑组件。它可以在一局中一次性点燃一座建筑，并改变建筑住户的身份或狼队袭击结算。",
@@ -325,6 +420,9 @@
       "asmodee-pact-rulebook",
       "wikiversity-roles",
       "bgg-village-all-cards-user"
+    ],
+    "imageSourceIds": [
+      "village-white-wolf-rulebook"
     ]
   },
   "role18-18": {
@@ -428,9 +526,15 @@
       "cropX": 0,
       "cropY": 2,
       "sourceId": "playin-characters-montage-2",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
-      "rightsStatus": "link-only"
-    }
+      "credit": "Playin第三方零售商商品图中的原版角色卡拼图；本站不复制或托管图片。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    },
+    "imageSourceIds": [
+      "playin-characters-montage-2",
+      "toycenter-characters-gallery"
+    ],
+    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第3行第1列。图片仍由来源网站提供，本站不下载、不托管。"
   },
   "role26-26": {
     "overview": "两姐妹是村民阵营的协作身份。她们在第一夜互相确认，建立一条可信的信息联系。",
@@ -449,9 +553,15 @@
       "cropX": 2,
       "cropY": 1,
       "sourceId": "playin-characters-montage-1",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
-      "rightsStatus": "link-only"
-    }
+      "credit": "Playin第三方零售商商品图中的原版角色卡拼图；本站不复制或托管图片。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    },
+    "imageSourceIds": [
+      "playin-characters-montage-1",
+      "toycenter-characters-gallery"
+    ],
+    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第2行第3列。图片仍由来源网站提供，本站不下载、不托管。"
   },
   "role27-27": {
     "overview": "三兄弟是村民阵营的协作身份。三名玩家在第一夜互相确认，获得可靠的队友信息。",
@@ -470,9 +580,15 @@
       "cropX": 2,
       "cropY": 1,
       "sourceId": "playin-characters-montage-2",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
-      "rightsStatus": "link-only"
-    }
+      "credit": "Playin第三方零售商商品图中的原版角色卡拼图；本站不复制或托管图片。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    },
+    "imageSourceIds": [
+      "playin-characters-montage-2",
+      "toycenter-characters-gallery"
+    ],
+    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第2行第3列。图片仍由来源网站提供，本站不下载、不托管。"
   },
   "role28-28": {
     "overview": "天使拥有独立的快速胜利目标。若它在游戏第一个淘汰节点被村民投票、狼人袭击或女巫毒药淘汰，就立即赢得本局。",
@@ -491,9 +607,15 @@
       "cropX": 1,
       "cropY": 0,
       "sourceId": "playin-characters-montage-1",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
-      "rightsStatus": "link-only"
-    }
+      "credit": "Playin第三方零售商商品图中的原版角色卡拼图；本站不复制或托管图片。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    },
+    "imageSourceIds": [
+      "playin-characters-montage-1",
+      "toycenter-characters-gallery"
+    ],
+    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第1行第2列。图片仍由来源网站提供，本站不下载、不托管。"
   },
   "role29-29": {
     "overview": "口吃法官可以在一次白天投票中启动第二轮连续投票，从而让村庄在同一天淘汰两名玩家。",
@@ -512,9 +634,15 @@
       "cropX": 1,
       "cropY": 0,
       "sourceId": "playin-characters-montage-2",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
-      "rightsStatus": "link-only"
-    }
+      "credit": "Playin第三方零售商商品图中的原版角色卡拼图；本站不复制或托管图片。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    },
+    "imageSourceIds": [
+      "playin-characters-montage-2",
+      "toycenter-characters-gallery"
+    ],
+    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第1行第2列。图片仍由来源网站提供，本站不下载、不托管。"
   },
   "role30-30": {
     "overview": "锈剑骑士被狼人袭击时，会让参与袭击的狼人感染锈病。距离骑士左侧最近的袭击狼人会在下一夜开始时因病出局。",
@@ -533,9 +661,15 @@
       "cropX": 2,
       "cropY": 0,
       "sourceId": "playin-characters-montage-1",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
-      "rightsStatus": "link-only"
-    }
+      "credit": "Playin第三方零售商商品图中的原版角色卡拼图；本站不复制或托管图片。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    },
+    "imageSourceIds": [
+      "playin-characters-montage-1",
+      "toycenter-characters-gallery"
+    ],
+    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第1行第3列。图片仍由来源网站提供，本站不下载、不托管。"
   },
   "role31-31": {
     "overview": "狐狸通过检查相邻三名玩家的组合来寻找狼人。只要组合中存在狼人，它就可以在后续夜晚继续使用能力。",
@@ -554,9 +688,15 @@
       "cropX": 0,
       "cropY": 1,
       "sourceId": "playin-characters-montage-2",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
-      "rightsStatus": "link-only"
-    }
+      "credit": "Playin第三方零售商商品图中的原版角色卡拼图；本站不复制或托管图片。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    },
+    "imageSourceIds": [
+      "playin-characters-montage-2",
+      "toycenter-characters-gallery"
+    ],
+    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第2行第1列。图片仍由来源网站提供，本站不下载、不托管。"
   },
   "role32-32": {
     "overview": "驯熊人通过熊的反应向村庄提供邻座信息。只要其仍在场的两名邻居中至少有一名狼人，清晨主持人就会发出熊吼提示。",
@@ -575,9 +715,15 @@
       "cropX": 2,
       "cropY": 0,
       "sourceId": "playin-characters-montage-2",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
-      "rightsStatus": "link-only"
-    }
+      "credit": "Playin第三方零售商商品图中的原版角色卡拼图；本站不复制或托管图片。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    },
+    "imageSourceIds": [
+      "playin-characters-montage-2",
+      "toycenter-characters-gallery"
+    ],
+    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第1行第3列。图片仍由来源网站提供，本站不下载、不托管。"
   },
   "role33-33": {
     "overview": "演员在开局前由主持人准备三张具有特殊能力的角色牌。每夜演员可以选择其中一张，临时使用该角色的能力。",
@@ -596,9 +742,15 @@
       "cropX": 1,
       "cropY": 1,
       "sourceId": "playin-characters-montage-1",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
-      "rightsStatus": "link-only"
-    }
+      "credit": "Playin第三方零售商商品图中的原版角色卡拼图；本站不复制或托管图片。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    },
+    "imageSourceIds": [
+      "playin-characters-montage-1",
+      "toycenter-characters-gallery"
+    ],
+    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第2行第2列。图片仍由来源网站提供，本站不下载、不托管。"
   },
   "role34-34": {
     "overview": "忠诚的仆人可以在村庄投票淘汰玩家、但其身份牌尚未公开的短暂窗口中，放弃自己的角色并接管被淘汰者的角色。",
@@ -617,9 +769,15 @@
       "cropX": 1,
       "cropY": 1,
       "sourceId": "playin-characters-montage-2",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
-      "rightsStatus": "link-only"
-    }
+      "credit": "Playin第三方零售商商品图中的原版角色卡拼图；本站不复制或托管图片。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    },
+    "imageSourceIds": [
+      "playin-characters-montage-2",
+      "toycenter-characters-gallery"
+    ],
+    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第2行第2列。图片仍由来源网站提供，本站不下载、不托管。"
   },
   "role35-35": {
     "overview": "心怀偏见的阴谋家是独立目标角色。开局前主持人按一个所有人都能理解的明显标准把村民分成两组，该角色需要消灭自己不属于的那一组。",
@@ -638,9 +796,15 @@
       "cropX": 0,
       "cropY": 0,
       "sourceId": "playin-characters-montage-1",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
-      "rightsStatus": "link-only"
-    }
+      "credit": "Playin第三方零售商商品图中的原版角色卡拼图；本站不复制或托管图片。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    },
+    "imageSourceIds": [
+      "playin-characters-montage-1",
+      "toycenter-characters-gallery"
+    ],
+    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第1行第1列。图片仍由来源网站提供，本站不下载、不托管。"
   },
   "role36-36": {
     "overview": "野孩子开局选择一名玩家作为自己的榜样。只要榜样存活，野孩子属于村民；榜样一旦出局，野孩子从下一夜开始转为狼人。",
@@ -659,9 +823,15 @@
       "cropX": 0,
       "cropY": 2,
       "sourceId": "playin-characters-montage-1",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
-      "rightsStatus": "link-only"
-    }
+      "credit": "Playin第三方零售商商品图中的原版角色卡拼图；本站不复制或托管图片。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    },
+    "imageSourceIds": [
+      "playin-characters-montage-1",
+      "toycenter-characters-gallery"
+    ],
+    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第3行第1列。图片仍由来源网站提供，本站不下载、不托管。"
   },
   "role37-37": {
     "overview": "狼犬在第一夜作出一次性选择：成为普通村民，或加入狼人阵营。选择之后不能改变。",
@@ -680,9 +850,15 @@
       "cropX": 0,
       "cropY": 1,
       "sourceId": "playin-characters-montage-1",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
-      "rightsStatus": "link-only"
-    }
+      "credit": "Playin第三方零售商商品图中的原版角色卡拼图；本站不复制或托管图片。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    },
+    "imageSourceIds": [
+      "playin-characters-montage-1",
+      "toycenter-characters-gallery"
+    ],
+    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第2行第1列。图片仍由来源网站提供，本站不下载、不托管。"
   },
   "role38-38": {
     "overview": "大野狼除了参与普通狼队袭击，还可能在同一夜单独发动第二次袭击。额外袭击能力取决于其他狼人阵营角色是否已经出局。",
@@ -701,9 +877,15 @@
       "cropX": 1,
       "cropY": 2,
       "sourceId": "playin-characters-montage-1",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
-      "rightsStatus": "link-only"
-    }
+      "credit": "Playin第三方零售商商品图中的原版角色卡拼图；本站不复制或托管图片。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    },
+    "imageSourceIds": [
+      "playin-characters-montage-1",
+      "toycenter-characters-gallery"
+    ],
+    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第3行第2列。图片仍由来源网站提供，本站不下载、不托管。"
   },
   "role39-39": {
     "overview": "狼教父除了参与普通狼队袭击，还拥有一次感染能力。感染目标不会在当夜直接出局，而是秘密转化为普通狼人。",
@@ -722,9 +904,15 @@
       "cropX": 0,
       "cropY": 0,
       "sourceId": "playin-characters-montage-2",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
-      "rightsStatus": "link-only"
-    }
+      "credit": "Playin第三方零售商商品图中的原版角色卡拼图；本站不复制或托管图片。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    },
+    "imageSourceIds": [
+      "playin-characters-montage-2",
+      "toycenter-characters-gallery"
+    ],
+    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第1行第1列。图片仍由来源网站提供，本站不下载、不托管。"
   },
   "role40-40": {
     "overview": "吉普赛人属于《新月》事件卡配套机制中的角色。规则书将其列为需要配合事件卡与灵媒流程使用的角色。",
@@ -744,9 +932,15 @@
       "cropX": 2,
       "cropY": 2,
       "sourceId": "playin-characters-montage-1",
-      "credit": "Playin 产品图；卡牌原画版权归原出版方及插画师。",
-      "rightsStatus": "link-only"
-    }
+      "credit": "Playin第三方零售商商品图中的原版角色卡拼图；本站不复制或托管图片。",
+      "rightsStatus": "link-only",
+      "displayPolicy": "source-link-only"
+    },
+    "imageSourceIds": [
+      "playin-characters-montage-1",
+      "toycenter-characters-gallery"
+    ],
+    "imageNote": "已找到该角色的原版卡面参考图。打开下方“直接打开原图”可查看第三方商品图拼图；角色卡位于拼图第3行第3列。图片仍由来源网站提供，本站不下载、不托管。"
   },
   "role41-41": {
     "overview": "公告员属于与警长及《新月》事件卡配合的公开职位／主持流程，不应简单视为一张普通秘密身份牌。",
@@ -760,7 +954,13 @@
       "wikiversity-roles",
       "trictrac-characters-article",
       "toycenter-characters-gallery"
-    ]
+    ],
+    "imageSourceIds": [
+      "characters-rulebook-town-crier",
+      "newmoon-bgg-role-markers"
+    ],
+    "imageLabel": "公开职位 · 无独立秘密身份卡",
+    "imageNote": "公告员是由警长授予玩家的公开附加职位，规则书说明其额外能力与事件卡有关；它不是一张独立秘密身份牌，因此本站不伪造独立卡面。可在下方查看非官方规则书镜像中的原始插图与说明。"
   },
   "role42-42": {
     "overview": "白狼人（White Werewolf）与普通狼人共同参与夜间袭击，但隔一夜可以单独袭击一名狼人。它的目标不是帮助狼队获胜，而是成为唯一幸存者。",
@@ -774,7 +974,12 @@
       "wikiversity-roles",
       "trictrac-characters-article",
       "toycenter-characters-gallery"
-    ]
+    ],
+    "imageSourceIds": [
+      "village-white-wolf-rulebook"
+    ],
+    "imageLabel": "《村庄》扩展 · 原版插图来源已找到",
+    "imageNote": "白狼人／白狼的原版插图可在《村庄》扩展规则书第8页核对。当前角色库另有 role17-17 的白狼记录；这两条记录存在同名重叠，暂不将该角色错配到《Personnages》扩展的卡图拼图。"
   },
   "role43-43": {
     "overview": "木偶师是米勒山谷狼人25周年版新增的村民阵营角色。若夜间被狼人选为袭击目标，木偶会代替木偶师承受这次袭击；木偶师本人不会立即出局，但必须公开身份。",

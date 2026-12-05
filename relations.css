@@ -82,3 +82,5 @@
 .relation-method p{margin:0;color:#8a887c;font:10px/1.8 var(--sans)}
 @media(max-width:1050px){.relations-workspace{grid-template-columns:1fr}.relation-focus-panel{min-height:190px}.relation-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.relations-hero{grid-template-columns:1fr 260px;gap:20px}}
 @media(max-width:720px){.relations-main{padding:20px 5vw 55px}.relations-hero{grid-template-columns:1fr;padding-top:10px}.relations-hero-stats{max-width:420px}.relation-controls{grid-template-columns:1fr 1fr;gap:9px}.relation-controls .relation-search{grid-column:1/-1}.relation-graph-panel{padding:13px 11px}.relation-list{grid-template-columns:1fr}.relation-method{grid-template-columns:1fr;gap:5px}.relation-list-heading h2{font-size:21px}.graph-indicator{display:none}}
+
+.focus-secondary-link{display:block;align-self:flex-start;color:#8d8069;font:9px var(--sans);text-decoration:none;border-bottom:1px solid #d7c9ad;padding-bottom:2px}

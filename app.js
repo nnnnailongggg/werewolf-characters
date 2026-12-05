@@ -21,6 +21,14 @@ const roleDetailText = (role) => {
 };
 const roleSourceText = (role) => (role.sourceGroup || "") + " " + (role.sourcePack || "");
 const factionLabel = (value = "") => value.replace("阵营", "").replace("特殊/", "");
+const statusLabel = (value = "") => {
+  if (/待.*(核验|补充)|待原始/.test(value)) return "待核验";
+  if (value.includes("目录已收录")) return "目录收录";
+  if (value.includes("官方确认")) return "官方来源";
+  if (value.includes("已区分")) return "已区分";
+  if (value.includes("已收录")) return "已收录";
+  return "待核验";
+};
 
 function persistSaved() {
   localStorage.setItem("werewolf-saved", JSON.stringify([...saved]));
@@ -31,10 +39,10 @@ function persistSaved() {
 function imageMarkup(role) {
   const art = (roleDetails[role.id] || {}).cardImage;
   if (!art || !art.src) {
-    return '<div class="card-art missing" aria-label="原版卡图待补"><span>原版卡图</span><small>待补</small></div>';
+    return '<div class="card-art missing" aria-label="原版卡图尚未收录"><span>原版卡图</span><small>尚未收录</small></div>';
   }
   if (!["licensed", "permission-granted", "user-provided-authorized"].includes(art.rightsStatus)) {
-    return '<div class="card-art missing" aria-label="原版卡图来源已找到，公开展示授权待确认"><span>原版卡图</span><small>来源已找到 · 授权待确认</small></div>';
+    return '<div class="card-art missing" aria-label="原版卡图来源已找到，公开展示授权待确认"><span>原版卡图</span><small>来源已找到<br>授权待确认</small></div>';
   }
   const left = -(Number(art.cropX) || 0) * 100;
   const top = -(Number(art.cropY) || 0) * 100;
@@ -58,7 +66,7 @@ function createCard(role, index) {
         '<h3>' + escapeHTML(role.name) + '</h3>' +
         (role.english ? '<p class="role-english">' + escapeHTML(role.english) + '</p>' : '') +
         '<p class="role-summary">' + escapeHTML(role.summary || "角色说明待补充。") + '</p>' +
-        '<div class="card-foot"><span>' + escapeHTML(sourceName) + ' · ' + escapeHTML(packName) + '</span><span class="status-text">' + escapeHTML(status) + '</span></div>' +
+        '<div class="card-foot"><span>' + escapeHTML(sourceName) + ' · ' + escapeHTML(packName) + '</span><span class="status-text" title="' + escapeHTML(status) + '">' + escapeHTML(statusLabel(status)) + '</span></div>' +
       '</div></a>' +
       '<button class="card-star ' + (isSaved ? "is-saved" : "") + '" data-save="' + escapeHTML(role.id) + '" aria-label="' + (isSaved ? "取消收藏" : "加入收藏") + '">' + (isSaved ? "★" : "☆") + '</button>';
   article.querySelector("[data-save]").addEventListener("click", (event) => {

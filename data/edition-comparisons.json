@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "title": "基础版与《New Moon（新月）》扩展规则差异",
+  "scope": "以2001基础版、2006《New Moon》原始扩展规则书为主要比较对象；《The Pact》与2021《Characters》仅用于交叉核对和记录来源差异。",
+  "comparisons": [
+    {
+      "id": "base-vs-new-moon-2006",
+      "title": "基础版 vs.《新月》",
+      "subtitle": "从固定的昼夜推理框架，扩展为可切换的角色能力、事件牌与多种变体系统",
+      "baseEditionId": "miller-base-2001",
+      "expansionEditionId": "miller-new-moon-2006",
+      "summary": "《新月》并未废除基础版的昼夜循环、身份隐藏、白天讨论和投票核心；它在此基础上增加五种角色、36张事件卡与九种玩法变体。只有在选择相应变体或事件卡模式时，基础角色能力和流程才会被临时改变。",
+      "baseProfile": {
+        "players": "8—18人",
+        "components": "24张角色牌、1本规则书",
+        "core": "主持人组织昼夜交替；夜间依次唤醒有夜间能力的角色；清晨公布受害者；白天讨论并投票淘汰。基础规则下，投票平局无人出局，警长票数计为两票。",
+        "sourceIds": [
+          "zygomatic-base-official",
+          "asmodee-pact-rulebook"
+        ]
+      },
+      "expansionProfile": {
+        "players": "8—18人（官方产品页）",
+        "components": [
+          "36张事件卡",
+          "5种新增角色组件",
+          "扩展规则书"
+        ],
+        "roleStickerRule": "原始《New Moon》规则书写明：5枚预切自粘贴纸，贴在基础版5张普通村民牌中央；每局由主持人决定这些牌代表普通村民还是贴纸上的角色。",
+        "officialTerminologyConflict": "Asmodee France现行产品页写作5张角色卡；Zygomatic现行组件页写作5枚角色贴纸。历史规则书明确写作贴纸。数据库保留来源各自的原文口径，不自行推断不同印次的物料变化。",
+        "sourceIds": [
+          "asmodee-newmoon-rulebook-en-legacy",
+          "asmodee-fr-newmoon",
+          "zygomatic-newmoon-official"
+        ]
+      },
+      "differences": [
+        {
+          "topic": "基础游戏核心流程",
+          "base": "夜晚角色行动 → 清晨公布受害者 → 白天讨论 → 投票淘汰。基础规则没有事件牌在每个清晨自动改变局势。",
+          "newMoon": "保留昼夜与讨论投票框架；通过角色扩展、可选变体或事件卡模式增加新的行动、结算和信息规则。",
+          "classification": "core-preserved-with-optional-modules",
+          "sourceIds": [
+            "zygomatic-base-official",
+            "asmodee-pact-rulebook",
+            "asmodee-newmoon-rulebook-en-legacy"
+          ],
+          "printedPages": "基础规则：The Pact p.6；New Moon variants：pp.6–21"
+        },
+        {
+          "topic": "角色构成",
+          "base": "基础盒装24张角色牌；常见基础身份包括普通村民、狼人、预言家、女巫、猎人、丘比特、盗贼和小女孩。",
+          "newMoon": "新增白痴、长老、替罪羊、守卫和吹笛者五种角色；其中吹笛者有独立胜利目标。",
+          "classification": "five-new-role-identities",
+          "sourceIds": [
+            "zygomatic-base-official",
+            "asmodee-newmoon-rulebook-en-legacy",
+            "asmodee-pact-rulebook"
+          ],
+          "printedPages": "New Moon pp.22–27；The Pact pp.9–11、15"
+        },
+        {
+          "topic": "事件卡系统",
+          "base": "基础盒装产品清单为24张角色牌和1本规则书，没有新月36张事件卡组件。",
+          "newMoon": "新增36张事件卡；在选择New Moon事件卡模式时，第一天之后的每个清晨触发一张事件卡。",
+          "classification": "new-event-system",
+          "sourceIds": [
+            "zygomatic-base-official",
+            "asmodee-fr-newmoon",
+            "asmodee-newmoon-rulebook-en-legacy",
+            "asmodee-pact-rulebook"
+          ],
+          "printedPages": "New Moon p.21；The Pact pp.4–5"
+        },
+        {
+          "topic": "规则变体",
+          "base": "以基础昼夜推理流程为主。",
+          "newMoon": "规则书列出九种变体，覆盖氛围、多村庄、投票、匿名信息、双身份、能力扰动、主持人秘密剧本、魅惑式狼袭与事件卡。",
+          "classification": "nine-optional-variants",
+          "sourceIds": [
+            "asmodee-newmoon-rulebook-en-legacy",
+            "asmodee-pact-rulebook"
+          ],
+          "printedPages": "New Moon pp.6–21；The Pact pp.4–5"
+        },
+        {
+          "topic": "夜间行动顺序",
+          "base": "按基础盒装所包含的夜间角色安排主持人唤醒顺序。",
+          "newMoon": "新月规则书列出扩展后的顺序：盗贼（仅首夜）、丘比特（仅首夜）、情侣（仅首夜）、守卫、预言家、狼人/小女孩、女巫、吹笛者、被魅惑者。",
+          "classification": "new-call-order-for-new-moon-roles",
+          "sourceIds": [
+            "asmodee-newmoon-rulebook-en-legacy"
+          ],
+          "printedPages": "New Moon p.22"
+        },
+        {
+          "topic": "既有角色能力变化",
+          "base": "角色按基础版规则执行。",
+          "newMoon": "不是永久改写所有角色；例如Harvest Festival变体会改变狼人、预言家、猎人、小女孩、盗贼、警长、替罪羊、女巫、丘比特、守卫和吹笛者的部分行动规则。",
+          "classification": "variant-dependent-rule-overrides",
+          "sourceIds": [
+            "asmodee-newmoon-rulebook-en-legacy"
+          ],
+          "printedPages": "New Moon pp.13–17"
+        }
+      ],
+      "newRoles": [
+        {
+          "roleId": "role10-10",
+          "originalName": "Village Idiot",
+          "page": 23,
+          "roleType": "村民阵营",
+          "description": "被村庄投票时公开身份并获赦免，但永久失去投票权；被狼人吞噬或被猎人射杀仍会出局。"
+        },
+        {
+          "roleId": "role13-13",
+          "originalName": "Elder",
+          "page": 24,
+          "roleType": "村民阵营",
+          "description": "第一次被狼人吞噬时存活，第二次狼袭才出局；被村庄投票、女巫毒药或猎人射击可一次淘汰，并使村民失去特殊能力。"
+        },
+        {
+          "roleId": "role11-11",
+          "originalName": "Scapegoat",
+          "page": 25,
+          "roleType": "村民阵营",
+          "description": "村庄投票平局时替代平票者出局；离场前决定下一天哪些玩家可以投票。"
+        },
+        {
+          "roleId": "role12-12",
+          "originalName": "Defender / Savior",
+          "page": 26,
+          "roleType": "村民阵营",
+          "description": "每夜在狼人之前指定一名玩家获得当夜保护；可自保，不能连续两夜保护同一玩家。"
+        },
+        {
+          "roleId": "role14-14",
+          "originalName": "Piper",
+          "page": 27,
+          "roleType": "独立胜利目标",
+          "description": "每夜魅惑两名新玩家；当场上只剩被魅惑者时独立获胜。"
+        }
+      ],
+      "variants": [
+        {
+          "number": 1,
+          "title": "Moonlight（月光）",
+          "page": "6",
+          "category": "氛围与主持",
+          "description": "在玩家面前点燃蜡烛，受害者熄灭自己的蜡烛；可增加夜间氛围，也有更紧张的熄烛玩法。若多支蜡烛同时熄灭，则没有受害者。"
+        },
+        {
+          "number": 2,
+          "title": "Community of Hamlets（村庄联盟）",
+          "page": "7–8",
+          "category": "多人组织",
+          "description": "同时建立多个独立村庄；玩家可在白天离开原村并携带秘密身份牌加入其他村庄，夜间和被选为处决对象时不能迁移。"
+        },
+        {
+          "number": 3,
+          "title": "In Any Case, It Surely Isn't Him!（反向排除投票）",
+          "page": "9",
+          "category": "投票机制",
+          "description": "玩家依次指定自己愿意担保无辜的人，被担保者坐下；最后仍站立的玩家成为村庄投票受害者。"
+        },
+        {
+          "number": 4,
+          "title": "The Writing's on the Wall（墙上的匿名留言）",
+          "page": "10",
+          "category": "信息与社交",
+          "description": "所有存活村民在入夜前写下匿名短句，由主持人随机顺序宣读，形成额外的公开信息与心理博弈。"
+        },
+        {
+          "number": 5,
+          "title": "Double You（双重身份）",
+          "page": "11–12",
+          "category": "身份结构",
+          "description": "小型玩法将公开能力角色与隐藏阵营牌分开；大型玩法允许每人获得两张隐藏牌。角色能力与阵营身份不再完全绑定。"
+        },
+        {
+          "number": 6,
+          "title": "Harvest Festival（丰收节）",
+          "page": "13–17",
+          "category": "能力扰动",
+          "description": "整局临时改变多名角色的技能限制：狼人只能袭击邻座；预言家获得目标及两侧邻居的身份但不知对应关系；猎人只能选邻座；小女孩只能偷看女巫；盗贼必须第一夜交换；警长先投票；女巫药剂、丘比特情侣关系、守卫和吹笛者能力也会改变。"
+        },
+        {
+          "number": 7,
+          "title": "The Black Death（黑死病）",
+          "page": "18–19（页码待逐图复核）",
+          "category": "主持人秘密剧本",
+          "description": "主持人秘密安排死亡并让玩家误以为仍在进行普通狼人袭击；玩家需要识破隐藏变体。具体执行细节应以原始规则书页面逐条核对。"
+        },
+        {
+          "number": 8,
+          "title": "Lycanthropic Fascination（狼人魅惑）",
+          "page": "20",
+          "category": "替代狼袭机制",
+          "description": "狼人受害者不立即出局，而是秘密失去全部能力；若其中一名被魅惑者被村庄投票淘汰，其余被魅惑者也立即出局。狼人魅惑到倒数第二名村民时获胜。"
+        },
+        {
+          "number": 9,
+          "title": "New Moon（新月事件卡）",
+          "page": "21–22",
+          "category": "事件卡系统",
+          "description": "除第一个清晨外，每次村庄醒来时由上一名出局玩家宣读牌堆顶的事件卡；效果可能立即生效、延迟生效或永久生效。"
+        }
+      ],
+      "eventCardSystem": {
+        "totalCards": 36,
+        "startTiming": "第一个清晨不抽牌；从其后的清晨开始。",
+        "reader": "上一名被淘汰的玩家负责宣读牌堆顶事件卡。",
+        "effectTypes": [
+          "临时即时效果",
+          "临时延迟效果",
+          "永久效果"
+        ],
+        "beginnerPacing": "初次游玩时，规则书建议每2—3个清晨才抽取一张事件卡。",
+        "moderatorControl": "熟练主持人可以预先安排事件卡顺序，也可以选择某些永久事件并在开局时提前生效。",
+        "spiritualism": "抽到灵媒事件卡时，最后一名出局玩家左侧的玩家临时成为灵媒，村民牵手，由灵媒读出问题并向第一名出局玩家提问；死者只能回答是或否。",
+        "sourceIds": [
+          "asmodee-newmoon-rulebook-en-legacy",
+          "asmodee-pact-rulebook"
+        ]
+      },
+      "newMoonCallOrder": [
+        "盗贼（仅第一夜）",
+        "丘比特（仅第一夜）",
+        "情侣（仅第一夜）",
+        "守卫（Savior / Defender）",
+        "预言家",
+        "狼人 / 小女孩",
+        "女巫",
+        "吹笛者",
+        "所有被魅惑者"
+      ],
+      "bonusCharacters": [
+        {
+          "roleId": "role40-40",
+          "name": "吉普赛人",
+          "kind": "奖励角色",
+          "dependency": "必须使用新月灵媒事件卡；每夜可选问题并指定提问者，次日由第一名出局玩家回答。",
+          "sourceIds": [
+            "asmodee-pact-rulebook",
+            "asmodee-characters-rulebook-en"
+          ]
+        },
+        {
+          "roleId": "role41-41",
+          "name": "公告员",
+          "kind": "公开荣誉职位",
+          "dependency": "由警长公开授予，使用非灵媒事件卡发布公告；不是秘密身份。",
+          "sourceIds": [
+            "asmodee-pact-rulebook",
+            "asmodee-characters-rulebook-en"
+          ]
+        }
+      ],
+      "variantCountClaims": [
+        {
+          "value": "9种变体",
+          "sourceIds": [
+            "asmodee-newmoon-rulebook-en-legacy",
+            "asmodee-pact-rulebook"
+          ],
+          "note": "原始《New Moon》规则书逐项编号1—9；《The Pact》也称9种变体。"
+        },
+        {
+          "value": "8种变体",
+          "sourceIds": [
+            "asmodee-characters-rulebook-en"
+          ],
+          "note": "2021年《Characters》规则书中的New Moon宣传摘要称8 variants；与原始规则书和《The Pact》的9种口径不同，暂不推断是删减、计数口径或文案差异。"
+        }
+      ],
+      "cautions": [
+        "新月的五种新增角色与36张事件卡是两种不同组件，不应合并计数。",
+        "历史规则书明确写作5枚贴纸，现行Asmodee France产品页写作5张角色卡，现行Zygomatic组件页写作5枚贴纸；按来源分别记录。",
+        "吉普赛人与公告员是依赖事件卡的后续奖励角色/职位，不属于新月盒装的五个新增角色。",
+        "Harvest Festival、Black Death、Lycanthropic Fascination等规则只有在选用相应变体时才生效；不能写成基础版永久技能变化。",
+        "原始规则书与2021《Characters》规则书对变体数量出现9与8的口径差异，暂保留并列记录。"
+      ],
+      "sourceIds": [
+        "zygomatic-base-official",
+        "asmodee-newmoon-rulebook-en-legacy",
+        "asmodee-fr-newmoon",
+        "zygomatic-newmoon-official",
+        "asmodee-pact-rulebook",
+        "asmodee-characters-rulebook-en"
+      ]
+    }
+  ]
+}

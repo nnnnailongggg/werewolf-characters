@@ -18,6 +18,13 @@ function imageView(role, detail, sources) {
     return '<div class="detail-art missing"><strong>原版卡图待补</strong><small>ORIGINAL CARD IMAGE PENDING</small></div>' +
       '<p class="detail-image-note">尚未找到可核验的原版卡图。本站不会用 AI 绘图或自制卡面冒充原版。</p>';
   }
+  if (!["licensed", "permission-granted", "user-provided-authorized"].includes(art.rightsStatus)) {
+    const source = sources.find((item) => item.id === art.sourceId);
+    return '<div class="detail-art missing"><strong>原版卡图来源已找到</strong><small>PUBLIC DISPLAY PERMISSION PENDING</small></div>' +
+      '<p class="detail-image-note">已登记原版卡图出处；因公开展示授权尚未确认，本站暂不直接嵌入图片。' +
+      (source ? ' <a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">前往来源页面查看原图 ↗</a>' : '') +
+      '</p>';
+  }
   const left = -(Number(art.cropX) || 0) * 100;
   const top = -(Number(art.cropY) || 0) * 100;
   const source = sources.find((item) => item.id === art.sourceId);

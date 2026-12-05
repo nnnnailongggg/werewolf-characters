@@ -1,0 +1,3748 @@
+[
+  {
+    "id": "role1-1",
+    "name": "村民",
+    "aliases": [
+      "Simple Villager"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "基础版",
+    "version": "基础版",
+    "faction": "村民阵营",
+    "kind": "普通身份",
+    "summary": "没有夜间特殊技能，主要通过白天讨论与投票参与村庄决策。",
+    "status": "基础角色目录已收录；技能摘要为概述，正式规则以规则书为准",
+    "sourceIds": [
+      "wikiversity-roles",
+      "wikimedia-miller"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "中"
+  },
+  {
+    "id": "role2-2",
+    "name": "狼人",
+    "aliases": [
+      "Werewolf"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "基础版",
+    "version": "基础版",
+    "faction": "狼人阵营",
+    "kind": "狼人",
+    "summary": "夜间与其他狼人协同行动，选择袭击目标。",
+    "status": "基础角色目录已收录；技能摘要为概述，正式规则以规则书为准",
+    "sourceIds": [
+      "wikiversity-roles",
+      "wikimedia-miller"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "中"
+  },
+  {
+    "id": "role3-3",
+    "name": "预言家",
+    "aliases": [
+      "Seer"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "基础版",
+    "version": "基础版",
+    "faction": "村民阵营",
+    "kind": "神职",
+    "summary": "夜间查验一名玩家，获取规则所定义的身份信息。",
+    "status": "基础角色目录已收录；技能摘要为概述，正式规则以规则书为准",
+    "sourceIds": [
+      "wikiversity-roles",
+      "wikimedia-miller"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "中"
+  },
+  {
+    "id": "role4-4",
+    "name": "女巫",
+    "aliases": [
+      "Witch"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "基础版",
+    "version": "基础版",
+    "faction": "村民阵营",
+    "kind": "神职",
+    "summary": "持有解药与毒药，按规则在夜间救援或毒杀。",
+    "status": "基础角色目录已收录；技能摘要为概述，正式规则以规则书为准",
+    "sourceIds": [
+      "wikiversity-roles",
+      "wikimedia-miller"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "中"
+  },
+  {
+    "id": "role5-5",
+    "name": "猎人",
+    "aliases": [
+      "Hunter"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "基础版",
+    "version": "基础版",
+    "faction": "村民阵营",
+    "kind": "神职",
+    "summary": "满足特定出局条件时，可发动射击技能带走目标。",
+    "status": "基础角色目录已收录；技能摘要为概述，正式规则以规则书为准",
+    "sourceIds": [
+      "wikiversity-roles",
+      "wikimedia-miller"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "中"
+  },
+  {
+    "id": "role6-6",
+    "name": "爱神／丘比特",
+    "aliases": [
+      "Cupid"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "基础版",
+    "version": "基础版",
+    "faction": "特殊/第三方",
+    "kind": "特殊",
+    "summary": "建立情侣关系；情侣的阵营与胜利条件可能因此改变。",
+    "status": "基础角色目录已收录；技能摘要为概述，正式规则以规则书为准",
+    "sourceIds": [
+      "wikiversity-roles",
+      "wikimedia-miller"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "中"
+  },
+  {
+    "id": "role7-7",
+    "name": "盗贼",
+    "aliases": [
+      "Thief"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "基础版",
+    "version": "基础版",
+    "faction": "可变阵营",
+    "kind": "特殊",
+    "summary": "开局从额外身份中选择一张身份牌，具体选择限制依规则书。",
+    "status": "基础角色目录已收录；技能摘要为概述，正式规则以规则书为准",
+    "sourceIds": [
+      "wikiversity-roles",
+      "wikimedia-miller"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "中"
+  },
+  {
+    "id": "role8-8",
+    "name": "小女孩",
+    "aliases": [
+      "Little Girl"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "基础版",
+    "version": "基础版",
+    "faction": "村民阵营",
+    "kind": "特殊",
+    "summary": "在狼人行动阶段可能偷看；若被发现会承担特殊风险。",
+    "status": "基础角色目录已收录；技能摘要为概述，正式规则以规则书为准",
+    "sourceIds": [
+      "wikiversity-roles",
+      "wikimedia-miller"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "中"
+  },
+  {
+    "id": "role9-9",
+    "name": "警长",
+    "aliases": [
+      "Captain",
+      "Sheriff"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "公共职位/竞选身份",
+    "version": "公共职位/竞选身份",
+    "faction": "公共职位",
+    "kind": "公共职位",
+    "summary": "由玩家竞选产生，通常拥有额外投票权或主持权；并非基础发牌身份。",
+    "status": "已区分身份牌与公共职位",
+    "sourceIds": [
+      "wikimedia-miller"
+    ],
+    "related": [],
+    "notes": "警长不应与国内扩展中的同名特殊角色自动合并。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role10-10",
+    "name": "白痴",
+    "aliases": [
+      "Village Idiot"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "新月扩展",
+    "version": "新月扩展",
+    "faction": "村民阵营",
+    "kind": "神职",
+    "summary": "被投票处决时可亮明身份继续留场，但通常失去投票权。",
+    "status": "官方确认新月扩展包含5个新角色；名称由社区目录交叉整理，技能以规则书为准",
+    "sourceIds": [
+      "asmodee-newmoon",
+      "wikiversity-roles",
+      "wikimedia-miller"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "中"
+  },
+  {
+    "id": "role11-11",
+    "name": "替罪羊／替死鬼",
+    "aliases": [
+      "Scapegoat"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "新月扩展",
+    "version": "新月扩展",
+    "faction": "村民阵营",
+    "kind": "特殊",
+    "summary": "投票平局时可能代替其他玩家被处决，并可影响下一轮投票资格。",
+    "status": "官方确认新月扩展包含5个新角色；名称由社区目录交叉整理，技能以规则书为准",
+    "sourceIds": [
+      "asmodee-newmoon",
+      "wikiversity-roles",
+      "wikimedia-miller"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "中"
+  },
+  {
+    "id": "role12-12",
+    "name": "守卫",
+    "aliases": [
+      "Defender"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "新月扩展",
+    "version": "新月扩展",
+    "faction": "村民阵营",
+    "kind": "神职",
+    "summary": "夜间守护一名玩家，使其免受部分夜间伤害；连续守护限制依版本。",
+    "status": "官方确认新月扩展包含5个新角色；名称由社区目录交叉整理，技能以规则书为准",
+    "sourceIds": [
+      "asmodee-newmoon",
+      "wikiversity-roles",
+      "wikimedia-miller"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "中"
+  },
+  {
+    "id": "role13-13",
+    "name": "长老",
+    "aliases": [
+      "Elder"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "新月扩展",
+    "version": "新月扩展",
+    "faction": "村民阵营",
+    "kind": "神职",
+    "summary": "对狼人袭击具有额外承受能力；非狼刀死亡可能触发全村能力惩罚。",
+    "status": "官方确认新月扩展包含5个新角色；名称由社区目录交叉整理，技能以规则书为准",
+    "sourceIds": [
+      "asmodee-newmoon",
+      "wikiversity-roles",
+      "wikimedia-miller"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "中"
+  },
+  {
+    "id": "role14-14",
+    "name": "吹笛者",
+    "aliases": [
+      "Piper"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "新月扩展",
+    "version": "新月扩展",
+    "faction": "第三方/独立",
+    "kind": "第三方",
+    "summary": "夜间魅惑其他玩家；达成特定全员魅惑条件时可独立获胜。",
+    "status": "官方确认新月扩展包含5个新角色；名称由社区目录交叉整理，技能以规则书为准",
+    "sourceIds": [
+      "asmodee-newmoon",
+      "wikiversity-roles",
+      "wikimedia-miller"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "中"
+  },
+  {
+    "id": "role15-15",
+    "name": "纵火狂",
+    "aliases": [
+      "Pyromaniac"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "村庄扩展/角色归属待核验",
+    "version": "村庄扩展/角色归属待核验",
+    "faction": "中立/特殊",
+    "kind": "角色",
+    "summary": "可对建筑或住户施加火灾标记，影响房屋与袭击结算。",
+    "status": "社区目录收录；村庄包具体角色牌归属待规则书逐张核对",
+    "sourceIds": [
+      "asmodee-village",
+      "wikiversity-roles",
+      "wikimedia-miller"
+    ],
+    "related": [],
+    "notes": "Asmodee 官方确认村庄扩展包含建筑牌、角色标记和2张新角色卡；此条具体卡牌归属仍需核验。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role16-16",
+    "name": "乌鸦／诽谤者",
+    "aliases": [
+      "Scandalmonger"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "村庄扩展/角色归属待核验",
+    "version": "村庄扩展/角色归属待核验",
+    "faction": "村民阵营",
+    "kind": "角色",
+    "summary": "夜间标记一名玩家，使其在后续投票中承受额外票数。",
+    "status": "社区目录收录；村庄包具体角色牌归属待规则书逐张核对",
+    "sourceIds": [
+      "asmodee-village",
+      "wikiversity-roles",
+      "wikimedia-miller"
+    ],
+    "related": [],
+    "notes": "Asmodee 官方确认村庄扩展包含建筑牌、角色标记和2张新角色卡；此条具体卡牌归属仍需核验。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role17-17",
+    "name": "白狼",
+    "aliases": [
+      "White Werewolf"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "村庄扩展/角色归属待核验",
+    "version": "村庄扩展/角色归属待核验",
+    "faction": "独立/狼人变体",
+    "kind": "角色",
+    "summary": "与狼人协同行动，同时拥有针对狼群的独立目标或袭击能力。",
+    "status": "社区目录收录；村庄包具体角色牌归属待规则书逐张核对",
+    "sourceIds": [
+      "asmodee-village",
+      "wikiversity-roles",
+      "wikimedia-miller"
+    ],
+    "related": [],
+    "notes": "Asmodee 官方确认村庄扩展包含建筑牌、角色标记和2张新角色卡；此条具体卡牌归属仍需核验。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role18-18",
+    "name": "农夫",
+    "aliases": [
+      "Farmer"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "村庄扩展/公开职业与建筑机制",
+    "version": "村庄扩展/公开职业与建筑机制",
+    "faction": "公开职业/标记",
+    "kind": "公开职业",
+    "summary": "这是公开职业或建筑相关身份标记，不等同于夜间秘密角色牌。",
+    "status": "官方机制已确认；各职业细则待核验",
+    "sourceIds": [
+      "asmodee-village",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "单独归档，避免和秘密身份牌混为一类。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role19-19",
+    "name": "教师",
+    "aliases": [
+      "School Teacher"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "村庄扩展/公开职业与建筑机制",
+    "version": "村庄扩展/公开职业与建筑机制",
+    "faction": "公开职业/标记",
+    "kind": "公开职业",
+    "summary": "这是公开职业或建筑相关身份标记，不等同于夜间秘密角色牌。",
+    "status": "官方机制已确认；各职业细则待核验",
+    "sourceIds": [
+      "asmodee-village",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "单独归档，避免和秘密身份牌混为一类。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role20-20",
+    "name": "执达吏",
+    "aliases": [
+      "Bailiff"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "村庄扩展/公开职业与建筑机制",
+    "version": "村庄扩展/公开职业与建筑机制",
+    "faction": "公开职业/标记",
+    "kind": "公开职业",
+    "summary": "这是公开职业或建筑相关身份标记，不等同于夜间秘密角色牌。",
+    "status": "官方机制已确认；各职业细则待核验",
+    "sourceIds": [
+      "asmodee-village",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "单独归档，避免和秘密身份牌混为一类。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role21-21",
+    "name": "酒馆老板",
+    "aliases": [
+      "Innkeeper"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "村庄扩展/公开职业与建筑机制",
+    "version": "村庄扩展/公开职业与建筑机制",
+    "faction": "公开职业/标记",
+    "kind": "公开职业",
+    "summary": "这是公开职业或建筑相关身份标记，不等同于夜间秘密角色牌。",
+    "status": "官方机制已确认；各职业细则待核验",
+    "sourceIds": [
+      "asmodee-village",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "单独归档，避免和秘密身份牌混为一类。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role22-22",
+    "name": "面包师（职业标记）",
+    "aliases": [
+      "Bread Maker"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "村庄扩展/公开职业与建筑机制",
+    "version": "村庄扩展/公开职业与建筑机制",
+    "faction": "公开职业/标记",
+    "kind": "公开职业",
+    "summary": "这是公开职业或建筑相关身份标记，不等同于夜间秘密角色牌。",
+    "status": "官方机制已确认；各职业细则待核验",
+    "sourceIds": [
+      "asmodee-village",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "单独归档，避免和秘密身份牌混为一类。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role23-23",
+    "name": "理发师",
+    "aliases": [
+      "Barber"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "村庄扩展/公开职业与建筑机制",
+    "version": "村庄扩展/公开职业与建筑机制",
+    "faction": "公开职业/标记",
+    "kind": "公开职业",
+    "summary": "这是公开职业或建筑相关身份标记，不等同于夜间秘密角色牌。",
+    "status": "官方机制已确认；各职业细则待核验",
+    "sourceIds": [
+      "asmodee-village",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "单独归档，避免和秘密身份牌混为一类。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role24-24",
+    "name": "流浪汉",
+    "aliases": [
+      "Vagabond"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "村庄扩展/公开职业与建筑机制",
+    "version": "村庄扩展/公开职业与建筑机制",
+    "faction": "公开职业/标记",
+    "kind": "公开职业",
+    "summary": "这是公开职业或建筑相关身份标记，不等同于夜间秘密角色牌。",
+    "status": "官方机制已确认；各职业细则待核验",
+    "sourceIds": [
+      "asmodee-village",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "单独归档，避免和秘密身份牌混为一类。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role25-25",
+    "name": "高级村民／村民中的村民",
+    "aliases": [
+      "Trusted Villager"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "特殊身份扩展/角色扩展",
+    "version": "特殊身份扩展/角色扩展",
+    "faction": "村民阵营",
+    "kind": "普通身份",
+    "summary": "身份牌正反面均为村民标识，用于表达其无可争议的村民身份。",
+    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "sourceIds": [
+      "asmodee-characters",
+      "wikiversity-roles",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role26-26",
+    "name": "两姐妹",
+    "aliases": [
+      "Two Sisters"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "特殊身份扩展/角色扩展",
+    "version": "特殊身份扩展/角色扩展",
+    "faction": "村民阵营",
+    "kind": "特殊",
+    "summary": "两名角色在首夜互相确认；部分规则允许夜间协商投票对象。",
+    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "sourceIds": [
+      "asmodee-characters",
+      "wikiversity-roles",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role27-27",
+    "name": "三兄弟",
+    "aliases": [
+      "Three Brothers"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "特殊身份扩展/角色扩展",
+    "version": "特殊身份扩展/角色扩展",
+    "faction": "村民阵营",
+    "kind": "特殊",
+    "summary": "三名角色在首夜互相确认；后续可能共同决定投票对象。",
+    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "sourceIds": [
+      "asmodee-characters",
+      "wikiversity-roles",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role28-28",
+    "name": "天使",
+    "aliases": [
+      "Angel"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "特殊身份扩展/角色扩展",
+    "version": "特殊身份扩展/角色扩展",
+    "faction": "独立/第三方",
+    "kind": "第三方",
+    "summary": "若在首个白天或首夜被淘汰，可能达成独立胜利条件。",
+    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "sourceIds": [
+      "asmodee-characters",
+      "wikiversity-roles",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role29-29",
+    "name": "口吃法官／游荡法官",
+    "aliases": [
+      "Stuttering Judge / Wandering Judge"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "特殊身份扩展/角色扩展",
+    "version": "特殊身份扩展/角色扩展",
+    "faction": "村民阵营",
+    "kind": "神职",
+    "summary": "可在满足条件时触发额外一轮投票。",
+    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "sourceIds": [
+      "asmodee-characters",
+      "wikiversity-roles",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role30-30",
+    "name": "锈剑骑士",
+    "aliases": [
+      "Knight with the Rusty Sword"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "特殊身份扩展/角色扩展",
+    "version": "特殊身份扩展/角色扩展",
+    "faction": "村民阵营",
+    "kind": "神职",
+    "summary": "被狼人袭击后，可能使相邻狼人延迟死亡。",
+    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "sourceIds": [
+      "asmodee-characters",
+      "wikiversity-roles",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role31-31",
+    "name": "狐狸",
+    "aliases": [
+      "Fox"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "特殊身份扩展/角色扩展",
+    "version": "特殊身份扩展/角色扩展",
+    "faction": "村民阵营",
+    "kind": "神职",
+    "summary": "夜间检查相邻座位组合中是否存在狼人；失败后可能失去能力。",
+    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "sourceIds": [
+      "asmodee-characters",
+      "wikiversity-roles",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role32-32",
+    "name": "驯熊人",
+    "aliases": [
+      "Bear Tamer"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "特殊身份扩展/角色扩展",
+    "version": "特殊身份扩展/角色扩展",
+    "faction": "村民阵营",
+    "kind": "神职",
+    "summary": "根据相邻玩家的阵营状态向村庄提供提示。",
+    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "sourceIds": [
+      "asmodee-characters",
+      "wikiversity-roles",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role33-33",
+    "name": "演员／变脸者",
+    "aliases": [
+      "Actor"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "特殊身份扩展/角色扩展",
+    "version": "特殊身份扩展/角色扩展",
+    "faction": "可变阵营",
+    "kind": "特殊",
+    "summary": "从预先准备的角色能力中临时获得一种能力。",
+    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "sourceIds": [
+      "asmodee-characters",
+      "wikiversity-roles",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role34-34",
+    "name": "忠诚的仆人／女仆",
+    "aliases": [
+      "Devoted Servant"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "特殊身份扩展/角色扩展",
+    "version": "特殊身份扩展/角色扩展",
+    "faction": "村民阵营",
+    "kind": "特殊",
+    "summary": "在特定投票结算节点可继承被处决者的身份或能力。",
+    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "sourceIds": [
+      "asmodee-characters",
+      "wikiversity-roles",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role35-35",
+    "name": "心怀偏见的阴谋家",
+    "aliases": [
+      "Prejudiced Manipulator"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "特殊身份扩展/角色扩展",
+    "version": "特殊身份扩展/角色扩展",
+    "faction": "独立/第三方",
+    "kind": "第三方",
+    "summary": "依据开局划分的群体完成独立胜利目标。",
+    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "sourceIds": [
+      "asmodee-characters",
+      "wikiversity-roles",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role36-36",
+    "name": "野孩子",
+    "aliases": [
+      "Wild Child"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "特殊身份扩展/角色扩展",
+    "version": "特殊身份扩展/角色扩展",
+    "faction": "可变阵营",
+    "kind": "特殊",
+    "summary": "开局选择榜样；榜样死亡后可能转变为狼人阵营。",
+    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "sourceIds": [
+      "asmodee-characters",
+      "wikiversity-roles",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role37-37",
+    "name": "狼犬／狼狗",
+    "aliases": [
+      "Wolf Hound"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "特殊身份扩展/角色扩展",
+    "version": "特殊身份扩展/角色扩展",
+    "faction": "可变阵营",
+    "kind": "特殊",
+    "summary": "开局选择加入村民一侧或狼人一侧。",
+    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "sourceIds": [
+      "asmodee-characters",
+      "wikiversity-roles",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role38-38",
+    "name": "大野狼",
+    "aliases": [
+      "Big Bad Wolf"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "特殊身份扩展/角色扩展",
+    "version": "特殊身份扩展/角色扩展",
+    "faction": "狼人阵营",
+    "kind": "狼人",
+    "summary": "在普通狼刀之外拥有额外袭击能力，发动条件受狼队存活情况限制。",
+    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "sourceIds": [
+      "asmodee-characters",
+      "wikiversity-roles",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role39-39",
+    "name": "狼教父／受诅咒的狼教父",
+    "aliases": [
+      "Cursed Wolf-Father"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "特殊身份扩展/角色扩展",
+    "version": "特殊身份扩展/角色扩展",
+    "faction": "狼人阵营",
+    "kind": "狼人",
+    "summary": "可在特定夜晚感染或转化袭击目标。",
+    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "sourceIds": [
+      "asmodee-characters",
+      "wikiversity-roles",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role40-40",
+    "name": "吉普赛人",
+    "aliases": [
+      "Gypsy"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "特殊身份扩展/角色扩展",
+    "version": "特殊身份扩展/角色扩展",
+    "faction": "村民阵营",
+    "kind": "特殊",
+    "summary": "与灵媒/新月事件机制有关，具体行动依版本。",
+    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "sourceIds": [
+      "asmodee-characters",
+      "wikiversity-roles",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role41-41",
+    "name": "公告员",
+    "aliases": [
+      "Town Crier"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "特殊身份扩展/角色扩展",
+    "version": "特殊身份扩展/角色扩展",
+    "faction": "村民阵营",
+    "kind": "特殊",
+    "summary": "与警长及事件公告机制有关，需配合新月事件。",
+    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "sourceIds": [
+      "asmodee-characters",
+      "wikiversity-roles",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role42-42",
+    "name": "白狼／白色狼人",
+    "aliases": [
+      "White Werewolf"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "特殊身份扩展/角色扩展",
+    "version": "特殊身份扩展/角色扩展",
+    "faction": "独立/第三方",
+    "kind": "第三方",
+    "summary": "既能与狼人协作，也可能拥有针对狼人的独立胜利目标。",
+    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "sourceIds": [
+      "asmodee-characters",
+      "wikiversity-roles",
+      "pact-rulebook"
+    ],
+    "related": [],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role43-43",
+    "name": "木偶师",
+    "aliases": [
+      "The Puppeteer"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "25周年特别版",
+    "version": "25周年特别版",
+    "faction": "待规则书确认",
+    "kind": "角色",
+    "summary": "控制/操纵类新角色，详细技能以周年版规则书为准。",
+    "status": "官方确认新增角色；完整技能待正式规则书核验",
+    "sourceIds": [
+      "asmodee-25",
+      "icv2-25",
+      "gamingtrend-25"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "中"
+  },
+  {
+    "id": "role44-44",
+    "name": "智慧猴",
+    "aliases": [
+      "The Wise Monkey"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "25周年特别版",
+    "version": "25周年特别版",
+    "faction": "待规则书确认",
+    "kind": "角色",
+    "summary": "信息搜集类新角色，详细技能以周年版规则书为准。",
+    "status": "官方确认新增角色；完整技能待正式规则书核验",
+    "sourceIds": [
+      "asmodee-25",
+      "icv2-25",
+      "gamingtrend-25"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "中"
+  },
+  {
+    "id": "role45-45",
+    "name": "巨人",
+    "aliases": [
+      "The Colossus"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "25周年特别版",
+    "version": "25周年特别版",
+    "faction": "待规则书确认",
+    "kind": "角色",
+    "summary": "强力防御/对抗类新角色，详细技能以周年版规则书为准。",
+    "status": "官方确认新增角色；完整技能待正式规则书核验",
+    "sourceIds": [
+      "asmodee-25",
+      "icv2-25",
+      "gamingtrend-25"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "中"
+  },
+  {
+    "id": "role46-46",
+    "name": "强大的狼母",
+    "aliases": [
+      "The Mighty Wolf-Mother"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "25周年特别版",
+    "version": "25周年特别版",
+    "faction": "待规则书确认",
+    "kind": "角色",
+    "summary": "狼人阵营新角色，详细技能以周年版规则书为准。",
+    "status": "官方确认新增角色；完整技能待正式规则书核验",
+    "sourceIds": [
+      "asmodee-25",
+      "icv2-25",
+      "gamingtrend-25"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "中"
+  },
+  {
+    "id": "role47-47",
+    "name": "狼狗",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "三扩",
+    "version": "三扩",
+    "faction": "狼人/可变",
+    "kind": "角色",
+    "summary": "首夜选择狼或村民形态。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wikiversity-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role48-48",
+    "name": "大野狼",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "三扩",
+    "version": "三扩",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "普通狼刀之外可额外袭击，通常受狼人死亡条件限制。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wikiversity-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role49-49",
+    "name": "种狼",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "三扩",
+    "version": "三扩",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "可在特定条件下感染被袭击目标，使其转为狼人。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wikiversity-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role50-50",
+    "name": "野孩子",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "三扩",
+    "version": "三扩",
+    "faction": "可变",
+    "kind": "角色",
+    "summary": "选择榜样；榜样死亡后可能转入狼人阵营。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wikiversity-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role51-51",
+    "name": "村民中的村民",
+    "aliases": [
+      "高级村民"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "三扩",
+    "version": "三扩",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "身份牌正反面均为村民。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wikiversity-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role52-52",
+    "name": "两姐妹",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "三扩",
+    "version": "三扩",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "两名玩家首夜互认，夜间协商投票目标。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wikiversity-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role53-53",
+    "name": "三兄弟",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "三扩",
+    "version": "三扩",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "三名玩家首夜互认，夜间协商投票目标。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wikiversity-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role54-54",
+    "name": "狐狸",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "三扩",
+    "version": "三扩",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "检查相邻座位范围是否存在狼人。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wikiversity-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role55-55",
+    "name": "口吃法官",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "三扩",
+    "version": "三扩",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "可触发一次额外投票。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wikiversity-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role56-56",
+    "name": "吉普赛娘",
+    "aliases": [
+      "吉普赛人"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "三扩",
+    "version": "三扩",
+    "faction": "村民/特殊",
+    "kind": "角色",
+    "summary": "与新月事件或召灵机制有关。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wikiversity-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role57-57",
+    "name": "驯熊师",
+    "aliases": [
+      "驯熊人"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "三扩",
+    "version": "三扩",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "通过相邻玩家情况提供狼人提示。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wikiversity-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role58-58",
+    "name": "锈剑骑士",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "三扩",
+    "version": "三扩",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "死亡后可能使相邻狼人延迟死亡。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wikiversity-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role59-59",
+    "name": "顺从的女仆",
+    "aliases": [
+      "忠诚的仆人"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "三扩",
+    "version": "三扩",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "可在特定投票结算节点继承出局角色。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wikiversity-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role60-60",
+    "name": "天使",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "三扩",
+    "version": "三扩",
+    "faction": "第三方",
+    "kind": "角色",
+    "summary": "首日/首夜被淘汰时可能独立获胜。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wikiversity-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role61-61",
+    "name": "可恶的宗教老爷爷",
+    "aliases": [
+      "心怀偏见的阴谋家"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "三扩",
+    "version": "三扩",
+    "faction": "第三方",
+    "kind": "角色",
+    "summary": "依据开局划分的两组玩家完成独立胜利条件。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wikiversity-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role62-62",
+    "name": "变脸者",
+    "aliases": [
+      "演员"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "三扩",
+    "version": "三扩",
+    "faction": "可变",
+    "kind": "角色",
+    "summary": "临时获得预先准备的角色能力。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wikiversity-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role63-63",
+    "name": "执警",
+    "aliases": [
+      "公告员"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "三扩",
+    "version": "三扩",
+    "faction": "村民/职位",
+    "kind": "角色",
+    "summary": "由警长任命，协助触发新月事件。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wikiversity-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role64-64",
+    "name": "药剂师",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "四扩",
+    "version": "四扩",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "持有特殊药剂，可影响玩家能力或药剂资源。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wolfbrothers"
+    ],
+    "related": [],
+    "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role65-65",
+    "name": "刺客",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "四扩",
+    "version": "四扩",
+    "faction": "狼人/特殊",
+    "kind": "角色",
+    "summary": "根据累计投票或触发条件获得夜间击杀机会。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wolfbrothers"
+    ],
+    "related": [],
+    "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role66-66",
+    "name": "蛊惑师",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "四扩",
+    "version": "四扩",
+    "faction": "第三方/特殊",
+    "kind": "角色",
+    "summary": "为指定目标承担死亡替代或转移效果。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wolfbrothers"
+    ],
+    "related": [],
+    "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role67-67",
+    "name": "操纵月亮的女孩",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "四扩",
+    "version": "四扩",
+    "faction": "村民/特殊",
+    "kind": "角色",
+    "summary": "指定玩家，使其当夜能力失效。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wolfbrothers"
+    ],
+    "related": [],
+    "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role68-68",
+    "name": "骑士",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "四扩",
+    "version": "四扩",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "白天可亮身份挑战一名玩家，结果决定后续流程。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wolfbrothers"
+    ],
+    "related": [],
+    "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role69-69",
+    "name": "狼兄",
+    "aliases": [
+      "狼兄弟"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "四扩",
+    "version": "四扩",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "首夜与狼弟互认；通常随狼队行动。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wolfbrothers"
+    ],
+    "related": [],
+    "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role70-70",
+    "name": "狼弟",
+    "aliases": [
+      "狼兄弟"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "四扩",
+    "version": "四扩",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "首夜与狼兄互认；狼兄死亡后触发觉醒或额外袭击。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wolfbrothers"
+    ],
+    "related": [],
+    "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role71-71",
+    "name": "火狼",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "四扩",
+    "version": "四扩",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "狼人死亡时可使一名玩家永久失去能力。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wolfbrothers"
+    ],
+    "related": [],
+    "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role72-72",
+    "name": "复仇者",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "四扩",
+    "version": "四扩",
+    "faction": "可变",
+    "kind": "角色",
+    "summary": "开局选择阵营；死亡时依阵营选择触发反击。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wolfbrothers"
+    ],
+    "related": [],
+    "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role73-73",
+    "name": "影子",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "四扩",
+    "version": "四扩",
+    "faction": "可变",
+    "kind": "角色",
+    "summary": "指定目标，目标死亡后可能继承其身份。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wolfbrothers"
+    ],
+    "related": [],
+    "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role74-74",
+    "name": "狼兄弟（组合关系）",
+    "aliases": [
+      "Wolf Brothers"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "四扩/组合角色",
+    "version": "四扩/组合角色",
+    "faction": "狼人阵营",
+    "kind": "组合关系",
+    "summary": "狼兄与狼弟首夜互认；狼兄参与狼队行动，狼弟通常暂不进入狼队行动；狼兄死亡后狼弟触发觉醒或额外袭击，具体版本存在差异。",
+    "status": "社区资料有记载；不同版本技能细节待核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "wolfbrothers"
+    ],
+    "related": [
+      "狼兄",
+      "狼弟"
+    ],
+    "notes": "另有玩家资料描述为“狼兄与狼姐/狼妹”变体，暂列规则异版，不与本条强行合并。",
+    "confidence": "中低"
+  },
+  {
+    "id": "role75-75",
+    "name": "通灵人",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "五扩",
+    "version": "五扩",
+    "faction": "村民/特殊",
+    "kind": "角色",
+    "summary": "在满足多人死亡等条件后，可能继承其中一名出局者的身份。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles"
+    ],
+    "related": [],
+    "notes": "警长可能是职位而非秘密身份牌。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role76-76",
+    "name": "公爵",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "五扩",
+    "version": "五扩",
+    "faction": "村民/特殊",
+    "kind": "角色",
+    "summary": "可在投票结算时调整票数或转移票数。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles"
+    ],
+    "related": [],
+    "notes": "警长可能是职位而非秘密身份牌。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role77-77",
+    "name": "旅者",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "五扩",
+    "version": "五扩",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "首夜受到袭击时可能获得邻近狼人信息或免死效果。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles"
+    ],
+    "related": [],
+    "notes": "警长可能是职位而非秘密身份牌。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role78-78",
+    "name": "警长（五扩身份）",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "五扩",
+    "version": "五扩",
+    "faction": "公共职位/特殊",
+    "kind": "公共职位",
+    "summary": "部分扩展目录将其列作角色；与基础版竞选警长职位分开记录。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles"
+    ],
+    "related": [],
+    "notes": "警长可能是职位而非秘密身份牌。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role79-79",
+    "name": "圣女",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "六扩",
+    "version": "六扩",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "可净化一名玩家，使其失去夜间主动能力。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role80-80",
+    "name": "面包师（六扩角色）",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "六扩",
+    "version": "六扩",
+    "faction": "村民/特殊",
+    "kind": "角色",
+    "summary": "可将面包标记交给玩家，影响狼人袭击目标选择。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role81-81",
+    "name": "女巫的学徒",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "六扩",
+    "version": "六扩",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "女巫出局后继承有限药剂能力，使用可能存在失败风险。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role82-82",
+    "name": "赏金猎人",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "六扩",
+    "version": "六扩",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "标记目标；目标死亡后可触发反击。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role83-83",
+    "name": "圣灵弓手",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "六扩",
+    "version": "六扩",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "被狼人袭击时触发后续回合的限制效果。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role84-84",
+    "name": "太阳",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "六扩",
+    "version": "六扩",
+    "faction": "特殊",
+    "kind": "角色",
+    "summary": "出局时触发额外白天。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role85-85",
+    "name": "月亮",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "六扩",
+    "version": "六扩",
+    "faction": "特殊",
+    "kind": "角色",
+    "summary": "出局时触发额外夜晚。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role86-86",
+    "name": "术士",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "六扩",
+    "version": "六扩",
+    "faction": "村民/特殊",
+    "kind": "角色",
+    "summary": "标记玩家并在其死亡时获得伤害来源信息。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role87-87",
+    "name": "双生儿",
+    "aliases": [],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "六扩",
+    "version": "六扩",
+    "faction": "特殊/第三方",
+    "kind": "角色",
+    "summary": "两个分身同生共死，按特定投票结果达成独立目标。",
+    "status": "社区扩展目录收录，技能及归属待原始卡牌核验",
+    "sourceIds": [
+      "bilibili-roles"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role88-88",
+    "name": "狼王",
+    "aliases": [
+      "Wolf King"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "出局或满足触发条件时可发动狼枪。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role89-89",
+    "name": "白狼王",
+    "aliases": [
+      "White Wolf King"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "通常可在白天自爆并指定带走一名玩家。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role90-90",
+    "name": "狼美人",
+    "aliases": [
+      "Wolf Beauty"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "可魅惑一名玩家；自身出局时可能触发殉情。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role91-91",
+    "name": "潜行者",
+    "aliases": [
+      "Stalker"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人/特殊",
+    "kind": "角色",
+    "summary": "根据白天投票结果触发夜间追击。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role92-92",
+    "name": "禁言长老",
+    "aliases": [
+      "Mute Elder"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人/特殊",
+    "kind": "角色",
+    "summary": "夜间指定玩家，使其次日无法发言。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role93-93",
+    "name": "隐狼",
+    "aliases": [
+      "Hidden Wolf"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "通常不参与狼队夜间沟通，可能隐藏在验人结果中。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role94-94",
+    "name": "混血儿",
+    "aliases": [
+      "Half-blood"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "可变",
+    "kind": "角色",
+    "summary": "开局选择支持对象，胜利条件随其变化。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role95-95",
+    "name": "仓鼠人",
+    "aliases": [
+      "Hamster"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "第三方",
+    "kind": "角色",
+    "summary": "对狼刀具有特殊抗性，但可能被特定查验击杀。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role96-96",
+    "name": "恶魔",
+    "aliases": [
+      "Demon"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "与狼队行动，并拥有额外查验或夜间防护能力。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role97-97",
+    "name": "雪狼",
+    "aliases": [
+      "Snow Wolf"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "具有特殊查验或夜间行动规则，平台版本差异较大。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role98-98",
+    "name": "黑市商人",
+    "aliases": [
+      "Black Market Merchant"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民/特殊",
+    "kind": "角色",
+    "summary": "向玩家提供一次额外技能交易。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role99-99",
+    "name": "九尾妖狐",
+    "aliases": [
+      "Nine-tailed Fox"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "第三方",
+    "kind": "角色",
+    "summary": "依据好人阵营死亡数量或尾巴状态触发胜负。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role100-100",
+    "name": "名媛",
+    "aliases": [
+      "Socialite"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "特殊",
+    "kind": "角色",
+    "summary": "通过指定目标形成特殊保护或死亡联动。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role101-101",
+    "name": "狂人",
+    "aliases": [
+      "Copycat"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "可变",
+    "kind": "角色",
+    "summary": "复制其他角色的身份或能力。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role102-102",
+    "name": "牧师",
+    "aliases": [
+      "Priest"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "通过暗号触发一次额外投票或重投。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role103-103",
+    "name": "祭师",
+    "aliases": [
+      "Ritualist"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民/特殊",
+    "kind": "角色",
+    "summary": "指定替身目标，满足死亡条件时转移效果。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role104-104",
+    "name": "摄梦人",
+    "aliases": [
+      "Dreamcatcher"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "使目标进入梦游状态，连续选中或自身死亡可能产生联动。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role105-105",
+    "name": "猪",
+    "aliases": [
+      "Pig"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "被袭击后可能延迟死亡或需要重复伤害。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role106-106",
+    "name": "赌徒",
+    "aliases": [
+      "Gambler"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民/特殊",
+    "kind": "角色",
+    "summary": "通过押注玩家阵营决定自身与目标的生死。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role107-107",
+    "name": "毒狼",
+    "aliases": [
+      "Poison Wolf"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "部分版本具有毒杀、封印或反击能力，名称同而技能异。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role108-108",
+    "name": "祈求者",
+    "aliases": [
+      "Supplicant"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "可变",
+    "kind": "角色",
+    "summary": "向其他玩家请求并获得对应技能。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role109-109",
+    "name": "炸弹人",
+    "aliases": [
+      "Bomber"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "死亡时可能对攻击者或投票者造成反伤。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role110-110",
+    "name": "鬼魂新娘",
+    "aliases": [
+      "Ghost Bride"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "第三方",
+    "kind": "角色",
+    "summary": "建立情侣及证婚人关系，组成独立阵营。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role111-111",
+    "name": "梦魇",
+    "aliases": [
+      "Nightmare"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "夜间恐惧目标，使其当夜技能失效。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role112-112",
+    "name": "禁票长老",
+    "aliases": [
+      "Vote-blocking Elder"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人/特殊",
+    "kind": "角色",
+    "summary": "夜间指定玩家，使其次日失去投票权。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role113-113",
+    "name": "老流氓",
+    "aliases": [
+      "Old Rogue"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "对魅惑或伤害具有特殊抗性，可能延迟死亡。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role114-114",
+    "name": "恶灵骑士",
+    "aliases": [
+      "Evil Knight"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "对部分神职技能具有反制效果。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role115-115",
+    "name": "花蝴蝶",
+    "aliases": [
+      "Butterfly"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "特殊",
+    "kind": "角色",
+    "summary": "与目标产生技能转移、无效或连带效果。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role116-116",
+    "name": "大灰狼",
+    "aliases": [
+      "Big Bad Wolf"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "可拥有一次额外袭击或追刀能力。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role117-117",
+    "name": "硬汉",
+    "aliases": [
+      "Tough Guy"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "受到伤害后可能延迟到下一阶段死亡。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role118-118",
+    "name": "灵媒师",
+    "aliases": [
+      "Medium"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "夜间查验前一日出局者的阵营。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role119-119",
+    "name": "妖狐",
+    "aliases": [
+      "Fox Spirit"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "第三方",
+    "kind": "角色",
+    "summary": "对狼人袭击有特殊免疫，但可能被查验击杀。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role120-120",
+    "name": "暗恋者",
+    "aliases": [
+      "Secret Admirer"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "第三方",
+    "kind": "角色",
+    "summary": "选择一名玩家并以其胜利条件为目标。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role121-121",
+    "name": "暗夜术士",
+    "aliases": [
+      "Dark Warlock"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "可能救援夜间被神职技能击杀的目标。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role122-122",
+    "name": "石像鬼",
+    "aliases": [
+      "Gargoyle"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "单独查验玩家具体身份，狼队出局后可能获得刀权。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role123-123",
+    "name": "魔女",
+    "aliases": [
+      "Witch"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "在特定条件下获得隐身或额外击杀能力。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role124-124",
+    "name": "憎恨屠夫",
+    "aliases": [
+      "Hated Butcher"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "对神职技能或投票效果具有特殊抵抗/反制。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role125-125",
+    "name": "法海",
+    "aliases": [
+      "Fahai"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民/特殊",
+    "kind": "角色",
+    "summary": "识别或解除情侣链条，改变情侣胜利关系。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role126-126",
+    "name": "蚀时狼妃",
+    "aliases": [
+      "Time-eating Wolf Consort"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "封锁目标并改变其他技能对其结算的对象。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role127-127",
+    "name": "定序王子",
+    "aliases": [
+      "Ordered Prince"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "在投票后发动一次回溯并重开投票。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role128-128",
+    "name": "机械狼",
+    "aliases": [
+      "Mechanical Wolf"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "学习其他玩家技能并在后续回合使用。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role129-129",
+    "name": "通灵师",
+    "aliases": [
+      "Medium Seer"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "查验玩家的具体身份，而非仅阵营。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role130-130",
+    "name": "战狼",
+    "aliases": [
+      "War Wolf"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "对部分神职伤害具有抗性。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role131-131",
+    "name": "命官",
+    "aliases": [
+      "Fate Officer"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "标记玩家并形成死亡连带或延迟结算。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role132-132",
+    "name": "天狗",
+    "aliases": [
+      "Heavenly Dog"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "可吞噬目标并改变其后续投票/放逐状态。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role133-133",
+    "name": "月女",
+    "aliases": [
+      "Moon Maiden"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民/特殊",
+    "kind": "角色",
+    "summary": "可触发一次日夜流程转换。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role134-134",
+    "name": "狼外婆",
+    "aliases": [
+      "Wolf Grandmother"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "在特定狼队死亡条件下触发隐身或保护效果。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role135-135",
+    "name": "混沌之魔",
+    "aliases": [
+      "Chaos Demon"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "对两名玩家的致命效果进行置换。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role136-136",
+    "name": "审判官",
+    "aliases": [
+      "Judge"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "召集玩家进行一次裁决，依裁决结果淘汰目标。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role137-137",
+    "name": "灵鹿",
+    "aliases": [
+      "Spirit Deer"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "可创造一次平安夜，并具有有限防护。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role138-138",
+    "name": "帝尊魔皇",
+    "aliases": [
+      "Emperor Demon"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "与特定角色形成技能状态联动。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role139-139",
+    "name": "九天圣人",
+    "aliases": [
+      "Nine Heavens Sage"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "以不同状态为目标提供夜间或白天保护。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role140-140",
+    "name": "狐仙",
+    "aliases": [
+      "Fox Fairy"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "标记玩家并可对投票者触发追击。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role141-141",
+    "name": "阴阳使者",
+    "aliases": [
+      "Yin-Yang Envoy"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "可复活一名出局者，但会改变其原有技能状态。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role142-142",
+    "name": "炼金魔女",
+    "aliases": [
+      "Alchemist Witch"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "拥有多种一次性药剂或保护机制。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role143-143",
+    "name": "月灵狼",
+    "aliases": [
+      "Moon Spirit Wolf"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "通过相邻玩家状态触发公开提示。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role144-144",
+    "name": "吸血鬼骑士",
+    "aliases": [
+      "Vampire Knight"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "第三方",
+    "kind": "角色",
+    "summary": "与傀儡组成第三方阵营，通过吸噬标记达成胜利。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role145-145",
+    "name": "黑蝙蝠",
+    "aliases": [
+      "Black Bat"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "庇护目标并反弹部分针对该目标的技能。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role146-146",
+    "name": "狼女",
+    "aliases": [
+      "Wolf Woman"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "可改变预言家当夜的查验结果。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role147-147",
+    "name": "卜命人",
+    "aliases": [
+      "Diviner"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "预测当夜死亡情况，成功或失败时获得不同信息。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role148-148",
+    "name": "吟游者",
+    "aliases": [
+      "Bard"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "可在投票结算时转移票数。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role149-149",
+    "name": "狼巫",
+    "aliases": [
+      "Wolf Shaman"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "可查验或诅咒好人角色，版本技能差异明显。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role150-150",
+    "name": "纯白之女",
+    "aliases": [
+      "Pure White Maiden"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "查验具体身份，并可能对狼人产生额外效果。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role151-151",
+    "name": "瘟疫狼",
+    "aliases": [
+      "Plague Wolf"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "可感染一名玩家，使其转变为狼人阵营。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role152-152",
+    "name": "幻术师",
+    "aliases": [
+      "Illusionist"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "可设置幻象目标并形成伤害转移。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role153-153",
+    "name": "灵狼",
+    "aliases": [
+      "Spirit Wolf"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "学习好人角色能力并在后续回合使用。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role154-154",
+    "name": "假面",
+    "aliases": [
+      "Masked Wolf"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "可改变目标在某些机制中的可见身份或状态。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community",
+      "jingcheng-guide"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role155-155",
+    "name": "诡术师",
+    "aliases": [
+      "Trickster"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "拥有特殊伪装或技能干扰能力，细则待核验。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community",
+      "jingcheng-guide"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role156-156",
+    "name": "盗宝大师",
+    "aliases": [
+      "Treasure Master"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "特殊",
+    "kind": "角色",
+    "summary": "与技能获取或身份交换机制有关。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community",
+      "jingcheng-guide"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role157-157",
+    "name": "狼术师",
+    "aliases": [
+      "Wolf Sorcerer"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "通过特殊法术干扰玩家能力。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community",
+      "jingcheng-guide"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role158-158",
+    "name": "黑夜使者",
+    "aliases": [
+      "Night Herald"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "特殊夜间能力，具体版本待核验。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community",
+      "jingcheng-guide"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role159-159",
+    "name": "典狱长",
+    "aliases": [
+      "Jailer"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人/特殊",
+    "kind": "角色",
+    "summary": "与囚禁、封锁或限制行动有关。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community",
+      "jingcheng-guide"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role160-160",
+    "name": "白夜使者",
+    "aliases": [
+      "White Night Herald"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "特殊夜间行动身份，技能待核验。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community",
+      "jingcheng-guide"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role161-161",
+    "name": "蒙面人",
+    "aliases": [
+      "Masked Man"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "特殊",
+    "kind": "角色",
+    "summary": "以隐藏身份或面具机制影响查验/行动。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community",
+      "jingcheng-guide"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role162-162",
+    "name": "白泽",
+    "aliases": [
+      "Bai Ze"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "特殊信息型身份，技能待核验。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community",
+      "jingcheng-guide"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role163-163",
+    "name": "舞者",
+    "aliases": [
+      "Dancer"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "通过舞蹈或组合行动影响玩家状态。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community",
+      "jingcheng-guide"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role164-164",
+    "name": "毒师",
+    "aliases": [
+      "Poisoner"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "拥有一次性毒杀能力，结算受房规限制。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community",
+      "jingcheng-guide"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role165-165",
+    "name": "傀儡",
+    "aliases": [
+      "Puppet"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "第三方",
+    "kind": "角色",
+    "summary": "与特定角色形成控制或共同胜利关系。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community",
+      "jingcheng-guide"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role166-166",
+    "name": "证婚人",
+    "aliases": [
+      "Witness"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "第三方",
+    "kind": "角色",
+    "summary": "参与情侣关系与第三方胜利条件。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community",
+      "jingcheng-guide"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role167-167",
+    "name": "情侣",
+    "aliases": [
+      "Lovers"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "第三方/关系",
+    "kind": "角色",
+    "summary": "由丘比特或其他机制建立的关系状态，不总是独立身份牌。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community",
+      "jingcheng-guide"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role168-168",
+    "name": "杠精",
+    "aliases": [
+      "Debater"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "在特定发言或投票阶段发起对决机制。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community",
+      "jingcheng-guide"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role169-169",
+    "name": "守墓人",
+    "aliases": [
+      "Gravedigger"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "查验或获取出局者的身份/阵营信息。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community",
+      "jingcheng-guide"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role170-170",
+    "name": "假面（京城大师赛）",
+    "aliases": [
+      "Masked Wolf"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "赛事身份牌；规则应以具体版型说明为准。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role171-171",
+    "name": "盗宝大师（京城大师赛）",
+    "aliases": [
+      "Treasure Master"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人/特殊",
+    "kind": "角色",
+    "summary": "赛事身份牌；技能以具体版型说明为准。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role172-172",
+    "name": "黑夜使者（京城大师赛）",
+    "aliases": [
+      "Night Herald"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "赛事身份牌；技能以具体版型说明为准。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role173-173",
+    "name": "狼术师（京城大师赛）",
+    "aliases": [
+      "Wolf Sorcerer"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "赛事身份牌；技能以具体版型说明为准。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role174-174",
+    "name": "诡术师（京城大师赛）",
+    "aliases": [
+      "Trickster"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人",
+    "kind": "角色",
+    "summary": "赛事身份牌；技能以具体版型说明为准。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role175-175",
+    "name": "典狱长（京城大师赛）",
+    "aliases": [
+      "Jailer"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "狼人/特殊",
+    "kind": "角色",
+    "summary": "赛事身份牌；技能以具体版型说明为准。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role176-176",
+    "name": "白神",
+    "aliases": [
+      "White God"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "赛事版型中的神职身份；技能细节需以当季规则为准。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community",
+      "jingcheng-guide"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role177-177",
+    "name": "白夜使者",
+    "aliases": [
+      "White Night Herald"
+    ],
+    "sourceGroup": "国内狼人杀",
+    "sourcePack": "平台/民间原创与后续扩展",
+    "version": "平台/民间原创与后续扩展",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "赛事版型中的神职身份；技能细节需以当季规则为准。",
+    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "sourceIds": [
+      "bilibili-roles",
+      "werewolf-community"
+    ],
+    "related": [],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "confidence": "待核验"
+  },
+  {
+    "id": "role178-178",
+    "name": "平民",
+    "aliases": [],
+    "sourceGroup": "赛事与平台",
+    "sourcePack": "京城大师赛身份库",
+    "version": "京城大师赛身份库",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "无夜间主动技能。",
+    "status": "赛事身份目录已收录；技能待具体版型核验",
+    "sourceIds": [
+      "jingcheng-guide"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "中低"
+  },
+  {
+    "id": "role179-179",
+    "name": "魔术师",
+    "aliases": [],
+    "sourceGroup": "赛事与平台",
+    "sourcePack": "京城大师赛身份库",
+    "version": "京城大师赛身份库",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "赛事身份，可涉及夜间目标交换或位置调整，需核验版型。",
+    "status": "赛事身份目录已收录；技能待具体版型核验",
+    "sourceIds": [
+      "jingcheng-guide"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "中低"
+  },
+  {
+    "id": "role180-180",
+    "name": "熊",
+    "aliases": [],
+    "sourceGroup": "赛事与平台",
+    "sourcePack": "京城大师赛身份库",
+    "version": "京城大师赛身份库",
+    "faction": "村民",
+    "kind": "角色",
+    "summary": "赛事身份，具体技能待核验。",
+    "status": "赛事身份目录已收录；技能待具体版型核验",
+    "sourceIds": [
+      "jingcheng-guide"
+    ],
+    "related": [],
+    "notes": "",
+    "confidence": "中低"
+  }
+]

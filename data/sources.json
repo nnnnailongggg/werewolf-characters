@@ -1,0 +1,114 @@
+[
+  {
+    "id": "asmodee-cn",
+    "name": "Asmodee 中国官方产品目录",
+    "type": "官方资料",
+    "url": "https://oo-h.asmodee.com.cn/shop/category/7",
+    "note": "确认米勒山谷狼人中文发行产品线：基础版、新月、特殊身份、精华版。"
+  },
+  {
+    "id": "asmodee-characters",
+    "name": "Asmodee：Characters Expansion",
+    "type": "官方资料",
+    "url": "https://store.asmodee.com/collections/party-games/products/the-werewolves-of-millers-hollow-characters",
+    "note": "官方说明特殊身份扩展包含24张卡、16个新角色。角色名仍需逐张与规则书核对。"
+  },
+  {
+    "id": "asmodee-newmoon",
+    "name": "Asmodee：New Moon",
+    "type": "官方资料",
+    "url": "https://www.asmodee.ca/en/product/werewolves-of-millers-hollow-the-new-moon/",
+    "note": "官方确认新月扩展包含5个新角色、36张事件卡。"
+  },
+  {
+    "id": "asmodee-village",
+    "name": "Asmodee：The Village",
+    "type": "官方资料",
+    "url": "https://www.asmodee.ca/en/product/werewolves-of-millers-hollow-the-the-village/",
+    "note": "官方确认村庄扩展含14张建筑卡、2张新角色卡、29枚角色标记；并引入公开职业/建筑机制。"
+  },
+  {
+    "id": "asmodee-pact",
+    "name": "Asmodee：The Pact",
+    "type": "官方资料",
+    "url": "https://www.asmodee.ca/en/product/werewolves-of-millers-hollow-the-the-pact/",
+    "note": "盟约是基础版及新月、村庄、特殊身份扩展的合集，不作为一组全新角色重复计数。"
+  },
+  {
+    "id": "asmodee-bestof",
+    "name": "Asmodee：Best Of",
+    "type": "官方资料",
+    "url": "https://store.asmodee.com/products/the-werewolves-of-millers-hollow-best-of",
+    "note": "精华版是从既有扩展中精选角色的整合版本，不应把重复收录算作新角色。"
+  },
+  {
+    "id": "asmodee-25",
+    "name": "Asmodee：25th Anniversary Edition",
+    "type": "官方资料",
+    "url": "https://www.asmodee.ca/en/product/werewolves-of-millers-hollow-the-limited-edition-25-years/",
+    "note": "官方确认周年版共28个角色，其中4个为新增角色。"
+  },
+  {
+    "id": "wikiversity-roles",
+    "name": "维基学院：狼人杀游戏角色",
+    "type": "社区百科",
+    "url": "https://zh.wikiversity.org/zh-hans/狼人殺/遊戲角色",
+    "note": "按米勒山谷狼人基础、新月、村落、角色扩展及现行常见身份整理；属于社区编辑资料。"
+  },
+  {
+    "id": "bilibili-roles",
+    "name": "全网最全的狼人杀角色大全（个人整理）",
+    "type": "玩家整理",
+    "url": "https://www.bilibili.com/opus/818045172306673672",
+    "note": "整理基础、三至六扩及后续原创身份；作者说明其为个人整理，部分版本归属和规则需二次核验。"
+  },
+  {
+    "id": "jingcheng-guide",
+    "name": "狼人杀入坑指南：版型身份（京城大师赛）",
+    "type": "赛事/平台资料",
+    "url": "https://zf-you.github.io/werewolf-guide/pages/roles.html",
+    "note": "收录京城大师赛身份与版型；规则以具体比赛/房规为准。"
+  },
+  {
+    "id": "pact-rulebook",
+    "name": "The Pact Rulebook（规则书转录）",
+    "type": "规则书转录",
+    "url": "https://manuals.plus/m/b495224cf6bf9e66ff09a7efc0d9b2956bb991825bd2cd938e6d5a64f0226ccb",
+    "note": "可辅助核对角色阵营、行动流程和合集构成；此处为规则书转录页，优先级低于出版社原版规则书。"
+  },
+  {
+    "id": "wikimedia-miller",
+    "name": "米勒山谷狼人条目",
+    "type": "社区百科",
+    "url": "https://zh.wikipedia.org/wiki/米勒山谷狼人",
+    "note": "辅助核对基础角色、扩展版本及角色技能；需与正式规则书交叉验证。"
+  },
+  {
+    "id": "werewolf-community",
+    "name": "狼人杀角色百科与社区条目",
+    "type": "社区资料",
+    "url": "https://moegirl.uk/狼人杀",
+    "note": "用于补充平台原创和社区角色名；不同平台同名角色的技能可能不同。"
+  },
+  {
+    "id": "wolfbrothers",
+    "name": "狼兄弟角色资料",
+    "type": "社区资料",
+    "url": "https://zh.wikiversity.org/zh-cn/狼人殺/遊戲角色/狼兄弟",
+    "note": "狼兄与狼弟的配合规则；注意与三兄弟、两姐妹区分。"
+  },
+  {
+    "id": "icv2-25",
+    "name": "ICv2：25周年版新增身份报道",
+    "type": "行业媒体",
+    "url": "https://icv2.com/articles/news/view/63249/asmodee-will-release-the-werewolves-millers-hollow-25th-anniversary-edition",
+    "note": "报道列出周年版新增四个角色的英文名：Puppeteer、Wise Monkey、Colossus、Mighty Wolf-Mother。"
+  },
+  {
+    "id": "gamingtrend-25",
+    "name": "GamingTrend：25周年版角色介绍",
+    "type": "行业媒体",
+    "url": "https://gamingtrend.com/news/the-werewolves-of-millers-hollow-celebrates-its-25th-anniversary-with-a-new-edition/",
+    "note": "补充周年版新增角色的简短定位；具体技能以正式规则书为准。"
+  }
+]

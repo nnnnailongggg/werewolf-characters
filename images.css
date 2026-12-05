@@ -120,3 +120,27 @@
 .personnages-card-reference .personnages-map-links a{margin-top:0}
 .personnages-card-reference .personnages-bonus-heading{margin:34px 0 12px;font:600 15px var(--serif);color:#292821}
 .personnages-card-reference .personnages-count-note{padding:18px 20px;margin:18px 0;border-left:2px solid #b69b6b;background:#f3f0e8;color:#5e594d;font:12px/1.8 var(--sans)}
+
+
+.special-role-image-reference{padding-top:58px}
+.special-role-reference-policy{padding:18px 20px;margin:18px 0;border-left:2px solid #b69b6b;background:#f3f0e8;color:#5e594d;font:12px/1.8 var(--sans)}
+.special-role-reference-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.special-role-reference-card{padding:18px;border:1px solid #ded7c8;background:#fbfaf6}
+.special-role-reference-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.special-role-reference-heading>div>span{color:#8a7045;font:10px var(--mono);letter-spacing:.08em}
+.special-role-reference-heading h3{margin:6px 0 0;color:#292821;font:600 20px var(--serif)}
+.special-role-reference-heading h3 small{display:block;margin-top:4px;color:#8a877e;font:11px var(--sans)}
+.special-role-reference-status{max-width:48%;color:#8a7045;font:10px/1.6 var(--sans);text-align:right}
+.special-role-reference-history,.special-role-reference-photo-note{margin:12px 0 0;color:#686458;font:12px/1.8 var(--sans)}
+.special-role-reference-photo-note{padding:10px 12px;background:#f3f0e8}
+.special-role-reference-list{display:grid;gap:9px;margin-top:13px}
+.special-role-reference-item{padding-top:10px;border-top:1px solid #e6e0d4}
+.special-role-reference-top{display:flex;flex-direction:column;gap:4px}
+.special-role-reference-top strong{color:#353228;font:600 12px var(--sans)}
+.special-role-reference-top small{color:#999080;font:10px/1.5 var(--sans)}
+.special-role-reference-item p{margin:5px 0;color:#797468;font:11px/1.7 var(--sans)}
+.special-role-reference-links{display:flex;flex-wrap:wrap;gap:12px}
+.special-role-reference-links a,.special-role-open{color:#8a7045;text-decoration:none;border-bottom:1px solid #c8b58d;padding-bottom:2px;font:11px var(--sans)}
+.special-role-open{display:inline-block;margin-top:14px}
+.special-role-reference-foot{margin:16px 0 0;color:#8b877a;font:11px/1.8 var(--sans)}
+@media(max-width:760px){.special-role-reference-grid{grid-template-columns:1fr}.special-role-reference-heading{flex-direction:column}.special-role-reference-status{max-width:none;text-align:left}}

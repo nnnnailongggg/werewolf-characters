@@ -23,86 +23,86 @@ function imageCropStyle(art) {
     (-(Number(art.cropY) || 0) * 100) + '%';
 }
 
-function renderOfficialPdfPreview(detail, sources) {
-  const preview = detail.imagePreview;
-  if (!preview || !Number.isInteger(preview.page)) return "";
-  const source = sources.find((item) => item.id === preview.sourceId);
-  if (!source || !source.url) return "";
-  const pageUrl = source.url + "#page=" + preview.page + "&zoom=page-width&toolbar=0&navpanes=0";
-  return '<div class="detail-pdf-preview">' +
-    '<div class="detail-pdf-preview-heading"><span>ORIGINAL ARTWORK / OFFICIAL PDF</span><strong>' + escapeHTML(preview.label || "官方规则书插图") + '</strong></div>' +
-    '<iframe src="' + escapeHTML(pageUrl) + '" title="' + escapeHTML(preview.label || "官方规则书插图") + '" loading="lazy" referrerpolicy="no-referrer"></iframe>' +
-    '<div class="detail-pdf-preview-footer"><span>官方规则书第' + preview.page + '页 · 外部在线预览</span><a href="' + escapeHTML(pageUrl) + '" target="_blank" rel="noopener noreferrer">新窗口打开原版页面 ↗</a></div>' +
-    (preview.note ? '<p>' + escapeHTML(preview.note) + '</p>' : '') +
-    '</div>';
+function isOfficialImageSource(source = {}) {
+  const combined = [source.id, source.name, source.type, source.mediaType].filter(Boolean).join(" ");
+  return String(source.rightsStatus || "").startsWith("official-") ||
+    /官方|出版方|规则书|rulebook/i.test(combined);
+}
+
+function imageMediaTypeLabel(source) {
+  const labels = {
+    "group-photo": "多张角色卡合照",
+    "3x3-role-art-montage": "3×3角色插画拼图",
+    "role-page-image": "社区角色页图片",
+    "player-photo-sticker-sheet": "玩家实拍·圆形贴纸",
+    "role-icons-overview": "角色图标总览",
+    "community-photo": "社区玩家实拍",
+    "player-component-photo": "玩家实拍·实体组件",
+    "product-component-image": "商品组件图",
+    "seller-component-photo": "卖家实拍·整盒组件"
+  };
+  return labels[source.mediaType] || source.type || "非官方图片线索";
+}
+
+function imageRightsLabel(source) {
+  if (source.license) return source.license + " · 按许可要求署名";
+  if (source.rightsStatus === "all-rights-reserved") return "保留所有权利 · 仅来源外链";
+  if (source.rightsStatus === "cc-by-sa-4.0") return "CC BY-SA 4.0 · 需署名并遵守相同方式共享";
+  return "展示许可未核验 · 仅来源外链";
 }
 
 function imageReferencePanel(detail, sources) {
   const refs = (detail.imageSourceIds || [])
     .map((id) => sources.find((item) => item.id === id))
-    .filter(Boolean);
+    .filter((source) => source && !isOfficialImageSource(source));
   const links = refs.map((source) => {
-    const rights = source.rightsStatus === "official-publisher-pdf-embed"
-      ? "出版方官方规则书 · 外部 PDF 在线预览，不复制/托管"
-      : source.rightsStatus === "official-source-link-only"
-        ? "官方出版方素材 · 仅来源链接，不托管"
-        : source.rightsStatus === "third-party-hosted-official-rulebook"
-          ? "官方规则书的第三方托管镜像"
-          : source.rightsStatus === "cc-by-sa-4.0"
-            ? "CC BY-SA 4.0 · 按署名与相同方式共享"
-            : (source.rightsStatus === "all-rights-reserved" || source.rightsStatus === "unverified-default-all-rights-reserved")
-              ? "保留所有权利 · 仅来源链接"
-              : "第三方来源 · 展示许可未核验";
+    const meta = [
+      imageMediaTypeLabel(source),
+      source.uploader ? "上传者：" + source.uploader : "",
+      source.author ? "作者：" + source.author : "",
+      source.uploadedAt ? "上传日期：" + source.uploadedAt : ""
+    ].filter(Boolean).join(" · ");
     return '<div class="image-source-item">' +
       '<span>' + escapeHTML(source.name) + '</span>' +
-      '<small>' + escapeHTML(rights) + '</small>' +
+      '<small>' + escapeHTML(meta) + '</small>' +
+      '<small>' + escapeHTML(imageRightsLabel(source)) + '</small>' +
       '<div class="image-source-actions">' +
         '<a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">来源页面 ↗</a>' +
-        (source.imageUrl ? '<a href="' + escapeHTML(source.imageUrl) + '" target="_blank" rel="noopener noreferrer">直接打开原图 ↗</a>' : '') +
+        (source.imageUrl ? '<a href="' + escapeHTML(source.imageUrl) + '" target="_blank" rel="noopener noreferrer">站外查看原图 ↗</a>' : '') +
       '</div></div>';
   }).join("");
   const rolePage = detail.communityImagePage
-    ? '<a class="image-source-item" href="' + escapeHTML(detail.communityImagePage) + '" target="_blank" rel="noopener noreferrer"><span>查看该角色的非官方社区参考页</span><small>页面内图片许可需单独核对 ↗</small></a>'
+    ? '<a class="image-source-item" href="' + escapeHTML(detail.communityImagePage) + '" target="_blank" rel="noopener noreferrer"><span>查看该角色的非官方社区页面</span><small>社区页面中的图片许可需逐张核对 ↗</small></a>'
     : "";
-  const overview = detail.imagePreviewOverview;
-  const overviewSource = overview ? sources.find((item) => item.id === overview.sourceId) : null;
-  const overviewLink = overviewSource
-    ? '<div class="image-source-item"><span>' + escapeHTML(overview.label || "角色图标总览") + '</span><small>官方规则书第' + overview.page + '页 · 在线原文</small><div class="image-source-actions"><a href="' + escapeHTML(overviewSource.url + "#page=" + overview.page) + '" target="_blank" rel="noopener noreferrer">打开五角色总览页 ↗</a></div></div>'
+  const empty = !refs.length && !rolePage
+    ? '<div class="image-source-item"><span>暂未找到符合条件的非官方图片线索</span><small>原版卡图待补；不会用 AI 图或自制卡面替代</small></div>'
     : "";
-  const bestOfRulebook = Number.isInteger(detail.bestOfRulebookPage)
-    ? sources.find((item) => item.id === "playin-bestof-rulebook-mirror")
-    : null;
-  const bestOfPdfPage = bestOfRulebook ? 3 + Math.floor((detail.bestOfRulebookPage - 6) / 2) : null;
-  const bestOfRulebookLink = bestOfRulebook
-    ? '<div class="image-source-item"><span>Best Of规则书原版角色插图</span><small>印刷页码：第' + detail.bestOfRulebookPage + '页；不是独立角色卡正面</small><div class="image-source-actions"><a href="' + escapeHTML(bestOfRulebook.url + "#page=" + bestOfPdfPage) + '" target="_blank" rel="noopener noreferrer">直接打开对应页插图 ↗</a></div></div>'
-    : "";
-  if (!links && !rolePage && !bestOfRulebookLink && !overviewLink) return "";
-  return '<section class="image-reference-panel"><h3>原版图片来源 <small>IMAGE REFERENCES</small></h3>' +
-    '<p>优先展示出版方官方规则书中的原版插图。官方 PDF 在浏览器中在线打开，本站不下载、不托管；未确认许可的第三方图片仍只提供来源链接。</p>' +
-    (overviewLink ? '<div class="image-source-list image-source-overview">' + overviewLink + '</div>' : '') +
-    '<div class="image-source-list">' + links + bestOfRulebookLink + rolePage + '</div></section>';
+  return '<section class="image-reference-panel"><h3>非官方图片来源线索 <small>COMMUNITY IMAGE REFERENCES</small></h3>' +
+    '<p>按项目要求，本栏只登记玩家实拍、桌游社区、非官方媒体和零售商等来源。非官方上传不等于开放授权；使用权未核验的图片只提供站外链接，不在本站直接嵌入或托管。</p>' +
+    '<div class="image-source-list">' + links + rolePage + empty + '</div></section>';
 }
 
 function imageView(role, detail, sources) {
-  const art = detail.cardImage;
-  const officialPreview = renderOfficialPdfPreview(detail, sources);
+  const art = detail.cardImage || null;
+  const source = art && art.sourceId ? sources.find((item) => item.id === art.sourceId) : null;
+  const canDisplay = art &&
+    ["licensed", "permission-granted", "user-provided-authorized"].includes(art.rightsStatus) &&
+    !isOfficialImageSource(source);
   const referencePanel = imageReferencePanel(detail, sources);
-  if (!art || !art.src) {
-    const title = detail.imageLabel || (officialPreview || referencePanel ? "原版图像来源已找到" : "原版卡图待补");
-    return (officialPreview || '<div class="detail-art missing"><strong>' + escapeHTML(title) + '</strong><small>ORIGINAL IMAGE REFERENCE</small></div>') +
-      '<p class="detail-image-note">' + escapeHTML(detail.imageNote || '尚未找到可核验的原版卡图。本站不会用 AI 绘图或自制卡面冒充原版。') + '</p>' +
+  if (!canDisplay) {
+    const hasCommunityLead = (detail.imageSourceIds || []).some((id) => {
+      const item = sources.find((entry) => entry.id === id);
+      return item && !isOfficialImageSource(item);
+    }) || Boolean(detail.communityImagePage);
+    const title = hasCommunityLead ? "已找到非官方图片线索" : "原版卡图待补";
+    return '<div class="detail-art missing"><strong>' + escapeHTML(title) + '</strong><small>ORIGINAL CARD IMAGE</small></div>' +
+      '<p class="detail-image-note">本项目按要求优先寻找非官方渠道的原版图片。当前图片尚未全部取得明确展示许可，因此只提供来源页或原图外链，不直接嵌入、下载或托管；不重绘、不 AI 重制，也不改变原卡面。</p>' +
       referencePanel;
   }
-  if (!["licensed", "permission-granted", "user-provided-authorized"].includes(art.rightsStatus)) {
-    return (officialPreview || '<div class="detail-art missing"><strong>原版卡面来源已找到</strong><small>站外查看原图</small></div>') +
-      '<p class="detail-image-note">' + escapeHTML(detail.imageNote || art.credit || '图片保留在第三方来源网站，本站不复制或托管。') +
-      '</p>' + referencePanel;
-  }
-  const source = sources.find((item) => item.id === art.sourceId);
   return '<a class="detail-art" href="' + escapeHTML(art.src) + '" target="_blank" rel="noopener noreferrer" aria-label="打开原图">' +
-    '<img src="' + escapeHTML(art.src) + '" alt="' + escapeHTML(role.name) + '原版卡面" referrerpolicy="no-referrer" style="' + imageCropStyle(art) + '"></a>' +
-    '<p class="detail-image-note">' + escapeHTML(art.credit || '原版卡面图，版权归原权利人。') +
-    (source ? ' <a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">查看图片来源 ↗</a>' : '') + '</p>' +
+    '<img src="' + escapeHTML(art.src) + '" alt="' + escapeHTML(role.name) + '原版卡面" referrerpolicy="no-referrer"></a>' +
+    '<p class="detail-image-note">' + escapeHTML(art.credit || "原版卡面图，版权与署名信息见来源记录。") +
+    (source ? ' <a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">查看图片来源 ↗</a>' : "") + '</p>' +
     referencePanel;
 }
 

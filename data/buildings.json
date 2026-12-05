@@ -380,5 +380,34 @@
         "description": "建筑永久移出游戏，对应能力标记交给主持人且不再返回；纵火狂造成的建筑火灾会使原住户转为流浪汉，而不是直接淘汰。"
       }
     ]
-  }
+  },
+  "honorificPositions": [
+    {
+      "roleId": "role9-9",
+      "name": "警长",
+      "englishName": "Sheriff",
+      "origin": "基础规则中的公共职位",
+      "component": "警长勋章（额外标记）",
+      "mechanism": "由玩家选举产生；警长的票计为两票，平票时由警长作出决定；警长被淘汰时可在临终时指定继任者。",
+      "villageInteraction": "启用农夫建筑时，从第二轮开始由农夫群体内部选举警长；继任者也必须是存活农夫。最后一名农夫出局后，不再有警长。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en",
+        "asmodee-pact-rulebook"
+      ]
+    },
+    {
+      "roleId": "role41-41",
+      "name": "公告员",
+      "englishName": "Town Crier",
+      "origin": "《新月》事件卡依赖职位",
+      "component": "公开授予的职位；不是秘密身份牌，也不是《村庄》建筑",
+      "mechanism": "警长可把公告员职位授予另一名玩家，不能授予自己。主持人预先给公告员若干张非灵媒事件卡；从任命后的次日开始，公告员可在清晨公开宣读所选事件卡并执行效果。警长可在投票前撤销并改任他人。",
+      "villageInteraction": "公告员能力可叠加在秘密身份和建筑职业上；它依赖《新月》事件卡，不应计入《村庄》的建筑职业数量。",
+      "sourceIds": [
+        "asmodee-pact-rulebook-en",
+        "asmodee-pact-rulebook",
+        "asmodee-newmoon-rulebook-en-legacy"
+      ]
+    }
+  ]
 }

@@ -1,12 +1,16 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "title": "米勒山谷狼人官方版本与扩展目录",
   "scope": "法国原版《Les Loups-Garous de Thiercelieux》官方出版版本；不包含国内狼人杀平台变体。",
   "countingPolicy": [
     "产品盒装数、角色卡张数、独立角色种类数和新增角色数分别统计。",
     "合集与精选版只记录其收录关系，不把重复角色再次计为新角色。",
     "官方产品页与不同年份规则书出现数量差异时，保留各自来源口径，不擅自合并。",
-    "角色首次出现版本与后续盒装再次收录版本分开记录。"
+    "角色首次出现版本与后续盒装再次收录版本分开记录。",
+    "版本角色映射须区分首次引入、跨盒装再收录、奖励卡/职位、历史规则书记录、公开职业标记、合集收录与精选收录。",
+    "组件术语按对应官方页面逐条记录：角色卡、角色贴纸、角色牌块、角色徽章、可见角色标记不可互换。",
+    "同一产品的不同官方页面或不同版次组件清单不一致时，分来源并列，不自行推断为同一套装或同一印次。",
+    "角色首次出现指可核验的规则书/官方产品收录，不等于该角色最早被创作或首次在全球发行。"
   ],
   "editions": [
     {
@@ -63,7 +67,132 @@
         "asmodee-fr-base",
         "asmodee-pact-rulebook"
       ],
-      "notes": "警长/队长是选举产生的公开职务，不计为独立秘密身份。当前商品页的分项卡数与历史规则书总数按原来源分别保留。"
+      "notes": "基础版是系列角色首次出现的起点。当前Zygomatic产品页列出24张角色牌；原版规则书的物料拆分包含13张普通村民、4张狼人、6张特殊角色及1张队长标记。队长是公开职务，不计为独立秘密身份。",
+      "displayOrder": 1,
+      "secretRoleIds": [
+        "role1-1",
+        "role2-2",
+        "role3-3",
+        "role4-4",
+        "role5-5",
+        "role6-6",
+        "role7-7",
+        "role8-8"
+      ],
+      "publicRoleIds": [],
+      "roleAppearances": [
+        {
+          "roleId": "role1-1",
+          "relation": "first-introduction",
+          "componentType": "secret-role-card",
+          "sourceIds": [
+            "zygomatic-base-official",
+            "asmodee-fr-base",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-base-2001"
+        },
+        {
+          "roleId": "role2-2",
+          "relation": "first-introduction",
+          "componentType": "secret-role-card",
+          "sourceIds": [
+            "zygomatic-base-official",
+            "asmodee-fr-base",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-base-2001"
+        },
+        {
+          "roleId": "role3-3",
+          "relation": "first-introduction",
+          "componentType": "secret-role-card",
+          "sourceIds": [
+            "zygomatic-base-official",
+            "asmodee-fr-base",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-base-2001"
+        },
+        {
+          "roleId": "role4-4",
+          "relation": "first-introduction",
+          "componentType": "secret-role-card",
+          "sourceIds": [
+            "zygomatic-base-official",
+            "asmodee-fr-base",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-base-2001"
+        },
+        {
+          "roleId": "role5-5",
+          "relation": "first-introduction",
+          "componentType": "secret-role-card",
+          "sourceIds": [
+            "zygomatic-base-official",
+            "asmodee-fr-base",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-base-2001"
+        },
+        {
+          "roleId": "role6-6",
+          "relation": "first-introduction",
+          "componentType": "secret-role-card",
+          "sourceIds": [
+            "zygomatic-base-official",
+            "asmodee-fr-base",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-base-2001"
+        },
+        {
+          "roleId": "role7-7",
+          "relation": "first-introduction",
+          "componentType": "secret-role-card",
+          "sourceIds": [
+            "zygomatic-base-official",
+            "asmodee-fr-base",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-base-2001"
+        },
+        {
+          "roleId": "role8-8",
+          "relation": "first-introduction",
+          "componentType": "secret-role-card",
+          "sourceIds": [
+            "zygomatic-base-official",
+            "asmodee-fr-base",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-base-2001"
+        }
+      ],
+      "distinctRoleCount": 8,
+      "componentCount": 24,
+      "componentCountLabel": "角色卡",
+      "componentInventory": [
+        {
+          "label": "角色卡",
+          "count": 24,
+          "unit": "张",
+          "sourceIds": [
+            "zygomatic-base-official"
+          ],
+          "note": "Zygomatic当前官方产品页的总数"
+        },
+        {
+          "label": "物料拆分",
+          "count": null,
+          "unit": "",
+          "sourceIds": [
+            "asmodee-pact-rulebook"
+          ],
+          "note": "原版规则书列出13张普通村民、4张狼人、6张特殊角色及1张队长标记；队长不是秘密身份"
+        }
+      ]
     },
     {
       "id": "miller-new-moon-2006",
@@ -78,26 +207,17 @@
         "role11-11",
         "role12-12",
         "role13-13",
-        "role14-14",
-        "role40-40",
-        "role41-41"
+        "role14-14"
       ],
       "roleGroups": [
         {
-          "label": "五个新增秘密角色",
+          "label": "五个新增角色",
           "ids": [
             "role10-10",
             "role11-11",
             "role12-12",
             "role13-13",
             "role14-14"
-          ]
-        },
-        {
-          "label": "新月配套奖励角色",
-          "ids": [
-            "role40-40",
-            "role41-41"
           ]
         }
       ],
@@ -123,7 +243,111 @@
         "asmodee-pact-rulebook",
         "asmodee-characters-rulebook-en"
       ],
-      "notes": "吉普赛人与公告员是《新月》事件卡体系的奖励角色；其中公告员是公开职位，不是秘密身份。两张奖励卡也出现在《Personnages》盒装中，但不计入该扩展的16个主角色。"
+      "notes": "《新月》实体扩展的五个新增角色为白痴、替罪羊、守卫、长老和吹笛者。当前Zygomatic组件页列5枚角色贴纸；Asmodee France产品页列5张角色卡，两个官方页面的术语差异保留。吉普赛人与公告员不是这盒装清单中的五个角色组件；二者是依赖《新月》事件卡系统的奖励身份/职位，实体奖励卡归入《Personnages》相关资料。",
+      "displayOrder": 2,
+      "secretRoleIds": [
+        "role10-10",
+        "role11-11",
+        "role12-12",
+        "role13-13",
+        "role14-14"
+      ],
+      "publicRoleIds": [],
+      "roleAppearances": [
+        {
+          "roleId": "role10-10",
+          "relation": "first-introduction",
+          "componentType": "character-component",
+          "sourceIds": [
+            "zygomatic-newmoon-official",
+            "asmodee-fr-newmoon",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-new-moon-2006",
+          "componentNote": "Zygomatic当前页面称角色贴纸；Asmodee France页面称角色卡。"
+        },
+        {
+          "roleId": "role11-11",
+          "relation": "first-introduction",
+          "componentType": "character-component",
+          "sourceIds": [
+            "zygomatic-newmoon-official",
+            "asmodee-fr-newmoon",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-new-moon-2006",
+          "componentNote": "Zygomatic当前页面称角色贴纸；Asmodee France页面称角色卡。"
+        },
+        {
+          "roleId": "role12-12",
+          "relation": "first-introduction",
+          "componentType": "character-component",
+          "sourceIds": [
+            "zygomatic-newmoon-official",
+            "asmodee-fr-newmoon",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-new-moon-2006",
+          "componentNote": "Zygomatic当前页面称角色贴纸；Asmodee France页面称角色卡。"
+        },
+        {
+          "roleId": "role13-13",
+          "relation": "first-introduction",
+          "componentType": "character-component",
+          "sourceIds": [
+            "zygomatic-newmoon-official",
+            "asmodee-fr-newmoon",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-new-moon-2006",
+          "componentNote": "Zygomatic当前页面称角色贴纸；Asmodee France页面称角色卡。"
+        },
+        {
+          "roleId": "role14-14",
+          "relation": "first-introduction",
+          "componentType": "character-component",
+          "sourceIds": [
+            "zygomatic-newmoon-official",
+            "asmodee-fr-newmoon",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-new-moon-2006",
+          "componentNote": "Zygomatic当前页面称角色贴纸；Asmodee France页面称角色卡。"
+        }
+      ],
+      "distinctRoleCount": 5,
+      "componentCount": 5,
+      "componentCountLabel": "角色组件",
+      "componentInventory": [
+        {
+          "label": "事件卡",
+          "count": 36,
+          "unit": "张",
+          "sourceIds": [
+            "zygomatic-newmoon-official",
+            "asmodee-fr-newmoon"
+          ]
+        },
+        {
+          "label": "角色组件",
+          "count": 5,
+          "unit": "枚/张",
+          "sourceIds": [
+            "zygomatic-newmoon-official",
+            "asmodee-fr-newmoon"
+          ],
+          "note": "Zygomatic列5枚角色贴纸；Asmodee France列5张角色卡，按来源保留原词"
+        },
+        {
+          "label": "规则书",
+          "count": 1,
+          "unit": "本",
+          "sourceIds": [
+            "zygomatic-newmoon-official",
+            "asmodee-fr-newmoon"
+          ]
+        }
+      ]
     },
     {
       "id": "miller-village-2009",
@@ -150,15 +374,20 @@
       ],
       "roleGroups": [
         {
-          "label": "村庄特殊身份",
+          "label": "当前官方商品页列出的两个特殊角色",
           "ids": [
             "role15-15",
-            "role16-16",
+            "role16-16"
+          ]
+        },
+        {
+          "label": "2009版历史规则书另有记录",
+          "ids": [
             "role17-17"
           ]
         },
         {
-          "label": "公开职业与标记",
+          "label": "公开职业与可见标记（不计入秘密角色）",
           "ids": [
             "role18-18",
             "role19-19",
@@ -194,7 +423,226 @@
         "asmodee-pact-rulebook",
         "jeuxavolonte-village-rulebook"
       ],
-      "notes": "白狼在2009版《村庄》规则书中出现，后续《Characters》规则书也有收录。建筑职业是公开身份，不能与秘密身份合并计数。"
+      "notes": "《村庄》必须区分秘密角色、公开职业标记、建筑卡和额外标记。当前Zygomatic页面列29枚可见角色标记、14张建筑卡、2张角色贴纸和2枚额外标记；Asmodee France页面列14张建筑卡、9枚角色标记和2个特殊角色。2009版历史规则书还记载白狼，但当前Zygomatic组件清单只明确列出两个角色贴纸，故白狼标为历史规则书记录，当前盒装是否包含不作推断。",
+      "displayOrder": 3,
+      "secretRoleIds": [
+        "role15-15",
+        "role16-16",
+        "role17-17"
+      ],
+      "publicRoleIds": [
+        "role18-18",
+        "role19-19",
+        "role20-20",
+        "role21-21",
+        "role22-22",
+        "role23-23",
+        "role24-24",
+        "role181-181",
+        "role182-182",
+        "role183-183"
+      ],
+      "roleAppearances": [
+        {
+          "roleId": "role15-15",
+          "relation": "first-introduction",
+          "componentType": "character-sticker",
+          "sourceIds": [
+            "zygomatic-village-official",
+            "asmodee-fr-village",
+            "jeuxavolonte-village-rulebook"
+          ],
+          "originEditionId": "miller-village-2009",
+          "componentNote": "当前Zygomatic页面将其列为两个角色贴纸之一。"
+        },
+        {
+          "roleId": "role16-16",
+          "relation": "first-introduction",
+          "componentType": "character-sticker",
+          "sourceIds": [
+            "zygomatic-village-official",
+            "asmodee-fr-village",
+            "jeuxavolonte-village-rulebook"
+          ],
+          "originEditionId": "miller-village-2009",
+          "componentNote": "当前Zygomatic页面将其列为两个角色贴纸之一。"
+        },
+        {
+          "roleId": "role17-17",
+          "relation": "historical-rulebook-entry",
+          "componentType": "historical-role-card",
+          "sourceIds": [
+            "jeuxavolonte-village-rulebook"
+          ],
+          "originEditionId": "miller-village-2009",
+          "componentNote": "2009版规则书有白狼角色；当前Zygomatic产品组件清单只列两个角色贴纸，未据此确认白狼随当前商品盒装提供。"
+        },
+        {
+          "roleId": "role18-18",
+          "relation": "public-profession-or-marker",
+          "componentType": "visible-role-marker",
+          "sourceIds": [
+            "zygomatic-village-official",
+            "asmodee-fr-village",
+            "jeuxavolonte-village-rulebook"
+          ],
+          "originEditionId": "miller-village-2009",
+          "componentNote": "公开职业/可见标记，叠加于秘密身份，不计入新增秘密角色数。"
+        },
+        {
+          "roleId": "role19-19",
+          "relation": "public-profession-or-marker",
+          "componentType": "visible-role-marker",
+          "sourceIds": [
+            "zygomatic-village-official",
+            "asmodee-fr-village",
+            "jeuxavolonte-village-rulebook"
+          ],
+          "originEditionId": "miller-village-2009",
+          "componentNote": "公开职业/可见标记，叠加于秘密身份，不计入新增秘密角色数。"
+        },
+        {
+          "roleId": "role20-20",
+          "relation": "public-profession-or-marker",
+          "componentType": "visible-role-marker",
+          "sourceIds": [
+            "zygomatic-village-official",
+            "asmodee-fr-village",
+            "jeuxavolonte-village-rulebook"
+          ],
+          "originEditionId": "miller-village-2009",
+          "componentNote": "公开职业/可见标记，叠加于秘密身份，不计入新增秘密角色数。"
+        },
+        {
+          "roleId": "role21-21",
+          "relation": "public-profession-or-marker",
+          "componentType": "visible-role-marker",
+          "sourceIds": [
+            "zygomatic-village-official",
+            "asmodee-fr-village",
+            "jeuxavolonte-village-rulebook"
+          ],
+          "originEditionId": "miller-village-2009",
+          "componentNote": "公开职业/可见标记，叠加于秘密身份，不计入新增秘密角色数。"
+        },
+        {
+          "roleId": "role22-22",
+          "relation": "public-profession-or-marker",
+          "componentType": "visible-role-marker",
+          "sourceIds": [
+            "zygomatic-village-official",
+            "asmodee-fr-village",
+            "jeuxavolonte-village-rulebook"
+          ],
+          "originEditionId": "miller-village-2009",
+          "componentNote": "公开职业/可见标记，叠加于秘密身份，不计入新增秘密角色数。"
+        },
+        {
+          "roleId": "role23-23",
+          "relation": "public-profession-or-marker",
+          "componentType": "visible-role-marker",
+          "sourceIds": [
+            "zygomatic-village-official",
+            "asmodee-fr-village",
+            "jeuxavolonte-village-rulebook"
+          ],
+          "originEditionId": "miller-village-2009",
+          "componentNote": "公开职业/可见标记，叠加于秘密身份，不计入新增秘密角色数。"
+        },
+        {
+          "roleId": "role24-24",
+          "relation": "public-profession-or-marker",
+          "componentType": "visible-role-marker",
+          "sourceIds": [
+            "zygomatic-village-official",
+            "asmodee-fr-village",
+            "jeuxavolonte-village-rulebook"
+          ],
+          "originEditionId": "miller-village-2009",
+          "componentNote": "公开职业/可见标记，叠加于秘密身份，不计入新增秘密角色数。"
+        },
+        {
+          "roleId": "role181-181",
+          "relation": "public-profession-or-marker",
+          "componentType": "visible-role-marker",
+          "sourceIds": [
+            "zygomatic-village-official",
+            "asmodee-fr-village",
+            "jeuxavolonte-village-rulebook"
+          ],
+          "originEditionId": "miller-village-2009",
+          "componentNote": "公开职业/可见标记，叠加于秘密身份，不计入新增秘密角色数。"
+        },
+        {
+          "roleId": "role182-182",
+          "relation": "public-profession-or-marker",
+          "componentType": "visible-role-marker",
+          "sourceIds": [
+            "zygomatic-village-official",
+            "asmodee-fr-village",
+            "jeuxavolonte-village-rulebook"
+          ],
+          "originEditionId": "miller-village-2009",
+          "componentNote": "公开职业/可见标记，叠加于秘密身份，不计入新增秘密角色数。"
+        },
+        {
+          "roleId": "role183-183",
+          "relation": "public-profession-or-marker",
+          "componentType": "visible-role-marker",
+          "sourceIds": [
+            "zygomatic-village-official",
+            "asmodee-fr-village",
+            "jeuxavolonte-village-rulebook"
+          ],
+          "originEditionId": "miller-village-2009",
+          "componentNote": "公开职业/可见标记，叠加于秘密身份，不计入新增秘密角色数。"
+        }
+      ],
+      "componentInventory": [
+        {
+          "label": "建筑卡",
+          "count": 14,
+          "unit": "张",
+          "sourceIds": [
+            "zygomatic-village-official",
+            "asmodee-fr-village"
+          ]
+        },
+        {
+          "label": "可见角色标记",
+          "count": 29,
+          "unit": "枚",
+          "sourceIds": [
+            "zygomatic-village-official"
+          ],
+          "note": "Zygomatic当前官方组件页口径"
+        },
+        {
+          "label": "角色贴纸",
+          "count": 2,
+          "unit": "张",
+          "sourceIds": [
+            "zygomatic-village-official"
+          ]
+        },
+        {
+          "label": "额外标记",
+          "count": 2,
+          "unit": "枚",
+          "sourceIds": [
+            "zygomatic-village-official"
+          ]
+        },
+        {
+          "label": "角色标记",
+          "count": 9,
+          "unit": "枚",
+          "sourceIds": [
+            "asmodee-fr-village"
+          ],
+          "note": "Asmodee France当前产品页口径，与Zygomatic页面分列，不强行统一"
+        }
+      ]
     },
     {
       "id": "miller-personnages-2012",
@@ -226,9 +674,8 @@
       ],
       "roleGroups": [
         {
-          "label": "16个主角色（其中白狼为跨盒装再收录）",
+          "label": "15个首次引入的主角色",
           "ids": [
-            "role17-17",
             "role25-25",
             "role26-26",
             "role27-27",
@@ -247,7 +694,13 @@
           ]
         },
         {
-          "label": "《新月》奖励卡，不计入主角色新增数",
+          "label": "白狼：跨盒装再收录",
+          "ids": [
+            "role17-17"
+          ]
+        },
+        {
+          "label": "《新月》事件体系奖励角色/职位",
           "ids": [
             "role40-40",
             "role41-41"
@@ -284,7 +737,275 @@
         "playin-characters-montage-1",
         "playin-characters-montage-2"
       ],
-      "notes": "必须保留不同版本的官方统计口径：当前Asmodee France商品页称16个新增隐藏身份、22张角色卡；2021版官方英文规则书为24张卡并列出16个主角色及2个新月奖励角色；2014年《The Pact》历史说明则记载24张卡、17个新角色。当前主角色名单中role25—39为15个首次出现的角色，role17白狼为跨盒装再收录；吉普赛人与公告员归属《新月》奖励角色。官方来源之间的历史数量差异暂不强行解释。"
+      "notes": "《Personnages》角色关系分为15个首次引入的主角色、白狼跨盒装再收录，以及吉普赛人与公告员两张《新月》奖励卡/职位。公告员是公开职位，不是秘密身份。组件口径按官方来源并列：Zygomatic当前页面列24张角色牌；Asmodee France页面列22张角色卡并另说明2张《新月》奖励卡。白狼首次归属仍记为2009版《村庄》，不重复计为新角色。",
+      "displayOrder": 4,
+      "secretRoleIds": [
+        "role17-17",
+        "role25-25",
+        "role26-26",
+        "role27-27",
+        "role28-28",
+        "role29-29",
+        "role30-30",
+        "role31-31",
+        "role32-32",
+        "role33-33",
+        "role34-34",
+        "role35-35",
+        "role36-36",
+        "role37-37",
+        "role38-38",
+        "role39-39",
+        "role40-40"
+      ],
+      "publicRoleIds": [
+        "role41-41"
+      ],
+      "roleAppearances": [
+        {
+          "roleId": "role17-17",
+          "relation": "cross-edition-reprint",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-characters-rulebook-en",
+            "zygomatic-personnages-official"
+          ],
+          "originEditionId": "miller-village-2009",
+          "rulebookPage": 7,
+          "componentNote": "白狼先见于2009版《村庄》规则书，后在官方Characters规则书中再次收录。"
+        },
+        {
+          "roleId": "role25-25",
+          "relation": "first-introduction",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-characters-rulebook-en",
+            "zygomatic-personnages-official",
+            "asmodee-fr-personnages"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role26-26",
+          "relation": "first-introduction",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-characters-rulebook-en",
+            "zygomatic-personnages-official",
+            "asmodee-fr-personnages"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role27-27",
+          "relation": "first-introduction",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-characters-rulebook-en",
+            "zygomatic-personnages-official",
+            "asmodee-fr-personnages"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role28-28",
+          "relation": "first-introduction",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-characters-rulebook-en",
+            "zygomatic-personnages-official",
+            "asmodee-fr-personnages"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role29-29",
+          "relation": "first-introduction",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-characters-rulebook-en",
+            "zygomatic-personnages-official",
+            "asmodee-fr-personnages"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role30-30",
+          "relation": "first-introduction",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-characters-rulebook-en",
+            "zygomatic-personnages-official",
+            "asmodee-fr-personnages"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role31-31",
+          "relation": "first-introduction",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-characters-rulebook-en",
+            "zygomatic-personnages-official",
+            "asmodee-fr-personnages"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role32-32",
+          "relation": "first-introduction",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-characters-rulebook-en",
+            "zygomatic-personnages-official",
+            "asmodee-fr-personnages"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role33-33",
+          "relation": "first-introduction",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-characters-rulebook-en",
+            "zygomatic-personnages-official",
+            "asmodee-fr-personnages"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role34-34",
+          "relation": "first-introduction",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-characters-rulebook-en",
+            "zygomatic-personnages-official",
+            "asmodee-fr-personnages"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role35-35",
+          "relation": "first-introduction",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-characters-rulebook-en",
+            "zygomatic-personnages-official",
+            "asmodee-fr-personnages"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role36-36",
+          "relation": "first-introduction",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-characters-rulebook-en",
+            "zygomatic-personnages-official",
+            "asmodee-fr-personnages"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role37-37",
+          "relation": "first-introduction",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-characters-rulebook-en",
+            "zygomatic-personnages-official",
+            "asmodee-fr-personnages"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role38-38",
+          "relation": "first-introduction",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-characters-rulebook-en",
+            "zygomatic-personnages-official",
+            "asmodee-fr-personnages"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role39-39",
+          "relation": "first-introduction",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-characters-rulebook-en",
+            "zygomatic-personnages-official",
+            "asmodee-fr-personnages"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role40-40",
+          "relation": "new-moon-bonus-card",
+          "componentType": "bonus-role-card",
+          "sourceIds": [
+            "asmodee-characters-rulebook-en",
+            "asmodee-fr-personnages"
+          ],
+          "originEditionId": "miller-personnages-2012",
+          "mechanicOriginEditionId": "miller-new-moon-2006",
+          "rulebookPage": 25,
+          "componentNote": "与《新月》事件卡机制关联；实体奖励卡作为《Personnages》奖励内容记录。"
+        },
+        {
+          "roleId": "role41-41",
+          "relation": "new-moon-bonus-public-position",
+          "componentType": "bonus-public-position-card",
+          "sourceIds": [
+            "asmodee-characters-rulebook-en",
+            "asmodee-fr-personnages"
+          ],
+          "originEditionId": "miller-personnages-2012",
+          "mechanicOriginEditionId": "miller-new-moon-2006",
+          "rulebookPage": 26,
+          "componentNote": "公告员是公开职位，不是秘密身份；需要《新月》事件卡系统。"
+        }
+      ],
+      "distinctRoleCount": 18,
+      "componentCount": 24,
+      "componentCountLabel": "角色卡",
+      "componentInventory": [
+        {
+          "label": "角色卡",
+          "count": 24,
+          "unit": "张",
+          "sourceIds": [
+            "zygomatic-personnages-official"
+          ],
+          "note": "Zygomatic当前官方产品页口径"
+        },
+        {
+          "label": "主角色卡",
+          "count": 22,
+          "unit": "张",
+          "sourceIds": [
+            "asmodee-fr-personnages"
+          ],
+          "note": "Asmodee France当前产品页口径"
+        },
+        {
+          "label": "《新月》奖励角色卡",
+          "count": 2,
+          "unit": "张",
+          "sourceIds": [
+            "asmodee-fr-personnages",
+            "asmodee-characters-rulebook-en"
+          ]
+        },
+        {
+          "label": "规则书",
+          "count": 1,
+          "unit": "本",
+          "sourceIds": [
+            "zygomatic-personnages-official"
+          ]
+        }
+      ]
     },
     {
       "id": "miller-pact-2014",
@@ -294,7 +1015,41 @@
       "type": "合集",
       "category": "compilation",
       "summary": "整合基础版、新月、村庄与特殊身份扩展的合集，不作为独立新增角色扩展。",
-      "roleIds": [],
+      "roleIds": [
+        "role1-1",
+        "role2-2",
+        "role3-3",
+        "role4-4",
+        "role5-5",
+        "role6-6",
+        "role7-7",
+        "role8-8",
+        "role10-10",
+        "role11-11",
+        "role12-12",
+        "role13-13",
+        "role14-14",
+        "role15-15",
+        "role16-16",
+        "role17-17",
+        "role25-25",
+        "role26-26",
+        "role27-27",
+        "role28-28",
+        "role29-29",
+        "role30-30",
+        "role31-31",
+        "role32-32",
+        "role33-33",
+        "role34-34",
+        "role35-35",
+        "role36-36",
+        "role37-37",
+        "role38-38",
+        "role39-39",
+        "role40-40",
+        "role41-41"
+      ],
       "includedEditionIds": [
         "miller-base-2001",
         "miller-new-moon-2006",
@@ -322,7 +1077,606 @@
         "asmodee-pact",
         "asmodee-pact-rulebook"
       ],
-      "notes": "47张角色牌不等于47种独立角色；官方产品页的33种不同角色是去重口径。"
+      "notes": "《Le Pacte》是基础版、《Nouvelle Lune》、《Le Village》和《Personnages》的整合合集，不作为新增角色扩展。官方产品页统计33种不同角色、47张角色卡、29枚可见角色标记、36张事件卡和14栋建筑。角色首次来源沿用各扩展；白狼去重；公开职业标记另列，不并入33种不同角色。",
+      "displayOrder": 5,
+      "secretRoleIds": [
+        "role1-1",
+        "role2-2",
+        "role3-3",
+        "role4-4",
+        "role5-5",
+        "role6-6",
+        "role7-7",
+        "role8-8",
+        "role10-10",
+        "role11-11",
+        "role12-12",
+        "role13-13",
+        "role14-14",
+        "role15-15",
+        "role16-16",
+        "role17-17",
+        "role25-25",
+        "role26-26",
+        "role27-27",
+        "role28-28",
+        "role29-29",
+        "role30-30",
+        "role31-31",
+        "role32-32",
+        "role33-33",
+        "role34-34",
+        "role35-35",
+        "role36-36",
+        "role37-37",
+        "role38-38",
+        "role39-39",
+        "role40-40"
+      ],
+      "publicRoleIds": [
+        "role41-41",
+        "role18-18",
+        "role19-19",
+        "role20-20",
+        "role21-21",
+        "role22-22",
+        "role23-23",
+        "role24-24",
+        "role181-181",
+        "role182-182",
+        "role183-183"
+      ],
+      "distinctRoleCount": 33,
+      "componentCount": 47,
+      "componentCountLabel": "角色卡",
+      "roleGroups": [
+        {
+          "label": "基础版角色",
+          "ids": [
+            "role1-1",
+            "role2-2",
+            "role3-3",
+            "role4-4",
+            "role5-5",
+            "role6-6",
+            "role7-7",
+            "role8-8"
+          ]
+        },
+        {
+          "label": "《新月》五个新增角色",
+          "ids": [
+            "role10-10",
+            "role11-11",
+            "role12-12",
+            "role13-13",
+            "role14-14"
+          ]
+        },
+        {
+          "label": "《村庄》历史规则书角色",
+          "ids": [
+            "role15-15",
+            "role16-16",
+            "role17-17"
+          ]
+        },
+        {
+          "label": "《Personnages》首次引入的15个主角色",
+          "ids": [
+            "role25-25",
+            "role26-26",
+            "role27-27",
+            "role28-28",
+            "role29-29",
+            "role30-30",
+            "role31-31",
+            "role32-32",
+            "role33-33",
+            "role34-34",
+            "role35-35",
+            "role36-36",
+            "role37-37",
+            "role38-38",
+            "role39-39"
+          ]
+        },
+        {
+          "label": "《新月》奖励角色/公开职位",
+          "ids": [
+            "role40-40",
+            "role41-41"
+          ]
+        }
+      ],
+      "roleAppearances": [
+        {
+          "roleId": "role1-1",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-base-2001"
+        },
+        {
+          "roleId": "role2-2",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-base-2001"
+        },
+        {
+          "roleId": "role3-3",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-base-2001"
+        },
+        {
+          "roleId": "role4-4",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-base-2001"
+        },
+        {
+          "roleId": "role5-5",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-base-2001"
+        },
+        {
+          "roleId": "role6-6",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-base-2001"
+        },
+        {
+          "roleId": "role7-7",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-base-2001"
+        },
+        {
+          "roleId": "role8-8",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-base-2001"
+        },
+        {
+          "roleId": "role10-10",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-new-moon-2006"
+        },
+        {
+          "roleId": "role11-11",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-new-moon-2006"
+        },
+        {
+          "roleId": "role12-12",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-new-moon-2006"
+        },
+        {
+          "roleId": "role13-13",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-new-moon-2006"
+        },
+        {
+          "roleId": "role14-14",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-new-moon-2006"
+        },
+        {
+          "roleId": "role15-15",
+          "relation": "compilation-included",
+          "componentType": "character-sticker",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-village-2009"
+        },
+        {
+          "roleId": "role16-16",
+          "relation": "compilation-included",
+          "componentType": "character-sticker",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-village-2009"
+        },
+        {
+          "roleId": "role17-17",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-village-2009"
+        },
+        {
+          "roleId": "role25-25",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role26-26",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role27-27",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role28-28",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role29-29",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role30-30",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role31-31",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role32-32",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role33-33",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role34-34",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role35-35",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role36-36",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role37-37",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role38-38",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role39-39",
+          "relation": "compilation-included",
+          "componentType": "role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role40-40",
+          "relation": "compilation-included",
+          "componentType": "bonus-role-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        },
+        {
+          "roleId": "role41-41",
+          "relation": "compilation-included",
+          "componentType": "public-position-card",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-personnages-2012"
+        }
+      ],
+      "publicRoleAppearances": [
+        {
+          "roleId": "role18-18",
+          "relation": "public-profession-marker-included",
+          "componentType": "visible-role-marker",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-village-2009"
+        },
+        {
+          "roleId": "role19-19",
+          "relation": "public-profession-marker-included",
+          "componentType": "visible-role-marker",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-village-2009"
+        },
+        {
+          "roleId": "role20-20",
+          "relation": "public-profession-marker-included",
+          "componentType": "visible-role-marker",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-village-2009"
+        },
+        {
+          "roleId": "role21-21",
+          "relation": "public-profession-marker-included",
+          "componentType": "visible-role-marker",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-village-2009"
+        },
+        {
+          "roleId": "role22-22",
+          "relation": "public-profession-marker-included",
+          "componentType": "visible-role-marker",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-village-2009"
+        },
+        {
+          "roleId": "role23-23",
+          "relation": "public-profession-marker-included",
+          "componentType": "visible-role-marker",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-village-2009"
+        },
+        {
+          "roleId": "role24-24",
+          "relation": "public-profession-marker-included",
+          "componentType": "visible-role-marker",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-village-2009"
+        },
+        {
+          "roleId": "role181-181",
+          "relation": "public-profession-marker-included",
+          "componentType": "visible-role-marker",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-village-2009"
+        },
+        {
+          "roleId": "role182-182",
+          "relation": "public-profession-marker-included",
+          "componentType": "visible-role-marker",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-village-2009"
+        },
+        {
+          "roleId": "role183-183",
+          "relation": "public-profession-marker-included",
+          "componentType": "visible-role-marker",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ],
+          "originEditionId": "miller-village-2009"
+        }
+      ],
+      "componentInventory": [
+        {
+          "label": "不同角色",
+          "count": 33,
+          "unit": "种",
+          "sourceIds": [
+            "asmodee-fr-pact"
+          ]
+        },
+        {
+          "label": "角色卡",
+          "count": 47,
+          "unit": "张",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ]
+        },
+        {
+          "label": "可见角色标记",
+          "count": 29,
+          "unit": "枚",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ]
+        },
+        {
+          "label": "事件卡",
+          "count": 36,
+          "unit": "张",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ]
+        },
+        {
+          "label": "建筑",
+          "count": 14,
+          "unit": "栋",
+          "sourceIds": [
+            "asmodee-fr-pact",
+            "asmodee-pact-rulebook"
+          ]
+        },
+        {
+          "label": "收纳袋",
+          "count": 2,
+          "unit": "个",
+          "sourceIds": [
+            "asmodee-fr-pact"
+          ]
+        }
+      ]
     },
     {
       "id": "miller-best-of",
@@ -576,6 +1930,317 @@
           "cardCount": 1,
           "rulebookPage": 20
         }
+      ],
+      "displayOrder": 6,
+      "secretRoleIds": [
+        "role2-2",
+        "role39-39",
+        "role38-38",
+        "role1-1",
+        "role6-6",
+        "role3-3",
+        "role26-26",
+        "role8-8",
+        "role31-31",
+        "role30-30",
+        "role13-13",
+        "role4-4",
+        "role32-32",
+        "role5-5",
+        "role36-36",
+        "role37-37",
+        "role17-17",
+        "role14-14",
+        "role28-28"
+      ],
+      "publicRoleIds": [],
+      "roleAppearances": [
+        {
+          "roleId": "role2-2",
+          "relation": "selected-reprint",
+          "componentType": "role-tile",
+          "sourceIds": [
+            "zygomatic-bestof-official",
+            "asmodee-fr-bestof"
+          ],
+          "originEditionId": "miller-base-2001",
+          "cardCount": 3,
+          "originalName": "Loups-Garous (3 cartes)",
+          "rulebookPage": 7
+        },
+        {
+          "roleId": "role39-39",
+          "relation": "selected-reprint",
+          "componentType": "role-tile",
+          "sourceIds": [
+            "zygomatic-bestof-official",
+            "asmodee-fr-bestof"
+          ],
+          "originEditionId": "miller-personnages-2012",
+          "cardCount": 1,
+          "originalName": "Infect Père des Loups",
+          "rulebookPage": 8
+        },
+        {
+          "roleId": "role38-38",
+          "relation": "selected-reprint",
+          "componentType": "role-tile",
+          "sourceIds": [
+            "zygomatic-bestof-official",
+            "asmodee-fr-bestof"
+          ],
+          "originEditionId": "miller-personnages-2012",
+          "cardCount": 1,
+          "originalName": "Grand-Méchant-Loup",
+          "rulebookPage": 8
+        },
+        {
+          "roleId": "role1-1",
+          "relation": "selected-reprint",
+          "componentType": "role-tile",
+          "sourceIds": [
+            "zygomatic-bestof-official",
+            "asmodee-fr-bestof"
+          ],
+          "originEditionId": "miller-base-2001",
+          "cardCount": 7,
+          "originalName": "Villageois (7 cartes)",
+          "rulebookPage": 9
+        },
+        {
+          "roleId": "role6-6",
+          "relation": "selected-reprint",
+          "componentType": "role-tile",
+          "sourceIds": [
+            "zygomatic-bestof-official",
+            "asmodee-fr-bestof"
+          ],
+          "originEditionId": "miller-base-2001",
+          "cardCount": 1,
+          "originalName": "Cupidon",
+          "rulebookPage": 9
+        },
+        {
+          "roleId": "role3-3",
+          "relation": "selected-reprint",
+          "componentType": "role-tile",
+          "sourceIds": [
+            "zygomatic-bestof-official",
+            "asmodee-fr-bestof"
+          ],
+          "originEditionId": "miller-base-2001",
+          "cardCount": 1,
+          "originalName": "Voyante",
+          "rulebookPage": 10
+        },
+        {
+          "roleId": "role26-26",
+          "relation": "selected-reprint",
+          "componentType": "role-tile",
+          "sourceIds": [
+            "zygomatic-bestof-official",
+            "asmodee-fr-bestof"
+          ],
+          "originEditionId": "miller-personnages-2012",
+          "cardCount": 2,
+          "originalName": "Deux Sœurs (2 cartes)",
+          "rulebookPage": 10
+        },
+        {
+          "roleId": "role8-8",
+          "relation": "selected-reprint",
+          "componentType": "role-tile",
+          "sourceIds": [
+            "zygomatic-bestof-official",
+            "asmodee-fr-bestof"
+          ],
+          "originEditionId": "miller-base-2001",
+          "cardCount": 1,
+          "originalName": "Petite Fille",
+          "rulebookPage": 10
+        },
+        {
+          "roleId": "role31-31",
+          "relation": "selected-reprint",
+          "componentType": "role-tile",
+          "sourceIds": [
+            "zygomatic-bestof-official",
+            "asmodee-fr-bestof"
+          ],
+          "originEditionId": "miller-personnages-2012",
+          "cardCount": 1,
+          "originalName": "Renard",
+          "rulebookPage": 11
+        },
+        {
+          "roleId": "role30-30",
+          "relation": "selected-reprint",
+          "componentType": "role-tile",
+          "sourceIds": [
+            "zygomatic-bestof-official",
+            "asmodee-fr-bestof"
+          ],
+          "originEditionId": "miller-personnages-2012",
+          "cardCount": 1,
+          "originalName": "Chevalier à l'Épée Rouillée",
+          "rulebookPage": 12
+        },
+        {
+          "roleId": "role13-13",
+          "relation": "selected-reprint",
+          "componentType": "role-tile",
+          "sourceIds": [
+            "zygomatic-bestof-official",
+            "asmodee-fr-bestof"
+          ],
+          "originEditionId": "miller-new-moon-2006",
+          "cardCount": 1,
+          "originalName": "Ancien",
+          "rulebookPage": 13
+        },
+        {
+          "roleId": "role4-4",
+          "relation": "selected-reprint",
+          "componentType": "role-tile",
+          "sourceIds": [
+            "zygomatic-bestof-official",
+            "asmodee-fr-bestof"
+          ],
+          "originEditionId": "miller-base-2001",
+          "cardCount": 1,
+          "originalName": "Sorcière",
+          "rulebookPage": 13
+        },
+        {
+          "roleId": "role32-32",
+          "relation": "selected-reprint",
+          "componentType": "role-tile",
+          "sourceIds": [
+            "zygomatic-bestof-official",
+            "asmodee-fr-bestof"
+          ],
+          "originEditionId": "miller-personnages-2012",
+          "cardCount": 1,
+          "originalName": "Montreur d'Ours",
+          "rulebookPage": 14
+        },
+        {
+          "roleId": "role5-5",
+          "relation": "selected-reprint",
+          "componentType": "role-tile",
+          "sourceIds": [
+            "zygomatic-bestof-official",
+            "asmodee-fr-bestof"
+          ],
+          "originEditionId": "miller-base-2001",
+          "cardCount": 1,
+          "originalName": "Chasseur",
+          "rulebookPage": 15
+        },
+        {
+          "roleId": "role36-36",
+          "relation": "selected-reprint",
+          "componentType": "role-tile",
+          "sourceIds": [
+            "zygomatic-bestof-official",
+            "asmodee-fr-bestof"
+          ],
+          "originEditionId": "miller-personnages-2012",
+          "cardCount": 1,
+          "originalName": "Enfant Sauvage",
+          "rulebookPage": 17
+        },
+        {
+          "roleId": "role37-37",
+          "relation": "selected-reprint",
+          "componentType": "role-tile",
+          "sourceIds": [
+            "zygomatic-bestof-official",
+            "asmodee-fr-bestof"
+          ],
+          "originEditionId": "miller-personnages-2012",
+          "cardCount": 1,
+          "originalName": "Chien-Loup",
+          "rulebookPage": 18
+        },
+        {
+          "roleId": "role17-17",
+          "relation": "selected-reprint",
+          "componentType": "role-tile",
+          "sourceIds": [
+            "zygomatic-bestof-official",
+            "asmodee-fr-bestof"
+          ],
+          "originEditionId": "miller-village-2009",
+          "cardCount": 1,
+          "originalName": "Loup-Garou Blanc",
+          "rulebookPage": 19
+        },
+        {
+          "roleId": "role14-14",
+          "relation": "selected-reprint",
+          "componentType": "role-tile",
+          "sourceIds": [
+            "zygomatic-bestof-official",
+            "asmodee-fr-bestof"
+          ],
+          "originEditionId": "miller-new-moon-2006",
+          "cardCount": 1,
+          "originalName": "Joueur de Flûte",
+          "rulebookPage": 20
+        },
+        {
+          "roleId": "role28-28",
+          "relation": "selected-reprint",
+          "componentType": "role-tile",
+          "sourceIds": [
+            "zygomatic-bestof-official",
+            "asmodee-fr-bestof"
+          ],
+          "originEditionId": "miller-personnages-2012",
+          "cardCount": 1,
+          "originalName": "Ange",
+          "rulebookPage": 20
+        }
+      ],
+      "componentCount": 28,
+      "componentCountLabel": "角色牌块",
+      "componentInventory": [
+        {
+          "label": "不同角色",
+          "count": 19,
+          "unit": "种",
+          "sourceIds": [
+            "asmodee-fr-bestof"
+          ]
+        },
+        {
+          "label": "角色牌/角色牌块",
+          "count": 28,
+          "unit": "枚/张",
+          "sourceIds": [
+            "asmodee-fr-bestof",
+            "zygomatic-bestof-official"
+          ],
+          "note": "Asmodee France称cartes；Zygomatic称tuiles Rôle"
+        },
+        {
+          "label": "队长勋章",
+          "count": 1,
+          "unit": "枚",
+          "sourceIds": [
+            "asmodee-fr-bestof",
+            "zygomatic-bestof-official"
+          ]
+        },
+        {
+          "label": "规则书",
+          "count": 1,
+          "unit": "本",
+          "sourceIds": [
+            "zygomatic-bestof-official"
+          ]
+        }
       ]
     },
     {
@@ -587,19 +2252,52 @@
       "category": "special",
       "summary": "收录系列经典角色，并加入四个新角色与四个场景。",
       "roleIds": [
+        "role2-2",
+        "role46-46",
+        "role1-1",
+        "role8-8",
+        "role3-3",
+        "role4-4",
+        "role6-6",
+        "role5-5",
+        "role32-32",
+        "role10-10",
+        "role29-29",
+        "role33-33",
+        "role34-34",
+        "role11-11",
         "role43-43",
         "role44-44",
-        "role45-45",
-        "role46-46"
+        "role45-45"
       ],
       "roleGroups": [
         {
-          "label": "四个新增角色",
+          "label": "狼人阵营",
+          "cardCount": 6,
           "ids": [
+            "role2-2",
+            "role46-46"
+          ]
+        },
+        {
+          "label": "村民阵营",
+          "cardCount": 22,
+          "ids": [
+            "role1-1",
+            "role8-8",
+            "role3-3",
+            "role4-4",
+            "role6-6",
+            "role5-5",
+            "role32-32",
+            "role10-10",
+            "role29-29",
+            "role33-33",
+            "role34-34",
+            "role11-11",
             "role43-43",
             "role44-44",
-            "role45-45",
-            "role46-46"
+            "role45-45"
           ]
         }
       ],
@@ -625,7 +2323,446 @@
         "zygomatic-25-official",
         "zygomatic-25-rulebook"
       ],
-      "notes": "28枚角色徽章是盒装总量，不是28个新增角色；四个新增角色均已建立独立档案。"
+      "notes": "官方规则书第1页物料表逐项列出28枚角色徽章：5枚狼人、1枚强大的狼母、8枚普通村民，以及14枚各1枚的角色标记。去重后为17种角色类型，其中4种为周年版新增：强大的狼母、木偶师、智慧猴、巨人。徽章数量不等于角色种类数量；本页按规则书页码展示角色插图位置。",
+      "displayOrder": 7,
+      "secretRoleIds": [
+        "role2-2",
+        "role46-46",
+        "role1-1",
+        "role8-8",
+        "role3-3",
+        "role4-4",
+        "role6-6",
+        "role5-5",
+        "role32-32",
+        "role10-10",
+        "role29-29",
+        "role33-33",
+        "role34-34",
+        "role11-11",
+        "role43-43",
+        "role44-44",
+        "role45-45"
+      ],
+      "publicRoleIds": [],
+      "distinctRoleCount": 17,
+      "componentCount": 28,
+      "componentCountLabel": "角色徽章",
+      "cardCounts": {
+        "role2-2": 5,
+        "role46-46": 1,
+        "role1-1": 8,
+        "role8-8": 1,
+        "role3-3": 1,
+        "role4-4": 1,
+        "role6-6": 1,
+        "role5-5": 1,
+        "role32-32": 1,
+        "role10-10": 1,
+        "role29-29": 1,
+        "role33-33": 1,
+        "role34-34": 1,
+        "role11-11": 1,
+        "role43-43": 1,
+        "role44-44": 1,
+        "role45-45": 1
+      },
+      "newRoleIds": [
+        "role43-43",
+        "role44-44",
+        "role45-45",
+        "role46-46"
+      ],
+      "cardBreakdown": [
+        {
+          "roleId": "role2-2",
+          "originalName": "Loups-Garous (5 blasons)",
+          "cardCount": 5,
+          "rulebookPage": 4,
+          "newRole": false
+        },
+        {
+          "roleId": "role46-46",
+          "originalName": "Puissante Mère des Loups",
+          "cardCount": 1,
+          "rulebookPage": 4,
+          "newRole": true
+        },
+        {
+          "roleId": "role1-1",
+          "originalName": "Simples Villageois (8 blasons)",
+          "cardCount": 8,
+          "rulebookPage": 5,
+          "newRole": false
+        },
+        {
+          "roleId": "role8-8",
+          "originalName": "Petite Fille",
+          "cardCount": 1,
+          "rulebookPage": 5,
+          "newRole": false
+        },
+        {
+          "roleId": "role3-3",
+          "originalName": "Voyante",
+          "cardCount": 1,
+          "rulebookPage": 5,
+          "newRole": false
+        },
+        {
+          "roleId": "role4-4",
+          "originalName": "Sorcière",
+          "cardCount": 1,
+          "rulebookPage": 5,
+          "newRole": false
+        },
+        {
+          "roleId": "role6-6",
+          "originalName": "Cupidon",
+          "cardCount": 1,
+          "rulebookPage": 6,
+          "newRole": false
+        },
+        {
+          "roleId": "role5-5",
+          "originalName": "Chasseur",
+          "cardCount": 1,
+          "rulebookPage": 6,
+          "newRole": false
+        },
+        {
+          "roleId": "role32-32",
+          "originalName": "Montreur d’Ours",
+          "cardCount": 1,
+          "rulebookPage": 6,
+          "newRole": false
+        },
+        {
+          "roleId": "role10-10",
+          "originalName": "Idiot du Village",
+          "cardCount": 1,
+          "rulebookPage": 6,
+          "newRole": false
+        },
+        {
+          "roleId": "role29-29",
+          "originalName": "Juge Bègue",
+          "cardCount": 1,
+          "rulebookPage": 7,
+          "newRole": false
+        },
+        {
+          "roleId": "role33-33",
+          "originalName": "Comédien",
+          "cardCount": 1,
+          "rulebookPage": 7,
+          "newRole": false
+        },
+        {
+          "roleId": "role34-34",
+          "originalName": "Servante Dévouée",
+          "cardCount": 1,
+          "rulebookPage": 7,
+          "newRole": false
+        },
+        {
+          "roleId": "role11-11",
+          "originalName": "Bouc Émissaire",
+          "cardCount": 1,
+          "rulebookPage": 8,
+          "newRole": false
+        },
+        {
+          "roleId": "role43-43",
+          "originalName": "Marionnettiste",
+          "cardCount": 1,
+          "rulebookPage": 7,
+          "newRole": true
+        },
+        {
+          "roleId": "role44-44",
+          "originalName": "Singe Savant",
+          "cardCount": 1,
+          "rulebookPage": 7,
+          "newRole": true
+        },
+        {
+          "roleId": "role45-45",
+          "originalName": "Colosse",
+          "cardCount": 1,
+          "rulebookPage": 9,
+          "newRole": true
+        }
+      ],
+      "roleAppearances": [
+        {
+          "roleId": "role2-2",
+          "relation": "returning-role",
+          "componentType": "role-blazon",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ],
+          "originEditionId": "miller-base-2001",
+          "cardCount": 5,
+          "originalName": "Loups-Garous (5 blasons)",
+          "rulebookPage": 4
+        },
+        {
+          "roleId": "role46-46",
+          "relation": "new-role",
+          "componentType": "role-blazon",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ],
+          "originEditionId": "miller-25th-2026",
+          "cardCount": 1,
+          "originalName": "Puissante Mère des Loups",
+          "rulebookPage": 4
+        },
+        {
+          "roleId": "role1-1",
+          "relation": "returning-role",
+          "componentType": "role-blazon",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ],
+          "originEditionId": "miller-base-2001",
+          "cardCount": 8,
+          "originalName": "Simples Villageois (8 blasons)",
+          "rulebookPage": 5
+        },
+        {
+          "roleId": "role8-8",
+          "relation": "returning-role",
+          "componentType": "role-blazon",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ],
+          "originEditionId": "miller-base-2001",
+          "cardCount": 1,
+          "originalName": "Petite Fille",
+          "rulebookPage": 5
+        },
+        {
+          "roleId": "role3-3",
+          "relation": "returning-role",
+          "componentType": "role-blazon",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ],
+          "originEditionId": "miller-base-2001",
+          "cardCount": 1,
+          "originalName": "Voyante",
+          "rulebookPage": 5
+        },
+        {
+          "roleId": "role4-4",
+          "relation": "returning-role",
+          "componentType": "role-blazon",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ],
+          "originEditionId": "miller-base-2001",
+          "cardCount": 1,
+          "originalName": "Sorcière",
+          "rulebookPage": 5
+        },
+        {
+          "roleId": "role6-6",
+          "relation": "returning-role",
+          "componentType": "role-blazon",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ],
+          "originEditionId": "miller-base-2001",
+          "cardCount": 1,
+          "originalName": "Cupidon",
+          "rulebookPage": 6
+        },
+        {
+          "roleId": "role5-5",
+          "relation": "returning-role",
+          "componentType": "role-blazon",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ],
+          "originEditionId": "miller-base-2001",
+          "cardCount": 1,
+          "originalName": "Chasseur",
+          "rulebookPage": 6
+        },
+        {
+          "roleId": "role32-32",
+          "relation": "returning-role",
+          "componentType": "role-blazon",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ],
+          "originEditionId": "miller-personnages-2012",
+          "cardCount": 1,
+          "originalName": "Montreur d’Ours",
+          "rulebookPage": 6
+        },
+        {
+          "roleId": "role10-10",
+          "relation": "returning-role",
+          "componentType": "role-blazon",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ],
+          "originEditionId": "miller-new-moon-2006",
+          "cardCount": 1,
+          "originalName": "Idiot du Village",
+          "rulebookPage": 6
+        },
+        {
+          "roleId": "role29-29",
+          "relation": "returning-role",
+          "componentType": "role-blazon",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ],
+          "originEditionId": "miller-personnages-2012",
+          "cardCount": 1,
+          "originalName": "Juge Bègue",
+          "rulebookPage": 7
+        },
+        {
+          "roleId": "role33-33",
+          "relation": "returning-role",
+          "componentType": "role-blazon",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ],
+          "originEditionId": "miller-personnages-2012",
+          "cardCount": 1,
+          "originalName": "Comédien",
+          "rulebookPage": 7
+        },
+        {
+          "roleId": "role34-34",
+          "relation": "returning-role",
+          "componentType": "role-blazon",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ],
+          "originEditionId": "miller-personnages-2012",
+          "cardCount": 1,
+          "originalName": "Servante Dévouée",
+          "rulebookPage": 7
+        },
+        {
+          "roleId": "role11-11",
+          "relation": "returning-role",
+          "componentType": "role-blazon",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ],
+          "originEditionId": "miller-new-moon-2006",
+          "cardCount": 1,
+          "originalName": "Bouc Émissaire",
+          "rulebookPage": 8
+        },
+        {
+          "roleId": "role43-43",
+          "relation": "new-role",
+          "componentType": "role-blazon",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ],
+          "originEditionId": "miller-25th-2026",
+          "cardCount": 1,
+          "originalName": "Marionnettiste",
+          "rulebookPage": 7
+        },
+        {
+          "roleId": "role44-44",
+          "relation": "new-role",
+          "componentType": "role-blazon",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ],
+          "originEditionId": "miller-25th-2026",
+          "cardCount": 1,
+          "originalName": "Singe Savant",
+          "rulebookPage": 7
+        },
+        {
+          "roleId": "role45-45",
+          "relation": "new-role",
+          "componentType": "role-blazon",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ],
+          "originEditionId": "miller-25th-2026",
+          "cardCount": 1,
+          "originalName": "Colosse",
+          "rulebookPage": 9
+        }
+      ],
+      "componentInventory": [
+        {
+          "label": "不同角色类型",
+          "count": 17,
+          "unit": "种",
+          "sourceIds": [
+            "zygomatic-25-rulebook"
+          ]
+        },
+        {
+          "label": "角色徽章",
+          "count": 28,
+          "unit": "枚",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ]
+        },
+        {
+          "label": "新增角色",
+          "count": 4,
+          "unit": "种",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ]
+        },
+        {
+          "label": "全新场景",
+          "count": 4,
+          "unit": "个",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ]
+        },
+        {
+          "label": "规则书",
+          "count": 1,
+          "unit": "本",
+          "sourceIds": [
+            "zygomatic-25-official",
+            "zygomatic-25-rulebook"
+          ]
+        }
+      ]
     }
   ]
 }

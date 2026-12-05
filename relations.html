@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f1e8">
+<meta name="description" content="狼人杀角色关联知识图谱：探索秘密身份、公开职业、建筑、特殊能力和扩展规则之间的关系。">
+<title>角色关系图谱 · 狼人杀角色集</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Serif+SC:wght@400;500;600;700;900&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="relations.css">
+<script src="relations.js" defer></script>
+</head>
+<body>
+<div class="topline"><span>FIELD NOTES / RELATIONSHIP ATLAS</span><span>AN ENCYCLOPEDIA OF HIDDEN ROLES</span><span>EST. 2026</span></div>
+<header class="site-header">
+ <a class="brand" href="./" aria-label="狼人杀角色集首页"><span class="brand-mark"><i></i><b>W</b></span><span><strong>狼人杀角色集</strong><small>WEREWOLF CHARACTER INDEX</small></span></a>
+ <nav class="main-nav"><a href="./#catalog">角色图鉴</a><a href="editions.html">版本与扩展</a><a href="buildings.html">建筑与职业</a><a class="active" href="relations.html">关系图谱</a><a href="images.html">图片资源</a><a href="./#sources">资料来源</a></nav>
+ <a class="saved-nav" href="./#catalog">返回图鉴 ↗</a>
+</header>
+<main class="relations-main">
+ <a class="relations-back" href="./#catalog">← 返回角色图鉴</a>
+ <section class="relations-hero">
+  <div class="relations-hero-copy">
+   <div class="eyebrow"><span class="rule"></span> KNOWLEDGE GRAPH / M1.22.4</div>
+   <h1>角色关系图谱</h1>
+   <p>角色不再是孤立的卡片。沿着规则书中明确记载的关系，探索身份叠加、建筑归属、能力限制、职位任命与状态转换。</p>
+   <div class="relations-hero-note"><b>研究原则</b><span>只展示有来源依据的关系；规则未明确的地方，不作推测。</span></div>
+  </div>
+  <div class="relations-hero-stats" id="relation-stats">
+   <div><strong>—</strong><span>节点</span></div><div><strong>—</strong><span>关系</span></div><div><strong>—</strong><span>官方来源</span></div>
+  </div>
+ </section>
+ <section class="relation-controls">
+  <label class="relation-search"><span>SEARCH / 搜索关系</span><input id="relation-search" type="search" placeholder="搜索角色、建筑、技能或规则关键词…"></label>
+  <label><span>关系类别</span><select id="relation-group"><option value="all">全部关系</option></select></label>
+  <label><span>核验状态</span><select id="relation-status"><option value="all">全部状态</option></select></label>
+  <label class="relation-focus-select"><span>聚焦节点</span><select id="relation-focus"></select></label>
+ </section>
+ <div class="relations-workspace">
+  <section class="relation-graph-panel">
+   <div class="relation-panel-heading"><div><h2>关系网络 <small>ONE-HOP NETWORK</small></h2><p>选择任意节点，查看它直接关联的对象</p></div><span class="graph-indicator">INTERACTIVE GRAPH</span></div>
+   <div class="relation-graph-legend" id="relation-legend"></div>
+   <div class="relation-graph-scroll" id="relation-graph-scroll">
+    <svg id="relationship-graph" role="img" aria-label="当前节点的角色关系网络"></svg>
+   </div>
+   <div class="relation-graph-caption">图中只显示当前节点的一层直接关系。箭头表示规则作用方向；双向连线表示组合示例或双方互斥关系。</div>
+  </section>
+  <aside class="relation-focus-panel" id="relation-focus-panel">
+   <div class="relation-empty">正在读取关系数据…</div>
+  </aside>
+ </div>
+ <section class="relation-list-section">
+  <div class="relation-list-heading"><div><div class="eyebrow"><span class="rule"></span> RULE CONNECTIONS</div><h2>关系索引</h2></div><span id="relation-result-count">—</span></div>
+  <div class="relation-list" id="relation-list"></div>
+ </section>
+ <section class="relation-method">
+  <div><span>01 / SOURCE</span><strong>来源可追溯</strong><p>每条关系都保留规则书来源、页码与适用版本。</p></div>
+  <div><span>02 / STATUS</span><strong>状态有区分</strong><p>官方示例、条件限制、禁止作用与状态转换不会混为一谈。</p></div>
+  <div><span>03 / SCOPE</span><strong>不擅自推断</strong><p>未列入图谱不代表不兼容；只代表目前没有足够证据建立关系。</p></div>
+ </section>
+</main>
+<footer><div class="footer-brand">狼人杀角色集 <small>WEREWOLF CHARACTER INDEX</small></div><p>独立整理项目 · 非官方出版物 · 角色与游戏名称归其权利人所有</p><span>BUILT FOR THE CURIOUS.</span></footer>
+</body>
+</html>

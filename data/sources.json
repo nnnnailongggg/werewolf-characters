@@ -396,5 +396,70 @@
     "mediaType": "seller-component-photo",
     "rightsStatus": "unverified",
     "displayPolicy": "source-link-only"
+  },
+  {
+    "id": "asmodee-fr-base",
+    "name": "Asmodee France：基础版官方产品页",
+    "type": "官方出版方产品页",
+    "url": "https://www.asmodee.fr/product/loups-garous-les-blister-eco/",
+    "note": "官方产品页列出13张村民卡、4张狼人卡、6张特殊角色卡及规则书；用于记录当前基础盒装角色构成。",
+    "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "asmodee-fr-personnages",
+    "name": "Asmodee France：《Personnages》官方产品页",
+    "type": "官方出版方产品页",
+    "url": "https://www.asmodee.fr/product/loups-garous-personnages-ext/",
+    "note": "官方当前产品页明确标注16个新增隐藏身份、22张角色卡；并说明《新月》拥有者可获得2张奖励角色卡。此处用于记录当前商品页口径，不与《盟约》2014年规则书的17个新角色/24张卡统计强行合并。",
+    "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "asmodee-characters-rulebook-en",
+    "name": "Asmodee 官方《Characters》扩展英文规则书（2021）",
+    "type": "官方原始规则书 PDF",
+    "url": "https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2023/07/WerewolvesCharacters_EN_Rules.pdf",
+    "note": "官方规则书包含16个主角色的完整规则，并在后段列出《新月》奖励角色 Gypsy 与 Town Crier。可核验Trusted Villager、Two Sisters、Three Brothers、Angel、Wandering Judge、Knight with the Rusty Sword、Actor、Devoted Servant、Fox、Bear Tamer、Prejudiced Manipulator、Wild Child、Wolf-Hound、White Werewolf、Big Bad Wolf、Cursed Wolf-Father；并确认White Werewolf在该规则书版本中也有收录。",
+    "verifiedPages": "6-7,25-26",
+    "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "asmodee-fr-newmoon",
+    "name": "Asmodee France：《Nouvelle Lune》官方产品页",
+    "type": "官方出版方产品页",
+    "url": "https://www.asmodee.fr/product/loups-garous-les-nouvelle-lune-ext/",
+    "note": "官方确认《新月》包含36张事件卡、5张角色卡；列出白痴、长老、替罪羊、守卫和吹笛者。",
+    "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "asmodee-fr-pact",
+    "name": "Asmodee France：《Le Pacte》官方产品页",
+    "type": "官方出版方产品页（合集）",
+    "url": "https://www.asmodee.fr/product/loups-garous-les-le-pacte/",
+    "note": "官方说明《盟约》汇集基础版、新月、村庄与Personnages；产品页列出33种不同角色、47张角色卡、29枚可见角色标记、14栋建筑和36张事件卡。合集内容不作为新增角色重复计数。",
+    "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "asmodee-fr-bestof",
+    "name": "Asmodee France：《Best Of》官方产品页",
+    "type": "官方出版方产品页（精选合集）",
+    "url": "https://www.asmodee.fr/product/loups-garous-les-best-of/",
+    "note": "官方列出28张卡、19种不同角色及队长勋章。Best Of是基础版和扩展角色的精选合集，不视为新增角色扩展。",
+    "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "zygomatic-bestof-official",
+    "name": "Zygomatic 官方：《Best Of》产品页",
+    "type": "官方出版方产品页",
+    "url": "https://www.zygomatic-games.com/fr/game/les-loups-garous-de-thiercelieux-best-of/",
+    "note": "官方确认Best Of包含28枚角色牌、队长勋章和规则书；用于与Asmodee France的19种不同角色口径交叉核对。",
+    "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "asmodee-fr-25th",
+    "name": "Asmodee France：25周年特别版官方产品页",
+    "type": "官方出版方产品页",
+    "url": "https://www.asmodee.fr/product/loups-garous-de-thiercelieux-les-25eme-anniver/",
+    "note": "官方确认25周年版包含28枚角色徽章、4个新角色和4个场景。",
+    "verifiedAt": "2026-12-05"
   }
 ]

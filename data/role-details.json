@@ -833,7 +833,8 @@
       "asmodee-fr-village",
       "asmodee-village",
       "asmodee-pact-rulebook",
-      "zygomatic-village-official"
+      "zygomatic-village-official",
+      "asmodee-pact-rulebook-en"
     ],
     "imageSourceIds": [
       "yumpu-village-role-page",
@@ -869,13 +870,14 @@
     "timing": "夜间狼队行动结束后、清晨之前；效果作用于下一次白天投票。",
     "limits": "不能指定流浪汉；可以把匿名告示贴在酒馆，即使酒馆老板还没有参与投票。该技能依赖《村庄》建筑与告示标记组件。",
     "winCondition": "与村民阵营共同消灭狼人。",
-    "versionNotes": "2009年规则书第8页明确记载乌鸦每夜行动、额外两票和不能指定流浪汉。英文名为 Raven，不应与其他平台的 Scandalmonger 混为同一角色。",
+    "versionNotes": "2009年规则书第8页明确记载乌鸦每夜行动、额外两票和不能指定流浪汉。英文名为 Raven，不应与其他平台的 Scandalmonger 混为同一角色。《The Pact》英文整合规则书第19页称其为 Scandalmonger；与2009法文《村庄》规则书的 Le Corbeau（乌鸦）是同一匿名告示机制，不应重复建档。",
     "sourceIds": [
       "jeuxavolonte-village-rulebook",
       "asmodee-fr-village",
       "asmodee-village",
       "asmodee-pact-rulebook",
-      "zygomatic-village-official"
+      "zygomatic-village-official",
+      "asmodee-pact-rulebook-en"
     ],
     "imageSourceIds": [
       "yumpu-village-role-page",
@@ -922,7 +924,8 @@
       "zygomatic-bestof-official",
       "1jour1jeu-pact-rulebook-mirror",
       "1jour1jeu-characters-rulebook-mirror",
-      "royaljouet-personnages-inventory"
+      "royaljouet-personnages-inventory",
+      "asmodee-pact-rulebook-en"
     ],
     "imageSourceIds": [
       "yumpu-village-role-page",

@@ -7,7 +7,8 @@
     "winCondition": "按米勒山谷狼人基础规则，与村民阵营共同消灭所有狼人。",
     "versionNotes": "此处按米勒山谷狼人基础版／《盟约》规则书整理。国内竞技玩法中的“平民”可能另有板型规则。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "bgg-base-all-cards-user"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -27,7 +28,8 @@
     "versionNotes": "国内平台常见的自爆、自刀、屠边等规则并非所有米勒山谷狼人原版版本的通用规则。",
     "sourceIds": [
       "asmodee-pact-rulebook",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "bgg-base-all-cards-user"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -47,7 +49,8 @@
     "versionNotes": "不同平台可能把查验结果改为阵营、身份类别或特殊结果，需按具体规则版本区分。",
     "sourceIds": [
       "asmodee-pact-rulebook",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "bgg-base-all-cards-user"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -67,7 +70,8 @@
     "versionNotes": "女巫自救、同夜双药、毒杀是否能触发其他角色技能等问题，常因版本或房规不同而变化。本页优先记录《盟约》规则书。",
     "sourceIds": [
       "asmodee-pact-rulebook",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "bgg-base-all-cards-user"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -87,7 +91,8 @@
     "versionNotes": "国内部分板型对猎人被毒、殉情、感染后的开枪条件有额外规定，不可直接套用。",
     "sourceIds": [
       "asmodee-pact-rulebook",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "bgg-base-all-cards-user"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -107,7 +112,8 @@
     "versionNotes": "丘比特在不同国内平台可能被归为神职、第三方或不占坑位；本页按米勒山谷狼人《盟约》规则描述。",
     "sourceIds": [
       "asmodee-pact-rulebook",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "bgg-base-all-cards-user"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -127,7 +133,8 @@
     "versionNotes": "不同版本对盗贼可选牌、是否必须交换以及额外牌组数量可能有差异。",
     "sourceIds": [
       "asmodee-pact-rulebook",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "bgg-base-all-cards-user"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -147,7 +154,8 @@
     "versionNotes": "小女孩的规则与线下主持人执行方式有关；线上平台通常需要另行设计实现方式。",
     "sourceIds": [
       "asmodee-pact-rulebook",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "bgg-base-all-cards-user"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -226,7 +234,8 @@
     "winCondition": "保留其村民阵营目标，与村民共同消灭狼人。",
     "versionNotes": "这不是单纯对某个玩家施加标记的通用技能，而是与《村庄》建筑系统绑定。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "bgg-village-all-cards-user"
     ]
   },
   "role16-16": {
@@ -237,7 +246,8 @@
     "winCondition": "与村民阵营共同消灭狼人。",
     "versionNotes": "此处记录《村庄》扩展规则；国内平台可能存在不同的“乌鸦”技能版本。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "bgg-village-all-cards-user"
     ]
   },
   "role17-17": {
@@ -249,7 +259,8 @@
     "versionNotes": "《米勒山谷狼人》系列中的白狼与国内狼人杀“白狼王”不是同一个身份。",
     "sourceIds": [
       "asmodee-pact-rulebook",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "bgg-village-all-cards-user"
     ]
   },
   "role18-18": {
@@ -260,7 +271,8 @@
     "winCondition": "仍按玩家的秘密角色所属阵营获胜，公开职业不替代秘密角色的胜利目标。",
     "versionNotes": "公开职业与秘密身份可以叠加，不能把农夫当作普通神职牌。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "bgg-village-all-cards-user"
     ]
   },
   "role19-19": {
@@ -271,7 +283,8 @@
     "winCondition": "仍按秘密角色所属阵营获胜。",
     "versionNotes": "该身份依赖《村庄》公开职业与建筑组件。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "bgg-village-all-cards-user"
     ]
   },
   "role20-20": {
@@ -282,7 +295,8 @@
     "winCondition": "仍按秘密角色所属阵营获胜。",
     "versionNotes": "这是公开职位，不是独立的夜间秘密角色。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "bgg-village-all-cards-user"
     ]
   },
   "role21-21": {
@@ -293,7 +307,8 @@
     "winCondition": "仍按秘密角色所属阵营获胜。",
     "versionNotes": "这是建筑／公开职业系统中的能力，不应与其他平台同名角色混用。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "bgg-village-all-cards-user"
     ]
   },
   "role22-22": {
@@ -304,7 +319,8 @@
     "winCondition": "仍按秘密角色所属阵营获胜。",
     "versionNotes": "属于《村庄》公开职业／建筑机制。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "bgg-village-all-cards-user"
     ]
   },
   "role23-23": {
@@ -315,7 +331,8 @@
     "winCondition": "仍按秘密角色所属阵营获胜。",
     "versionNotes": "必须区分理发师公开职业能力与其他平台可能存在的同名秘密角色。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "bgg-village-all-cards-user"
     ]
   },
   "role24-24": {
@@ -326,7 +343,8 @@
     "winCondition": "仍按秘密角色所属阵营获胜。",
     "versionNotes": "流浪汉不是独立阵营，也不是普通的秘密身份牌。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "bgg-village-all-cards-user"
     ]
   },
   "role25-25": {
@@ -337,7 +355,9 @@
     "winCondition": "与村民阵营共同消灭狼人。",
     "versionNotes": "官方规则书称 Villageois-Villageois；不要与国内其他平台的“村民”变体混为一谈。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "trictrac-characters-article",
+      "toycenter-characters-gallery"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -356,7 +376,9 @@
     "winCondition": "与村民阵营共同消灭狼人。",
     "versionNotes": "《盟约》规则书给出首夜互认及进阶协商玩法；国内两姐妹变体可能有不同技能。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "trictrac-characters-article",
+      "toycenter-characters-gallery"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -375,7 +397,9 @@
     "winCondition": "与村民阵营共同消灭狼人。",
     "versionNotes": "三兄弟与国内“狼兄弟”完全不同：三兄弟属于村民协作身份，狼兄弟是狼人组合。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "trictrac-characters-article",
+      "toycenter-characters-gallery"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -394,7 +418,9 @@
     "winCondition": "在首轮淘汰时成功出局；失败后按普通村民目标继续。",
     "versionNotes": "不同平台可能把首轮的定义写成首日、首夜或首轮；本页按《盟约》规则书。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "trictrac-characters-article",
+      "toycenter-characters-gallery"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -413,7 +439,9 @@
     "winCondition": "与村民阵营共同消灭狼人。",
     "versionNotes": "国内“口吃法官”版本可能将额外投票次数或触发方式改写，需按具体规则。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "trictrac-characters-article",
+      "toycenter-characters-gallery"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -432,7 +460,9 @@
     "winCondition": "与村民阵营共同消灭狼人。",
     "versionNotes": "原版描述有座位方向和“下一夜开始”这一具体结算时点，不能简化成骑士一死就立刻带走狼人。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "trictrac-characters-article",
+      "toycenter-characters-gallery"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -451,7 +481,9 @@
     "winCondition": "与村民阵营共同消灭狼人。",
     "versionNotes": "原版规则是“三人组是否含狼人”的是非反馈，不是逐一查验三张身份牌。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "trictrac-characters-article",
+      "toycenter-characters-gallery"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -470,7 +502,9 @@
     "winCondition": "与村民阵营共同消灭狼人。",
     "versionNotes": "原版检查的是驯熊人两侧仍存活的邻居，不是任意座位范围。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "trictrac-characters-article",
+      "toycenter-characters-gallery"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -489,7 +523,9 @@
     "winCondition": "按演员在该规则版本中的所属阵营及其后续身份效果结算；本规则书将其列为可变身份。",
     "versionNotes": "“演员”与国内平台的“变脸者”可能不是同一套技能，必须保留版本差异。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "trictrac-characters-article",
+      "toycenter-characters-gallery"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -508,7 +544,9 @@
     "winCondition": "接管新角色后，按新角色的阵营和胜利目标结算。",
     "versionNotes": "原版规则包含多项状态继承例外，不能简单概括为“女仆继承死者全部身份和状态”。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "trictrac-characters-article",
+      "toycenter-characters-gallery"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -527,7 +565,9 @@
     "winCondition": "消灭自己不属于的那一组玩家，且仅在达成该条件时独立获胜。",
     "versionNotes": "原版角色名称为 Abominable Sectaire；不同中文译名可能有差异。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "trictrac-characters-article",
+      "toycenter-characters-gallery"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -546,7 +586,9 @@
     "winCondition": "榜样仍存活时与村民阵营获胜；榜样出局后与狼人阵营获胜。",
     "versionNotes": "原版规则按榜样存活状态决定野孩子最终跟随的阵营，不是简单的“榜样是狼就变狼”。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "trictrac-characters-article",
+      "toycenter-characters-gallery"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -565,7 +607,9 @@
     "winCondition": "按第一夜所选阵营的目标获胜。",
     "versionNotes": "原版 Chien-Loup 是“狼犬”；国内扩展可能有其他狼狗变体，技能应分别建档。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "trictrac-characters-article",
+      "toycenter-characters-gallery"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -584,7 +628,9 @@
     "winCondition": "与狼人阵营共同消灭其他居民。",
     "versionNotes": "不同规则版本对“任何狼人是否出局”及野孩子、狼犬的计入方式存在差异，本页按《盟约》规则书。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "trictrac-characters-article",
+      "toycenter-characters-gallery"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -603,7 +649,9 @@
     "winCondition": "与狼人阵营共同消灭其他居民。",
     "versionNotes": "“感染狼教父”“种狼”等国内角色名称和感染时机可能不同，不能合并为一个技能版本。",
     "sourceIds": [
-      "asmodee-pact-rulebook"
+      "asmodee-pact-rulebook",
+      "trictrac-characters-article",
+      "toycenter-characters-gallery"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -623,7 +671,9 @@
     "versionNotes": "当前先保留角色与扩展关联，不把社区简述当成完整规则。",
     "sourceIds": [
       "asmodee-pact-rulebook",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "trictrac-characters-article",
+      "toycenter-characters-gallery"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages.jpg",
@@ -643,7 +693,9 @@
     "versionNotes": "当前档案把它保留为附加职位，后续需补齐新月规则书中的原始流程。",
     "sourceIds": [
       "asmodee-pact-rulebook",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "trictrac-characters-article",
+      "toycenter-characters-gallery"
     ]
   },
   "role42-42": {
@@ -655,7 +707,9 @@
     "versionNotes": "白狼人／白狼与国内“白狼王”不是同一角色，必须按来源和规则版本分开。",
     "sourceIds": [
       "asmodee-pact-rulebook",
-      "wikiversity-roles"
+      "wikiversity-roles",
+      "trictrac-characters-article",
+      "toycenter-characters-gallery"
     ]
   },
   "role43-43": {

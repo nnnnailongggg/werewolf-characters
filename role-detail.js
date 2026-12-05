@@ -235,7 +235,7 @@ function renderRoleRelationships(role, relationData, allRoles, sources) {
    : "relations.html?node=" + encodeURIComponent(node.id);
   return '<a href="' + escapeHTML(href) + '">' + escapeHTML(node.label) + ' ↗</a>';
  };
- const statusLabels = {verified:"规则已核验",example:"官方组合示例",conditional:"条件限制",blocked:"明确禁止/不能作用",transition:"状态转换",special:"特殊结算",catalogued:"版本收录已核验"};
+ const statusLabels = {verified:"规则已核验",example:"官方组合示例",conditional:"条件限制",blocked:"明确禁止/不能作用",transition:"状态转换",special:"特殊结算",catalogued:"版本收录已核验",candidate:"疑似对应，待核验","different-mechanism":"同名但机制不同","community-record":"社区资料记载"};
  const cards = edges.map((edge) => {
   const from = nodes.get(edge.source), to = nodes.get(edge.target);
   const isSource = edge.source === role.id;

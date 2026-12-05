@@ -844,5 +844,16 @@
     "rightsStatus": "unverified-nontext",
     "displayPolicy": "source-link-only",
     "verifiedAt": "2026-12-05"
+  },
+  {
+    "id": "asmodee-newmoon-rulebook-en-legacy",
+    "name": "Asmodee 官方：《New Moon》英文原始扩展规则书",
+    "type": "官方出版方原始规则书 PDF（历史英文版）",
+    "url": "https://images-cdn.asmodee.us/filer_public/52/28/5228a257-b6d8-46b5-b282-d732eff97706/kg02_rules.pdf",
+    "note": "Asmodee官方英文《New Moon》扩展规则书，32页。第1—2页列出扩展内容与五种新增角色；第6—21页列出九种玩法变体及新月事件卡模式；第22页给出新增角色的夜间行动顺序；第23—27页为白痴、长老、替罪羊、守卫、吹笛者的角色规则。第21页说明事件卡从第一天之后的清晨开始，每次由上一名出局玩家宣读，效果分为即时、延迟与永久类别。",
+    "rightsStatus": "official-publisher-pdf-embed",
+    "displayPolicy": "external-pdf-embed-and-link",
+    "verifiedAt": "2026-12-05",
+    "verifiedPages": "1-2,6-21,22-27"
   }
 ]

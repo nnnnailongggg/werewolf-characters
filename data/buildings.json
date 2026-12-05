@@ -1,0 +1,287 @@
+{
+  "edition": "2009版《村庄》规则书（法文原版规则）",
+  "counts": {
+    "buildingCards": 14,
+    "buildingTypes": 9,
+    "vagabondTokens": 15,
+    "farmerTokens": 6,
+    "otherProfessionTokens": 8,
+    "visibleRoleTokens": 29,
+    "squareCharacterCards": 29,
+    "specialCharactersIn2009Rulebook": 3,
+    "powerMarkers": 3
+  },
+  "buildings": [
+    {
+      "id": "farm",
+      "name": "农夫",
+      "frenchName": "Les Fermiers",
+      "buildingName": "农场",
+      "buildingCards": 6,
+      "tokenName": "奶牛标记",
+      "tokenCount": 6,
+      "powerType": "永久",
+      "roleId": "role18-18",
+      "summary": "农夫群体从第二轮起内部选举队长。",
+      "mechanism": "从第二轮开始，农夫们讨论并投票，在农夫群体内部选出队长。若队长出局，由其指定一名存活农夫继任；若最后一名农夫出局，则不再有队长。",
+      "limits": "队长和继任者都必须是存活农夫。",
+      "imageSourceIds": [
+        "jeuxdenim-village-buildings-photo",
+        "tabletopfinder-village-components",
+        "okkazeo-village-player-photo"
+      ]
+    },
+    {
+      "id": "confessor",
+      "name": "告解神父",
+      "frenchName": "Le Confesseur",
+      "buildingName": "教堂",
+      "buildingCards": 1,
+      "tokenName": "念珠标记",
+      "tokenCount": 1,
+      "powerType": "一次性",
+      "roleId": "role181-181",
+      "summary": "白天指定一名玩家，要求其立即秘密展示身份牌。",
+      "mechanism": "白天任何时候指定一名玩家；该玩家必须立即向告解神父秘密展示自己的角色身份牌。使用后交回标记。",
+      "limits": "只能使用一次；被指定者必须展示身份牌，其他玩家不应看到。",
+      "imageSourceIds": [
+        "jeuxdenim-village-buildings-photo",
+        "tabletopfinder-village-components",
+        "okkazeo-village-player-photo"
+      ]
+    },
+    {
+      "id": "bonesetter",
+      "name": "接骨师",
+      "frenchName": "Le Rebouteux",
+      "buildingName": "棚屋",
+      "buildingCards": 1,
+      "tokenName": "研钵标记",
+      "tokenCount": 1,
+      "powerType": "一次性",
+      "roleId": "role182-182",
+      "summary": "恢复另一名玩家已经使用过的一次性建筑能力。",
+      "mechanism": "白天指定一名玩家，恢复其已用过的一次性建筑能力；主持人将对应能力标记还给该玩家。",
+      "limits": "恢复建筑能力，不是复活角色或恢复生命；接骨师使用后交回自己的标记。",
+      "imageSourceIds": [
+        "jeuxdenim-village-buildings-photo",
+        "tabletopfinder-village-components",
+        "okkazeo-village-player-photo"
+      ]
+    },
+    {
+      "id": "teacher",
+      "name": "教师",
+      "frenchName": "L’Institutrice",
+      "buildingName": "学校",
+      "buildingCards": 1,
+      "tokenName": "学校铃铛标记",
+      "tokenCount": 1,
+      "powerType": "永久",
+      "roleId": "role19-19",
+      "summary": "每天投票前最多禁止两名玩家投票；本人不投票，流浪汉不受限制。",
+      "mechanism": "每天投票开始前指定最多两名玩家本轮不得投票；被禁投者仍可参加讨论。",
+      "limits": "教师本人不投票；不能禁止流浪汉投票，可以禁止酒馆老板投票。",
+      "imageSourceIds": [
+        "jeuxdenim-village-buildings-photo",
+        "tabletopfinder-village-components",
+        "okkazeo-village-player-photo"
+      ]
+    },
+    {
+      "id": "baker",
+      "name": "面包师",
+      "frenchName": "Le Boulanger",
+      "buildingName": "面包店",
+      "buildingCards": 1,
+      "tokenName": "面包标记",
+      "tokenCount": 1,
+      "powerType": "永久",
+      "roleId": "role22-22",
+      "summary": "主持人宣布狼人入睡后，面包师短暂睁眼。",
+      "mechanism": "每夜，主持人宣布狼人入睡后，面包师立即睁眼；片刻后按主持人指示重新闭眼。",
+      "limits": "规则书未赋予查验或攻击能力，不应扩写技能。",
+      "imageSourceIds": [
+        "jeuxdenim-village-buildings-photo",
+        "tabletopfinder-village-components",
+        "okkazeo-village-player-photo",
+        "tabletopfinder-village-building-detail"
+      ]
+    },
+    {
+      "id": "barber",
+      "name": "理发师",
+      "frenchName": "Le Barbier",
+      "buildingName": "理发店",
+      "buildingCards": 1,
+      "tokenName": "剃刀标记",
+      "tokenCount": 1,
+      "powerType": "一次性",
+      "roleId": "role23-23",
+      "summary": "白天淘汰一名玩家；若目标是狼人则存活，否则理发师立即出局。",
+      "mechanism": "白天任何时候淘汰一名玩家；若目标是狼人，理发师存活；若目标不是狼人，理发师立即出局。",
+      "limits": "不能选择流浪汉；使用后交回标记。",
+      "imageSourceIds": [
+        "jeuxdenim-village-buildings-photo",
+        "tabletopfinder-village-components",
+        "okkazeo-village-player-photo",
+        "tabletopfinder-village-building-detail"
+      ]
+    },
+    {
+      "id": "bailiff",
+      "name": "执达吏",
+      "frenchName": "Le Bailli",
+      "buildingName": "执达吏宅邸",
+      "buildingCards": 1,
+      "tokenName": "宅邸钥匙标记",
+      "tokenCount": 1,
+      "powerType": "永久",
+      "roleId": "role20-20",
+      "summary": "建筑空置后，可指定流浪汉入住并接管建筑能力。",
+      "mechanism": "建筑空置时，指定一名流浪汉接管建筑；流浪汉交回行囊标记并领取对应能力标记。",
+      "limits": "执达吏出局后停止分配；流浪汉可以拒绝入住。",
+      "imageSourceIds": [
+        "jeuxdenim-village-buildings-photo",
+        "tabletopfinder-village-components",
+        "okkazeo-village-player-photo"
+      ]
+    },
+    {
+      "id": "tavern",
+      "name": "酒馆老板",
+      "frenchName": "Le Tavernier",
+      "buildingName": "酒馆",
+      "buildingCards": 1,
+      "tokenName": "酒杯标记",
+      "tokenCount": 1,
+      "powerType": "永久（条件性）",
+      "roleId": "role21-21",
+      "summary": "狼人不能袭击、村民不能投票淘汰酒馆老板；触发条件后免疫失效。",
+      "mechanism": "狼人不能袭击酒馆老板，村民不能投票淘汰他。若其投票反对最终出局者（即使被赦免），则失去免疫。",
+      "limits": "通常先于其他人单独投票；其他特殊能力仍可能对其生效。",
+      "imageSourceIds": [
+        "jeuxdenim-village-buildings-photo",
+        "tabletopfinder-village-components",
+        "okkazeo-village-player-photo"
+      ]
+    },
+    {
+      "id": "chatelain",
+      "name": "庄园主",
+      "frenchName": "Le Châtelain",
+      "buildingName": "庄园",
+      "buildingCards": 1,
+      "tokenName": "庄园徽章标记",
+      "tokenCount": 1,
+      "powerType": "一次性",
+      "roleId": "role183-183",
+      "summary": "投票后可应即将出局者请求赦免一名被投票选中的玩家。",
+      "mechanism": "投票结束后，应即将被淘汰者请求，可赦免该玩家；被赦免者不出局、不公开身份，也可以赦免自己。",
+      "limits": "只能使用一次；赦免须由即将被淘汰者提出请求。",
+      "imageSourceIds": [
+        "jeuxdenim-village-buildings-photo",
+        "tabletopfinder-village-components",
+        "okkazeo-village-player-photo"
+      ]
+    }
+  ],
+  "vagabond": {
+    "name": "流浪汉",
+    "frenchName": "Les Vagabonds",
+    "buildingName": "无",
+    "tokenName": "行囊标记",
+    "tokenCount": 15,
+    "powerType": "无独立建筑能力",
+    "roleId": "role24-24",
+    "summary": "没有建筑；部分建筑职业能力对其无效，执达吏可以邀请其接管空置建筑，流浪汉可以拒绝。",
+    "limits": "教师、理发师、乌鸦、纵火狂的相关能力不对流浪汉生效；流浪汉可以拒绝接收执达吏提供的建筑。"
+  },
+  "visibleTokens": [
+    {
+      "name": "流浪汉行囊",
+      "token": "行囊",
+      "quantity": 15
+    },
+    {
+      "name": "农夫奶牛",
+      "token": "奶牛",
+      "quantity": 6
+    },
+    {
+      "name": "告解神父念珠",
+      "token": "念珠",
+      "quantity": 1
+    },
+    {
+      "name": "接骨师研钵",
+      "token": "研钵",
+      "quantity": 1
+    },
+    {
+      "name": "执达吏钥匙",
+      "token": "钥匙",
+      "quantity": 1
+    },
+    {
+      "name": "庄园主徽章",
+      "token": "徽章",
+      "quantity": 1
+    },
+    {
+      "name": "面包师面包",
+      "token": "面包",
+      "quantity": 1
+    },
+    {
+      "name": "教师学校铃铛",
+      "token": "铃铛",
+      "quantity": 1
+    },
+    {
+      "name": "酒馆老板酒杯",
+      "token": "酒杯",
+      "quantity": 1
+    },
+    {
+      "name": "理发师剃刀",
+      "token": "剃刀",
+      "quantity": 1
+    }
+  ],
+  "powerMarkers": [
+    {
+      "name": "队长勋章",
+      "quantity": 1,
+      "note": "农夫群体选出的队长佩戴。"
+    },
+    {
+      "name": "火焰标记",
+      "quantity": 1,
+      "note": "纵火狂点燃建筑时使用。"
+    },
+    {
+      "name": "匿名告示标记",
+      "quantity": 1,
+      "note": "乌鸦指认玩家时使用。"
+    }
+  ],
+  "specialRoleIds": [
+    "role17-17",
+    "role15-15",
+    "role16-16"
+  ],
+  "commonImageSourceIds": [
+    "jeuxdenim-village-buildings-photo",
+    "tabletopfinder-village-components",
+    "tabletopfinder-village-building-detail",
+    "okkazeo-village-player-photo",
+    "yumpu-village-role-page"
+  ],
+  "editionNotes": [
+    "2009年规则书第6页列出14栋建筑轮廓、29枚可见职业标记：15枚流浪汉行囊、6枚农夫奶牛和8枚其他职业标记；建筑类型共9类（含农场）。",
+    "2009年规则书第8页将白狼、纵火狂、乌鸦都列入角色牌清单；Asmodee法国现行商品页将乌鸦和纵火狂列为两个新增特殊角色。白狼是否随盒提供与具体版次/套装有关，不能跨版本一概而论。",
+    "法国商品页的“9枚角色标记”与规则书/其他商品页的29枚实体标记，可能分别采用标记种类数与实物数量口径；本图鉴以2009年规则书的逐项数量为准，并保留再版差异。",
+    "建筑职业是公开身份，和秘密角色叠加；它不取代玩家原有阵营与胜利条件。"
+  ]
+}

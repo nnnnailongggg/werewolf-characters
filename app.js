@@ -23,6 +23,7 @@ const roleSourceText = (role) => (role.sourceGroup || "") + " " + (role.sourcePa
 const factionLabel = (value = "") => value.replace("阵营", "").replace("特殊/", "");
 const statusLabel = (value = "") => {
   if (/待.*(核验|补充)|待原始/.test(value)) return "待核验";
+  if (value.includes("已核验")) return "规则核验";
   if (value.includes("目录已收录")) return "目录收录";
   if (value.includes("官方确认")) return "官方来源";
   if (value.includes("已区分")) return "已区分";

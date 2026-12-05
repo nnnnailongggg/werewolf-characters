@@ -6,11 +6,11 @@ let editions = [];
 let roles = [];
 let sources = [];
 
-function roleLink(id, cardCount) {
+function roleLink(id, cardCount, originalName) {
  const role = roles.find((item) => item.id === id);
  if (!role) return "";
  return '<a class="edition-role-link" href="role.html?id=' + encodeURIComponent(id) + '">' +
-   '<span>' + escapeHTML(role.name) + '</span><small>' + escapeHTML(role.kind || "角色") + '</small>' +
+   '<span>' + escapeHTML(role.name) + '</span><small>' + escapeHTML(originalName || role.kind || "角色") + '</small>' +
    (Number.isInteger(cardCount) ? '<em>×' + cardCount + '</em>' : '') + '</a>';
 }
 function sourceLink(id) {
@@ -25,7 +25,7 @@ function renderRoleGroups(item) {
   '<div class="edition-role-group"><strong>' + escapeHTML(group.label) +
   (Number.isInteger(group.cardCount) ? '<small>' + group.ids.length + '种角色 · ' + group.cardCount + '张</small>' : '') +
   '</strong><div class="edition-role-list">' +
-  group.ids.map((id) => roleLink(id, item.cardCounts?.[id])).join("") + '</div></div>'
+  group.ids.map((id) => roleLink(id, item.cardCounts?.[id], item.cardBreakdown?.find((row) => row.roleId === id)?.originalName)).join("") + '</div></div>'
  ).join("");
 }
 function renderCardComposition(item) {

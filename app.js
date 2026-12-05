@@ -52,13 +52,26 @@ function hasNonOfficialImageReferences(detail) {
   }) || Boolean(detail.communityImagePage);
 }
 
+function canDisplayCardImage(role, art, source) {
+  const permitted = ["licensed", "permission-granted", "user-provided-authorized"];
+  const localPath = String(art && art.localPath || "");
+  return Boolean(role && art && source &&
+    permitted.includes(art.rightsStatus) &&
+    permitted.includes(source.rightsStatus) &&
+    art.roleId === role.id &&
+    art.imageType === "role-card-front" &&
+    art.edition && art.language && art.credit &&
+    art.verifiedAt && !Number.isNaN(Date.parse(art.verifiedAt)) &&
+    localPath.startsWith("assets/cards/") &&
+    !localPath.split("/").includes("..") &&
+    !isOfficialImageSource(source));
+}
+
 function imageMarkup(role) {
   const detail = roleDetails[role.id] || {};
   const art = detail.cardImage || null;
   const source = art && art.sourceId ? sources.find((item) => item.id === art.sourceId) : null;
-  const canDisplay = art && source &&
-    ["licensed", "permission-granted", "user-provided-authorized"].includes(art.rightsStatus) &&
-    !isOfficialImageSource(source);
+  const canDisplay = canDisplayCardImage(role, art, source);
   if (!canDisplay) {
     const label = hasNonOfficialImageReferences(detail)
       ? "已找到非官方图片线索<br>点击详情查看"
@@ -67,7 +80,7 @@ function imageMarkup(role) {
       '<span>原版卡图</span><small>' + label + '</small></div>';
   }
   return '<div class="card-art" aria-label="' + escapeHTML(role.name) + '原版卡面">' +
-    '<img src="' + escapeHTML(art.src) + '" alt="' + escapeHTML(role.name) + '原版卡面" loading="lazy" referrerpolicy="no-referrer"></div>';
+    '<img src="' + escapeHTML(art.localPath) + '" alt="' + escapeHTML(role.name) + '原版卡面" loading="lazy"></div>';
 }
 
 function createCard(role, index) {
@@ -94,7 +107,9 @@ function createCard(role, index) {
     event.stopPropagation();
     toggleSaved(role.id);
   });
-  if ((roleDetails[role.id] || {}).cardImage) article.classList.add("has-art");
+  const art = (roleDetails[role.id] || {}).cardImage || null;
+  const artSource = art && art.sourceId ? sources.find((item) => item.id === art.sourceId) : null;
+  if (canDisplayCardImage(role, art, artSource)) article.classList.add("has-art");
   return article;
 }
 

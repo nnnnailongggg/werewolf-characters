@@ -302,214 +302,239 @@
     "id": "role15-15",
     "name": "纵火狂",
     "aliases": [
-      "Pyromaniac"
+      "Pyromaniac",
+      "Le Pyromane"
     ],
     "sourceGroup": "米勒山谷狼人",
-    "sourcePack": "村庄扩展/角色归属待核验",
-    "version": "村庄扩展/角色归属待核验",
-    "faction": "中立/特殊",
-    "kind": "角色",
-    "summary": "可对建筑或住户施加火灾标记，影响房屋与袭击结算。",
-    "status": "社区目录收录；村庄包具体角色牌归属待规则书逐张核对",
+    "sourcePack": "村庄扩展/特殊角色",
+    "version": "2009版《村庄》规则书；再版组件配置待核验",
+    "faction": "村民阵营",
+    "kind": "特殊身份牌",
+    "summary": "每局可点燃一座建筑；次日建筑移除、住户转为流浪汉，若烧中当晚狼队目标还会改变袭击结算。",
+    "status": "2009版《村庄》规则书已核验；后续再版组件配置另行标注",
     "sourceIds": [
-      "asmodee-village",
-      "wikiversity-roles",
-      "wikimedia-miller"
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
     ],
     "related": [],
-    "notes": "Asmodee 官方确认村庄扩展包含建筑牌、角色标记和2张新角色卡；此条具体卡牌归属仍需核验。",
-    "confidence": "中低"
+    "notes": "2009版规则书明确记载其一次性纵火技能。不同再版商品页对新增角色数量的表述有差异。",
+    "confidence": "高"
   },
   {
     "id": "role16-16",
-    "name": "乌鸦／诽谤者",
+    "name": "乌鸦",
     "aliases": [
-      "Scandalmonger"
+      "Raven",
+      "Le Corbeau",
+      "诽谤者（部分平台译名）"
     ],
     "sourceGroup": "米勒山谷狼人",
-    "sourcePack": "村庄扩展/角色归属待核验",
-    "version": "村庄扩展/角色归属待核验",
+    "sourcePack": "村庄扩展/特殊角色",
+    "version": "2009版《村庄》规则书；再版组件配置待核验",
     "faction": "村民阵营",
-    "kind": "角色",
-    "summary": "夜间标记一名玩家，使其在后续投票中承受额外票数。",
-    "status": "社区目录收录；村庄包具体角色牌归属待规则书逐张核对",
+    "kind": "特殊身份牌",
+    "summary": "每夜在狼人入睡后匿名指认一名玩家，使其在下一次投票中额外承受两票。",
+    "status": "2009版《村庄》规则书已核验；后续再版组件配置另行标注",
     "sourceIds": [
-      "asmodee-village",
-      "wikiversity-roles",
-      "wikimedia-miller"
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
     ],
     "related": [],
-    "notes": "Asmodee 官方确认村庄扩展包含建筑牌、角色标记和2张新角色卡；此条具体卡牌归属仍需核验。",
-    "confidence": "中低"
+    "notes": "法文原名为 Corbeau，英文为 Raven；“诽谤者”只保留为部分平台译名，不再作为英文别名。",
+    "confidence": "高"
   },
   {
     "id": "role17-17",
     "name": "白狼",
     "aliases": [
-      "White Werewolf"
+      "White Werewolf",
+      "White Wolf",
+      "Loup-Garou blanc",
+      "白狼人"
     ],
     "sourceGroup": "米勒山谷狼人",
-    "sourcePack": "村庄扩展/角色卡",
-    "version": "村庄扩展/角色归属待核验",
-    "faction": "独立/狼人变体",
-    "kind": "角色",
-    "summary": "与狼人协同行动，同时拥有针对狼群的独立目标或袭击能力。",
-    "status": "社区目录收录；村庄包具体角色牌归属待规则书逐张核对",
+    "sourcePack": "村庄扩展/特殊角色",
+    "version": "2009版《村庄》规则书；后续再版随盒情况待核验",
+    "faction": "独立/唯一幸存者",
+    "kind": "特殊身份牌",
+    "summary": "每夜参与普通狼人袭击；隔一夜可单独淘汰一名狼人，目标是成为村庄唯一幸存者。",
+    "status": "2009版《村庄》规则书已核验；白狼在后续再版中的随盒配置存在差异",
     "sourceIds": [
-      "asmodee-village",
-      "wikiversity-roles",
-      "wikimedia-miller"
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
     ],
-    "related": [],
-    "notes": "Asmodee 官方确认村庄扩展包含建筑牌、角色标记和2张新角色卡；此条具体卡牌归属仍需核验。",
-    "confidence": "中低"
+    "related": [
+      "role42-42"
+    ],
+    "notes": "白狼与国内狼人杀“白狼王”不是同一身份。2009版规则书列有白狼角色牌；Asmodee法国现行商品页仅列乌鸦和纵火狂两张新增特殊角色，白狼可能涉及旧版或大盒套装差异。",
+    "confidence": "高"
   },
   {
     "id": "role18-18",
     "name": "农夫",
     "aliases": [
-      "Farmer"
+      "Farmer",
+      "Fermier",
+      "Fermiers"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "村庄扩展/公开职业与建筑机制",
-    "version": "村庄扩展/公开职业与建筑机制",
-    "faction": "公开职业/标记",
+    "version": "2009版《村庄》规则书",
+    "faction": "随秘密身份",
     "kind": "公开职业",
-    "summary": "这是公开职业或建筑相关身份标记，不等同于夜间秘密角色牌。",
-    "status": "官方机制已确认；各职业细则待核验",
+    "summary": "农夫拥有农场建筑；从第二轮起，农夫群体在内部选举队长，队长继任者也必须来自存活农夫。",
+    "status": "2009版《村庄》规则书已核验；后续再版组件配置另行标注",
     "sourceIds": [
-      "asmodee-village",
-      "pact-rulebook"
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
     ],
     "related": [],
-    "notes": "单独归档，避免和秘密身份牌混为一类。",
-    "confidence": "中低"
+    "notes": "公开职业/标记与玩家秘密身份叠加，不替代秘密身份及胜利阵营。",
+    "confidence": "高"
   },
   {
     "id": "role19-19",
     "name": "教师",
     "aliases": [
-      "School Teacher"
+      "School Teacher",
+      "Institutrice",
+      "女教师"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "村庄扩展/公开职业与建筑机制",
-    "version": "村庄扩展/公开职业与建筑机制",
-    "faction": "公开职业/标记",
+    "version": "2009版《村庄》规则书",
+    "faction": "随秘密身份",
     "kind": "公开职业",
-    "summary": "这是公开职业或建筑相关身份标记，不等同于夜间秘密角色牌。",
-    "status": "官方机制已确认；各职业细则待核验",
+    "summary": "女教师每天投票前可禁止最多两名玩家投票；她本人不投票，流浪汉不受此限制。",
+    "status": "2009版《村庄》规则书已核验；后续再版组件配置另行标注",
     "sourceIds": [
-      "asmodee-village",
-      "pact-rulebook"
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
     ],
     "related": [],
-    "notes": "单独归档，避免和秘密身份牌混为一类。",
-    "confidence": "中低"
+    "notes": "公开职业/标记与玩家秘密身份叠加，不替代秘密身份及胜利阵营。",
+    "confidence": "高"
   },
   {
     "id": "role20-20",
     "name": "执达吏",
     "aliases": [
-      "Bailiff"
+      "Bailiff",
+      "Bailli"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "村庄扩展/公开职业与建筑机制",
-    "version": "村庄扩展/公开职业与建筑机制",
-    "faction": "公开职业/标记",
+    "version": "2009版《村庄》规则书",
+    "faction": "随秘密身份",
     "kind": "公开职业",
-    "summary": "这是公开职业或建筑相关身份标记，不等同于夜间秘密角色牌。",
-    "status": "官方机制已确认；各职业细则待核验",
+    "summary": "执达吏负责把空置建筑分配给流浪汉；执达吏出局后，后续不再分配住房。",
+    "status": "2009版《村庄》规则书已核验；后续再版组件配置另行标注",
     "sourceIds": [
-      "asmodee-village",
-      "pact-rulebook"
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
     ],
     "related": [],
-    "notes": "单独归档，避免和秘密身份牌混为一类。",
-    "confidence": "中低"
+    "notes": "公开职业/标记与玩家秘密身份叠加，不替代秘密身份及胜利阵营。",
+    "confidence": "高"
   },
   {
     "id": "role21-21",
     "name": "酒馆老板",
     "aliases": [
-      "Innkeeper"
+      "Innkeeper",
+      "Tavernier"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "村庄扩展/公开职业与建筑机制",
-    "version": "村庄扩展/公开职业与建筑机制",
-    "faction": "公开职业/标记",
+    "version": "2009版《村庄》规则书",
+    "faction": "随秘密身份",
     "kind": "公开职业",
-    "summary": "这是公开职业或建筑相关身份标记，不等同于夜间秘密角色牌。",
-    "status": "官方机制已确认；各职业细则待核验",
+    "summary": "酒馆老板受到狼人袭击和村民投票的条件性保护；若其投票指向最终出局者，便会失去免疫。",
+    "status": "2009版《村庄》规则书已核验；后续再版组件配置另行标注",
     "sourceIds": [
-      "asmodee-village",
-      "pact-rulebook"
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
     ],
     "related": [],
-    "notes": "单独归档，避免和秘密身份牌混为一类。",
-    "confidence": "中低"
+    "notes": "公开职业/标记与玩家秘密身份叠加，不替代秘密身份及胜利阵营。",
+    "confidence": "高"
   },
   {
     "id": "role22-22",
-    "name": "面包师（职业标记）",
+    "name": "面包师",
     "aliases": [
-      "Bread Maker"
+      "Bread Maker",
+      "Baker",
+      "Boulanger"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "村庄扩展/公开职业与建筑机制",
-    "version": "村庄扩展/公开职业与建筑机制",
-    "faction": "公开职业/标记",
+    "version": "2009版《村庄》规则书",
+    "faction": "随秘密身份",
     "kind": "公开职业",
-    "summary": "这是公开职业或建筑相关身份标记，不等同于夜间秘密角色牌。",
-    "status": "官方机制已确认；各职业细则待核验",
+    "summary": "主持人宣布狼人入睡后，面包师短暂睁眼，再按指示闭眼。",
+    "status": "2009版《村庄》规则书已核验；后续再版组件配置另行标注",
     "sourceIds": [
-      "asmodee-village",
-      "pact-rulebook"
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
     ],
     "related": [],
-    "notes": "单独归档，避免和秘密身份牌混为一类。",
-    "confidence": "中低"
+    "notes": "公开职业/标记与玩家秘密身份叠加，不替代秘密身份及胜利阵营。",
+    "confidence": "高"
   },
   {
     "id": "role23-23",
     "name": "理发师",
     "aliases": [
-      "Barber"
+      "Barber",
+      "Barbier"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "村庄扩展/公开职业与建筑机制",
-    "version": "村庄扩展/公开职业与建筑机制",
-    "faction": "公开职业/标记",
+    "version": "2009版《村庄》规则书",
+    "faction": "随秘密身份",
     "kind": "公开职业",
-    "summary": "这是公开职业或建筑相关身份标记，不等同于夜间秘密角色牌。",
-    "status": "官方机制已确认；各职业细则待核验",
+    "summary": "理发师拥有一次性白天处决能力；若目标是狼人则存活，否则理发师立即出局，不能选择流浪汉。",
+    "status": "2009版《村庄》规则书已核验；后续再版组件配置另行标注",
     "sourceIds": [
-      "asmodee-village",
-      "pact-rulebook"
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
     ],
     "related": [],
-    "notes": "单独归档，避免和秘密身份牌混为一类。",
-    "confidence": "中低"
+    "notes": "公开职业/标记与玩家秘密身份叠加，不替代秘密身份及胜利阵营。",
+    "confidence": "高"
   },
   {
     "id": "role24-24",
     "name": "流浪汉",
     "aliases": [
-      "Vagabond"
+      "Vagabond",
+      "Les Vagabonds"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "村庄扩展/公开职业与建筑机制",
-    "version": "村庄扩展/公开职业与建筑机制",
-    "faction": "公开职业/标记",
-    "kind": "公开职业",
-    "summary": "这是公开职业或建筑相关身份标记，不等同于夜间秘密角色牌。",
-    "status": "官方机制已确认；各职业细则待核验",
+    "version": "2009版《村庄》规则书",
+    "faction": "随秘密身份",
+    "kind": "公开身份标记",
+    "summary": "流浪汉没有建筑；部分建筑职业能力对其无效，空置建筑出现时可由执达吏邀请入住，也可以拒绝。",
+    "status": "2009版《村庄》规则书已核验；后续再版组件配置另行标注",
     "sourceIds": [
-      "asmodee-village",
-      "pact-rulebook"
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
     ],
     "related": [],
-    "notes": "单独归档，避免和秘密身份牌混为一类。",
-    "confidence": "中低"
+    "notes": "公开职业/标记与玩家秘密身份叠加，不替代秘密身份及胜利阵营。",
+    "confidence": "高"
   },
   {
     "id": "role25-25",
@@ -892,20 +917,21 @@
       "White Werewolf"
     ],
     "sourceGroup": "米勒山谷狼人",
-    "sourcePack": "村庄扩展/同名记录待合并",
+    "sourcePack": "历史重复记录/已并入role17-17",
     "version": "特殊身份扩展/角色扩展",
     "faction": "独立/第三方",
-    "kind": "第三方",
-    "summary": "既能与狼人协作，也可能拥有针对狼人的独立胜利目标。",
-    "status": "官方扩展确认存在16个新角色；此条名称/归属采用多来源目录，待逐张核验",
+    "kind": "历史重复条目/兼容别名",
+    "summary": "本条为历史重复记录；请查看“白狼” role17-17 的统一档案。",
+    "status": "重复记录，已并入 role17-17；保留旧链接以兼容",
     "sourceIds": [
       "asmodee-characters",
       "wikiversity-roles",
       "pact-rulebook"
     ],
     "related": [],
-    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
-    "confidence": "中低"
+    "notes": "经2009版《村庄》规则书核对，本条与 role17-17 的 White Werewolf / Loup-Garou blanc 是同一角色，不是《特殊身份扩展》的独立新增身份。旧ID保留用于兼容历史链接。",
+    "confidence": "中低",
+    "canonicalId": "role17-17"
   },
   {
     "id": "role43-43",
@@ -3744,5 +3770,78 @@
     "related": [],
     "notes": "",
     "confidence": "中低"
+  },
+  {
+    "id": "role181-181",
+    "name": "告解神父",
+    "aliases": [
+      "Confessor",
+      "Le Confesseur",
+      "告解者"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "村庄扩展/公开职业与建筑机制",
+    "version": "2009版《村庄》规则书",
+    "faction": "随秘密身份",
+    "kind": "公开职业",
+    "summary": "告解神父可在白天指定一名玩家，要求其立即秘密展示自己的身份牌；该能力只能使用一次。",
+    "status": "2009版《村庄》规则书已核验；后续再版组件配置另行标注",
+    "sourceIds": [
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
+    ],
+    "related": [],
+    "notes": "公开职业，建筑为教堂；不是独立秘密身份牌。",
+    "confidence": "高"
+  },
+  {
+    "id": "role182-182",
+    "name": "接骨师",
+    "aliases": [
+      "Bonesetter",
+      "The Quack",
+      "Rebouteux",
+      "民间医师"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "村庄扩展/公开职业与建筑机制",
+    "version": "2009版《村庄》规则书",
+    "faction": "随秘密身份",
+    "kind": "公开职业",
+    "summary": "接骨师可在白天恢复另一名玩家已经用掉的一次性建筑能力，使其再次获得一次使用机会。",
+    "status": "2009版《村庄》规则书已核验；后续再版组件配置另行标注",
+    "sourceIds": [
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
+    ],
+    "related": [],
+    "notes": "公开职业，建筑为棚屋；不是女巫或普通治疗角色。",
+    "confidence": "高"
+  },
+  {
+    "id": "role183-183",
+    "name": "庄园主",
+    "aliases": [
+      "Châtelain",
+      "Chatelain",
+      "Manor Lord"
+    ],
+    "sourceGroup": "米勒山谷狼人",
+    "sourcePack": "村庄扩展/公开职业与建筑机制",
+    "version": "2009版《村庄》规则书",
+    "faction": "随秘密身份",
+    "kind": "公开职业",
+    "summary": "庄园主在投票后可应待淘汰者请求赦免一名被投票选中的玩家；使用后失去能力。",
+    "status": "2009版《村庄》规则书已核验；后续再版组件配置另行标注",
+    "sourceIds": [
+      "jeuxavolonte-village-rulebook",
+      "asmodee-fr-village",
+      "asmodee-village"
+    ],
+    "related": [],
+    "notes": "公开职业，建筑为庄园；不是独立秘密身份牌。",
+    "confidence": "高"
   }
 ]

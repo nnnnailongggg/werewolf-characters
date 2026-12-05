@@ -5,6 +5,7 @@ const escapeHTML = (value = "") => String(value).replace(/[&<>"']/g, (char) => (
 let editions = [];
 let roles = [];
 let sources = [];
+let comparisons = [];
 
 const appearanceLabels = {
  "first-introduction":"首次引入","historical-rulebook-entry":"历史规则书收录",
@@ -104,6 +105,92 @@ function renderCardInventoryGroups(item) {
   '<div class="edition-card-manifest-sources">' +
   (item.cardInventorySummary?.sourceIds || []).map(sourceLink).join("") + '</div></div>';
 }
+function renderComparisonRole(roleItem) {
+ const role = roles.find((entry) => entry.id === roleItem.roleId);
+ if (!role) return "";
+ return '<a class="edition-comparison-role" href="role.html?id=' + encodeURIComponent(roleItem.roleId) + '">' +
+  '<span><b>' + escapeHTML(role.name) + '</b><small>' + escapeHTML(roleItem.originalName || "") +
+  ' · ' + escapeHTML(roleItem.roleType || "角色") + ' · 规则书第' + escapeHTML(roleItem.page) + '页</small></span>' +
+  '<span class="edition-comparison-role-arrow">↗</span></a>';
+}
+function renderComparison(item) {
+ const base = editions.find((entry) => entry.id === item.baseEditionId);
+ const expansion = editions.find((entry) => entry.id === item.expansionEditionId);
+ const stats = [
+  {label:"基础版角色牌",value:"24",unit:"张"},
+  {label:"新月事件卡",value:String(item.eventCardSystem?.totalCards || 36),unit:"张"},
+  {label:"新增角色",value:String(item.newRoles?.length || 5),unit:"种"},
+  {label:"玩法变体",value:"9 / 8",unit:"种口径"}
+ ];
+ const statHtml = stats.map((stat) => '<div class="edition-comparison-stat"><span>' + escapeHTML(stat.label) +
+  '</span><strong>' + escapeHTML(stat.value) + '<small>' + escapeHTML(stat.unit) + '</small></strong></div>').join("");
+ const differences = (item.differences || []).map((entry) =>
+  '<article class="edition-comparison-difference"><header><strong>' + escapeHTML(entry.topic) +
+  '</strong><span>' + escapeHTML(entry.classification || "") + '</span></header>' +
+  '<div class="edition-comparison-columns"><div><small>' + escapeHTML(base?.name || "基础版") +
+  '</small><p>' + escapeHTML(entry.base) + '</p></div><div><small>' + escapeHTML(expansion?.name || "新月") +
+  '</small><p>' + escapeHTML(entry.newMoon) + '</p></div></div>' +
+  '<footer>' + (entry.printedPages ? '<span>' + escapeHTML(entry.printedPages) + '</span>' : '') +
+  '<div>' + (entry.sourceIds || []).map(sourceLink).join("") + '</div></footer></article>'
+ ).join("");
+ const newRoles = (item.newRoles || []).map(renderComparisonRole).join("");
+ const variants = (item.variants || []).map((entry) =>
+  '<article class="edition-variant"><div class="edition-variant-number">' + String(entry.number).padStart(2,"0") +
+  '</div><div><header><strong>' + escapeHTML(entry.title) + '</strong><span>' + escapeHTML(entry.category) +
+  '</span></header><p>' + escapeHTML(entry.description) + '</p><small>规则书第' + escapeHTML(entry.page) + '页</small></div></article>'
+ ).join("");
+ const event = item.eventCardSystem || {};
+ const eventTypes = (event.effectTypes || []).map(type => '<span>' + escapeHTML(type) + '</span>').join("");
+ const order = (item.newMoonCallOrder || []).map((step,index) =>
+  '<li><em>' + String(index+1).padStart(2,"0") + '</em><span>' + escapeHTML(step) + '</span></li>'
+ ).join("");
+ const bonus = (item.bonusCharacters || []).map((entry) => {
+  const role = roles.find(r=>r.id===entry.roleId);
+  return '<div class="edition-bonus-role"><strong>' + escapeHTML(role?.name || entry.name) +
+   '<small>' + escapeHTML(entry.kind) + '</small></strong><p>' + escapeHTML(entry.dependency) +
+   '</p><div>' + (entry.sourceIds || []).map(sourceLink).join("") + '</div></div>';
+ }).join("");
+ const countClaims = (item.variantCountClaims || []).map((claim) =>
+  '<div class="edition-count-claim"><strong>' + escapeHTML(claim.value) + '</strong><p>' +
+  escapeHTML(claim.note) + '</p><div>' + (claim.sourceIds || []).map(sourceLink).join("") + '</div></div>'
+ ).join("");
+ const cautions = (item.cautions || []).map(note => '<li>' + escapeHTML(note) + '</li>').join("");
+ return '<article class="edition-comparison-card">' +
+  '<div class="edition-comparison-intro"><div><span>COMPARISON / ' + escapeHTML(item.id) +
+  '</span><h3>' + escapeHTML(item.title) + '</h3><p>' + escapeHTML(item.summary) + '</p></div>' +
+  '<div class="edition-comparison-versions"><div><small>BASE / 2001</small><strong>' +
+  escapeHTML(base?.name || "基础版") + '</strong></div><b>VS</b><div><small>EXPANSION / 2006</small><strong>' +
+  escapeHTML(expansion?.name || "新月") + '</strong></div></div></div>' +
+  '<div class="edition-comparison-stats">' + statHtml + '</div>' +
+  '<section class="edition-comparison-block"><header><h4>核心差异</h4><span>WHAT CHANGED</span></header>' +
+  '<div class="edition-comparison-difference-list">' + differences + '</div></section>' +
+  '<section class="edition-comparison-block"><header><h4>新月新增的五种角色</h4><span>FIVE NEW CHARACTERS</span></header>' +
+  '<div class="edition-comparison-role-grid">' + newRoles + '</div></section>' +
+  '<section class="edition-comparison-block"><header><h4>九种玩法变体</h4><span>NINE OPTIONAL VARIANTS</span></header>' +
+  '<div class="edition-variant-grid">' + variants + '</div></section>' +
+  '<section class="edition-comparison-block"><header><h4>36张事件卡如何运行</h4><span>EVENT CARD SYSTEM</span></header>' +
+  '<div class="edition-event-system"><div><strong>触发时机</strong><p>' + escapeHTML(event.startTiming) +
+  '</p></div><div><strong>宣读者</strong><p>' + escapeHTML(event.reader) + '</p></div>' +
+  '<div><strong>效果类别</strong><div class="edition-event-types">' + eventTypes + '</div></div>' +
+  '<div><strong>新手节奏建议</strong><p>' + escapeHTML(event.beginnerPacing) + '</p></div>' +
+  '<div><strong>主持人控制</strong><p>' + escapeHTML(event.moderatorControl) + '</p></div>' +
+  '<div><strong>灵媒事件卡</strong><p>' + escapeHTML(event.spiritualism) + '</p></div>' +
+  '<div class="edition-event-sources">' + (event.sourceIds || []).map(sourceLink).join("") + '</div></div></section>' +
+  '<section class="edition-comparison-block"><header><h4>新月规则书的夜间唤醒顺序</h4><span>NEW MOON CALL ORDER</span></header>' +
+  '<ol class="edition-call-order">' + order + '</ol></section>' +
+  '<section class="edition-comparison-block"><header><h4>依赖新月事件卡的后续奖励角色</h4><span>BONUS CHARACTERS</span></header>' +
+  '<div class="edition-bonus-grid">' + bonus + '</div></section>' +
+  '<section class="edition-comparison-block"><header><h4>来源口径与待核验事项</h4><span>SOURCE DIFFERENCES</span></header>' +
+  '<div class="edition-count-claims">' + countClaims + '</div><ul class="edition-comparison-cautions">' + cautions + '</ul></section>' +
+  '<div class="edition-comparison-footer">' + (item.sourceIds || []).map(sourceLink).join("") + '</div>' +
+ '</article>';
+}
+function renderComparisons() {
+ const root = $("#edition-comparison-list");
+ if (!root) return;
+ root.innerHTML = comparisons.length ? comparisons.map(renderComparison).join("") :
+  '<div class="edition-empty">规则差异档案尚未建立。</div>';
+}
 function renderClaims(item) {
  return (item.claims || []).map((claim) =>
   '<div class="edition-claim"><div><small>' + escapeHTML(claim.label) + '</small><strong>' + escapeHTML(claim.value) + '</strong></div>' +
@@ -141,14 +228,17 @@ function render() {
 }
 async function init() {
  try {
-  const [editionResponse,roleResponse,sourceResponse] = await Promise.all([
-   fetch("data/editions.json"),fetch("data/roles.json"),fetch("data/sources.json")
+  const [editionResponse,roleResponse,sourceResponse,comparisonResponse] = await Promise.all([
+   fetch("data/editions.json"),fetch("data/roles.json"),fetch("data/sources.json"),fetch("data/edition-comparisons.json")
   ]);
-  if (![editionResponse,roleResponse,sourceResponse].every((response)=>response.ok)) throw new Error("版本档案加载失败");
+  if (![editionResponse,roleResponse,sourceResponse,comparisonResponse].every((response)=>response.ok)) throw new Error("版本档案加载失败");
   const data = await editionResponse.json();
   editions = data.editions || [];
   roles = await roleResponse.json();
   sources = await sourceResponse.json();
+  const comparisonData = await comparisonResponse.json();
+  comparisons = comparisonData.comparisons || [];
+  renderComparisons();
   $("#stat-editions").textContent = editions.length;
   $("#stat-expansions").textContent = editions.filter(x=>x.category==="expansion").length;
   $("#stat-compilations").textContent = editions.filter(x=>x.category==="compilation").length;

@@ -389,3 +389,14 @@
 .detail-image-preview-link strong{display:block;color:#5f523a;font:600 11px var(--sans)}
 .detail-image-preview-link small{display:block;margin-top:4px;color:#9b927f;font:9px/1.5 var(--sans)}
 .detail-image-preview-link p{margin:5px 0 0;color:#7f7a6d;font:10px/1.65 var(--sans)}
+
+/* M1.21.2-A — official rulebook verification on role detail pages */
+.rulebook-verification-panel{margin:18px 0 22px;padding:14px 16px;border:1px solid #d8d2c4;background:#f8f6ef}
+.rulebook-verification-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.rulebook-verification-top strong{font:600 12px var(--serif);color:var(--green)}
+.rulebook-verification-top span{font:9px var(--mono);letter-spacing:.08em;color:#99896b}
+.rulebook-verification-panel>p{margin:8px 0;color:#6e7368;font:11px/1.8 var(--sans)}
+.rulebook-verification-meta{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.rulebook-verification-meta span{font:9px var(--mono);color:#9a907e}
+.rulebook-verification-meta a{font:10px var(--sans);color:#8b7045;border-bottom:1px solid #c8b48c;padding-bottom:2px}
+@media(max-width:760px){.rulebook-verification-panel{padding:12px}.rulebook-verification-top{align-items:start;flex-direction:column;gap:4px}}

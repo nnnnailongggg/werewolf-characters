@@ -3043,15 +3043,16 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "村民",
     "kind": "角色",
-    "summary": "受到伤害后可能延迟到下一阶段死亡。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "被狼刀或毒药命中后，当日不立即出局，次日倒牌；其他伤害类型待核验。",
+    "status": "社区资料已整理；其他伤害结算待核验",
     "sourceIds": [
+      "langrensha-roles-2021",
       "bilibili-roles",
       "werewolf-community"
     ],
     "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "notes": "2021年社区汇编仅记载“吃刀吃毒，当天不死，第二天倒牌”；未说明投票、猎枪等伤害类型，不扩展适用范围。",
+    "confidence": "中低"
   },
   {
     "id": "role118-118",
@@ -3064,15 +3065,18 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "村民",
     "kind": "角色",
-    "summary": "夜间查验前一日出局者的阵营。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "每晚获知前一日被投票出局者是否为狼人。",
+    "status": "社区资料已整理；与相近信息角色保持区分",
     "sourceIds": [
+      "langrensha-roles-2021",
       "bilibili-roles",
       "werewolf-community"
     ],
-    "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "related": [
+      "role169-169"
+    ],
+    "notes": "此处只指夜间获知前一日被投票出局者是否为狼人；与守墓人等相近角色分开建档，不因功能相似自动合并。",
+    "confidence": "中低"
   },
   {
     "id": "role119-119",
@@ -3085,15 +3089,19 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "第三方",
     "kind": "角色",
-    "summary": "对狼人袭击有特殊免疫，但可能被查验击杀。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "免疫狼人夜间袭击；被查验会死亡，且查验反馈为好人。",
+    "status": "社区资料已整理；其他伤害抗性待核验",
     "sourceIds": [
+      "langrensha-roles-2021",
       "bilibili-roles",
       "werewolf-community"
     ],
-    "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "related": [
+      "role99-99",
+      "role224-224"
+    ],
+    "notes": "2021年社区汇编记载狼刀免疫、查验死亡、查验反馈好人及好人/狼人达成胜利时存活则独赢；未说明毒药、猎枪等其他伤害。与九尾妖狐role99、网易咒狐role224分开。",
+    "confidence": "中低"
   },
   {
     "id": "role120-120",
@@ -3104,17 +3112,20 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "第三方",
+    "faction": "可变",
     "kind": "角色",
-    "summary": "选择一名玩家并以其胜利条件为目标。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "首夜选择一名暗恋对象，胜利条件通常随对象变化；特定情侣板型另有链条结算。",
+    "status": "网易手游版本资料已整理；特殊板型结算按版本区分",
     "sourceIds": [
+      "baidu-netease-secret-admirer",
       "bilibili-roles",
       "werewolf-community"
     ],
-    "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "related": [
+      "role94-94"
+    ],
+    "notes": "依据网易代理《狼人杀》手游暗恋者条目；首夜选对象、胜利条件随对象，底牌/人数计数按该版本规则另有口径。与混血儿role94机制相近但不合并；丘比特链结算只适用于指定板型。",
+    "confidence": "中低"
   },
   {
     "id": "role121-121",
@@ -3148,15 +3159,19 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "单独查验玩家具体身份，狼队出局后可能获得刀权。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "不与狼队相认，每晚查验具体身份；其他狼人全部出局后获得狼刀。",
+    "status": "凹呜狼人杀/GodLie社区版本已整理；平台差异待核验",
     "sourceIds": [
+      "wikiversity-stone-gargoyle",
+      "youmindao-stone-gargoyle",
       "bilibili-roles",
       "werewolf-community"
     ],
-    "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "related": [
+      "role197-197"
+    ],
+    "notes": "依据凹呜狼人杀/GodLie社区条目：不与狼队相认，查具体身份，狼队其余成员出局后获得狼刀；不可自爆但可自刀。与网易手游石像鬼role197建立关联但不合并。",
+    "confidence": "中"
   },
   {
     "id": "role123-123",
@@ -3169,15 +3184,18 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "在特定条件下获得隐身或额外击杀能力。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "民间“by未知”版本：狼队减员后可隐身；残局满足条件后可每晚常规袭击两人。",
+    "status": "民间规则线索已整理；创作者及细则待核验",
     "sourceIds": [
+      "mistytown-witch-variant",
       "bilibili-roles",
       "werewolf-community"
     ],
-    "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "related": [
+      "role142-142"
+    ],
+    "notes": "此条采用雾雨小镇论坛标注“魔女（by未知）”的民间版本；不是炼金魔女role142，也不是出版方官方规则。",
+    "confidence": "低"
   },
   {
     "id": "role124-124",
@@ -3232,15 +3250,18 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "封锁目标并改变其他技能对其结算的对象。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "每晚先于狼队行动封锁一名玩家，使当晚好人阵营对其发动的查验、毒药、守护改为作用于施法者；全局限一次。",
+    "status": "官方上线公告与社区资料已交叉核对；完整规则书待核验",
     "sourceIds": [
+      "langrensha-official-time-eating-wolf-consort",
       "bilibili-roles",
       "werewolf-community"
     ],
-    "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "related": [
+      "role190-190"
+    ],
+    "notes": "2020-11-05《狼人杀官方》公告介绍“永序之轮”角色；一次性封锁好人查验、毒药、守护对目标的作用转向施法者。官方新闻公告不是完整规则书；与网易手游role190同名记录建立关联但不合并。",
+    "confidence": "中"
   },
   {
     "id": "role127-127",

@@ -958,5 +958,48 @@
     "name": "233乐园：九尾妖狐尾巴机制与技能说明",
     "url": "https://www.233leyuan.com/post-detail/1961468585311720420",
     "type": "社区转载与玩法说明"
+  },
+  {
+    "id": "baidu-netease-secret-admirer",
+    "name": "百度百科：暗恋者（网易代理《狼人杀》手游角色）",
+    "url": "https://bkso.baidu.com/item/%E6%9A%97%E6%81%8B%E8%80%85/53757108?fromModule=lemma_inlink",
+    "type": "第三方百科／平台角色资料",
+    "note": "条目明确标注暗恋者为网易代理手机游戏《狼人杀》中的角色，记录首夜选择暗恋对象、胜利条件随对象、双方互不知情及特定板型下的阵营链结算。属于第三方百科整理，不是出版方规则书。",
+    "authorityLevel": "third-party-encyclopedia"
+  },
+  {
+    "id": "wikiversity-stone-gargoyle",
+    "name": "维基学院：狼人杀角色·石像鬼",
+    "url": "https://zh.wikiversity.org/zh-hans/%E7%8B%BC%E4%BA%BA%E6%AE%BA/%E9%81%8A%E6%88%B2%E8%A7%92%E8%89%B2/%E7%9F%B3%E5%83%8F%E9%AC%BC",
+    "type": "社区百科",
+    "note": "维基学院角色页记录凹呜狼人杀、GodLie板型中的石像鬼：不与狼队相认，每晚查验具体身份，其他狼队友出局后获得狼刀；不能自爆但可以自刀。页面文字采用知识共享署名-相同方式共享许可协议，使用时需署名并遵守相同方式共享要求。",
+    "authorityLevel": "community-wiki"
+  },
+  {
+    "id": "youmindao-stone-gargoyle",
+    "name": "游民岛：狼人杀石像鬼技能说明",
+    "url": "https://www.youmindao.com/langrensha/322.html",
+    "type": "第三方游戏攻略",
+    "note": "2022-09-28发布的石像鬼技能说明，补充上半夜查验、其他狼人存活时不参与狼队行动、其他狼人出局后获得刀权等结算细节。属于第三方攻略，不是官方规则书。",
+    "authorityLevel": "third-party-guide",
+    "publishedAt": "2022-09-28"
+  },
+  {
+    "id": "mistytown-witch-variant",
+    "name": "雾雨小镇：狼人杀魔女会规则（魔女 by 未知）",
+    "url": "https://www.mistytown.cn/forum.php?mod=viewthread&page=2&tid=12167",
+    "type": "社区论坛规则帖",
+    "note": "2025-07-27的社区规则汇总将该角色明确标注为“魔女（by未知）”，记录狼队减员后隐身、狼队其他成员全部死亡且满足非自爆死亡条件后狂暴双刀。创作者来源未知，属于民间规则线索，不是出版方规则。",
+    "authorityLevel": "community-user-post",
+    "publishedAt": "2025-07-27"
+  },
+  {
+    "id": "langrensha-official-time-eating-wolf-consort",
+    "name": "《狼人杀官方》：三周年活动首曝／蚀时狼妃技能公告",
+    "url": "https://langrensha.com/news/official/20201105/26904_914043.html",
+    "type": "官方游戏公告（技能介绍）",
+    "note": "《狼人杀官方》2020-11-05公告介绍12人“永序之轮”及蚀时狼妃：每晚率先行动，封锁一名玩家，当晚好人阵营对其使用的查验、毒药、守护技能均视为对施法者使用，每局仅生效一次。该页面是官方新闻公告而非完整规则书，因此不计入官方规则书核验数量。",
+    "authorityLevel": "publisher-announcement",
+    "publishedAt": "2020-11-05"
   }
 ]

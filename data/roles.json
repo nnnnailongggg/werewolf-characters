@@ -446,12 +446,13 @@
     "sourceIds": [
       "jeuxavolonte-village-rulebook",
       "asmodee-fr-village",
-      "asmodee-village"
+      "asmodee-village",
+      "asmodee-characters-rulebook-en"
     ],
     "related": [
       "role42-42"
     ],
-    "notes": "白狼与国内狼人杀“白狼王”不是同一身份。2009版规则书列有白狼角色牌；Asmodee法国现行商品页仅列乌鸦和纵火狂两张新增特殊角色，白狼可能涉及旧版或大盒套装差异。 2009版《村庄》规则书将其列为村庄角色；2021版官方《Characters》规则书也收录白狼角色，属于跨盒装再收录，不应重复计为新角色。",
+    "notes": "白狼与国内狼人杀“白狼王”不是同一身份。2009版规则书列有白狼角色牌；Asmodee法国现行商品页仅列乌鸦和纵火狂两张新增特殊角色，白狼可能涉及旧版或大盒套装差异。 2009版《村庄》规则书将其列为村庄角色；2021版官方《Characters》规则书也收录白狼角色，属于跨盒装再收录，不应重复计为新角色。 《Personnages》官方规则书第19页也再次收录白狼；本项目按首次归属保留《村庄》2009，不重复计作该扩展首次新增角色。",
     "confidence": "高",
     "millerLineage": {
       "firstAppearanceEditionId": "miller-village-2009"
@@ -653,7 +654,8 @@
     "id": "role25-25",
     "name": "高级村民／村民中的村民",
     "aliases": [
-      "Trusted Villager"
+      "Trusted Villager",
+      "Villageois-Villageoise"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "特殊身份扩展/角色扩展",
@@ -682,7 +684,8 @@
     "name": "两姐妹",
     "aliases": [
       "Two Sisters",
-      "Les Deux Sœurs"
+      "Les Deux Sœurs",
+      "Deux Sœurs"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "特殊身份扩展/角色扩展",
@@ -710,7 +713,8 @@
     "id": "role27-27",
     "name": "三兄弟",
     "aliases": [
-      "Three Brothers"
+      "Three Brothers",
+      "Trois Frères"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "特殊身份扩展/角色扩展",
@@ -739,7 +743,8 @@
     "name": "天使",
     "aliases": [
       "Angel",
-      "L'Ange"
+      "L'Ange",
+      "Ange"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "特殊身份扩展/角色扩展",
@@ -767,7 +772,8 @@
     "id": "role29-29",
     "name": "口吃法官／游荡法官",
     "aliases": [
-      "Stuttering Judge / Wandering Judge"
+      "Stuttering Judge / Wandering Judge",
+      "Juge Bègue"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "特殊身份扩展/角色扩展",
@@ -882,7 +888,8 @@
     "id": "role33-33",
     "name": "演员／变脸者",
     "aliases": [
-      "Actor"
+      "Actor",
+      "Comédien"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "特殊身份扩展/角色扩展",
@@ -910,7 +917,8 @@
     "id": "role34-34",
     "name": "忠诚的仆人／女仆",
     "aliases": [
-      "Devoted Servant"
+      "Devoted Servant",
+      "Servante Dévouée"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "特殊身份扩展/角色扩展",
@@ -938,7 +946,9 @@
     "id": "role35-35",
     "name": "心怀偏见的阴谋家",
     "aliases": [
-      "Prejudiced Manipulator"
+      "Prejudiced Manipulator",
+      "Abominable Sectaire",
+      "L'Abominable Sectaire"
     ],
     "sourceGroup": "米勒山谷狼人",
     "sourcePack": "特殊身份扩展/角色扩展",

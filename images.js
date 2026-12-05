@@ -144,6 +144,7 @@ function sourceCardMarkup(source, index) {
     '<div class="image-source-actions">' +
       (pageUrl ? '<a href="' + escapeHTML(pageUrl) + '" target="_blank" rel="noopener noreferrer">打开来源页面 ↗</a>' : '') +
       (imageUrl ? '<a href="' + escapeHTML(imageUrl) + '" target="_blank" rel="noopener noreferrer">站外查看图片 ↗</a>' : '') +
+      (safeUrl(source.licenseUrl) ? '<a href="' + escapeHTML(source.licenseUrl) + '" target="_blank" rel="noopener noreferrer">查看平台许可说明 ↗</a>' : '') +
     '</div>' +
     roleLinksMarkup(source) +
     '</article>';

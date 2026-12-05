@@ -3804,17 +3804,17 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
-    "faction": "村民",
+    "faction": "神职",
     "kind": "角色",
-    "summary": "可设置幻象目标并形成伤害转移。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "夜间指定一名玩家成为幻象；若幻术师当夜被狼人击杀或女巫毒杀，由幻象代替死亡。发动后下一夜冷却。",
+    "status": "玩家整理记录了幻象替死版本；非官方规则书核验",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中低"
   },
   {
     "id": "role153-153",
@@ -3827,15 +3827,15 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "学习好人角色能力并在后续回合使用。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "首夜学习一名好人角色能力，后续按预言家、女巫、猎人、守卫或平民获得不同效果。",
+    "status": "玩家整理记录了五种学习分支；非官方规则书核验",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
-    "confidence": "待核验"
+    "confidence": "中低"
   },
   {
     "id": "role154-154",
@@ -3848,16 +3848,18 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "可改变目标在某些机制中的可见身份或状态。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "假面舞会版型中不与普通狼人互认，查看舞池并授予面具，改变目标在当夜舞池结算中的阵营。",
+    "status": "京城大师赛假面舞会多个版本均有资料；查看舞池限制存在来源差异",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "jingcheng-guide"
+      "jingcheng-guide",
+      "jcms-masked-dance-official-video",
+      "jcms-masked-dance-rework-bilibili"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role155-155",
@@ -3870,16 +3872,18 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "拥有特殊伪装或技能干扰能力，细则待核验。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "诡术之境版型中夜间交换两名玩家号码，置换次日放逐出局结果。",
+    "status": "诡术之境社区版型有多个来源记录；仅适用于对应版本",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "jingcheng-guide"
+      "jingcheng-guide",
+      "melbourne-masters-role-catalog",
+      "douyin-trickster-board-rules"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role156-156",
@@ -3890,41 +3894,47 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
     "version": "平台/民间原创与后续扩展",
-    "faction": "特殊",
+    "faction": "变化阵营",
     "kind": "角色",
-    "summary": "与技能获取或身份交换机制有关。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "京城大师赛版本首夜查看三张底牌，底牌含狼则归狼人阵营，不含狼则归好人阵营；每夜选择一张底牌使用其技能。",
+    "status": "存在底牌切换、固定狼阵营工具包、技能偷取等同名异版，已分开记录",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
       "jingcheng-guide",
-      "jingcheng-bilibili-20261127"
+      "jingcheng-bilibili-20261127",
+      "jcms-treasure-master-creator-faq",
+      "melbourne-masters-role-catalog",
+      "langrensha-net-treasure-skill-variant"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role157-157",
     "name": "狼术师",
     "aliases": [
-      "Wolf Sorcerer"
+      "Wolf Sorcerer",
+      "狼术士（赛事资料异写）"
     ],
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
     "version": "平台/民间原创与后续扩展",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "通过特殊法术干扰玩家能力。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "魔幻赏金版本在狼队共同击杀后单独交换两名玩家号码，每个号码每局限交换一次；另有魔幻对决换座版本。",
+    "status": "官方赛事资料与独立社区版型分别记载两个换位版本",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "jingcheng-guide"
+      "jingcheng-guide",
+      "jcms-wolf-sorcerer-magic-bounty",
+      "melbourne-masters-role-catalog"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
-    "confidence": "待核验"
+    "confidence": "中高"
   },
   {
     "id": "role158-158",
@@ -3937,16 +3947,17 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "特殊夜间能力，具体版本待核验。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "黑白使者社区版型中每晚庇护一名狼人，使其免受夜间伤害并反杀特定技能使用者。",
+    "status": "京城身份目录确认收录；详细技能来自Melbourne Masters独立版型",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "jingcheng-guide"
+      "jingcheng-guide",
+      "melbourne-masters-role-catalog"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role159-159",
@@ -3957,18 +3968,19 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
     "version": "平台/民间原创与后续扩展",
-    "faction": "狼人/特殊",
+    "faction": "狼人",
     "kind": "角色",
-    "summary": "与囚禁、封锁或限制行动有关。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "孤注一掷社区版本中次夜起选择两人交易或背叛，按双方选择结算免伤、技能目标或淘汰。",
+    "status": "京城身份目录确认收录；详细交易规则目前来自Melbourne Masters独立版型",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "jingcheng-guide"
+      "jingcheng-guide",
+      "melbourne-masters-role-catalog"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role160-160",
@@ -3979,18 +3991,19 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
     "version": "平台/民间原创与后续扩展",
-    "faction": "村民",
+    "faction": "神职",
     "kind": "角色",
-    "summary": "特殊夜间行动身份，技能待核验。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "白夜使者可在两个夜晚后、放逐投票前发动一次回溯，使全体玩家重新执行前一夜流程。",
+    "status": "赛事身份指南与独立社区图鉴支持回溯核心规则；消耗恢复细节待核验",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "jingcheng-guide"
+      "jingcheng-guide",
+      "melbourne-masters-role-catalog"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
-    "confidence": "待核验"
+    "confidence": "中"
   },
   {
     "id": "role161-161",
@@ -4001,18 +4014,21 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
     "version": "平台/民间原创与后续扩展",
-    "faction": "特殊",
+    "faction": "神职",
     "kind": "角色",
-    "summary": "以隐藏身份或面具机制影响查验/行动。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "盗宝大师版型中夜间被刀、毒或摄梦时延迟至次日个人发言结束后死亡；盗宝蒙面狼最后一狼时有特殊抗推与额外狼刀效果。",
+    "status": "京城大师赛官方微博与主持人澄清支持该版型技能",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "jingcheng-guide"
+      "jingcheng-guide",
+      "jcms-masked-man-official",
+      "jcms-masked-man-rules-clarification",
+      "melbourne-masters-role-catalog"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
-    "confidence": "待核验"
+    "confidence": "中高"
   },
   {
     "id": "role162-162",
@@ -4023,10 +4039,10 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
     "version": "平台/民间原创与后续扩展",
-    "faction": "村民",
+    "faction": "神职",
     "kind": "角色",
-    "summary": "特殊信息型身份，技能待核验。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "身份指南确认白泽属于神职；青丘夜影社区版本记载其每夜清除一人标记，出局时可传承身份效果。",
+    "status": "仅青丘夜影社区版型提供详细技能，是否为赛事通用规则待核验",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
@@ -4034,7 +4050,7 @@
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
-    "confidence": "待核验"
+    "confidence": "中低"
   },
   {
     "id": "role163-163",
@@ -4045,18 +4061,20 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
     "version": "平台/民间原创与后续扩展",
-    "faction": "村民",
+    "faction": "神职",
     "kind": "角色",
-    "summary": "通过舞蹈或组合行动影响玩家状态。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "次夜起选择三人共舞，混合阵营时少数方出局；若舞者自己入舞，三人当夜免疫狼刀。",
+    "status": "赛事官方视频与社区身份图鉴支持核心技能；毒药免疫存在来源差异",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "jingcheng-guide"
+      "jingcheng-guide",
+      "jcms-masked-dance-official-video",
+      "melbourne-masters-role-catalog"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
-    "confidence": "待核验"
+    "confidence": "中高"
   },
   {
     "id": "role164-164",

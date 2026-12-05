@@ -335,7 +335,7 @@ function renderSpecialRoleImageReference(reference, roles, sources) {
     const meta = [
       item.referenceType || "资料线索",
       Number.isInteger(Number(item.page)) ? "PDF第" + Number(item.page) + "页" : "",
-      imageRightsLabel(source)
+      rightsInfo(source).label
     ].filter(Boolean).join(" · ");
     return '<article class="special-role-reference-item">' +
       '<div class="special-role-reference-top"><strong>' + escapeHTML(item.label || source.name) + '</strong><small>' + escapeHTML(meta) + '</small></div>' +

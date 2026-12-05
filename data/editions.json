@@ -495,13 +495,15 @@
         },
         {
           "roleId": "role17-17",
-          "relation": "historical-rulebook-entry",
-          "componentType": "historical-role-card",
+          "relation": "first-introduction",
+          "componentType": "role-card",
           "sourceIds": [
-            "jeuxavolonte-village-rulebook"
+            "jeuxavolonte-village-rulebook",
+            "village-white-wolf-rulebook",
+            "1jour1jeu-pact-rulebook-mirror"
           ],
           "originEditionId": "miller-village-2009",
-          "componentNote": "2009版规则书有白狼角色；当前Zygomatic产品组件清单只列两个角色贴纸，未据此确认白狼随当前商品盒装提供。"
+          "componentNote": "2009版《村庄》规则书第8页介绍白狼，并在组件/角色图中列出白狼卡。它是白狼的首次归属；2021年后的当前商品组件清单与2009版历史规则书口径不同，不据此推断所有后续盒装均含白狼。"
         },
         {
           "roleId": "role18-18",
@@ -667,6 +669,15 @@
             "asmodee-fr-village"
           ],
           "note": "Asmodee France当前产品页口径，与Zygomatic页面分列，不强行统一"
+        },
+        {
+          "label": "2009版规则书角色卡",
+          "count": 29,
+          "unit": "张",
+          "sourceIds": [
+            "jeuxavolonte-village-rulebook"
+          ],
+          "note": "2009版历史规则书组件表，含白狼1张；与当前新版商品组件清单分开记录。"
         }
       ]
     },
@@ -794,11 +805,12 @@
           "componentType": "role-card",
           "sourceIds": [
             "asmodee-characters-rulebook-en",
-            "zygomatic-personnages-official"
+            "zygomatic-personnages-official",
+            "1jour1jeu-characters-rulebook-mirror"
           ],
           "originEditionId": "miller-village-2009",
-          "rulebookPage": 7,
-          "componentNote": "白狼先见于2009版《村庄》规则书，后在官方Characters规则书中再次收录。"
+          "rulebookPage": 19,
+          "componentNote": "白狼首次归属《村庄》2009；2012版《Personnages》规则书第3页24卡目录可见白狼卡图，第19页再次介绍，确认为跨盒装再收录，不重复计为首次新增。"
         },
         {
           "roleId": "role25-25",
@@ -984,12 +996,15 @@
           "componentType": "bonus-public-position-card",
           "sourceIds": [
             "asmodee-characters-rulebook-en",
-            "asmodee-fr-personnages"
+            "asmodee-fr-personnages",
+            "1jour1jeu-characters-rulebook-mirror",
+            "1jour1jeu-pact-rulebook-mirror",
+            "papj-newmoon-rulebook-mirror"
           ],
           "originEditionId": "miller-personnages-2012",
           "mechanicOriginEditionId": "miller-new-moon-2006",
           "rulebookPage": 26,
-          "componentNote": "公告员是公开职位，不是秘密身份；需要《新月》事件卡系统。"
+          "componentNote": "《Personnages》附带的《新月》奖励公开职位卡；规则书第26页展示徽章图。它是公开附加职位，不是秘密身份。"
         }
       ],
       "distinctRoleCount": 18,
@@ -1381,9 +1396,12 @@
           "componentType": "role-card",
           "sourceIds": [
             "asmodee-fr-pact",
-            "asmodee-pact-rulebook"
+            "asmodee-pact-rulebook",
+            "1jour1jeu-pact-rulebook-mirror"
           ],
-          "originEditionId": "miller-village-2009"
+          "originEditionId": "miller-village-2009",
+          "rulebookPage": 15,
+          "componentNote": "《The Pact》合集继续收录白狼；第8页展示原版插图，第15页给出角色规则。首次归属仍为2009版《村庄》。"
         },
         {
           "roleId": "role25-25",
@@ -1552,10 +1570,13 @@
           "componentType": "public-position-card",
           "sourceIds": [
             "asmodee-fr-pact",
-            "asmodee-pact-rulebook"
+            "asmodee-pact-rulebook",
+            "1jour1jeu-pact-rulebook-mirror"
           ],
           "originEditionId": "miller-personnages-2012",
-          "mechanicOriginEditionId": "miller-new-moon-2006"
+          "mechanicOriginEditionId": "miller-new-moon-2006",
+          "rulebookPage": 23,
+          "componentNote": "《The Pact》继续收录Town Crier奖励职位卡；规则书第23页展示其盾形徽章。职位机制依赖《新月》事件卡，不是秘密身份。"
         }
       ],
       "publicRoleAppearances": [

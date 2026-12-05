@@ -42,16 +42,26 @@ function imageMarkup(role) {
   const art = detail.cardImage;
   const hasReferences = (detail.imageSourceIds || []).length > 0 || Boolean(detail.communityImagePage);
   if (!art || !art.src) {
-    return '<div class="card-art missing" aria-label="' + escapeHTML(hasReferences ? '已找到非官方原版卡图来源线索' : '原版卡图尚未收录') + '">' +
-      '<span>原版卡图</span><small>' + (hasReferences ? '已找到非官方图源<br>点击详情查看' : '尚未收录') + '</small></div>';
+    const label = detail.imageLabel || (hasReferences ? "已找到非官方图源<br>点击详情查看" : "尚未收录");
+    return '<div class="card-art missing" aria-label="' + escapeHTML(label.replace(/<br>/g, " ")) + '">' +
+      '<span>原版卡图</span><small>' + label + '</small></div>';
   }
-  if (!["licensed", "permission-granted", "user-provided-authorized"].includes(art.rightsStatus)) {
-    return '<div class="card-art missing" aria-label="原版卡图来源已找到，公开展示授权待确认"><span>原版卡图</span><small>来源已找到<br>授权待确认</small></div>';
+  if (![ "licensed", "permission-granted", "user-provided-authorized" ].includes(art.rightsStatus)) {
+    return '<div class="card-art missing" aria-label="原版卡图来源已找到，站外查看">' +
+      '<span>原版卡图</span><small>原图来源已找到<br>点击详情查看</small></div>';
   }
-  const left = -(Number(art.cropX) || 0) * 100;
-  const top = -(Number(art.cropY) || 0) * 100;
-  return '<div class="card-art" aria-label="' + escapeHTML(role.name) + '原版卡面">' +
-    '<img src="' + escapeHTML(art.src) + '" alt="' + escapeHTML(role.name) + '原版卡面" loading="lazy" referrerpolicy="no-referrer" style="left:' + left + '%;top:' + top + '%"></div>';
+  const rect = art.cropRect;
+  let cropStyle;
+  if (rect && Number(rect.w) > 0 && Number(rect.h) > 0) {
+    cropStyle = 'left:' + (-Number(rect.x || 0) / Number(rect.w) * 100) + '%;top:' +
+      (-Number(rect.y || 0) / Number(rect.h) * 100) + '%;width:' + (100 / Number(rect.w)) +
+      '%;height:' + (100 / Number(rect.h)) + '%';
+  } else {
+    cropStyle = 'left:' + (-(Number(art.cropX) || 0) * 100) + '%;top:' +
+      (-(Number(art.cropY) || 0) * 100) + '%';
+  }
+  return '<div class="card-art" aria-label="' + escapeHTML(role.name) + '原版卡面来源参考">' +
+    '<img src="' + escapeHTML(art.src) + '" alt="' + escapeHTML(role.name) + '原版卡面来源参考" loading="lazy" referrerpolicy="no-referrer" style="' + cropStyle + '"></div>';
 }
 
 function createCard(role, index) {

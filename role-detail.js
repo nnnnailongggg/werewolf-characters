@@ -123,6 +123,19 @@ function imagePreviewPanel(detail, sources) {
     '<div class="detail-image-preview-list">' + items + '</div></section>';
 }
 
+function rulebookVerificationPanel(detail, sources) {
+  const audit = detail.rulebookVerification;
+  if (!audit || audit.status !== "official-verified") return "";
+  const source = sources.find((item) => item.id === audit.sourceId);
+  const pages = (audit.printedPages || []).map((page) => "p." + page).join(", ");
+  return '<section class="rulebook-verification-panel">' +
+    '<div class="rulebook-verification-top"><strong>官方规则书已核验</strong><span>OFFICIAL RULE VERIFIED</span></div>' +
+    '<p>' + escapeHTML(audit.note || "已对照对应版本的官方规则书核验。") + '</p>' +
+    '<div class="rulebook-verification-meta"><span>' + escapeHTML(audit.editionId || "") +
+    (pages ? ' · 印刷页码 ' + escapeHTML(pages) : '') + '</span>' +
+    (source ? '<a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">打开官方规则书 ↗</a>' : '') +
+    '</div></section>';
+}
 function imageView(role, detail, sources) {
   const art = detail.cardImage || null;
   const source = art && art.sourceId ? sources.find((item) => item.id === art.sourceId) : null;
@@ -239,6 +252,7 @@ function render(role, detail, allRoles, sources, editions) {
           '<span class="detail-tag status">' + escapeHTML(role.status || "待核验") + '</span>' +
         '</div>' +
         '<p class="detail-intro">' + escapeHTML(overview) + '</p>' +
+        rulebookVerificationPanel(detail, sources) +
         '<div class="detail-sections">' + fields.join("") + '</div>' +
         '<div class="detail-rule-note"><strong>阅读提示：</strong>角色技能可能因发行版本、赛事板型、平台规则或房规而变化。本档案将来源和版本分开记录；“待核验”表示尚未找到足够可靠的规则依据，不代表角色没有技能。</div>' +
         '<div class="detail-actions"><button class="detail-favorite ' + (favorite ? "saved" : "") + '" id="detail-favorite">' + (favorite ? "★ 已收藏" : "☆ 加入收藏") + '</button><a class="detail-back" href="./#catalog">返回角色列表 ↗</a></div>' +

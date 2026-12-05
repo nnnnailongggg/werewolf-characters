@@ -116,7 +116,10 @@
     "name": "Asmodee 官方《The Pact》规则书（法文）",
     "type": "官方原始规则书",
     "url": "https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2023/07/WerewolvesThePact_FR_Rules.pdf",
-    "note": "用于核对米勒山谷狼人基础版、新月、村庄、特殊身份扩展中的正式规则、角色技能和夜间行动顺序。"
+    "note": "Asmodee官方法文《Le Pacte》规则书PDF。第8页展示白狼角色插图；第15页为白狼单独角色规则；第18页展示《村庄》纵火狂卡与火焰标记；第19页展示《村庄》乌鸦卡与乌鸦标记。该合集的角色图像用于跨版本核对，不改变角色首次归属。",
+    "rightsStatus": "official-publisher-pdf-embed",
+    "displayPolicy": "external-pdf-embed-and-link",
+    "verifiedPages": "8,15,18-19"
   },
   {
     "id": "playin-base-cards",
@@ -423,9 +426,11 @@
     "name": "Asmodee 官方《Characters》扩展英文规则书（2021）",
     "type": "官方原始规则书 PDF",
     "url": "https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2023/07/WerewolvesCharacters_EN_Rules.pdf",
-    "note": "官方规则书包含16个主角色的完整规则，并在后段列出《新月》奖励角色 Gypsy 与 Town Crier。可核验Trusted Villager、Two Sisters、Three Brothers、Angel、Wandering Judge、Knight with the Rusty Sword、Actor、Devoted Servant、Fox、Bear Tamer、Prejudiced Manipulator、Wild Child、Wolf-Hound、White Werewolf、Big Bad Wolf、Cursed Wolf-Father；并确认White Werewolf在该规则书版本中也有收录。",
-    "verifiedPages": "6-7,25-26",
-    "verifiedAt": "2026-12-05"
+    "note": "Asmodee官方2021英文规则书PDF。角色插图页码已逐项核对：Trusted Villager p.4、Two Sisters p.5、Three Brothers p.6、Angel p.7、Wandering Judge p.8、Knight with the Rusty Sword p.9、Actor p.10、Devoted Servant p.11、Fox p.13、Bear Tamer p.14、Prejudiced Manipulator p.15、Wild Child p.16、Wolf-Hound p.18、White Werewolf与Big Bad Wolf p.19、Cursed Wolf-Father p.20；《新月》奖励角色Gypsy p.25、Town Crier p.26。",
+    "verifiedPages": "4-20,25-26",
+    "verifiedAt": "2026-12-05",
+    "rightsStatus": "official-publisher-pdf-embed",
+    "displayPolicy": "external-pdf-embed-and-link"
   },
   {
     "id": "asmodee-fr-newmoon",
@@ -516,8 +521,11 @@
     "name": "Zygomatic 官方：《Personnages》产品与组件页",
     "type": "官方出版方产品页",
     "url": "https://www.zygomatic-games.com/fr/game/les-loups-garous-de-thiercelieux-personnages/",
-    "note": "官方当前产品页列出24张角色牌和1本规则书；角色归属仍以对应规则书及奖励卡说明区分。",
-    "verifiedAt": "2026-12-05"
+    "note": "Zygomatic当前官方产品页列出24张角色牌和1本规则书；官方商品图库另有一张样卡合照，展示多张《Personnages》角色卡的原版外观。该图是多卡样例照片，不是完整角色清单或逐张独立扫描；本站仅提供出版方原图链接，不复制或托管。",
+    "verifiedAt": "2026-12-05",
+    "imageUrl": "https://cdn.svc.asmodee.net/production-zygomatic/uploads/image-converter/2025/03/Werewolves-of-Millers-Hollow-Characters-Gallery-1.webp",
+    "rightsStatus": "official-source-link-only",
+    "displayPolicy": "source-link-only"
   },
   {
     "id": "zygomatic-base-rulebook",

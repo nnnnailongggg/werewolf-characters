@@ -27,7 +27,7 @@ function skillText(role,detail={},media={}){
  return [mechanism,...extra].join("\n");
 }
 function chooseImage(images){
- const accepted=images.filter(x=>x&&typeof x.url==="string"&&((x.storage==="local"&&x.url.startsWith("assets/cards/"))||(x.storage==="external"&&(/^(https:\/\/123616\.top\/assets\/card-[a-z0-9-]+\.(?:png|webp)|https:\/\/zf-you\.github\.io\/werewolf-guide\/images\/identities\/[a-z0-9-]+\.png|https:\/\/5b0988e595225\.cdn\.sohucs\.com\/q_70%2Cc_zoom%2Cw_640\/images\/20190517\/[a-f0-9]{32}\.jpeg)$/.test(x.url)))));
+ const accepted=images.filter(x=>x&&typeof x.url==="string"&&((x.storage==="local"&&x.url.startsWith("assets/cards/"))||(x.storage==="external"&&/^(https:\/\/zf-you\.github\.io\/werewolf-guide\/images\/identities\/[a-z0-9-]+\.png|https:\/\/5b0988e595225\.cdn\.sohucs\.com\/q_70%2Cc_zoom%2Cw_640\/images\/20190517\/[a-f0-9]{32}\.jpeg|https:\/\/bibliojeu\.net\/images\/les-loups-garous-de-thiercelieux\/les-loups-garous-de-thiercelieux3\.jpg|https:\/\/www\.jeuxdenim\.be\/images\/jeux\/LoupsGarousVillage_large02\.jpg|https:\/\/image\.9game\.cn\/2017\/2\/22\/16048769\.jpg|https:\/\/p7\.itc\.cn\/images01\/20211227\/1a29b5bbe6db4032a770f07dec803bb2\.jpeg|https:\/\/img2-tc\.tapimg\.com\/bbcode\/images\/983101588b717a31eaaaa11ca760547f\.png\/_tap_ugc\.jpg)$/.test(x.url))));
  const priority=x=>x.deck==="miller"||x.kind?.startsWith("米勒")?0:x.deck==="esports-werewolf"?1:2;
  return accepted.sort((a,b)=>priority(a)-priority(b)||Number(a.storage!=="local")-Number(b.storage!=="local"))[0];
 }
@@ -85,6 +85,34 @@ function renderFilters(){
    nav.append(button);
  }
 }
+function renderRoleArt(role,cls,onLoad=()=>{},onError=()=>{}){
+ const art=role.image;
+ const img=element("img",cls);
+ img.alt=role.name+" · "+art.kind;
+ img.loading=cls==="role-image"?"lazy":"eager";img.decoding="async";
+ if(!art.crop){
+   img.addEventListener("load",()=>onLoad(img),{once:true});
+   img.addEventListener("error",()=>{img.remove();onError();},{once:true});
+   img.src=art.url;
+   return img;
+ }
+ const canvas=element("canvas",cls);
+ canvas.setAttribute("role","img");canvas.setAttribute("aria-label",img.alt);
+ const [baseW,baseH,x,y,w,h]=art.crop;
+ canvas.width=w;canvas.height=h;canvas.hidden=true;
+ img.addEventListener("load",()=>{
+   try{
+     const context=canvas.getContext("2d");if(!context)throw Error("Canvas unavailable");
+     const sx=img.naturalWidth/baseW,sy=img.naturalHeight/baseH;
+     if(art.rotate===180){context.translate(w,h);context.rotate(Math.PI);}
+     context.drawImage(img,x*sx,y*sy,w*sx,h*sy,0,0,w,h);
+     canvas.hidden=false;onLoad(canvas);
+   }catch(e){canvas.remove();onError();}
+ },{once:true});
+ img.addEventListener("error",()=>{canvas.remove();onError();},{once:true});
+ img.loading="eager";img.src=art.url;
+ return canvas;
+}
 function card(role){
  const node=element("article","role-card");
  const art=element("div","art-slot");
@@ -94,12 +122,7 @@ function card(role){
  placeholder.append(emblem,element("span","placeholder-label","暂无卡面"));
  art.append(placeholder);
  if(role.image){
-   const img=element("img","role-image");
-   img.alt=role.name+" · "+role.image.kind;
-   img.loading="lazy";img.decoding="async";
-   img.addEventListener("load",()=>{placeholder.hidden=true;img.classList.add("loaded");},{once:true});
-   img.addEventListener("error",()=>{img.remove();},{once:true});
-   art.append(img);img.src=role.image.url;
+   art.append(renderRoleArt(role,"role-image",img=>{placeholder.hidden=true;img.classList.add("loaded");}));
  }
  const heading=element("h3","role-name",role.name);
  const body=element("div","skill-body");
@@ -130,11 +153,7 @@ function showRoleDetails(role){
  header.append(title,close);
  dialog.replaceChildren(header);
  if(role.image){
-   const image=element("img","role-dialog-art");
-   image.alt=role.name+"的卡面";
-   image.addEventListener("error",()=>image.remove(),{once:true});
-   image.src=role.image.url;
-   dialog.append(image);
+   dialog.append(renderRoleArt(role,"role-dialog-art"));
  }
  if(role.image?.source&&role.image.storage==="external"){
    const source=element("a","role-image-source",role.image.kind+" · 查看来源");
@@ -206,7 +225,7 @@ $("clear-search").addEventListener("click",()=>{$("search").value="";state.page=
 $("reset").addEventListener("click",reset);
 async function init(){
  try{
-  const [r,d,m]=await Promise.all([fetch("data/roles.json"),fetch("data/role-details.json"),fetch("data/catalog-display.json?v=13").catch(()=>null)]);
+  const [r,d,m]=await Promise.all([fetch("data/roles.json"),fetch("data/role-details.json"),fetch("data/catalog-display.json?v=14").catch(()=>null)]);
   if(!r.ok||!d.ok)throw new Error("数据读取失败");
   const roles=await r.json(),details=await d.json();const media=m?.ok?await m.json():{};state.catalog=makeCatalog(roles,details,media);
   const id=new URLSearchParams(location.search).get("role");

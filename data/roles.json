@@ -5687,20 +5687,28 @@
     "version": "京城大师赛身份图鉴",
     "faction": "村民阵营",
     "kind": "角色",
-    "summary": "京城大师赛《针锋相杠》版型：第三方指南记载白天翻牌开杠、3分钟辩论及不记名投票；成功/失败结算与警长接任规则已整理，官方规则文本仍待逐项核验。",
-    "status": "第三方技能文字已补充；官方规则视频与多场完整对局入口已定位；官方技能文本及实战结算仍待直接核验",
+    "summary": "京城大师赛《针锋相杠》版型：第三方指南记载白天翻牌开杠、3分钟辩论及不记名投票；成功时目标本轮发言中止并失去投票权，警长目标由杠精接任；失败时杠精失去本轮投票权。官方条款仍待核验。",
+    "status": "第三方技能文字已补充；两条官方规则视频和多赛季实战索引已定位；官方技能文本及实际结算仍待直接核验",
     "sourceIds": [
       "zfyou-jcms-role-card-gallery",
       "jcms-gangjing-official-video",
       "jcms-gangjing-game-clip",
       "douyin-gangjing-unverified-variant",
       "zfyou-jcms-gangjing-rules-text",
-      "jcms-s14-gangjing-game-archive"
+      "jcms-s14-gangjing-game-archive",
+      "jcms-gangjing-s19-game",
+      "jcms-gangjing-official-video-2025-06",
+      "jcms-official-rule-roundup-2025-11",
+      "jcms-gangjing-s17-game",
+      "jcms-gangjing-s16-game",
+      "jcms-gangjing-s14-game-20240627",
+      "jcms-gangjing-s14-debate-cut",
+      "jcms-gangjing-2024-10-17-flip-clip"
     ],
     "related": [
       "role168-168"
     ],
-    "notes": "技能文字目前来自第三方《狼人杀入坑指南》京城大师赛版型身份页，归为community-reported，不是赛事官方规则书。官方《版型规则：针锋相杠》视频入口为2025-11-05发布的https://www.youtube.com/watch?v=Urc5p7TC44A；S19完整对局及S14多场对局章节已定位，可供逐帧核对。官方视频可访问简介未给出技能全文；未直接核对视频画面/裁判完整口播前，不把第三方指南提升为官方确认。Melbourne Masters版role168-168及抖音死后声称没死异版继续独立保存。",
+    "notes": "技能文字目前来自第三方《狼人杀入坑指南》京城大师赛版型身份页，归为community-reported，不是赛事官方规则书。已区分官方频道2025-06-03（7WcsPGkvIHc）和2025-11-05（Urc5p7TC44A）两条同名规则视频；另登记官方微博规则介绍合集及S14/S16/S17/S19多赛季对局入口。Bilibili选集显示的是片段时长，不是技能发动时间戳。未直接核对官方视频画面/完整口播和对局裁判结算前，不把第三方指南提升为官方确认。Melbourne Masters版role168-168及抖音死后声称没死异版继续独立保存。",
     "confidence": "中"
   },
   {

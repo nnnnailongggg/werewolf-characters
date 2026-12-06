@@ -38,49 +38,11 @@ function persistSaved() {
   $("#saved-toggle").setAttribute("aria-pressed", String(savedOnly));
 }
 
-function isOfficialImageSource(source = {}) {
-  const combined = [source.id, source.name, source.type, source.mediaType].filter(Boolean).join(" ").replace(/非官方/g, "");
-  return String(source.rightsStatus || "").startsWith("official-") ||
-    /官方|出版方|规则书|rulebook/i.test(combined);
-}
-
-function hasNonOfficialImageReferences(detail) {
-  const ids = detail.imageSourceIds || [];
-  return ids.some((id) => {
-    const source = sources.find((item) => item.id === id);
-    return source && !isOfficialImageSource(source);
-  }) || Boolean(detail.communityImagePage);
-}
-
-function canDisplayCardImage(role, art, source) {
-  const permitted = ["licensed", "permission-granted", "user-provided-authorized"];
-  const localPath = String(art && art.localPath || "");
-  return Boolean(role && art && source &&
-    permitted.includes(art.rightsStatus) &&
-    permitted.includes(source.rightsStatus) &&
-    art.roleId === role.id &&
-    art.imageType === "role-card-front" &&
-    art.edition && art.language && art.credit &&
-    art.verifiedAt && !Number.isNaN(Date.parse(art.verifiedAt)) &&
-    localPath.startsWith("assets/cards/") &&
-    !localPath.split("/").includes("..") &&
-    !isOfficialImageSource(source));
-}
-
-function imageMarkup(role) {
-  const detail = roleDetails[role.id] || {};
-  const art = detail.cardImage || null;
-  const source = art && art.sourceId ? sources.find((item) => item.id === art.sourceId) : null;
-  const canDisplay = canDisplayCardImage(role, art, source);
-  if (!canDisplay) {
-    const label = hasNonOfficialImageReferences(detail)
-      ? "已找到非官方图片线索<br>点击详情查看"
-      : "原版卡图待补";
-    return '<div class="card-art missing" aria-label="' + escapeHTML(label.replace(/<br>/g, " ")) + '">' +
-      '<span>原版卡图</span><small>' + label + '</small></div>';
-  }
-  return '<div class="card-art" aria-label="' + escapeHTML(role.name) + '原版卡面">' +
-    '<img src="' + escapeHTML(art.localPath) + '" alt="' + escapeHTML(role.name) + '原版卡面" loading="lazy"></div>';
+function isVisualReferenceSource(source = {}) {
+  const mediaType = String(source.mediaType || "");
+  const textualMediaTypes = new Set(["tournament-video-index","rulebook-illustration","rulebook-page-scan","role-detail-image-and-text","community-wiki-index"]);
+  if (mediaType) return !textualMediaTypes.has(mediaType);
+  return /(图片|卡图|照片|插画|图像|组件图|卡面)/.test(String(source.type || ""));
 }
 
 function createCard(role, index) {
@@ -92,7 +54,6 @@ function createCard(role, index) {
   const isSaved = saved.has(role.id);
   article.innerHTML =
     '<a class="role-card-main" href="role.html?id=' + encodeURIComponent(role.id) + '">' +
-      imageMarkup(role) +
       '<div class="role-card-content">' +
         '<div class="card-head"><span class="card-index">FILE / ' + String(index + 1).padStart(3, "0") + '</span>' +
         '<span class="faction-chip ' + ((role.faction || "").includes("狼人") ? "wolf" : ((role.faction || "").includes("第三方") || (role.faction || "").includes("独立") ? "third" : "")) + '">' + escapeHTML(factionLabel(role.faction || "阵营待核验")) + '</span></div>' +
@@ -107,9 +68,6 @@ function createCard(role, index) {
     event.stopPropagation();
     toggleSaved(role.id);
   });
-  const art = (roleDetails[role.id] || {}).cardImage || null;
-  const artSource = art && art.sourceId ? sources.find((item) => item.id === art.sourceId) : null;
-  if (canDisplayCardImage(role, art, artSource)) article.classList.add("has-art");
   return article;
 }
 
@@ -193,7 +151,7 @@ function render() {
 
 function renderStats() {
   $("#stat-roles").textContent = catalogRoles().length;
-  $("#stat-sources").textContent = sources.length;
+  $("#stat-sources").textContent = sources.filter((source) => !isVisualReferenceSource(source)).length;
   $("#stat-groups").textContent = new Set(catalogRoles().map((role) => role.sourceGroup)).size;
   $("#stat-pending").textContent = catalogRoles().filter((role) => (role.status || "").includes("待")).length;
 }
@@ -209,7 +167,8 @@ function renderVersions() {
 }
 
 function renderSources() {
-  $("#source-list").innerHTML = sources.map((source, index) =>
+  const visibleSources = sources.filter((source) => !isVisualReferenceSource(source));
+  $("#source-list").innerHTML = visibleSources.map((source, index) =>
     '<a class="source-item" href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">' +
       '<span class="source-number">' + String(index + 1).padStart(2, "0") + '</span>' +
       '<span class="source-main"><strong>' + escapeHTML(source.name) + '</strong><small>' + escapeHTML(source.note || "") + '</small></span>' +

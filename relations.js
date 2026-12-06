@@ -18,6 +18,13 @@ const typeColors = {
  "secret-role":"#b58b63","public-profession":"#71856d","honorific-position":"#9b8358",
  "player-state":"#7f8d9a","building":"#b19c76","game-mechanic":"#8b8376","expansion-module":"#9b7c8d","edition":"#667f88","role-record":"#a08b73","role-collection":"#7b8790","role-source-group":"#586e75"
 };
+function isVisualReferenceSource(source = {}) {
+  const mediaType = String(source.mediaType || "");
+  const textualMediaTypes = new Set(["tournament-video-index","rulebook-illustration","rulebook-page-scan","role-detail-image-and-text","community-wiki-index"]);
+  if (mediaType) return !textualMediaTypes.has(mediaType);
+  return /(图片|卡图|照片|插画|图像|组件图|卡面)/.test(String(source.type || ""));
+}
+
 let graphData, roles=[], details={}, sources=[], buildings=[];
 let selectedNodeId="role24-24";
 let searchText="", activeGroup="all", activeStatus="all";
@@ -182,7 +189,7 @@ function renderEdgeList(){
  if(!edges.length){$("#relation-list").innerHTML='<div class="relation-empty">没有符合筛选条件的关系。</div>';return;}
  $("#relation-list").innerHTML=edges.map(edge=>{
   const a=nodeMap.get(edge.source),b=nodeMap.get(edge.target);
-  const sourcesForEdge=(edge.sourceIds||[]).map(id=>sourceMap.get(id)).filter(Boolean);
+  const sourcesForEdge=(edge.sourceIds||[]).map(id=>sourceMap.get(id)).filter(Boolean).filter(source=>!isVisualReferenceSource(source));
   return '<article class="relation-card"><div class="relation-card-top"><strong>'+escapeHTML(edge.label)+'</strong>' +
    '<span class="relation-status status-'+escapeHTML(edge.status)+'">'+escapeHTML(statusLabels[edge.status]||edge.status)+'</span></div>' +
    '<div class="relation-card-route"><button type="button" data-focus-node="'+escapeHTML(edge.source)+'">'+escapeHTML(edgeNodeLabel(a))+'</button>' +

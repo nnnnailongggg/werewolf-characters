@@ -5,122 +5,19 @@ const escapeHTML = (value = "") => String(value).replace(/[&<>"']/g, (char) => (
 const factionLabel = (value = "") => value.replace("阵营", "").replace("特殊/", "");
 const getSaved = () => new Set(JSON.parse(localStorage.getItem("werewolf-saved") || "[]"));
 
+function isVisualReferenceSource(source = {}) {
+  const mediaType = String(source.mediaType || "");
+  const textualMediaTypes = new Set(["tournament-video-index","rulebook-illustration","rulebook-page-scan","role-detail-image-and-text","community-wiki-index"]);
+  if (mediaType) return !textualMediaTypes.has(mediaType);
+  return /(图片|卡图|照片|插画|图像|组件图|卡面)/.test(String(source.type || ""));
+}
+
+
 function section(title, content, wide = false) {
   const hasContent = Boolean(content);
   return '<section class="detail-section' + (wide ? ' wide' : '') + (!hasContent ? ' pending' : '') + '">' +
     '<h2>' + escapeHTML(title) + '</h2>' +
     '<p>' + escapeHTML(hasContent ? content : '待补充：目前没有足够可靠的原始规则资料，暂不推测。') + '</p></section>';
-}
-
-function imageCropStyle(art) {
-  const rect = art.cropRect;
-  if (rect && Number(rect.w) > 0 && Number(rect.h) > 0) {
-    return 'left:' + (-Number(rect.x || 0) / Number(rect.w) * 100) + '%;top:' +
-      (-Number(rect.y || 0) / Number(rect.h) * 100) + '%;width:' + (100 / Number(rect.w)) +
-      '%;height:' + (100 / Number(rect.h)) + '%';
-  }
-  return 'left:' + (-(Number(art.cropX) || 0) * 100) + '%;top:' +
-    (-(Number(art.cropY) || 0) * 100) + '%';
-}
-
-function isOfficialImageSource(source = {}) {
-  const combined = [source.id, source.name, source.type, source.mediaType].filter(Boolean).join(" ").replace(/非官方/g, "");
-  return String(source.rightsStatus || "").startsWith("official-") ||
-    /官方|出版方|规则书|rulebook/i.test(combined);
-}
-
-function canDisplayCardImage(role, art, source) {
-  const permitted = ["licensed", "permission-granted", "user-provided-authorized"];
-  const localPath = String(art && art.localPath || "");
-  return Boolean(role && art && source &&
-    permitted.includes(art.rightsStatus) &&
-    permitted.includes(source.rightsStatus) &&
-    art.roleId === role.id &&
-    art.imageType === "role-card-front" &&
-    art.edition && art.language && art.credit &&
-    art.verifiedAt && !Number.isNaN(Date.parse(art.verifiedAt)) &&
-    localPath.startsWith("assets/cards/") &&
-    !localPath.split("/").includes("..") &&
-    !isOfficialImageSource(source));
-}
-
-function imageMediaTypeLabel(source) {
-  const labels = {
-    "group-photo": "多张角色卡合照",
-    "3x3-role-art-montage": "3×3角色插画拼图",
-    "role-page-image": "社区角色页图片",
-    "role-illustration-catalog": "社区缓存的角色展示图索引（非完整卡面）",
-    "role-detail-image-and-text": "第三方角色详情页图片与文字索引",
-    "community-wiki-index": "玩家维护百科索引",
-    "tournament-video-index": "赛事视频索引",
-    "jcms-role-card-gallery": "京城大师赛社区身份牌图像库（42张）",
-    "academic-card-sheet": "学术论文中的原版卡图拼图",
-    "player-photo-sticker-sheet": "玩家实拍·圆形贴纸",
-    "role-icons-overview": "角色图标总览",
-    "community-photo": "社区玩家实拍",
-    "player-component-photo": "玩家实拍·实体组件",
-    "product-component-image": "商品组件图",
-    "seller-component-photo": "卖家实拍·整盒组件"
-  };
-  return labels[source.mediaType] || source.type || "非官方图片线索";
-}
-
-function imageRightsLabel(source) {
-  if (source.license) return source.license + " · 按许可要求署名";
-  if (source.rightsStatus === "all-rights-reserved") return "保留所有权利 · 仅来源外链";
-  if (source.rightsStatus === "cc-by-sa-4.0") return "CC BY-SA 4.0 · 需署名并遵守相同方式共享";
-  return "展示许可未核验 · 仅来源外链";
-}
-
-function imageReferencePanel(detail, sources) {
-  const refs = (detail.imageSourceIds || [])
-    .map((id) => sources.find((item) => item.id === id))
-    .filter((source) => source && !isOfficialImageSource(source));
-  const links = refs.map((source) => {
-    const meta = [
-      imageMediaTypeLabel(source),
-      source.uploader ? "上传者：" + source.uploader : "",
-      source.author ? "作者：" + source.author : "",
-      source.uploadedAt ? "上传日期：" + source.uploadedAt : ""
-    ].filter(Boolean).join(" · ");
-    return '<div class="image-source-item">' +
-      '<span>' + escapeHTML(source.name) + '</span>' +
-      '<small>' + escapeHTML(meta) + '</small>' +
-      '<small>' + escapeHTML(imageRightsLabel(source)) + '</small>' +
-      '<div class="image-source-actions">' +
-        '<a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">来源页面 ↗</a>' +
-        (source.imageUrl ? '<a href="' + escapeHTML(source.imageUrl) + '" target="_blank" rel="noopener noreferrer">站外查看原图 ↗</a>' : '') +
-      '</div></div>';
-  }).join("");
-  const rolePage = detail.communityImagePage
-    ? '<a class="image-source-item" href="' + escapeHTML(detail.communityImagePage) + '" target="_blank" rel="noopener noreferrer"><span>查看该角色的非官方社区页面</span><small>社区页面中的图片许可需逐张核对 ↗</small></a>'
-    : "";
-  const empty = !refs.length && !rolePage
-    ? '<div class="image-source-item"><span>暂未找到符合条件的非官方图片线索</span><small>原版卡图待补；不会用 AI 图或自制卡面替代</small></div>'
-    : "";
-  return '<section class="image-reference-panel"><h3>非官方图片来源线索 <small>COMMUNITY IMAGE REFERENCES</small></h3>' +
-    '<p>按项目要求，本栏只登记玩家实拍、桌游社区、非官方媒体和零售商等来源。非官方上传不等于开放授权；使用权未核验的图片只提供站外链接，不在本站直接嵌入或托管。</p>' +
-    '<div class="image-source-list">' + links + rolePage + empty + '</div></section>';
-}
-
-
-function imagePreviewPanel(detail, sources) {
-  const previews = [detail.imagePreview,detail.imagePreviewOverview,detail.imagePreviewPact,detail.imagePreviewNewMoon]
-    .filter((item,index,array) => item && item.sourceId && array.findIndex(other => other && other.sourceId===item.sourceId && other.page===item.page)===index);
-  if (!previews.length) return "";
-  const items = previews.map(preview => {
-    const source = sources.find(item => item.id === preview.sourceId);
-    if (!source || !source.url) return "";
-    const target = String(source.url).split("#")[0] + (Number.isInteger(Number(preview.page)) ? "#page=" + Number(preview.page) : "");
-    return '<a class="detail-image-preview-link" href="' + escapeHTML(target) + '" target="_blank" rel="noopener noreferrer">' +
-      '<strong>' + escapeHTML(preview.label || source.name) + '</strong>' +
-      '<small>' + escapeHTML(source.name) + (Number.isInteger(Number(preview.page)) ? ' · PDF第' + Number(preview.page) + '页' : '') + '</small>' +
-      '<p>' + escapeHTML(preview.note || source.note || "") + '</p>' +
-    '</a>';
-  }).join("");
-  return '<section class="detail-image-preview-panel"><h3>原版插图参考 <small>RULEBOOK IMAGE REFERENCES</small></h3>' +
-    '<p>以下为第三方托管规则书中的原版插图或徽章线索，不是独立实体卡正面扫描。本站只链接来源页，不复制、热链或托管图片。</p>' +
-    '<div class="detail-image-preview-list">' + items + '</div></section>';
 }
 
 function rulebookVerificationPanel(detail, sources) {
@@ -142,7 +39,7 @@ function communityVerificationPanel(detail, sources) {
   if (!audit || audit.status !== "community-reported") return "";
   const refs = (audit.sourceIds || [])
     .map((id) => sources.find((item) => item.id === id))
-    .filter(Boolean);
+    .filter(Boolean).filter((source) => !isVisualReferenceSource(source));
   return '<section class="community-verification-panel">' +
     '<div class="community-verification-top"><strong>社区资料记载</strong><span>COMMUNITY REPORTED · NOT OFFICIAL</span></div>' +
     '<p>' + escapeHTML(audit.note || "本条依据社区整理资料记录，不等同于出版方官方规则书核验。") + '</p>' +
@@ -152,28 +49,6 @@ function communityVerificationPanel(detail, sources) {
     ).join("") + '</div>' : '') +
     '</section>';
 }
-function imageView(role, detail, sources) {
-  const art = detail.cardImage || null;
-  const source = art && art.sourceId ? sources.find((item) => item.id === art.sourceId) : null;
-  const canDisplay = canDisplayCardImage(role, art, source);
-  const referencePanel = imageReferencePanel(detail, sources) + imagePreviewPanel(detail, sources);
-  if (!canDisplay) {
-    const hasCommunityLead = (detail.imageSourceIds || []).some((id) => {
-      const item = sources.find((entry) => entry.id === id);
-      return item && !isOfficialImageSource(item);
-    }) || Boolean(detail.communityImagePage);
-    const title = hasCommunityLead ? "已找到非官方图片线索" : "原版卡图待补";
-    return '<div class="detail-art missing"><strong>' + escapeHTML(title) + '</strong><small>ORIGINAL CARD IMAGE</small></div>' +
-      '<p class="detail-image-note">当前线索可能是角色立绘、图标或展示图，并非完整实体卡面。未取得明确公开展示许可的图片只提供来源页或原图外链，不直接嵌入、下载或托管；本站不重绘、不 AI 重制，也不改变原卡面。</p>' +
-      referencePanel;
-  }
-  return '<a class="detail-art" href="' + escapeHTML(art.localPath) + '" target="_blank" rel="noopener noreferrer" aria-label="打开原图">' +
-    '<img src="' + escapeHTML(art.localPath) + '" alt="' + escapeHTML(role.name) + '原版卡面"></a>' +
-    '<p class="detail-image-note">' + escapeHTML(art.credit || "原版卡面图，版权与署名信息见来源记录。") +
-    (source ? ' <a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">查看图片来源 ↗</a>' : "") + '</p>' +
-    referencePanel;
-}
-
 const appearanceLabels = {
  "first-introduction":"首次引入",
  "historical-rulebook-entry":"历史规则书收录",
@@ -218,7 +93,7 @@ function renderRoleTimeline(role, editions, sources) {
   entries.map(({edition,appearance}) => {
    const origin = appearance.originEditionId ? editions.find((item) => item.id === appearance.originEditionId) : null;
    const dependency = appearance.mechanicOriginEditionId ? editions.find((item) => item.id === appearance.mechanicOriginEditionId) : null;
-   const sourceNames = (appearance.sourceIds || []).slice(0,2).map((id) => sources.find((item) => item.id === id)).filter(Boolean);
+   const sourceNames = (appearance.sourceIds || []).slice(0,2).map((id) => sources.find((item) => item.id === id)).filter(Boolean).filter((source) => !isVisualReferenceSource(source));
    const meta = [
     appearanceLabels[appearance.relation] || "版本收录",
     componentLabels[appearance.componentType] || "组件类型待核验",
@@ -257,7 +132,7 @@ function renderRoleRelationships(role, relationData, allRoles, sources) {
   const isSource = edge.source === role.id;
   const other = isSource ? to : from;
   const relation = edge.direction === "both" ? "与本角色的关系" : isSource ? "本角色作用于" : "作用于本角色";
-  const refs = (edge.sourceIds || []).map((id) => sources.find((source) => source.id === id)).filter(Boolean);
+  const refs = (edge.sourceIds || []).map((id) => sources.find((source) => source.id === id)).filter(Boolean).filter((source) => !isVisualReferenceSource(source));
   return '<article class="role-relation-card"><div class="role-relation-card-top"><strong>' +
    escapeHTML(edge.label) + '</strong><span class="role-relation-status status-' + escapeHTML(edge.status) + '">' +
    escapeHTML(statusLabels[edge.status] || edge.status) + '</span></div><div class="role-relation-target">' +
@@ -281,7 +156,7 @@ function renderRoleRelationships(role, relationData, allRoles, sources) {
 function renderRoleOriginAudit(role, originAudit, sources) {
  const item = originAudit?.roleAudits?.find((entry) => entry.roleId === role.id);
  if (!item) return "";
- const refs = (item.sourceIds || []).map((id) => sources.find((source) => source.id === id)).filter(Boolean);
+ const refs = (item.sourceIds || []).map((id) => sources.find((source) => source.id === id)).filter(Boolean).filter((source) => !isVisualReferenceSource(source));
  const wolf = originAudit.wolfBrothers || {};
  const isWolfComponent = (wolf.componentRoleIds || []).includes(role.id);
  const isWolfComposite = wolf.compositeRoleId === role.id;
@@ -304,9 +179,8 @@ function renderRoleOriginAudit(role, originAudit, sources) {
 
 function render(role, detail, allRoles, sources, editions, relationData, originAudit) {
   const aliases = (role.aliases || []).join("、");
-  const art = detail.cardImage || null;
-  const sourceIds = [...new Set([...(role.sourceIds || []), ...(detail.sourceIds || []), ...(art ? [art.sourceId] : [])])];
-  const sourceItems = sourceIds.map((id) => sources.find((source) => source.id === id)).filter(Boolean);
+  const sourceIds = [...new Set([...(role.sourceIds || []), ...(detail.sourceIds || [])])];
+  const sourceItems = sourceIds.map((id) => sources.find((source) => source.id === id)).filter(Boolean).filter((source) => !isVisualReferenceSource(source));
   const related = (detail.relatedRoleIds || []).map((id) => allRoles.find((item) => item.id === id)).filter(Boolean);
   const overview = detail.overview || role.summary || "角色概述待补充。";
   const favorite = getSaved().has(role.id);
@@ -319,7 +193,6 @@ function render(role, detail, allRoles, sources, editions, relationData, originA
   ];
   root.innerHTML =
     '<div class="role-detail-shell">' +
-      '<aside class="detail-art-column">' + imageView(role, detail, sources) + '</aside>' +
       '<div class="detail-content">' +
         '<div class="detail-kicker">ROLE FILE / ' + escapeHTML(role.id) + '</div>' +
         '<h1 class="detail-title">' + escapeHTML(role.name) + '</h1>' +
@@ -339,10 +212,10 @@ function render(role, detail, allRoles, sources, editions, relationData, originA
         '<div class="detail-actions"><button class="detail-favorite ' + (favorite ? "saved" : "") + '" id="detail-favorite">' + (favorite ? "★ 已收藏" : "☆ 加入收藏") + '</button><a class="detail-back" href="./#catalog">返回角色列表 ↗</a></div>' +
       '</div>' +
     '</div>' +
-    '<section class="detail-sources"><h2>规则与图片来源 / REFERENCES</h2>' +
+    '<section class="detail-sources"><h2>资料来源 / REFERENCES</h2>' +
       (sourceItems.length ? '<div class="detail-source-list">' + sourceItems.map((source) =>
         '<a class="detail-source-link" href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer"><span>' + escapeHTML(source.name) + '</span><small>' + escapeHTML(source.type || "资料") + ' ↗</small></a>'
-      ).join("") + '</div>' : '<p class="detail-image-note">来源仍待补充。</p>') +
+      ).join("") + '</div>' : '<p class="detail-empty-note">来源仍待补充。</p>') +
     '</section>' +
     renderRoleTimeline(role, editions, sources) +
     renderRoleOriginAudit(role, originAudit, sources) +

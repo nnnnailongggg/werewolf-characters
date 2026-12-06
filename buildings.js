@@ -6,18 +6,6 @@ let data = null;
 let sources = [];
 let roles = [];
 
-function sourceLinks(ids = []) {
-  return ids.map((id) => sources.find((item) => item.id === id)).filter(Boolean).map((source) => {
-    const rights = source.rightsStatus === "all-rights-reserved"
-      ? "保留所有权利 · 仅来源链接"
-      : "第三方来源 · 展示许可未核验";
-    return '<span class="building-source-link"><small>' + escapeHTML(rights) + '</small><span>' +
-      '<a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">来源页 ↗</a>' +
-      (source.imageUrl ? ' <a href="' + escapeHTML(source.imageUrl) + '" target="_blank" rel="noopener noreferrer">直接打开原图 ↗</a>' : '') +
-      '</span></span>';
-  }).join("");
-}
-
 function renderCompatibilityMatrix(matrix) {
  const labels = {
   allowed:"允许叠加",incompatible:"不可同人兼任", "state-transition":"状态转换",
@@ -107,7 +95,6 @@ function renderBuildingCard(item) {
     '<div class="building-card-footer"><span>' + escapeHTML(tokenText) + '</span>' +
       (role ? '<a href="role.html?id=' + encodeURIComponent(role.id) + '">完整职业档案 ↗</a>' : '') +
     '</div>' +
-    (item.imageSourceIds?.length ? '<div class="building-image-links"><strong>非官方图片参考</strong>' + sourceLinks(item.imageSourceIds) + '</div>' : '') +
   '</article>';
 }
 
@@ -154,15 +141,6 @@ function renderSpecialRoles() {
   }).join("");
 }
 
-function renderImageSources() {
-  $("#village-image-sources").innerHTML = data.commonImageSourceIds.map((id) => sources.find((item) => item.id === id)).filter(Boolean).map((source) =>
-    '<div class="village-image-source"><strong>' + escapeHTML(source.name) + '</strong><p>' + escapeHTML(source.note || "") + '</p><div>' +
-    '<a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">来源页面 ↗</a>' +
-    (source.imageUrl ? '<a href="' + escapeHTML(source.imageUrl) + '" target="_blank" rel="noopener noreferrer">直接打开原图 ↗</a>' : '') +
-    '</div><small>未获展示许可 · 只提供外链</small></div>'
-  ).join("");
-}
-
 function renderEditionNotes() {
   $("#edition-notes").innerHTML = data.editionNotes.map((note,index) =>
     '<div class="edition-note"><span>' + String(index+1).padStart(2,"0") + '</span><p>' + escapeHTML(note) + '</p></div>'
@@ -180,7 +158,7 @@ async function init() {
     $("#stat-building-types").textContent=data.counts.buildingTypes;
     $("#stat-visible-tokens").textContent=data.counts.visibleRoleTokens;
     $("#stat-special-roles").textContent=data.counts.specialCharactersIn2009Rulebook;
-    renderIdentitySystem();renderCompatibilityMatrix(compatibility);renderBuildings();renderVagabond();renderTokens();renderSpecialRoles();renderImageSources();renderEditionNotes();
+    renderIdentitySystem();renderCompatibilityMatrix(compatibility);renderBuildings();renderVagabond();renderTokens();renderSpecialRoles();renderEditionNotes();
     $("#building-search").addEventListener("input",renderBuildings);
     $("#building-power").addEventListener("change",renderBuildings);
   } catch(error) {

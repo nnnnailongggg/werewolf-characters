@@ -458,3 +458,23 @@
 .role-relation-status.status-candidate{border-color:#ded3bd;background:#f4f0e5;color:#90794f}
 .role-relation-status.status-different-mechanism{border-color:#e1cfc8;background:#f5eeea;color:#986e61}
 .role-relation-status.status-community-record{border-color:#ced9d4;background:#eff3f0;color:#647d73}
+
+
+/* M1.26.0 — text-only role directory and detail pages */
+.role-card{min-height:220px}
+.role-card-main{padding:16px 15px 14px}
+.role-card-content{padding:0}
+.role-card{--card-star-top:14px}
+.role-card .card-star{top:14px}
+.role-detail-shell{display:block;max-width:1000px;margin:0 auto}
+.detail-content{max-width:1000px}
+.detail-empty-note{margin:12px 0;color:#8c897d;font:11px/1.7 var(--sans)}
+@media(max-width:760px){
+  .role-card{min-height:190px;--card-star-top:12px}
+  .role-card-main{padding:13px 11px 12px}
+  .role-card-content{padding:0}
+  .role-card .card-star{top:12px}
+}
+@media(max-width:420px){
+  .role-card{min-height:190px;--card-star-top:12px}
+}

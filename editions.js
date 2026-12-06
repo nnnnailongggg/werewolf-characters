@@ -39,9 +39,16 @@ function roleLink(id, item) {
    '<span>' + escapeHTML(role.name) + '</span><small>' + escapeHTML(notes) + '</small>' +
    (Number.isInteger(count) ? '<em>×' + count + '</em>' : '') + '</a>';
 }
+function isVisualReferenceSource(source = {}) {
+  const mediaType = String(source.mediaType || "");
+  const textualMediaTypes = new Set(["tournament-video-index","rulebook-illustration","rulebook-page-scan","role-detail-image-and-text","community-wiki-index"]);
+  if (mediaType) return !textualMediaTypes.has(mediaType);
+  return /(图片|卡图|照片|插画|图像|组件图|卡面)/.test(String(source.type || ""));
+}
+
 function sourceLink(id) {
  const source = sources.find((item) => item.id === id);
- if (!source) return "";
+ if (!source || isVisualReferenceSource(source)) return "";
  return '<a class="edition-source-link" href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">' +
    escapeHTML(source.name) + ' ↗</a>';
 }
@@ -68,7 +75,7 @@ function renderComponentInventory(item) {
  return '<div class="edition-inventory"><strong>组件清单 <small>COMPONENT INVENTORY</small></strong><div class="edition-inventory-list">' +
   item.componentInventory.map((component) => {
    const amount = Number.isInteger(component.count) ? '<b>' + component.count + ' ' + escapeHTML(component.unit || "") + '</b>' : '<b>数量未单列</b>';
-   const sourceNames = (component.sourceIds || []).map((id) => sources.find((source) => source.id === id)).filter(Boolean);
+   const sourceNames = (component.sourceIds || []).map((id) => sources.find((source) => source.id === id)).filter(Boolean).filter((source) => !isVisualReferenceSource(source));
    return '<div class="edition-inventory-row"><span>' + escapeHTML(component.label) + '</span>' + amount +
     (component.note ? '<small>' + escapeHTML(component.note) + '</small>' : '') +
     (sourceNames.length ? '<div>' + sourceNames.map((source) => '<a href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHTML(source.name) + ' ↗</a>').join("") + '</div>' : '') +

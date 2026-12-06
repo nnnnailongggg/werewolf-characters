@@ -41,9 +41,12 @@ function roleLink(id, item) {
 }
 function isVisualReferenceSource(source = {}) {
   const mediaType = String(source.mediaType || "");
-  const textualMediaTypes = new Set(["tournament-video-index","rulebook-illustration","rulebook-page-scan","role-detail-image-and-text","community-wiki-index"]);
+  const textualMediaTypes = new Set(["tournament-video-index","community-wiki-index"]);
   if (mediaType) return !textualMediaTypes.has(mediaType);
-  return /(图片|卡图|照片|插画|图像|组件图|卡面)/.test(String(source.type || ""));
+  const sourceType = String(source.type || "");
+  const sourceUrl = String(source.url || "");
+  return /(图片|卡图|照片|插画|图像|组件图|卡面|立绘)/.test(sourceType)
+    || /\.(?:png|jpe?g|webp|gif|svg)(?:[?#]|$)/i.test(sourceUrl);
 }
 
 function sourceLink(id) {

@@ -548,3 +548,11 @@ Codex 是可选的工程执行工具，不是项目必须依赖的运行组件�
 6. 多赛季完整节目与剪辑可以证明板型出现及定位实战，不自动证明每条技能规则。未逐帧观察裁判口播、投票数与结果前不得升级证据等级。
 7. 第三方京城指南与Melbourne Masters目录的杠精规则文字高度相似，但来源谱系未明；不得把两者当作相互独立的第二份规则证据，也不得合并两个角色档案。
 8. 本轮新增内容仍标记community-reported，不得增加官方规则书核验统计。
+
+
+## 45. M1.25.7 杠精实战录像索引
+1. S16合集https://www.bilibili.com/video/BV1VJrSYBEKo/，S17弹幕版https://www.bilibili.com/video/BV1VpXvY8E2c/，S19纯净版https://www.bilibili.com/list/7064485?bvid=BV1myhozqE9f&oid=115113025602930，S14 2024-06-26第一局https://www.bilibili.com/video/BV1a1421r7EH/均为待核验素材。
+2. 早期翻牌短片https://www.douyin.com/video/7367966717013757234与JY翻牌剪辑https://www.bilibili.com/video/BV1DGC2YYEXe/只可作为实战线索，不覆盖完整裁判结算。
+3. 页面章节显示的01:xx:xx一般为选集时长，不可写成起播时间或技能发动时间。
+4. 未实际播放/逐帧观察的录像不得写入实际票数、成功/失败结论、警长移交过程或精确发动回合。
+5. 新增录像索引不提升官方规则核验等级；角色详情保持community-reported。

@@ -53,3 +53,24 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px;paddin
 .page-numbers{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:5px}
 .pagination button:hover:not(:disabled){border-color:#7763aa}
 @media(max-width:720px){.page-numbers{order:-1;flex-basis:100%;margin-bottom:3px}.page-meta{flex-basis:100%;text-align:center}}
+
+/* Equal-size, blue-violet role tiles. Full skills remain readable in-place. */
+:root{--bg:#e9eaf3;--ink:#28314d;--body:#333c55;--line:#cdd1e3}
+body{background:radial-gradient(ellipse at 12% 0%,#dce5f5 0%,transparent 49%),radial-gradient(ellipse at 94% 18%,#e7dff2 0%,transparent 47%),#e9eaf3;background-attachment:fixed}
+.masthead{background:radial-gradient(ellipse at 82% 10%,#70598760,transparent 56%),linear-gradient(115deg,#1a2947,#292e50 55%,#463254);border-bottom:1px solid #6f6686}
+.filters button{background:#e6e9f5;border-color:#cdd2e4}
+.filters button:hover{background:#eee8f7}
+.cards{align-items:stretch;gap:18px}
+.role-card{height:340px;padding:0;display:flex;flex-direction:column;overflow:hidden;background:linear-gradient(145deg,#e1e9f8 0%,#edf0f9 46%,#eae3f3 100%);border:1px solid #c5cbe0;border-radius:16px;box-shadow:0 4px 13px #30395512,inset 0 1px 0 #ffffff70;transition:box-shadow .18s,border-color .18s}
+.role-card:hover{border-color:#9c9ac7;box-shadow:0 7px 20px #30395520}
+.role-card .role-name{height:84px;min-height:84px;display:flex;align-items:center;position:relative;isolation:isolate;overflow:hidden;margin:0;padding:13px 19px 13px 22px;border-bottom:1px solid #ffffff25;background:linear-gradient(115deg,#33486c,#4d436e 74%,#5d4879);color:#faf9ff;font-size:20px;line-height:1.35;letter-spacing:.015em;font-weight:700;overflow-wrap:anywhere}
+.role-card .role-name:before{content:"";position:absolute;left:0;top:17px;bottom:17px;width:3px;height:auto;margin:0;border-radius:0 3px 3px 0;background:#b9b0ec;box-shadow:0 0 9px #c6b7f250}
+.role-card .role-name:after{content:"";position:absolute;z-index:-1;width:140px;height:140px;right:-64px;top:-68px;border-radius:50%;border:1px solid #eee6ff23;box-shadow:0 0 0 17px #f3ebff0a,0 0 0 34px #f3ebff08;pointer-events:none}
+.skill-body{flex:1;min-height:0;overflow-y:auto;padding:17px 18px 20px;scrollbar-width:thin;scrollbar-color:#a5a4c7 transparent;scroll-padding:12px;outline-offset:-4px}
+.skill-body:focus-visible{outline:2px solid #7763aa;border-radius:0 0 14px 14px}
+.skill-body::-webkit-scrollbar{width:6px}
+.skill-body::-webkit-scrollbar-thumb{background:#a5a4c7;border-radius:8px}
+.role-card p{font-size:15px;line-height:1.82;color:#333c55;overflow-wrap:anywhere}
+@media(max-width:1100px){.role-card{height:340px}}
+@media(max-width:780px){.cards{gap:14px}.role-card{height:320px}.role-card .role-name{font-size:19px;height:76px;min-height:76px;padding-inline:18px}.skill-body{padding:15px 16px 18px}}
+@media(max-width:480px){.cards{gap:13px}.role-card{height:248px}.role-card .role-name{height:64px;min-height:64px;font-size:19px;padding-inline:18px}.skill-body{padding:13px 16px 16px}.role-card p{line-height:1.8}}

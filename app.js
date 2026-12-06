@@ -74,7 +74,13 @@ function renderFilters(){
 }
 function card(role){
  const node=element("article","role-card");
- node.append(element("h3","",role.name),element("p","",role.skill));return node;
+ const heading=element("h3","role-name",role.name);
+ const body=element("div","skill-body");
+ body.append(element("p","",role.skill));
+ body.tabIndex=0;
+ body.setAttribute("role","region");
+ body.setAttribute("aria-label",role.name+"的技能");
+ node.append(heading,body);return node;
 }
 function renderCards(roles){
  const root=$("role-grid");root.replaceChildren();

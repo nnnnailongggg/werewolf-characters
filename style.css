@@ -2,10 +2,11 @@
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6}
 button,input{font:inherit;color:inherit}button{cursor:pointer}button:disabled{cursor:default;opacity:.4}
-button:focus-visible,input:focus-visible,.skill-body:focus-visible{outline:2px solid #8e80ae;outline-offset:3px}
+button:focus-visible,input:focus-visible,.skill-body:focus-visible{outline:2px solid #8e80ae;outline-offset:2px}
 .wrap{max-width:1200px;margin:auto;padding-inline:clamp(16px,4vw,44px)}
 .masthead{border-bottom:1px solid var(--line);background:linear-gradient(110deg,#f4f5fa,#f2eef7)}
-.masthead-inner{padding-block:27px 20px}h1{margin:0;font-size:clamp(28px,4vw,37px);font-weight:750;letter-spacing:.025em;color:#33324e;line-height:1.25}
+.masthead-inner{padding-block:27px 20px}
+h1{margin:0;font-size:clamp(28px,4vw,37px);font-weight:750;letter-spacing:.025em;color:#33324e;line-height:1.25}
 .title-dot{display:inline-block;width:6px;height:6px;background:#83739d;border-radius:50%;margin-left:9px;vertical-align:middle}
 .masthead p{margin:6px 0 15px;color:var(--muted);font-size:14px}
 .search{display:flex;align-items:center;gap:9px;max-width:640px;padding:0 13px;height:43px;border:1px solid #d4d1df;border-radius:8px;background:#fdfcfe;color:#77738c}
@@ -15,61 +16,28 @@ button:focus-visible,input:focus-visible,.skill-body:focus-visible{outline:2px s
 .filters button{border:1px solid #d8d5e1;background:transparent;border-radius:999px;padding:7px 13px;font-size:14px;white-space:nowrap}
 .filters button[aria-pressed="true"]{background:linear-gradient(110deg,#354565,#514367);color:#fff;border-color:transparent}
 .results-bar{margin:12px 0 18px;color:var(--muted);font-size:14px}
-.group{margin-bottom:25px}.group h2{font-size:16px;font-weight:700;margin:0 0 13px;color:#54516a;letter-spacing:.02em}
-.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 16px;align-items:stretch}
-.role-card{min-width:0;display:flex;flex-direction:column;border-bottom:1px solid var(--line);padding:0 0 13px;gap:0}
-.art-slot{position:relative;aspect-ratio:1/1;background:#eeedf4;border-radius:7px;overflow:hidden;display:flex;align-items:center;justify-content:center}
-.art-frame{position:relative;height:91%;width:91%;overflow:hidden;display:flex;align-items:center;justify-content:center}
-.role-image{width:100%;height:100%;object-fit:contain;display:block}
-.art-frame.cropped{aspect-ratio:1/1;height:auto;width:91%;display:block;border-radius:3px}
-.art-frame.cropped img{position:absolute;max-width:none;object-fit:fill}
-.missing-art{width:89%;height:89%;border:1px solid #d9d6e5;border-radius:5px;display:grid;place-items:center;background:linear-gradient(145deg,#e9e8f1,#f1eff6)}
-.moon-mark{width:28px;height:28px;border-radius:50%;box-shadow:-6px 3px 0 0 #cbc6db;transform:rotate(-24deg);opacity:.6}
-.role-name{font-size:18px;line-height:1.38;margin:10px 0 5px;font-weight:720;color:var(--ink);overflow-wrap:anywhere;min-height:2.76em}
-.skill-body{height:126px;overflow-y:auto;min-height:0;padding-right:3px;scrollbar-width:thin;scrollbar-color:#cdc9da transparent}
-.skill-body p{margin:0;font-size:14px;color:var(--body);line-height:1.65;overflow-wrap:anywhere}
-.pagination{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:7px;padding:10px 0 30px}.page-numbers{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:5px}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 16px;align-items:stretch;grid-auto-rows:1fr}
+.role-card{min-width:0;display:grid;grid-template-rows:auto 3.05em 142px;gap:8px;align-content:start;padding:10px 10px 12px;border:1px solid #dedbe7;border-radius:12px;background:linear-gradient(155deg,#f0f1f8,#f3eff7);box-shadow:0 2px 7px #34315106}
+.art-slot{position:relative;aspect-ratio:1/1;width:100%;overflow:hidden;display:grid;place-items:center;background:#eae8f1;border-radius:7px;isolation:isolate}
+.role-image{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;padding:3px;visibility:hidden}
+.role-image.loaded{visibility:visible}
+.card-placeholder{position:absolute;inset:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;border-radius:5px;border:1px solid #ffffff22;background:radial-gradient(ellipse at 80% 18%,#74668a55,transparent 68%),linear-gradient(145deg,#283752,#4e405f);color:#e2ddec;overflow:hidden}
+.card-placeholder:before,.card-placeholder:after{content:"";position:absolute;width:77%;height:77%;border:1px solid #e6def01c;border-radius:50%;pointer-events:none}
+.card-placeholder:after{width:64%;height:64%}
+.placeholder-emblem{position:relative;width:34px;height:34px;border-radius:50%;box-shadow:-9px 5px 0 0 #e5dfed;transform:rotate(-20deg);margin-left:7px;opacity:.72}
+.placeholder-label{font-size:12px;letter-spacing:.1em;color:#d6cee2;z-index:1}
+.role-name{margin:0;min-width:0;align-self:start;overflow:auto;font-size:18px;font-weight:730;line-height:1.42;overflow-wrap:anywhere;color:var(--ink);scrollbar-width:thin}
+.skill-body{height:100%;min-height:0;overflow-y:auto;padding:0 3px 2px 0;scrollbar-width:thin;scrollbar-color:#bfb7d0 transparent;overscroll-behavior-y:auto}
+.skill-body p{margin:0;white-space:pre-line;font-size:14px;color:var(--body);line-height:1.7;overflow-wrap:anywhere}
+.pagination{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:7px;padding:24px 0 30px}
+.page-numbers{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:5px}
 .pagination button{border:1px solid var(--line);border-radius:7px;background:transparent;font-size:14px;min-height:36px;min-width:34px;padding:6px 10px}
-.pagination button[aria-current="page"]{background:#494264;color:#fff;border-color:#494264}.pagination button:hover:not(:disabled){border-color:#8e80ae}.page-meta,.page-ellipsis{font-size:13px;color:var(--muted)}
+.pagination button[aria-current="page"]{background:#494264;color:#fff;border-color:#494264}.pagination button:hover:not(:disabled){border-color:#8e80ae}
+.page-meta,.page-ellipsis{font-size:13px;color:var(--muted)}
 .empty{text-align:center;padding:30px 15px;margin-bottom:25px;border:1px dashed var(--line);border-radius:8px}.empty h2{font-size:19px;margin:0}.empty p{color:var(--muted)}.empty button{background:#494264;color:#fff;border:0;padding:9px 16px;border-radius:7px}
 footer{border-top:1px solid var(--line);padding-block:15px 25px;color:var(--muted);font-size:12px}
 @media(max-width:1100px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:780px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 13px}.masthead-inner{padding-top:22px}.skill-body{height:130px}.role-name{font-size:17px}}
-@media(max-width:480px){.wrap{padding-inline:15px}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.role-name{font-size:16px;min-height:2.76em}.skill-body{height:125px}.skill-body p{font-size:13px;line-height:1.65}.filters{gap:6px}.filters button{font-size:13px;padding:6px 10px}.page-numbers button{min-width:30px;padding:4px 6px}.page-meta{width:100%;text-align:center}}
+@media(max-width:780px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}.masthead-inner{padding-top:22px}.role-card{grid-template-rows:auto 3.05em 144px}.role-name{font-size:17px}}
+@media(max-width:480px){.wrap{padding-inline:13px}.cards{gap:12px 10px}.role-card{padding:7px 7px 10px;border-radius:9px;gap:7px;grid-template-rows:auto 2.85em 140px}.role-name{font-size:16px;line-height:1.38}.skill-body p{font-size:13px;line-height:1.7}.role-image{padding:2px}.filters{gap:6px}.filters button{font-size:13px;padding:6px 10px}.page-numbers button{min-width:30px;padding:4px 6px}.page-meta{width:100%;text-align:center}}
 @media(max-width:720px){.page-numbers{order:-1;flex-basis:100%}.page-meta{flex-basis:100%;text-align:center}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
-
-/* Only successfully loaded illustrations occupy space; no empty moon cards. */
-.role-card{padding-bottom:12px;align-self:stretch}
-.role-name{min-height:0;margin:8px 0 5px}
-.skill-body{height:auto;min-height:0;overflow:visible;padding-right:0}
-.art-slot{aspect-ratio:1/1;background:#eeedf4}
-.role-card:not(.has-art){justify-content:flex-start}
-@media(max-width:480px){.role-name{min-height:0;margin:8px 0 4px}.skill-body{height:auto;min-height:0}.cards{gap:16px 12px}}
-
-/* Compact text-first cards; missing illustrations never reserve a large panel. */
-.cards{grid-auto-rows:1fr;align-items:stretch;gap:13px}
-.role-card{display:flex;flex-direction:column;justify-content:flex-start;min-width:0;border:1px solid #dedce7;border-radius:12px;background:linear-gradient(145deg,#fdfcfe,#f1eff6);padding:13px 14px 14px;box-shadow:0 2px 6px #40335f06}
-.role-header{display:flex;align-items:center;gap:8px;min-height:64px;margin-bottom:9px;padding-bottom:8px;border-bottom:1px solid #dedbe8}
-.role-card .role-name{flex:1;min-width:0;margin:0;font-size:17px;line-height:1.35;color:#36334e;overflow-wrap:anywhere}
-.role-card .art-slot{flex:0 0 56px;width:56px;height:56px;aspect-ratio:1;background:transparent;border-radius:5px}
-.role-card .art-frame{width:100%;height:100%}
-.role-card .art-frame.cropped{width:100%;height:auto}
-.role-card .skill-body{height:auto;min-height:0;overflow:visible;padding:0}
-.role-card .skill-body p{font-size:14px;line-height:1.65;color:#514d64}
-@media(max-width:480px){.cards{gap:10px}.role-card{padding:10px 11px 12px;border-radius:10px}.role-header{gap:6px;min-height:53px;margin-bottom:7px;padding-bottom:7px}.role-card .role-name{font-size:15px}.role-card .art-slot{flex-basis:44px;width:44px;height:44px}.role-card .skill-body p{font-size:13px;line-height:1.65}}
-
-/* Larger collectible art; text-only entries use a separate compact grid. */
-.cards{grid-auto-rows:auto;align-items:stretch;gap:18px 14px}
-.illustrated-cards .role-card{padding:0 0 12px;border:0;border-bottom:1px solid #dedce6;border-radius:0;background:transparent;box-shadow:none}
-.illustrated-cards .art-slot{width:100%;height:auto;aspect-ratio:1/1;flex:none;background:#eeedf4;border:1px solid #e4e0eb;border-radius:8px;display:grid;place-items:center;overflow:hidden}
-.illustrated-cards .role-image{width:100%;height:100%;object-fit:contain;display:block;max-width:100%;max-height:100%;min-width:0;min-height:0;padding:4px}
-.illustrated-cards .role-name{font-size:18px;line-height:1.35;margin:9px 0 5px}
-.illustrated-cards .skill-body{padding:0;height:auto;overflow:visible}
-.art-unavailable{font-size:12px;color:#888398}
-.plain-heading{margin:23px 0 12px;padding-top:12px;border-top:1px solid #dedce6;font-size:14px;color:#777287;font-weight:600}
-.plain-cards{gap:10px;grid-auto-rows:auto}
-.plain-cards .role-card{padding:12px 13px;border:1px solid #e0dce9;background:#f1eff6;border-radius:9px;box-shadow:none}
-.plain-cards .role-name{font-size:16px;margin:0 0 6px}
-.plain-cards .skill-body{height:auto;padding:0;overflow:visible}
-@media(max-width:480px){.cards{gap:14px 10px}.illustrated-cards .role-name{font-size:16px;margin:7px 0 4px}.illustrated-cards .role-card{padding:0 0 10px}.illustrated-cards .role-image{padding:3px}.plain-cards{gap:9px}.plain-cards .role-card{padding:10px}.plain-cards .role-name{font-size:15px}}

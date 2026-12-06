@@ -5,56 +5,64 @@
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/villageois.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "de6a03bfd7dff85663d5965b6deb3237ee523e75"
+      "sha": "de6a03bfd7dff85663d5965b6deb3237ee523e75",
+      "deck": "miller"
     },
     "role2-2": {
       "url": "assets/cards/miller/loup-garou.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/loup-garou.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "cdc94652661f0d05ae4855759396dd45c2249819"
+      "sha": "cdc94652661f0d05ae4855759396dd45c2249819",
+      "deck": "miller"
     },
     "role3-3": {
       "url": "assets/cards/miller/voyante.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/voyante.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "9302bbc38a2eec670016a586c95dfb250b9f3d77"
+      "sha": "9302bbc38a2eec670016a586c95dfb250b9f3d77",
+      "deck": "miller"
     },
     "role4-4": {
       "url": "assets/cards/miller/sorciere.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/sorciere.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "0f9e6894376153afe8b567783e54859ab831c43f"
+      "sha": "0f9e6894376153afe8b567783e54859ab831c43f",
+      "deck": "miller"
     },
     "role5-5": {
       "url": "assets/cards/miller/chasseur.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/chasseur.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "c52de8f184e640a83183a2642133e24c66daa914"
+      "sha": "c52de8f184e640a83183a2642133e24c66daa914",
+      "deck": "miller"
     },
     "role6-6": {
       "url": "assets/cards/miller/cupidon.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/cupidon.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "caa422d64531e49dbe0d5b373fd7e3b3dc624297"
+      "sha": "caa422d64531e49dbe0d5b373fd7e3b3dc624297",
+      "deck": "miller"
     },
     "role7-7": {
       "url": "assets/cards/miller/voleur.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/voleur.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "f18c8cbe4079f696156d57db17fcf79a4e5ca145"
+      "sha": "f18c8cbe4079f696156d57db17fcf79a4e5ca145",
+      "deck": "miller"
     },
     "role8-8": {
       "url": "assets/cards/miller/petit-fille.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/petit-fille.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "61f436c878f86d581334e2ff9e2ac91598ad0b1e"
+      "sha": "61f436c878f86d581334e2ff9e2ac91598ad0b1e",
+      "deck": "miller"
     },
     "role9-9": {
       "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
@@ -68,476 +76,544 @@
       ],
       "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
       "kind": "米勒山谷原版卡面",
-      "verified": true
+      "verified": true,
+      "deck": "miller"
     },
     "role10-10": {
       "url": "assets/cards/miller/fou.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/fou.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "5951094fe9edec96594be098503ad2958ac8f679"
+      "sha": "5951094fe9edec96594be098503ad2958ac8f679",
+      "deck": "miller"
     },
     "role12-12": {
       "url": "assets/cards/miller/salvateur.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/salvateur.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "8442ec035d7b37fb9d1b500373a261b3d2a1a9d0"
+      "sha": "8442ec035d7b37fb9d1b500373a261b3d2a1a9d0",
+      "deck": "miller"
     },
     "role16-16": {
       "url": "assets/cards/miller/corbeau.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/corbeau.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "373b09af095e2a214c7c00700b7a967eaa5abcfc"
+      "sha": "373b09af095e2a214c7c00700b7a967eaa5abcfc",
+      "deck": "miller"
     },
     "role32-32": {
       "url": "assets/cards/miller/ours.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/ours.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "f812060419aebb667a40d9a00c54aa0810b76b63"
+      "sha": "f812060419aebb667a40d9a00c54aa0810b76b63",
+      "deck": "miller"
     },
     "role57-57": {
       "url": "assets/cards/miller/ours.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/ours.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "f812060419aebb667a40d9a00c54aa0810b76b63"
+      "sha": "f812060419aebb667a40d9a00c54aa0810b76b63",
+      "deck": "miller"
     },
     "role68-68": {
       "url": "assets/cards/domestic/knight.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/knight.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "cded16d16f997ff668f11cbe484d3c6a0ce71b7c"
+      "sha": "cded16d16f997ff668f11cbe484d3c6a0ce71b7c",
+      "deck": "other"
     },
     "role88-88": {
       "url": "assets/cards/domestic/wolf-king.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/wolf-king.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "2ef1d9043350ed0995970ee3ed09672a9d2f6448"
+      "sha": "2ef1d9043350ed0995970ee3ed09672a9d2f6448",
+      "deck": "other"
     },
     "role89-89": {
       "url": "assets/cards/domestic/white-wolf-king.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/white-wolf-king.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "ff0673558d3588e5d2515bca2f53dd1b26171414"
+      "sha": "ff0673558d3588e5d2515bca2f53dd1b26171414",
+      "deck": "other"
     },
     "role90-90": {
       "url": "assets/cards/domestic/wolf-beauty.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/wolf-beauty.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "8cd9d0e579e7d30dbe4ba1dda1ac5ee4701aefc4"
+      "sha": "8cd9d0e579e7d30dbe4ba1dda1ac5ee4701aefc4",
+      "deck": "other"
     },
     "role93-93": {
       "url": "assets/cards/domestic/hidden-wolf.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/hidden-wolf.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "db4b10f6cb480f997449d66413c6495b668af0ac"
+      "sha": "db4b10f6cb480f997449d66413c6495b668af0ac",
+      "deck": "other"
     },
     "role104-104": {
       "url": "assets/cards/domestic/dreamer-blue.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/dreamer-blue.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "0371317b277e509cbf5e764c20432f96b18d70ca"
+      "sha": "0371317b277e509cbf5e764c20432f96b18d70ca",
+      "deck": "other"
     },
     "role111-111": {
       "url": "https://123616.top/assets/card-emzy-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": false,
-      "referenceName": "噩梦之影"
+      "referenceName": "噩梦之影",
+      "deck": "other"
     },
     "role114-114": {
       "url": "assets/cards/domestic/evil-knight.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/evil-knight.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "04ab089eee4b40b27857cbff7afd0671987a3c0b"
+      "sha": "04ab089eee4b40b27857cbff7afd0671987a3c0b",
+      "deck": "other"
     },
     "role122-122": {
       "url": "assets/cards/domestic/gargoyle.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/gargoyle.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "fd2af42cd7ec83524dab08cd2852dfec140c29e4"
+      "sha": "fd2af42cd7ec83524dab08cd2852dfec140c29e4",
+      "deck": "other"
     },
     "role126-126": {
       "url": "https://123616.top/assets/card-fslf-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": false,
-      "referenceName": "蚀时狼妃"
+      "referenceName": "蚀时狼妃",
+      "deck": "other"
     },
     "role127-127": {
       "url": "https://123616.top/assets/card-dlwz-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "定序王子"
+      "referenceName": "定序王子",
+      "deck": "other"
     },
     "role142-142": {
       "url": "https://123616.top/assets/card-ljmnv-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "炼金魔女"
+      "referenceName": "炼金魔女",
+      "deck": "other"
     },
     "role149-149": {
       "url": "https://123616.top/assets/card-langwu-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": false,
-      "referenceName": "狼巫"
+      "referenceName": "狼巫",
+      "deck": "other"
     },
     "role150-150": {
       "url": "https://123616.top/assets/card-cbzn-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "纯白之女"
+      "referenceName": "纯白之女",
+      "deck": "other"
     },
     "role169-169": {
       "url": "https://123616.top/assets/card-shoumr-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "守墓人"
+      "referenceName": "守墓人",
+      "deck": "other"
     },
     "role178-178": {
       "url": "assets/cards/miller/villageois.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/villageois.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "de6a03bfd7dff85663d5965b6deb3237ee523e75"
+      "sha": "de6a03bfd7dff85663d5965b6deb3237ee523e75",
+      "deck": "miller"
     },
     "role179-179": {
       "url": "assets/cards/domestic/magician.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/magician.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "2e00d5ab88171c8ebf71c66109d38303c7bd9200"
+      "sha": "2e00d5ab88171c8ebf71c66109d38303c7bd9200",
+      "deck": "other"
     },
     "role180-180": {
       "url": "assets/cards/miller/ours.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/ours.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "f812060419aebb667a40d9a00c54aa0810b76b63"
+      "sha": "f812060419aebb667a40d9a00c54aa0810b76b63",
+      "deck": "miller"
     },
     "role184-184": {
       "url": "https://123616.top/assets/card-jxyl-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "觉醒隐狼"
+      "referenceName": "觉醒隐狼",
+      "deck": "other"
     },
     "role185-185": {
       "url": "https://123616.top/assets/card-jxlw.png",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": false,
-      "referenceName": "觉醒狼王"
+      "referenceName": "觉醒狼王",
+      "deck": "other"
     },
     "role186-186": {
       "url": "https://123616.top/assets/card-sssn.png",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": false,
-      "referenceName": "蚀日侍女"
+      "referenceName": "蚀日侍女",
+      "deck": "other"
     },
     "role187-187": {
       "url": "https://123616.top/assets/card-jyds-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "寂夜导师"
+      "referenceName": "寂夜导师",
+      "deck": "other"
     },
     "role188-188": {
       "url": "https://123616.top/assets/card-lyzz-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": false,
-      "referenceName": "狼鸦之爪"
+      "referenceName": "狼鸦之爪",
+      "deck": "other"
     },
     "role189-189": {
       "url": "https://123616.top/assets/card-langwu-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": false,
-      "referenceName": "狼巫"
+      "referenceName": "狼巫",
+      "deck": "other"
     },
     "role190-190": {
       "url": "https://123616.top/assets/card-fslf-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": false,
-      "referenceName": "蚀时狼妃"
+      "referenceName": "蚀时狼妃",
+      "deck": "other"
     },
     "role191-191": {
       "url": "https://123616.top/assets/card-emzy-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": false,
-      "referenceName": "噩梦之影"
+      "referenceName": "噩梦之影",
+      "deck": "other"
     },
     "role192-192": {
       "url": "assets/cards/miller/loup-garou.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/loup-garou.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "cdc94652661f0d05ae4855759396dd45c2249819"
+      "sha": "cdc94652661f0d05ae4855759396dd45c2249819",
+      "deck": "miller"
     },
     "role193-193": {
       "url": "assets/cards/domestic/wolf-beauty.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/wolf-beauty.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "8cd9d0e579e7d30dbe4ba1dda1ac5ee4701aefc4"
+      "sha": "8cd9d0e579e7d30dbe4ba1dda1ac5ee4701aefc4",
+      "deck": "other"
     },
     "role194-194": {
       "url": "assets/cards/domestic/hidden-wolf.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/hidden-wolf.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "db4b10f6cb480f997449d66413c6495b668af0ac"
+      "sha": "db4b10f6cb480f997449d66413c6495b668af0ac",
+      "deck": "other"
     },
     "role195-195": {
       "url": "assets/cards/domestic/wolf-king.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/wolf-king.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "2ef1d9043350ed0995970ee3ed09672a9d2f6448"
+      "sha": "2ef1d9043350ed0995970ee3ed09672a9d2f6448",
+      "deck": "other"
     },
     "role196-196": {
       "url": "assets/cards/domestic/white-wolf-king.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/white-wolf-king.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "ff0673558d3588e5d2515bca2f53dd1b26171414"
+      "sha": "ff0673558d3588e5d2515bca2f53dd1b26171414",
+      "deck": "other"
     },
     "role197-197": {
       "url": "assets/cards/domestic/gargoyle.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/gargoyle.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "fd2af42cd7ec83524dab08cd2852dfec140c29e4"
+      "sha": "fd2af42cd7ec83524dab08cd2852dfec140c29e4",
+      "deck": "other"
     },
     "role198-198": {
       "url": "https://123616.top/assets/card-elqs-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "恶夜骑士"
+      "referenceName": "恶夜骑士",
+      "deck": "other"
     },
     "role199-199": {
       "url": "https://123616.top/assets/card-xyst-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": false,
-      "referenceName": "赤月使徒"
+      "referenceName": "赤月使徒",
+      "deck": "other"
     },
     "role200-200": {
       "url": "https://123616.top/assets/card-mjsn-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "魔镜少女"
+      "referenceName": "魔镜少女",
+      "deck": "other"
     },
     "role201-201": {
       "url": "https://123616.top/assets/card-lgbj.png",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "流光伯爵"
+      "referenceName": "流光伯爵",
+      "deck": "other"
     },
     "role202-202": {
       "url": "https://123616.top/assets/card-bzxz-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "白昼学者"
+      "referenceName": "白昼学者",
+      "deck": "other"
     },
     "role203-203": {
       "url": "assets/cards/miller/ours.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/ours.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "f812060419aebb667a40d9a00c54aa0810b76b63"
+      "sha": "f812060419aebb667a40d9a00c54aa0810b76b63",
+      "deck": "miller"
     },
     "role204-204": {
       "url": "https://123616.top/assets/card-zh-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "子狐"
+      "referenceName": "子狐",
+      "deck": "other"
     },
     "role205-205": {
       "url": "https://123616.top/assets/card-ht-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": false,
-      "referenceName": "河豚"
+      "referenceName": "河豚",
+      "deck": "other"
     },
     "role206-206": {
       "url": "https://123616.top/assets/card-cat-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "白猫"
+      "referenceName": "白猫",
+      "deck": "other"
     },
     "role207-207": {
       "url": "https://123616.top/assets/card-ljmnv-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "炼金魔女"
+      "referenceName": "炼金魔女",
+      "deck": "other"
     },
     "role208-208": {
       "url": "https://123616.top/assets/card-cbzn-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "纯白之女"
+      "referenceName": "纯白之女",
+      "deck": "other"
     },
     "role209-209": {
       "url": "https://123616.top/assets/card-dlwz-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "定序王子"
+      "referenceName": "定序王子",
+      "deck": "other"
     },
     "role210-210": {
       "url": "https://123616.top/assets/card-qjsr-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "奇迹商人"
+      "referenceName": "奇迹商人",
+      "deck": "other"
     },
     "role211-211": {
       "url": "assets/cards/miller/voyante.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/voyante.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "9302bbc38a2eec670016a586c95dfb250b9f3d77"
+      "sha": "9302bbc38a2eec670016a586c95dfb250b9f3d77",
+      "deck": "miller"
     },
     "role212-212": {
       "url": "assets/cards/miller/sorciere.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/sorciere.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "0f9e6894376153afe8b567783e54859ab831c43f"
+      "sha": "0f9e6894376153afe8b567783e54859ab831c43f",
+      "deck": "miller"
     },
     "role213-213": {
       "url": "assets/cards/domestic/magician.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/magician.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "2e00d5ab88171c8ebf71c66109d38303c7bd9200"
+      "sha": "2e00d5ab88171c8ebf71c66109d38303c7bd9200",
+      "deck": "other"
     },
     "role214-214": {
       "url": "assets/cards/domestic/dreamer-blue.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/dreamer-blue.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "0371317b277e509cbf5e764c20432f96b18d70ca"
+      "sha": "0371317b277e509cbf5e764c20432f96b18d70ca",
+      "deck": "other"
     },
     "role215-215": {
       "url": "assets/cards/miller/chasseur.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/chasseur.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "c52de8f184e640a83183a2642133e24c66daa914"
+      "sha": "c52de8f184e640a83183a2642133e24c66daa914",
+      "deck": "miller"
     },
     "role216-216": {
       "url": "https://123616.top/assets/card-bc-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "愚者"
+      "referenceName": "愚者",
+      "deck": "other"
     },
     "role217-217": {
       "url": "https://123616.top/assets/card-yt-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "羊驼"
+      "referenceName": "羊驼",
+      "deck": "other"
     },
     "role218-218": {
       "url": "assets/cards/miller/salvateur.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/salvateur.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "8442ec035d7b37fb9d1b500373a261b3d2a1a9d0"
+      "sha": "8442ec035d7b37fb9d1b500373a261b3d2a1a9d0",
+      "deck": "miller"
     },
     "role219-219": {
       "url": "assets/cards/domestic/knight.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/knight.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "cded16d16f997ff668f11cbe484d3c6a0ce71b7c"
+      "sha": "cded16d16f997ff668f11cbe484d3c6a0ce71b7c",
+      "deck": "other"
     },
     "role220-220": {
       "url": "assets/cards/miller/villageois.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/villageois.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "de6a03bfd7dff85663d5965b6deb3237ee523e75"
+      "sha": "de6a03bfd7dff85663d5965b6deb3237ee523e75",
+      "deck": "miller"
     },
     "role221-221": {
       "url": "assets/cards/miller/corbeau.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/corbeau.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "373b09af095e2a214c7c00700b7a967eaa5abcfc"
+      "sha": "373b09af095e2a214c7c00700b7a967eaa5abcfc",
+      "deck": "miller"
     },
     "role222-222": {
       "url": "https://123616.top/assets/card-shoumr-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "守墓人"
+      "referenceName": "守墓人",
+      "deck": "other"
     },
     "role223-223": {
       "url": "assets/cards/domestic/demon-hunter.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/demon-hunter.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "cb3f7d5d473a85a0ad92b17bfe0af9c56cbd0dd2"
+      "sha": "cb3f7d5d473a85a0ad92b17bfe0af9c56cbd0dd2",
+      "deck": "other"
     },
     "role224-224": {
       "url": "https://123616.top/assets/card-zhouhu-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "咒狐"
+      "referenceName": "咒狐",
+      "deck": "other"
     },
     "role225-225": {
       "url": "https://123616.top/assets/card-alz-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "孤独少女"
+      "referenceName": "孤独少女",
+      "deck": "other"
     },
     "role226-226": {
       "url": "assets/cards/miller/cupidon.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/cupidon.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "caa422d64531e49dbe0d5b373fd7e3b3dc624297"
+      "sha": "caa422d64531e49dbe0d5b373fd7e3b3dc624297",
+      "deck": "miller"
     },
     "role227-227": {
       "url": "https://123616.top/assets/card-dz-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "千面人"
+      "referenceName": "千面人",
+      "deck": "other"
     },
     "role228-228": {
       "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
@@ -551,413 +627,472 @@
       ],
       "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
       "kind": "米勒山谷原版卡面",
-      "verified": true
+      "verified": true,
+      "deck": "miller"
     },
     "role229-229": {
       "url": "assets/cards/miller/villageois.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/villageois.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "de6a03bfd7dff85663d5965b6deb3237ee523e75"
+      "sha": "de6a03bfd7dff85663d5965b6deb3237ee523e75",
+      "deck": "miller"
     },
     "role230-230": {
       "url": "assets/cards/miller/voyante.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/voyante.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "9302bbc38a2eec670016a586c95dfb250b9f3d77"
+      "sha": "9302bbc38a2eec670016a586c95dfb250b9f3d77",
+      "deck": "miller"
     },
     "role231-231": {
       "url": "assets/cards/miller/sorciere.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/sorciere.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "0f9e6894376153afe8b567783e54859ab831c43f"
+      "sha": "0f9e6894376153afe8b567783e54859ab831c43f",
+      "deck": "miller"
     },
     "role232-232": {
       "url": "assets/cards/miller/chasseur.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/chasseur.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "c52de8f184e640a83183a2642133e24c66daa914"
+      "sha": "c52de8f184e640a83183a2642133e24c66daa914",
+      "deck": "miller"
     },
     "role235-235": {
       "url": "assets/cards/miller/salvateur.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/salvateur.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "8442ec035d7b37fb9d1b500373a261b3d2a1a9d0"
+      "sha": "8442ec035d7b37fb9d1b500373a261b3d2a1a9d0",
+      "deck": "miller"
     },
     "role237-237": {
       "url": "assets/cards/domestic/magician.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/magician.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "2e00d5ab88171c8ebf71c66109d38303c7bd9200"
+      "sha": "2e00d5ab88171c8ebf71c66109d38303c7bd9200",
+      "deck": "other"
     },
     "role238-238": {
       "url": "https://123616.top/assets/card-dlwz-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "定序王子"
+      "referenceName": "定序王子",
+      "deck": "other"
     },
     "role240-240": {
       "url": "assets/cards/domestic/dreamer-blue.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/dreamer-blue.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "0371317b277e509cbf5e764c20432f96b18d70ca"
+      "sha": "0371317b277e509cbf5e764c20432f96b18d70ca",
+      "deck": "other"
     },
     "role244-244": {
       "url": "assets/cards/domestic/knight.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/knight.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "cded16d16f997ff668f11cbe484d3c6a0ce71b7c"
+      "sha": "cded16d16f997ff668f11cbe484d3c6a0ce71b7c",
+      "deck": "other"
     },
     "role245-245": {
       "url": "https://123616.top/assets/card-shoumr-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": true,
-      "referenceName": "守墓人"
+      "referenceName": "守墓人",
+      "deck": "other"
     },
     "role247-247": {
       "url": "assets/cards/miller/ours.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/ours.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "f812060419aebb667a40d9a00c54aa0810b76b63"
+      "sha": "f812060419aebb667a40d9a00c54aa0810b76b63",
+      "deck": "miller"
     },
     "role249-249": {
       "url": "assets/cards/miller/loup-garou.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/loup-garou.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "cdc94652661f0d05ae4855759396dd45c2249819"
+      "sha": "cdc94652661f0d05ae4855759396dd45c2249819",
+      "deck": "miller"
     },
     "role253-253": {
       "url": "assets/cards/domestic/wolf-king.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/wolf-king.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "2ef1d9043350ed0995970ee3ed09672a9d2f6448"
+      "sha": "2ef1d9043350ed0995970ee3ed09672a9d2f6448",
+      "deck": "other"
     },
     "role255-255": {
       "url": "https://123616.top/assets/card-emzy-400.webp",
       "source": "https://123616.top/?page=roles",
       "kind": "网易角色立绘（卡面参考）",
       "verified": false,
-      "referenceName": "噩梦之影"
+      "referenceName": "噩梦之影",
+      "deck": "other"
     },
     "role258-258": {
       "url": "assets/cards/domestic/white-wolf-king.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/white-wolf-king.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "ff0673558d3588e5d2515bca2f53dd1b26171414"
+      "sha": "ff0673558d3588e5d2515bca2f53dd1b26171414",
+      "deck": "other"
     },
     "role259-259": {
       "url": "assets/cards/domestic/wolf-beauty.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/wolf-beauty.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "8cd9d0e579e7d30dbe4ba1dda1ac5ee4701aefc4"
+      "sha": "8cd9d0e579e7d30dbe4ba1dda1ac5ee4701aefc4",
+      "deck": "other"
     },
     "role260-260": {
       "url": "assets/cards/domestic/gargoyle.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/gargoyle.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "fd2af42cd7ec83524dab08cd2852dfec140c29e4"
+      "sha": "fd2af42cd7ec83524dab08cd2852dfec140c29e4",
+      "deck": "other"
     },
     "role262-262": {
       "url": "assets/cards/domestic/hidden-wolf.png",
       "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/hidden-wolf.png",
       "kind": "第三方收录的角色卡面参考（原始版本待核验）",
       "storage": "local",
-      "sha": "db4b10f6cb480f997449d66413c6495b668af0ac"
+      "sha": "db4b10f6cb480f997449d66413c6495b668af0ac",
+      "deck": "other"
     },
     "role268-268": {
       "url": "assets/cards/miller/voleur.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/voleur.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "f18c8cbe4079f696156d57db17fcf79a4e5ca145"
+      "sha": "f18c8cbe4079f696156d57db17fcf79a4e5ca145",
+      "deck": "miller"
     },
     "role269-269": {
       "url": "assets/cards/miller/cupidon.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/cupidon.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "caa422d64531e49dbe0d5b373fd7e3b3dc624297"
+      "sha": "caa422d64531e49dbe0d5b373fd7e3b3dc624297",
+      "deck": "miller"
     },
     "role13-13": {
       "url": "assets/cards/miller/ancient.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/ancient.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "c728d4e7f684189ae3460ed6c383d23897528739"
+      "sha": "c728d4e7f684189ae3460ed6c383d23897528739",
+      "deck": "miller"
     },
     "role14-14": {
       "url": "assets/cards/miller/joueur-de-flutte.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/joueur-de-flutte.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "1c3f2cd965c38f8d719472ef5824a0de2d15dbf6"
+      "sha": "1c3f2cd965c38f8d719472ef5824a0de2d15dbf6",
+      "deck": "miller"
     },
     "role17-17": {
       "url": "assets/cards/miller/loup-blanc.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/loup-blanc.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "22152b24856265d0605ba96a6726578ed3ac1dd9"
+      "sha": "22152b24856265d0605ba96a6726578ed3ac1dd9",
+      "deck": "miller"
     },
     "role25-25": {
       "url": "assets/cards/miller/villagervillager.webp",
       "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/villagervillager.webp",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "fe37f5947e5c05e39aac533181813b4955271d61"
+      "sha": "fe37f5947e5c05e39aac533181813b4955271d61",
+      "deck": "miller"
     },
     "role26-26": {
       "url": "assets/cards/miller/deux-soeur.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/deux-soeur.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "7ac59c1e24e8c396aab2a2d1a1db5777d9fb0b0c"
+      "sha": "7ac59c1e24e8c396aab2a2d1a1db5777d9fb0b0c",
+      "deck": "miller"
     },
     "role27-27": {
       "url": "assets/cards/miller/trois-freres.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/trois-freres.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "e42de4d0a605732b7890afae3277983c907cb7a8"
+      "sha": "e42de4d0a605732b7890afae3277983c907cb7a8",
+      "deck": "miller"
     },
     "role28-28": {
       "url": "assets/cards/miller/ange.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/ange.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "d51a646eb4fb1e797aa275d0b90c9cc466c8dc41"
+      "sha": "d51a646eb4fb1e797aa275d0b90c9cc466c8dc41",
+      "deck": "miller"
     },
     "role29-29": {
       "url": "assets/cards/miller/juge.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/juge.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "062e0c3b843ef0d8c98df38df002d96c903b5b81"
+      "sha": "062e0c3b843ef0d8c98df38df002d96c903b5b81",
+      "deck": "miller"
     },
     "role30-30": {
       "url": "assets/cards/miller/chevalier.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/chevalier.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "e3f3520156a14511cbfb4b05529c00404f7f096d"
+      "sha": "e3f3520156a14511cbfb4b05529c00404f7f096d",
+      "deck": "miller"
     },
     "role31-31": {
       "url": "assets/cards/miller/renard.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/renard.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "be132116cf9c6a1dec007d59e21c6c1781af84b2"
+      "sha": "be132116cf9c6a1dec007d59e21c6c1781af84b2",
+      "deck": "miller"
     },
     "role36-36": {
       "url": "assets/cards/miller/enfant-sauvage.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/enfant-sauvage.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "3bb5176f5dab7c07b9634b05058b75549c454f4b"
+      "sha": "3bb5176f5dab7c07b9634b05058b75549c454f4b",
+      "deck": "miller"
     },
     "role37-37": {
       "url": "assets/cards/miller/chien-loup.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/chien-loup.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "72286d31ad7e56227912c4b32838028c59fe6d7f"
+      "sha": "72286d31ad7e56227912c4b32838028c59fe6d7f",
+      "deck": "miller"
     },
     "role38-38": {
       "url": "assets/cards/miller/grand-mechant.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/grand-mechant.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "eddc73ce2482a5b53a61e749d1954ceecc227cd8"
+      "sha": "eddc73ce2482a5b53a61e749d1954ceecc227cd8",
+      "deck": "miller"
     },
     "role39-39": {
       "url": "assets/cards/miller/pere-infecte.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/pere-infecte.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "7a888f1501ac3cd7e8ba703df77987c1d78f0a56"
+      "sha": "7a888f1501ac3cd7e8ba703df77987c1d78f0a56",
+      "deck": "miller"
     },
     "role47-47": {
       "url": "assets/cards/miller/chien-loup.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/chien-loup.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "72286d31ad7e56227912c4b32838028c59fe6d7f"
+      "sha": "72286d31ad7e56227912c4b32838028c59fe6d7f",
+      "deck": "miller"
     },
     "role48-48": {
       "url": "assets/cards/miller/grand-mechant.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/grand-mechant.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "eddc73ce2482a5b53a61e749d1954ceecc227cd8"
+      "sha": "eddc73ce2482a5b53a61e749d1954ceecc227cd8",
+      "deck": "miller"
     },
     "role49-49": {
       "url": "assets/cards/miller/pere-infecte.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/pere-infecte.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "7a888f1501ac3cd7e8ba703df77987c1d78f0a56"
+      "sha": "7a888f1501ac3cd7e8ba703df77987c1d78f0a56",
+      "deck": "miller"
     },
     "role50-50": {
       "url": "assets/cards/miller/enfant-sauvage.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/enfant-sauvage.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "3bb5176f5dab7c07b9634b05058b75549c454f4b"
+      "sha": "3bb5176f5dab7c07b9634b05058b75549c454f4b",
+      "deck": "miller"
     },
     "role51-51": {
       "url": "assets/cards/miller/villagervillager.webp",
       "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/villagervillager.webp",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "fe37f5947e5c05e39aac533181813b4955271d61"
+      "sha": "fe37f5947e5c05e39aac533181813b4955271d61",
+      "deck": "miller"
     },
     "role52-52": {
       "url": "assets/cards/miller/deux-soeur.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/deux-soeur.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "7ac59c1e24e8c396aab2a2d1a1db5777d9fb0b0c"
+      "sha": "7ac59c1e24e8c396aab2a2d1a1db5777d9fb0b0c",
+      "deck": "miller"
     },
     "role53-53": {
       "url": "assets/cards/miller/trois-freres.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/trois-freres.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "e42de4d0a605732b7890afae3277983c907cb7a8"
+      "sha": "e42de4d0a605732b7890afae3277983c907cb7a8",
+      "deck": "miller"
     },
     "role54-54": {
       "url": "assets/cards/miller/renard.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/renard.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "be132116cf9c6a1dec007d59e21c6c1781af84b2"
+      "sha": "be132116cf9c6a1dec007d59e21c6c1781af84b2",
+      "deck": "miller"
     },
     "role55-55": {
       "url": "assets/cards/miller/juge.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/juge.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "062e0c3b843ef0d8c98df38df002d96c903b5b81"
+      "sha": "062e0c3b843ef0d8c98df38df002d96c903b5b81",
+      "deck": "miller"
     },
     "role58-58": {
       "url": "assets/cards/miller/chevalier.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/chevalier.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "e3f3520156a14511cbfb4b05529c00404f7f096d"
+      "sha": "e3f3520156a14511cbfb4b05529c00404f7f096d",
+      "deck": "miller"
     },
     "role60-60": {
       "url": "assets/cards/miller/ange.png",
       "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/ange.png",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "d51a646eb4fb1e797aa275d0b90c9cc466c8dc41"
+      "sha": "d51a646eb4fb1e797aa275d0b90c9cc466c8dc41",
+      "deck": "miller"
     },
     "role11-11": {
       "url": "assets/cards/miller/scapegoat.webp",
       "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/scapegoat.webp",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "83e53f083a55556cfd059bea282ce396693d16ad"
+      "sha": "83e53f083a55556cfd059bea282ce396693d16ad",
+      "deck": "miller"
     },
     "role15-15": {
       "url": "assets/cards/miller/fireman.webp",
       "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/fireman.webp",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "1029187bd110d0a7dba36006290cfbe4f45c8d98"
+      "sha": "1029187bd110d0a7dba36006290cfbe4f45c8d98",
+      "deck": "miller"
     },
     "role33-33": {
       "url": "assets/cards/miller/actor.webp",
       "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/actor.webp",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "2bd87269645a14993272e9952f9f8e9c63d6d6dd"
+      "sha": "2bd87269645a14993272e9952f9f8e9c63d6d6dd",
+      "deck": "miller"
     },
     "role34-34": {
       "url": "assets/cards/miller/servant.webp",
       "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/servant.webp",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "748aa990d3e591653bf487dfafe3fc49971a50cd"
+      "sha": "748aa990d3e591653bf487dfafe3fc49971a50cd",
+      "deck": "miller"
     },
     "role35-35": {
       "url": "assets/cards/miller/manipulator.webp",
       "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/manipulator.webp",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "557647c4c843b75b9fbfaaa5af1841527dc304c8"
+      "sha": "557647c4c843b75b9fbfaaa5af1841527dc304c8",
+      "deck": "miller"
     },
     "role40-40": {
       "url": "assets/cards/miller/gypsy.webp",
       "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/gypsy.webp",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "a772c0c4722ecf043ed0cef55d0fc0621823ef9d"
+      "sha": "a772c0c4722ecf043ed0cef55d0fc0621823ef9d",
+      "deck": "miller"
     },
     "role43-43": {
       "url": "assets/cards/miller/puppeteer.webp",
       "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/puppeteer.webp",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "94ba60e900ef671b44ccb5240478b82ca447b187"
+      "sha": "94ba60e900ef671b44ccb5240478b82ca447b187",
+      "deck": "miller"
     },
     "role44-44": {
       "url": "assets/cards/miller/trainedmonkey.webp",
       "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/trainedmonkey.webp",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "24210ac0138800bdc993770468eb44329021a7b4"
+      "sha": "24210ac0138800bdc993770468eb44329021a7b4",
+      "deck": "miller"
     },
     "role45-45": {
       "url": "assets/cards/miller/colossus.webp",
       "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/colossus.webp",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "f84b8ac16e1d3c8984435830a3af9df50ae2dfda"
+      "sha": "f84b8ac16e1d3c8984435830a3af9df50ae2dfda",
+      "deck": "miller"
     },
     "role46-46": {
       "url": "assets/cards/miller/powerfulmotherofwolves.webp",
       "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/powerfulmotherofwolves.webp",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "ed81b933befcd22c5d38f6c71cffa3280ed117c8"
+      "sha": "ed81b933befcd22c5d38f6c71cffa3280ed117c8",
+      "deck": "miller"
     },
     "role59-59": {
       "url": "assets/cards/miller/servant.webp",
       "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/servant.webp",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "748aa990d3e591653bf487dfafe3fc49971a50cd"
+      "sha": "748aa990d3e591653bf487dfafe3fc49971a50cd",
+      "deck": "miller"
     },
     "role61-61": {
       "url": "assets/cards/miller/manipulator.webp",
       "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/manipulator.webp",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "557647c4c843b75b9fbfaaa5af1841527dc304c8"
+      "sha": "557647c4c843b75b9fbfaaa5af1841527dc304c8",
+      "deck": "miller"
     },
     "role62-62": {
       "url": "assets/cards/miller/actor.webp",
       "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/actor.webp",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "2bd87269645a14993272e9952f9f8e9c63d6d6dd"
+      "sha": "2bd87269645a14993272e9952f9f8e9c63d6d6dd",
+      "deck": "miller"
     }
   },
   "skills": {
@@ -968,13 +1103,13 @@
     "role5-5": "被狼杀、投票淘汰或因情侣殉情出局时，必须开枪带走一名玩家。",
     "role6-6": "首夜指定两人成为情侣，可选自己；一方出局另一方殉情，跨阵营情侣可能获得独立胜利目标。",
     "role7-7": "首夜查看两张额外身份牌，可交换身份；若两张都是狼人，必须选狼人。",
-    "role8-8": "狼人行动时可偷看；若被发现，可能成为当夜袭击目标。",
+    "role8-8": "狼人行动时可微微睁眼偷看，不能假装自己是狼人。若被发现，则替代狼队原定目标出局。",
     "role9-9": "由玩家竞选产生，通常拥有额外投票权或主持权；并非基础发牌身份。",
-    "role10-10": "被投票淘汰时翻牌免死，但失去投票权。",
+    "role10-10": "被投票淘汰时翻牌免死，此后失去投票权；仍会被狼人袭击或猎人射杀而出局。",
     "role11-11": "投票平局时替其他玩家出局，并决定下一轮的投票资格。",
-    "role12-12": "每晚守护一人免受狼刀，可自守，不能连续两晚守同一人；守护小女孩无效。",
-    "role13-13": "可抵挡第一次狼刀；若被村民投票或其技能杀死，村民阵营失去特殊能力。",
-    "role14-14": "每晚魅惑两名玩家；除自己外的所有存活者均被魅惑时独立获胜。",
+    "role12-12": "每晚守护一名玩家免受狼刀，可自守，但不能连续两晚守同一人。无法防止小女孩被发现、吹笛者魅惑或狼教父感染。",
+    "role13-13": "可抵挡第一次狼刀，第二次狼刀才会出局。若死于村庄投票、女巫毒药、猎人射击或理发师技能，村民阵营失去特殊能力。",
+    "role14-14": "每晚魅惑两名其他玩家，被魅惑者互相确认并保留原技能。除自己外所有存活玩家均被魅惑时，独立获胜。",
     "role15-15": "每局一次，夜间烧毁一座建筑，住户变为流浪汉；若烧中狼刀目标的建筑，最近的右侧狼人死亡且当夜狼刀失效。",
     "role16-16": "每晚暗中指定一人，使其在下一次投票中额外获得两票。",
     "role17-17": "每夜参与狼刀，隔一夜可额外杀死一名狼人；以成为唯一幸存者为目标。",
@@ -998,11 +1133,11 @@
     "role35-35": "开局将玩家分为两组；消灭与自己不同组的全部玩家即可独立获胜。",
     "role36-36": "首夜选择榜样；榜样出局后，从下一夜起加入狼队。",
     "role37-37": "首夜选择成为普通村民或狼人，之后按所选阵营行动。",
-    "role38-38": "与狼队完成普通袭击后，满足狼队存活条件时可额外袭击一人。",
+    "role38-38": "每晚随狼队袭击一人，再单独袭击一人。一旦有狼人、野孩子或狼犬出局，就失去额外袭击能力。",
     "role39-39": "每局一次，将当夜狼刀目标感染为普通狼人，使其免于当夜被吞噬。",
     "role40-40": "夜间选择灵媒卡上的问题并指定一人，次日由其向首位出局者提问，获得是或否的回答。",
     "role41-41": "由警长任命，清晨可宣读一张事件卡并执行效果；警长可以撤换公告员。",
-    "role43-43": "被狼人选为袭击目标时，由木偶代替承受袭击，自身翻牌留场。",
+    "role43-43": "首次被狼刀选中时，由木偶代替承受袭击，自己翻牌留场。此后不能说话，但可用手势交流并投票；再次被狼刀选中或被投票淘汰则出局。",
     "role44-44": "夜间可逐一查验玩家身份；查到村民可继续或停止，查到狼人则自己出局。",
     "role45-45": "若被狼刀淘汰，夜晚结束时可带走一名狼人。",
     "role46-46": "参与狼刀，前两夜各可指定一人；若其为有能力的村民，则永久失去能力。",
@@ -1023,26 +1158,26 @@
     "role61-61": "依据开局划分的两组玩家完成独立胜利条件。",
     "role62-62": "临时获得预先准备的角色能力。",
     "role63-63": "由警长任命，协助触发新月事件。",
-    "role64-64": "持有特殊药剂，可影响玩家能力或药剂资源。",
-    "role65-65": "根据累计投票或触发条件获得夜间击杀机会。",
-    "role66-66": "为指定目标承担死亡替代或转移效果。",
+    "role64-64": "拥有迷魂药和回复药，各一瓶。迷魂药使一名玩家永久失去发言权和投票权；回复药让女巫恢复一瓶解药，但不能叠加至两瓶。",
+    "role65-65": "每两晚检查一次累计被投票数，达到四票或以上时，可在夜间杀死一名玩家。票数是否清零等细节尚未明确。",
+    "role66-66": "每晚指定一名替死目标，若自己当夜死亡，则由该目标代替死亡。不能连续两晚选择同一人。",
     "role67-67": "指定玩家，使其当夜能力失效。",
-    "role68-68": "白天可亮身份挑战一名玩家，结果决定后续流程。",
-    "role69-69": "首夜与狼弟互认；通常随狼队行动。",
-    "role70-70": "首夜与狼兄互认；狼兄死亡后触发觉醒或额外袭击。",
-    "role71-71": "狼人死亡时可使一名玩家永久失去能力。",
-    "role72-72": "开局选择阵营；死亡时依阵营选择触发反击。",
-    "role73-73": "指定目标，目标死亡后可能继承其身份。",
+    "role68-68": "白天投票前可翻牌挑战一名玩家，每局一次。目标是狼人则立即出局，直接进入夜晚；否则骑士出局，白天继续投票。",
+    "role69-69": "首夜与狼弟互认，狼弟闭眼后再与其他狼人共同行动。部分赛事版本中狼兄不能自爆，但可以自刀。",
+    "role70-70": "首夜与狼兄互认，不参与狼队行动。狼兄出局后的第一个夜晚，狼弟必须单独击杀一人，之后才加入狼队。部分版本规定双刀重合时无法被解药或守护救下。",
+    "role71-71": "有狼人死亡时，当晚可以指定一名玩家，使其永久失去能力。同一天即使有多名狼人死亡，也只能发动一次。",
+    "role72-72": "首夜选择狼人或村民阵营。死亡当晚可指定一人：狼阵营路线使其转为狼人；村民路线仅在目标是狼人时将其击杀。",
+    "role73-73": "首夜指定一名玩家。目标死亡后，影子秘密继承其身份。部分社区规则中，影子免受火狼等技能影响。",
     "role74-74": "狼兄与狼弟首夜互认；狼兄参与狼队行动，狼弟通常暂不进入狼队行动；狼兄死亡后狼弟触发觉醒或额外袭击，具体版本存在差异。",
-    "role75-75": "在满足多人死亡等条件后，可能继承其中一名出局者的身份。",
-    "role76-76": "可在投票结算时调整票数或转移票数。",
+    "role75-75": "当狼队一夜杀死两名或以上玩家时，可从当晚被狼刀杀死的角色中选择一个并继承其身份，每局一次。",
+    "role76-76": "放逐票数公布后，可翻牌把最高票玩家的两票转移给另一名玩家，再结算放逐。部分版本规定每局一次。",
     "role77-77": "首夜受到袭击时可能获得邻近狼人信息或免死效果。",
     "role78-78": "部分扩展目录将其列作角色；与基础版竞选警长职位分开记录。",
-    "role79-79": "可净化一名玩家，使其失去夜间主动能力。",
-    "role80-80": "可将面包标记交给玩家，影响狼人袭击目标选择。",
-    "role81-81": "女巫出局后继承有限药剂能力，使用可能存在失败风险。",
-    "role82-82": "标记目标；目标死亡后可触发反击。",
-    "role83-83": "被狼人袭击时触发后续回合的限制效果。",
+    "role79-79": "预言家行动后，可净化一名玩家，使其失去夜间睁眼杀人的能力，每局一次。",
+    "role80-80": "可一次性给一名玩家面包，使当晚狼刀目标范围限制为该玩家及其左右两侧玩家。",
+    "role81-81": "女巫死亡后，可在解药和毒药中选择一种使用一次。主持人抛硬币决定是否成功；失败则学徒死亡。",
+    "role82-82": "每晚标记一名玩家，若该玩家次日清晨被宣布死亡，赏金猎人可在当晚击杀一人。不能连续两晚标记同一人。",
+    "role83-83": "被狼人夜间杀害后，使狼队下一夜不能执行杀人行动。",
     "role84-84": "出局时触发额外白天。",
     "role85-85": "出局时触发额外夜晚。",
     "role86-86": "标记玩家并在其死亡时获得伤害来源信息。",
@@ -1057,13 +1192,13 @@
     "role95-95": "对狼刀具有特殊抗性，但可能被特定查验击杀。",
     "role96-96": "与狼队行动，并拥有额外查验或夜间防护能力。",
     "role97-97": "具有特殊查验或夜间行动规则，平台版本差异较大。",
-    "role98-98": "向玩家提供一次额外技能交易。",
+    "role98-98": "可向一名存活玩家交易查验、毒药或猎枪中的一项。目标为好人则获得该技能；目标为狼人则交易失败，商人死亡。幸运儿从下一夜或下一白天起使用相应技能。",
     "role99-99": "依据好人阵营死亡数量或尾巴状态触发胜负。",
     "role100-100": "通过指定目标形成特殊保护或死亡联动。",
     "role101-101": "复制其他角色的身份或能力。",
     "role102-102": "首夜与法官约定暗号；白天放逐投票后可触发本轮投票无效并重新投票。",
     "role103-103": "夜间指定一名替死目标；若当夜被狼人杀害，目标代祭师死亡，祭师失去能力。",
-    "role104-104": "每晚必须指定一名非自身玩家成为梦游者；梦游者免疫夜间致死技能，连续两晚被摄会死亡。",
+    "role104-104": "每晚必须摄梦一名其他玩家，使其当夜免疫刀、毒等致死技能。若摄梦人当夜死亡，梦游者也死亡；连续两晚摄梦同一人，该玩家死亡。",
     "role105-105": "被袭击后可能延迟死亡或需要重复伤害。",
     "role106-106": "通过押注玩家阵营决定自身与目标的生死。",
     "role107-107": "部分版本具有毒杀、封印或反击能力，名称同而技能异。",
@@ -1087,7 +1222,7 @@
     "role125-125": "夜间查验目标是否被连链并可剪断链条；剪断后双方恢复单身，首夜被刀不死。",
     "role126-126": "每晚先于狼队行动封锁一名玩家，使当晚好人阵营对其发动的查验、毒药、守护改为作用于施法者；全局限一次。",
     "role127-127": "每个白天首次放逐投票后可翻牌重置投票，并在重投前额外发言；每局一次。",
-    "role128-128": "可在夜间学习一名玩家的技能；普通狼人全部出局后，机械狼可能继承狼刀，细则依板型而异。",
+    "role128-128": "通常不与普通狼人互认，每局可学习一名玩家的身份技能。普通狼人全部出局后获得狼刀。技能生效时间、查验反馈等依具体板型而异。",
     "role129-129": "夜间查验一名玩家的具体身份；与机械狼同局时，查验结果可能显示其学习的身份。",
     "role130-130": "对神职技能伤害具有特殊抗性；可死亡方式在Bilibili整理与LyingMan节目版本中存在差异。",
     "role131-131": "夜间标记一名玩家；目标被狼刀或放逐时命官可能连带出局，目标存活时则可能在投票后延迟出局。",
@@ -1115,7 +1250,7 @@
     "role153-153": "首夜学习一名好人角色能力，后续按预言家、女巫、猎人、守卫或平民获得不同效果。",
     "role154-154": "假面舞会版型中不与普通狼人互认，查看舞池并授予面具，改变目标在当夜舞池结算中的阵营。",
     "role155-155": "诡术之境版型中夜间交换两名玩家号码，置换次日放逐出局结果。",
-    "role156-156": "京城大师赛版本首夜查看三张底牌，底牌含狼则归狼人阵营，不含狼则归好人阵营；每夜选择一张底牌使用其技能。",
+    "role156-156": "京城大师赛版：首夜查看三张底牌，有狼则加入狼人阵营，否则加入好人阵营。每夜选一张使用其技能，不能连续两夜选同一张。另有固定狼阵营、偷取玩家技能等同名版本。",
     "role157-157": "魔幻赏金版本在狼队共同击杀后单独交换两名玩家号码，每个号码每局限交换一次；另有魔幻对决换座版本。",
     "role158-158": "黑白使者社区版型中每晚庇护一名狼人，使其免受夜间伤害并反杀特定技能使用者。",
     "role159-159": "孤注一掷社区版本中次夜起选择两人交易或背叛，按双方选择结算免伤、技能目标或淘汰。",
@@ -1311,5 +1446,10 @@
     "role268-268": "role7-7",
     "role269-269": "role6-6",
     "role270-270": "role167-167"
-  }
+  },
+  "imagePriority": [
+    "miller",
+    "esports-werewolf",
+    "other"
+  ]
 }

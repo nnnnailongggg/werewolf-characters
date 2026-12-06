@@ -12482,6 +12482,58 @@
       ],
       "editionScope": "凹呜狼人杀 / Panda Kill / GodLie等节目与赛事板型",
       "evidenceType": "community-format-role-record"
+    },
+    {
+      "id": "origin-map-role239-239-role164-164",
+      "source": "role239-239",
+      "target": "role164-164",
+      "group": "role-origin",
+      "type": "version-specific-variant",
+      "label": "同名毒师的赛事版型细化",
+      "description": "role239-239记录京城大师赛身份图鉴中的毒师，并按《盗宝大师》《奇侦妙探》分别列出规则；role164-164保留国内毒师跨平台索引。阵营、毒药数量和发动时机依版型变化，不合并为统一技能。",
+      "status": "conditional",
+      "pages": "对应版型规则帖与玩家整理",
+      "sourceIds": [
+        "jcms-treasure-master-board-faq",
+        "jcms-strange-detective-board"
+      ],
+      "direction": "both",
+      "editionScope": "京城大师赛具体版型与国内跨平台角色索引",
+      "evidenceType": "version-specific-rule-variant"
+    },
+    {
+      "id": "origin-map-role265-265-role165-165",
+      "source": "role265-265",
+      "target": "role165-165",
+      "group": "role-origin",
+      "type": "version-specific-variant",
+      "label": "同名傀儡的赛事版型细化",
+      "description": "role265-265记录《唯邻是从》版型中首夜被选中后隐性转入狼人阵营的傀儡；role165-165保留国内跨平台傀儡索引。不得将该版型的转阵营、技能反转和不参与狼刀规则推广到所有傀儡。",
+      "status": "conditional",
+      "pages": "《唯邻是从》版型Q&A",
+      "sourceIds": [
+        "jcms-wei-lin-shi-cong-qa"
+      ],
+      "direction": "both",
+      "editionScope": "京城大师赛《唯邻是从》与国内跨平台角色索引",
+      "evidenceType": "version-specific-rule-variant"
+    },
+    {
+      "id": "origin-map-role245-245-role169-169",
+      "source": "role245-245",
+      "target": "role169-169",
+      "group": "role-origin",
+      "type": "version-specific-variant",
+      "label": "守墓人的具体板型规则记录",
+      "description": "role245-245只记录《全明星大乱斗》版型的前一日放逐阵营反馈及混血儿特殊反馈；role169-169保留国内守墓人跨平台索引。其他赛事手册中的同名守墓人规则不自动并入。",
+      "status": "conditional",
+      "pages": "《全明星大乱斗》玩家版型说明",
+      "sourceIds": [
+        "jcms-allstar-brawl-gravekeeper"
+      ],
+      "direction": "both",
+      "editionScope": "京城大师赛超话娱乐版型与国内跨平台角色索引",
+      "evidenceType": "version-specific-rule-variant"
     }
   ],
   "sourceIds": [
@@ -12530,6 +12582,10 @@
     "jingcheng-bilibili-20261127",
     "jingcheng-guide",
     "jiuchiroulin-netease-role-catalog",
-    "zfyou-jcms-role-card-gallery"
+    "zfyou-jcms-role-card-gallery",
+    "jcms-treasure-master-board-faq",
+    "jcms-strange-detective-board",
+    "jcms-wei-lin-shi-cong-qa",
+    "jcms-allstar-brawl-gravekeeper"
   ]
 }

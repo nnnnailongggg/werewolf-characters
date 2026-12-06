@@ -4241,16 +4241,17 @@
     "aliases": [
       "Masked Wolf"
     ],
-    "sourceGroup": "国内狼人杀",
-    "sourcePack": "平台/民间原创与后续扩展",
-    "version": "平台/民间原创与后续扩展",
+    "sourceGroup": "赛事与平台",
+    "sourcePack": "京城大师赛身份库",
+    "version": "京城大师赛：假面舞会",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "赛事身份牌；规则应以具体版型说明为准。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "《假面舞会》版型中的假面，与狼人互不见面，可验证舞池状态并改变玩家当夜舞池阵营。",
+    "status": "社区资料已补充；官方规则待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "jingcheng-guide"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -4262,16 +4263,17 @@
     "aliases": [
       "Treasure Master"
     ],
-    "sourceGroup": "国内狼人杀",
-    "sourcePack": "平台/民间原创与后续扩展",
-    "version": "平台/民间原创与后续扩展",
+    "sourceGroup": "赛事与平台",
+    "sourcePack": "京城大师赛身份库",
+    "version": "京城大师赛：盗宝大师",
     "faction": "狼人/特殊",
     "kind": "角色",
-    "summary": "赛事身份牌；技能以具体版型说明为准。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "《盗宝大师》版型中的特殊身份；阵营取决于首夜剩余牌堆身份，具体规则按该版型记录。",
+    "status": "社区资料已补充；官方规则待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "jingcheng-guide"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -4283,16 +4285,17 @@
     "aliases": [
       "Night Herald"
     ],
-    "sourceGroup": "国内狼人杀",
-    "sourcePack": "平台/民间原创与后续扩展",
-    "version": "平台/民间原创与后续扩展",
+    "sourceGroup": "赛事与平台",
+    "sourcePack": "京城大师赛身份库",
+    "version": "京城大师赛：黑白使者",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "赛事身份牌；技能以具体版型说明为准。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "《黑白使者》版型中的狼人身份，可庇护一名狼人并反制特定夜间技能。",
+    "status": "社区资料已补充；官方规则待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "jingcheng-guide"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -4304,16 +4307,17 @@
     "aliases": [
       "Wolf Sorcerer"
     ],
-    "sourceGroup": "国内狼人杀",
-    "sourcePack": "平台/民间原创与后续扩展",
-    "version": "平台/民间原创与后续扩展",
+    "sourceGroup": "赛事与平台",
+    "sourcePack": "京城大师赛身份库",
+    "version": "京城大师赛：魔幻对决",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "赛事身份牌；技能以具体版型说明为准。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "《魔幻对决》版型中的狼术师，行动顺序位于魔术师之后。",
+    "status": "社区资料已补充；官方规则待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "jingcheng-guide"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -4325,16 +4329,17 @@
     "aliases": [
       "Trickster"
     ],
-    "sourceGroup": "国内狼人杀",
-    "sourcePack": "平台/民间原创与后续扩展",
-    "version": "平台/民间原创与后续扩展",
+    "sourceGroup": "赛事与平台",
+    "sourcePack": "京城大师赛身份库",
+    "version": "京城大师赛：诡术之境",
     "faction": "狼人",
     "kind": "角色",
-    "summary": "赛事身份牌；技能以具体版型说明为准。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "《诡术之境》版型中的诡术师，夜间交换玩家号码并影响出局信息。",
+    "status": "社区资料已补充；官方规则待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "jingcheng-guide"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -4346,16 +4351,17 @@
     "aliases": [
       "Jailer"
     ],
-    "sourceGroup": "国内狼人杀",
-    "sourcePack": "平台/民间原创与后续扩展",
-    "version": "平台/民间原创与后续扩展",
+    "sourceGroup": "赛事与平台",
+    "sourcePack": "京城大师赛身份库",
+    "version": "京城大师赛：孤注一掷",
     "faction": "狼人/特殊",
     "kind": "角色",
-    "summary": "赛事身份牌；技能以具体版型说明为准。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "《孤注一掷》版型中的典狱长，通过交易与背叛机制改变夜间结算。",
+    "status": "社区资料已补充；官方规则待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "jingcheng-guide"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -4391,16 +4397,17 @@
     "aliases": [
       "White Night Herald"
     ],
-    "sourceGroup": "国内狼人杀",
-    "sourcePack": "平台/民间原创与后续扩展",
-    "version": "平台/民间原创与后续扩展",
+    "sourceGroup": "赛事与平台",
+    "sourcePack": "京城大师赛身份库",
+    "version": "京城大师赛：黑白使者",
     "faction": "村民",
     "kind": "角色",
-    "summary": "赛事版型中的神职身份；技能细节需以当季规则为准。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "《黑白使者》版型中的白夜使者，可在限定阶段发动一次性回溯。",
+    "status": "社区资料已补充；官方规则待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "jingcheng-guide"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -4415,8 +4422,8 @@
     "version": "京城大师赛身份库",
     "faction": "村民",
     "kind": "角色",
-    "summary": "无夜间主动技能。",
-    "status": "赛事身份目录已收录；技能待具体版型核验",
+    "summary": "京城大师赛身份指南中的平民，无夜间主动技能。",
+    "status": "社区资料已补充；官方规则待核验",
     "sourceIds": [
       "jingcheng-guide"
     ],
@@ -4430,11 +4437,11 @@
     "aliases": [],
     "sourceGroup": "赛事与平台",
     "sourcePack": "京城大师赛身份库",
-    "version": "京城大师赛身份库",
+    "version": "京城大师赛：诡术之境／魔幻对决",
     "faction": "村民",
     "kind": "角色",
-    "summary": "赛事身份，可涉及夜间目标交换或位置调整，需核验版型。",
-    "status": "赛事身份目录已收录；技能待具体版型核验",
+    "summary": "京城大师赛《诡术之境》《魔幻对决》均收录魔术师，但换位机制与限制不同，详情分版型记录。",
+    "status": "社区资料已补充；官方规则待核验",
     "sourceIds": [
       "jingcheng-guide"
     ],
@@ -4448,11 +4455,11 @@
     "aliases": [],
     "sourceGroup": "赛事与平台",
     "sourcePack": "京城大师赛身份库",
-    "version": "京城大师赛身份库",
+    "version": "京城大师赛：熊隐狼",
     "faction": "村民",
     "kind": "角色",
-    "summary": "赛事身份，具体技能待核验。",
-    "status": "赛事身份目录已收录；技能待具体版型核验",
+    "summary": "《熊隐狼》版型中的熊，根据相邻座位信息触发次日咆哮反馈；具体判定边界待核验。",
+    "status": "社区资料已补充；官方规则待核验",
     "sourceIds": [
       "jingcheng-guide"
     ],

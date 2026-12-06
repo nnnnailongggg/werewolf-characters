@@ -86,25 +86,39 @@ function renderCards(roles){
    grid.append(...items.map(card));section.append(heading,grid);root.append(section);
  }
 }
+function pageNumbers(total,current){
+ const start=Math.max(1,Math.min(current-3,total-6));
+ const end=Math.min(total,start+6);
+ const nums=[];
+ if(start>1)nums.push(1,"…");
+ for(let n=start;n<=end;n++)nums.push(n);
+ if(end<total)nums.push("…",total);
+ return nums;
+}
+
 function renderPagination(total,current){
  const nav=$("pagination");nav.replaceChildren();nav.hidden=total<=1;
  if(total<=1)return;
  function go(page){
    if(page<1||page>total||page===state.page)return;
    state.page=page;render();
-   $("catalog").scrollIntoView({block:"start",behavior:"instant"});
+   $("catalog").scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
  }
  function button(label,page,cls="",disabled=false){
    const b=element("button",cls,label);b.type="button";b.disabled=disabled;
-   if(cls==="page-number"&&page===current)b.setAttribute("aria-current","page");
-   b.addEventListener("click",()=>go(page));nav.append(b);
+   if(cls==="page-number"){
+     b.setAttribute("aria-label","第 "+page+" 页");
+     if(page===current)b.setAttribute("aria-current","page");
+   }
+   b.addEventListener("click",()=>go(page));return b;
  }
- button("上一页",current-1,"page-arrow",current===1);
- const nums=[...new Set([1,current-1,current,current+1,total].filter(n=>n>=1&&n<=total))].sort((a,b)=>a-b);
- let previous=0;
- for(const n of nums){if(previous&&n-previous>1)nav.append(element("span","page-ellipsis","…"));button(String(n),n,"page-number");previous=n;}
- nav.append(element("span","page-meta",current+" / "+total));
- button("下一页",current+1,"page-arrow",current===total);
+ nav.append(button("← 上一页",current-1,"page-arrow",current===1));
+ const numbers=element("div","page-numbers");
+ for(const n of pageNumbers(total,current)){
+   if(n==="…")numbers.append(element("span","page-ellipsis","…"));
+   else numbers.append(button(String(n),n,"page-number"));
+ }
+ nav.append(numbers,button("下一页 →",current+1,"page-arrow",current===total),element("span","page-meta","第 "+current+" / "+total+" 页"));
 }
 function render(){
  if(!state.loaded)return;

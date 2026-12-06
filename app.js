@@ -96,7 +96,7 @@ function card(role){
  if(role.image){
    const img=element("img","role-image");
    img.alt=role.name+" · "+role.image.kind;
-   img.loading="eager";img.decoding="async";
+   img.loading="lazy";img.decoding="async";
    img.addEventListener("load",()=>{placeholder.hidden=true;img.classList.add("loaded");},{once:true});
    img.addEventListener("error",()=>{img.remove();},{once:true});
    art.append(img);img.src=role.image.url;
@@ -106,9 +106,40 @@ function card(role){
  body.append(element("p","",role.skill));
  body.setAttribute("role","region");
  body.setAttribute("aria-label",role.name+"的技能");
- body.tabIndex=0;
- node.append(art,heading,body);
+ body.tabIndex=matchMedia("(max-width: 780px)").matches?-1:0;
+ const more=element("button","role-detail-trigger","查看技能");
+ more.type="button";
+ more.setAttribute("aria-label","查看"+role.name+"的完整技能");
+ more.addEventListener("click",()=>showRoleDetails(role));
+ node.append(art,heading,body,more);
  return node;
+}
+function showRoleDetails(role){
+ let dialog=document.querySelector(".role-dialog");
+ if(!dialog){
+   dialog=element("dialog","role-dialog");
+   dialog.setAttribute("aria-labelledby","role-dialog-title");
+   document.body.append(dialog);
+ }
+ const header=element("div","role-dialog-header");
+ const title=element("h2","role-dialog-title",role.name);
+ title.id="role-dialog-title";
+ const close=element("button","role-dialog-close","关闭");
+ close.type="button";
+ close.addEventListener("click",()=>dialog.close());
+ header.append(title,close);
+ dialog.replaceChildren(header);
+ if(role.image){
+   const image=element("img","role-dialog-art");
+   image.alt=role.name+"的卡面";
+   image.addEventListener("error",()=>image.remove(),{once:true});
+   image.src=role.image.url;
+   dialog.append(image);
+ }
+ dialog.append(element("p","role-dialog-skill",role.skill));
+ dialog.showModal();
+ dialog.scrollTop=0;
+ close.focus();
 }
 function renderCards(roles){
  const root=$("role-grid");root.replaceChildren();

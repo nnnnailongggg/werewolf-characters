@@ -2890,17 +2890,23 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "第三方",
     "kind": "角色",
-    "summary": "建立情侣及证婚人关系，组成独立阵营。",
-    "status": "社区资料已整理；具体板型与结算差异待核验",
+    "summary": "烂柯游艺社公开版型已核验情侣殉情、证婚人信息与接刀条件；京城大师赛版另行核对。",
+    "status": "烂柯游艺社版规则详情已补全；京城大师赛版待逐项核验",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "langrensha-roles-2021"
+      "langrensha-roles-2021",
+      "lanke-ghost-bride-board",
+      "jcms-ghost-bride-witness-game",
+      "jcms-ghost-bride-official-game-2026",
+      "jcms-ghost-bride-community-summary"
     ],
     "related": [
-      "role166-166"
+      "role166-166",
+      "role266-266",
+      "role267-267"
     ],
-    "notes": "鬼魂新娘的情侣、证婚人及后续杀人权属于特定第三方板型，其他版本未必包含相同流程。 烂柯游艺社证婚人细则单独记录于role166-166；不代表京城大师赛版。",
+    "notes": "烂柯游艺社规则明确：情侣任意一人以任何形式死亡，另一人立即殉情且不能发动技能；所有狼死亡后情侣带刀，情侣均死亡后证婚人接刀。京城大师赛有证婚人屠城实战剪辑与官方鬼魂新娘对局录像，但赛事版完整规则需逐项核对，不自动继承社区版本。",
     "confidence": "中低"
   },
   {
@@ -4139,19 +4145,22 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "第三方阵营",
     "kind": "角色",
-    "summary": "证婚人技能依第三方版型变化；本条补录烂柯游艺社《鬼魂新娘》版本，京城大师赛版仍单独待核验。",
-    "status": "烂柯游艺社独立版型详情已补充；京城大师赛同名版本待核验",
+    "summary": "烂柯游艺社版证婚人首夜只获知情侣号码；所有狼与情侣均死亡后接管夜间刀权。京城大师赛版独立待核验。",
+    "status": "烂柯游艺社版详情已补全；京城大师赛实战线索增加，官方规则细则待核验",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
       "jingcheng-guide",
-      "lanke-ghost-bride-board"
+      "lanke-ghost-bride-board",
+      "jcms-ghost-bride-witness-game",
+      "jcms-ghost-bride-official-game-2026",
+      "jcms-ghost-bride-community-summary"
     ],
     "related": [
       "role110-110",
       "role267-267"
     ],
-    "notes": "烂柯游艺社《鬼魂新娘》版型中，证婚人首夜获知情侣号码，情侣与证婚人组成第三方；所有狼人出局且情侣已殉情出局后，证婚人可获得夜间刀权。该规则仅适用于烂柯游艺社版本，不代表京城大师赛。",
+    "notes": "烂柯游艺社版：证婚人只获知情侣号码；所有狼死亡且情侣双方均死亡后接管夜间刀权。京城大师赛2024-08-09实战剪辑标题记录JY证婚人屠城、新郎新娘首日殉情；这支持赛事中出现该局面，但不是官方规则文本。",
     "confidence": "中"
   },
   {
@@ -6049,7 +6058,10 @@
     "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
     "status": "赛事身份图鉴收录；技能与图片授权待核验",
     "sourceIds": [
-      "zfyou-jcms-role-card-gallery"
+      "zfyou-jcms-role-card-gallery",
+      "jcms-ghost-bride-official-game-2026",
+      "jcms-ghost-bride-witness-game",
+      "jcms-ghost-bride-community-summary"
     ],
     "related": [
       "role267-267"
@@ -6067,17 +6079,20 @@
     "faction": "第三方阵营",
     "kind": "角色",
     "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
-    "status": "官方规则视频与实战选人记录已确认；证婚人完整机制待核验",
+    "status": "官方规则视频与实战录像入口已补齐；证婚人完整机制仍待官方逐项核验",
     "sourceIds": [
       "zfyou-jcms-role-card-gallery",
       "jcms-ghost-bride-official-video",
-      "jcms-ghost-bride-game-clip"
+      "jcms-ghost-bride-game-clip",
+      "jcms-ghost-bride-official-game-2026",
+      "jcms-ghost-bride-witness-game",
+      "jcms-ghost-bride-community-summary"
     ],
     "related": [
       "role266-266",
       "role166-166"
     ],
-    "notes": "京城大师赛官方频道存在2025-11-05发布的《版型规则：鬼魂新娘》视频；2023-03-29的Bilibili录屏标题记录鬼魂新娘选择KS为新郎、JY为证婚人。现有文字未确认京城大师赛证婚人获知信息、原技能、接刀条件及胜利条件。烂柯游艺社规则单独记录于role166-166，不得移植。",
+    "notes": "京城大师赛官方频道存在《版型规则：鬼魂新娘》视频；另有2024-08-09赛事剪辑标题记录JY证婚人屠城、新郎新娘首日殉情，以及2026-08-19官方决赛鬼魂新娘对局录像。二手文字整理提到证婚人只获知情侣号码、情侣殉情及接刀机制，但尚未逐项对照官方规则视频，故不能标记为官方规则核验完成。",
     "confidence": "中"
   },
   {

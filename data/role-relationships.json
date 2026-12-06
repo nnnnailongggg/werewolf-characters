@@ -12587,6 +12587,23 @@
       "direction": "both",
       "editionScope": "独立社区版型与京城大师赛版本",
       "evidenceType": "version-specific-rule-variant"
+    },
+    {
+      "id": "origin-map-role110-110-role166-166",
+      "source": "role110-110",
+      "target": "role166-166",
+      "group": "role-origin",
+      "type": "role-in-same-variant",
+      "label": "鬼魂新娘与证婚人：烂柯游艺社同一第三方版型",
+      "description": "两条角色详情分别记录同一版型中情侣与证婚人的信息、殉情、接刀及胜利关系；只绑定烂柯游艺社来源，不代表京城大师赛。",
+      "status": "documented",
+      "pages": "烂柯游艺社第三方阵营版型",
+      "sourceIds": [
+        "lanke-ghost-bride-board"
+      ],
+      "direction": "both",
+      "editionScope": "烂柯游艺社《鬼魂新娘》",
+      "evidenceType": "community-rule-text"
     }
   ],
   "sourceIds": [
@@ -12647,6 +12664,10 @@
     "lanke-ghost-bride-board",
     "jcms-ghost-bride-game-clip",
     "sohu-white-idiot-general",
-    "douyin-gangjing-unverified-variant"
+    "douyin-gangjing-unverified-variant",
+    "jcms-gangjing-s19-game",
+    "jcms-ghost-bride-witness-game",
+    "jcms-ghost-bride-official-game-2026",
+    "jcms-ghost-bride-community-summary"
   ]
 }

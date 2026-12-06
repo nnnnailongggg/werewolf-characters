@@ -106,46 +106,46 @@
       "sha": "f812060419aebb667a40d9a00c54aa0810b76b63"
     },
     "role68-68": {
-      "url": "https://123616.top/assets/card-qs-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": false,
-      "referenceName": "骑士"
+      "url": "assets/cards/domestic/knight.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/knight.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "cded16d16f997ff668f11cbe484d3c6a0ce71b7c"
     },
     "role88-88": {
-      "url": "https://123616.top/assets/card-lw-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": true,
-      "referenceName": "狼王"
+      "url": "assets/cards/domestic/wolf-king.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/wolf-king.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "2ef1d9043350ed0995970ee3ed09672a9d2f6448"
     },
     "role89-89": {
-      "url": "https://123616.top/assets/card-blw-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": true,
-      "referenceName": "白狼王"
+      "url": "assets/cards/domestic/white-wolf-king.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/white-wolf-king.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "ff0673558d3588e5d2515bca2f53dd1b26171414"
     },
     "role90-90": {
-      "url": "https://123616.top/assets/card-lmr-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": true,
-      "referenceName": "狼美人"
+      "url": "assets/cards/domestic/wolf-beauty.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/wolf-beauty.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "8cd9d0e579e7d30dbe4ba1dda1ac5ee4701aefc4"
     },
     "role93-93": {
-      "url": "https://123616.top/assets/card-yl-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": false,
-      "referenceName": "隐狼"
+      "url": "assets/cards/domestic/hidden-wolf.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/hidden-wolf.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "db4b10f6cb480f997449d66413c6495b668af0ac"
     },
     "role104-104": {
-      "url": "https://123616.top/assets/card-smr-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": true,
-      "referenceName": "摄梦人"
+      "url": "assets/cards/domestic/dreamer-blue.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/dreamer-blue.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "0371317b277e509cbf5e764c20432f96b18d70ca"
     },
     "role111-111": {
       "url": "https://123616.top/assets/card-emzy-400.webp",
@@ -155,18 +155,18 @@
       "referenceName": "噩梦之影"
     },
     "role114-114": {
-      "url": "https://123616.top/assets/card-elqs-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": true,
-      "referenceName": "恶夜骑士"
+      "url": "assets/cards/domestic/evil-knight.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/evil-knight.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "04ab089eee4b40b27857cbff7afd0671987a3c0b"
     },
     "role122-122": {
-      "url": "https://123616.top/assets/card-sxg-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": false,
-      "referenceName": "石像鬼"
+      "url": "assets/cards/domestic/gargoyle.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/gargoyle.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "fd2af42cd7ec83524dab08cd2852dfec140c29e4"
     },
     "role126-126": {
       "url": "https://123616.top/assets/card-fslf-400.webp",
@@ -218,11 +218,11 @@
       "sha": "de6a03bfd7dff85663d5965b6deb3237ee523e75"
     },
     "role179-179": {
-      "url": "https://123616.top/assets/card-mss-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": false,
-      "referenceName": "魔术师"
+      "url": "assets/cards/domestic/magician.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/magician.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "2e00d5ab88171c8ebf71c66109d38303c7bd9200"
     },
     "role180-180": {
       "url": "assets/cards/miller/ours.png",
@@ -295,39 +295,39 @@
       "sha": "cdc94652661f0d05ae4855759396dd45c2249819"
     },
     "role193-193": {
-      "url": "https://123616.top/assets/card-lmr-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": true,
-      "referenceName": "狼美人"
+      "url": "assets/cards/domestic/wolf-beauty.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/wolf-beauty.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "8cd9d0e579e7d30dbe4ba1dda1ac5ee4701aefc4"
     },
     "role194-194": {
-      "url": "https://123616.top/assets/card-yl-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": false,
-      "referenceName": "隐狼"
+      "url": "assets/cards/domestic/hidden-wolf.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/hidden-wolf.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "db4b10f6cb480f997449d66413c6495b668af0ac"
     },
     "role195-195": {
-      "url": "https://123616.top/assets/card-lw-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": true,
-      "referenceName": "狼王"
+      "url": "assets/cards/domestic/wolf-king.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/wolf-king.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "2ef1d9043350ed0995970ee3ed09672a9d2f6448"
     },
     "role196-196": {
-      "url": "https://123616.top/assets/card-blw-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": true,
-      "referenceName": "白狼王"
+      "url": "assets/cards/domestic/white-wolf-king.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/white-wolf-king.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "ff0673558d3588e5d2515bca2f53dd1b26171414"
     },
     "role197-197": {
-      "url": "https://123616.top/assets/card-sxg-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": false,
-      "referenceName": "石像鬼"
+      "url": "assets/cards/domestic/gargoyle.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/gargoyle.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "fd2af42cd7ec83524dab08cd2852dfec140c29e4"
     },
     "role198-198": {
       "url": "https://123616.top/assets/card-elqs-400.webp",
@@ -435,18 +435,18 @@
       "sha": "0f9e6894376153afe8b567783e54859ab831c43f"
     },
     "role213-213": {
-      "url": "https://123616.top/assets/card-mss-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": false,
-      "referenceName": "魔术师"
+      "url": "assets/cards/domestic/magician.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/magician.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "2e00d5ab88171c8ebf71c66109d38303c7bd9200"
     },
     "role214-214": {
-      "url": "https://123616.top/assets/card-smr-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": true,
-      "referenceName": "摄梦人"
+      "url": "assets/cards/domestic/dreamer-blue.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/dreamer-blue.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "0371317b277e509cbf5e764c20432f96b18d70ca"
     },
     "role215-215": {
       "url": "assets/cards/miller/chasseur.png",
@@ -477,11 +477,11 @@
       "sha": "8442ec035d7b37fb9d1b500373a261b3d2a1a9d0"
     },
     "role219-219": {
-      "url": "https://123616.top/assets/card-qs-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": false,
-      "referenceName": "骑士"
+      "url": "assets/cards/domestic/knight.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/knight.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "cded16d16f997ff668f11cbe484d3c6a0ce71b7c"
     },
     "role220-220": {
       "url": "assets/cards/miller/villageois.png",
@@ -505,11 +505,11 @@
       "referenceName": "守墓人"
     },
     "role223-223": {
-      "url": "https://123616.top/assets/card-liemr-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": true,
-      "referenceName": "猎魔人"
+      "url": "assets/cards/domestic/demon-hunter.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/demon-hunter.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "cb3f7d5d473a85a0ad92b17bfe0af9c56cbd0dd2"
     },
     "role224-224": {
       "url": "https://123616.top/assets/card-zhouhu-400.webp",
@@ -589,11 +589,11 @@
       "sha": "8442ec035d7b37fb9d1b500373a261b3d2a1a9d0"
     },
     "role237-237": {
-      "url": "https://123616.top/assets/card-mss-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": false,
-      "referenceName": "魔术师"
+      "url": "assets/cards/domestic/magician.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/magician.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "2e00d5ab88171c8ebf71c66109d38303c7bd9200"
     },
     "role238-238": {
       "url": "https://123616.top/assets/card-dlwz-400.webp",
@@ -603,18 +603,18 @@
       "referenceName": "定序王子"
     },
     "role240-240": {
-      "url": "https://123616.top/assets/card-smr-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": true,
-      "referenceName": "摄梦人"
+      "url": "assets/cards/domestic/dreamer-blue.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/dreamer-blue.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "0371317b277e509cbf5e764c20432f96b18d70ca"
     },
     "role244-244": {
-      "url": "https://123616.top/assets/card-qs-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": false,
-      "referenceName": "骑士"
+      "url": "assets/cards/domestic/knight.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/knight.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "cded16d16f997ff668f11cbe484d3c6a0ce71b7c"
     },
     "role245-245": {
       "url": "https://123616.top/assets/card-shoumr-400.webp",
@@ -638,11 +638,11 @@
       "sha": "cdc94652661f0d05ae4855759396dd45c2249819"
     },
     "role253-253": {
-      "url": "https://123616.top/assets/card-lw-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": true,
-      "referenceName": "狼王"
+      "url": "assets/cards/domestic/wolf-king.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/wolf-king.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "2ef1d9043350ed0995970ee3ed09672a9d2f6448"
     },
     "role255-255": {
       "url": "https://123616.top/assets/card-emzy-400.webp",
@@ -652,32 +652,32 @@
       "referenceName": "噩梦之影"
     },
     "role258-258": {
-      "url": "https://123616.top/assets/card-blw-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": true,
-      "referenceName": "白狼王"
+      "url": "assets/cards/domestic/white-wolf-king.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/white-wolf-king.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "ff0673558d3588e5d2515bca2f53dd1b26171414"
     },
     "role259-259": {
-      "url": "https://123616.top/assets/card-lmr-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": true,
-      "referenceName": "狼美人"
+      "url": "assets/cards/domestic/wolf-beauty.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/wolf-beauty.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "8cd9d0e579e7d30dbe4ba1dda1ac5ee4701aefc4"
     },
     "role260-260": {
-      "url": "https://123616.top/assets/card-sxg-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": false,
-      "referenceName": "石像鬼"
+      "url": "assets/cards/domestic/gargoyle.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/gargoyle.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "fd2af42cd7ec83524dab08cd2852dfec140c29e4"
     },
     "role262-262": {
-      "url": "https://123616.top/assets/card-yl-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": false,
-      "referenceName": "隐狼"
+      "url": "assets/cards/domestic/hidden-wolf.png",
+      "source": "https://github.com/zf-you/werewolf-guide/blob/HEAD/images/roles/hidden-wolf.png",
+      "kind": "第三方收录的角色卡面参考（原始版本待核验）",
+      "storage": "local",
+      "sha": "db4b10f6cb480f997449d66413c6495b668af0ac"
     },
     "role268-268": {
       "url": "assets/cards/miller/voleur.png",

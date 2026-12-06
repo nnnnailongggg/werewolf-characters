@@ -68,30 +68,37 @@ function renderFilters(){
 }
 function card(role){
  const node=element("article","role-card");
- const header=element("div","role-header");
- header.append(element("h3","role-name",role.name));
- if(role.image){
+ const heading=element("h3","role-name",role.name);
+ if(role.image?.storage==="local"){
    const art=element("div","art-slot");
-   const frame=element("div","art-frame");
    const img=element("img","role-image");
-   art.hidden=true;
-   img.alt=role.name+" · "+role.image.kind;img.loading="eager";img.decoding="async";img.referrerPolicy="no-referrer";
-   if(role.image.crop){const [w,h,x,y,cw,ch]=role.image.crop;frame.classList.add("cropped");img.style.width=w/cw*100+"%";img.style.height=h/ch*100+"%";img.style.left=-x/cw*100+"%";img.style.top=-y/ch*100+"%";}
-   img.addEventListener("load",()=>{art.hidden=false;},{once:true});
-   img.addEventListener("error",()=>{art.remove();},{once:true});
-   frame.append(img);art.append(frame);header.append(art);img.src=role.image.url;
+   img.alt=role.name+" · "+role.image.kind;
+   img.loading="eager";img.decoding="async";
+   img.addEventListener("error",()=>{art.replaceChildren(element("span","art-unavailable","图片暂不可用"));},{once:true});
+   art.append(img);node.append(art);img.src=role.image.url;
  }
- const body=element("div","skill-body");body.append(element("p","",role.skill));
- node.append(header,body);return node;
+ node.append(heading);
+ const body=element("div","skill-body");body.append(element("p","",role.skill));node.append(body);
+ return node;
 }
 function renderCards(roles){
  const root=$("role-grid");root.replaceChildren();
  const grouped=new Map();
  for(const role of roles){const group=state.group==="all"?role.group:state.group;if(!grouped.has(group))grouped.set(group,[]);grouped.get(group).push(role);}
  for(const [group,items] of grouped){
-   const section=element("section","group");
-   const heading=element("h2","",group), grid=element("div","cards");
-   grid.append(...items.map(card));section.append(heading,grid);root.append(section);
+   const section=element("section","group");section.append(element("h2","",group));
+   const illustrated=items.filter(r=>r.image?.storage==="local");
+   const plain=items.filter(r=>r.image?.storage!=="local");
+   if(illustrated.length){
+     const grid=element("div","cards illustrated-cards");
+     grid.append(...illustrated.map(card));section.append(grid);
+   }
+   if(plain.length){
+     if(illustrated.length)section.append(element("h3","plain-heading","其他角色"));
+     const grid=element("div","cards plain-cards");
+     grid.append(...plain.map(card));section.append(grid);
+   }
+   root.append(section);
  }
 }
 function pageNumbers(total,current){
@@ -146,7 +153,7 @@ $("clear-search").addEventListener("click",()=>{$("search").value="";state.page=
 $("reset").addEventListener("click",reset);
 async function init(){
  try{
-  const [r,d,m]=await Promise.all([fetch("data/roles.json"),fetch("data/role-details.json"),fetch("data/catalog-display.json?v=8").catch(()=>null)]);
+  const [r,d,m]=await Promise.all([fetch("data/roles.json"),fetch("data/role-details.json"),fetch("data/catalog-display.json?v=9").catch(()=>null)]);
   if(!r.ok||!d.ok)throw new Error("数据读取失败");
   const roles=await r.json(),details=await d.json();const media=m?.ok?await m.json():{};state.catalog=makeCatalog(roles,details,media);
   const id=new URLSearchParams(location.search).get("role");

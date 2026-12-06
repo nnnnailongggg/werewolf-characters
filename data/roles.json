@@ -2897,8 +2897,10 @@
       "werewolf-community",
       "langrensha-roles-2021"
     ],
-    "related": [],
-    "notes": "鬼魂新娘的情侣、证婚人及后续杀人权属于特定第三方板型，其他版本未必包含相同流程。",
+    "related": [
+      "role166-166"
+    ],
+    "notes": "鬼魂新娘的情侣、证婚人及后续杀人权属于特定第三方板型，其他版本未必包含相同流程。 烂柯游艺社证婚人细则单独记录于role166-166；不代表京城大师赛版。",
     "confidence": "中低"
   },
   {
@@ -4135,18 +4137,22 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
     "version": "平台/民间原创与后续扩展",
-    "faction": "第三方",
+    "faction": "第三方阵营",
     "kind": "角色",
-    "summary": "参与情侣关系与第三方胜利条件。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "证婚人技能依第三方版型变化；本条补录烂柯游艺社《鬼魂新娘》版本，京城大师赛版仍单独待核验。",
+    "status": "烂柯游艺社独立版型详情已补充；京城大师赛同名版本待核验",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "jingcheng-guide"
+      "jingcheng-guide",
+      "lanke-ghost-bride-board"
     ],
-    "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
-    "confidence": "待核验"
+    "related": [
+      "role110-110",
+      "role267-267"
+    ],
+    "notes": "烂柯游艺社《鬼魂新娘》版型中，证婚人首夜获知情侣号码，情侣与证婚人组成第三方；所有狼人出局且情侣已殉情出局后，证婚人可获得夜间刀权。该规则仅适用于烂柯游艺社版本，不代表京城大师赛。",
+    "confidence": "中"
   },
   {
     "id": "role167-167",
@@ -4179,18 +4185,22 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
     "version": "平台/民间原创与后续扩展",
-    "faction": "村民",
+    "faction": "多版本／依版型",
     "kind": "角色",
-    "summary": "在特定发言或投票阶段发起对决机制。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "杠精存在不同版型；本条补录Melbourne Masters三分钟辩论与匿名投票版本，不等同于京城大师赛《针锋相杠》。",
+    "status": "Melbourne Masters独立版型详情已补充；京城大师赛同名版本待核验",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "jingcheng-guide"
+      "jingcheng-guide",
+      "melbourne-masters-role-catalog",
+      "douyin-gangjing-unverified-variant"
     ],
-    "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
-    "confidence": "待核验"
+    "related": [
+      "role246-246"
+    ],
+    "notes": "Melbourne Masters杠精为三分钟辩论、匿名投票机制；京城大师赛《针锋相杠》虽有官方规则视频，但可访问文字尚未提供完整技能，不将Melbourne规则或抖音死后说没死的说法移植过去。",
+    "confidence": "中"
   },
   {
     "id": "role169-169",
@@ -4351,17 +4361,19 @@
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
     "version": "平台/民间原创与后续扩展",
-    "faction": "村民",
+    "faction": "多版本／依版型",
     "kind": "角色",
-    "summary": "赛事版型中的神职身份；技能细节需以当季规则为准。",
-    "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
+    "summary": "白神／白痴在不同规则中可能是翻牌免死或翻牌离场；京城大师赛公投翻牌版本单独记录。",
+    "status": "同名异版已确认；具体结算依版型",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
       "jingcheng-guide"
     ],
-    "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
+    "related": [
+      "role233-233"
+    ],
+    "notes": "白神、白痴、愚者在不同平台/赛事中存在不同翻牌结算：有的被公投出局后翻牌免死并继续发言，有的翻牌后离场。京城大师赛赛局说明仅确认公投出局时翻牌，后续状态见role233-233，不能自动套用其他版本。",
     "confidence": "待核验"
   },
   {
@@ -5416,16 +5428,23 @@
     "sourceGroup": "赛事与平台",
     "sourcePack": "京城大师赛身份图鉴",
     "version": "京城大师赛身份图鉴",
-    "faction": "村民阵营",
+    "faction": "好人阵营／神职",
     "kind": "角色",
-    "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
-    "status": "赛事身份图鉴收录；技能与图片授权待核验",
+    "summary": "京城大师赛赛局说明支持被公投出局时翻牌显示白神身份；翻牌后是否免死或继续留场尚待核验。",
+    "status": "赛局说明与社区讨论支持公投翻牌；翻牌后结算待核验",
     "sourceIds": [
-      "zfyou-jcms-role-card-gallery"
+      "zfyou-jcms-role-card-gallery",
+      "jingcheng-guide",
+      "jcms-white-god-s23-game-video",
+      "jcms-white-god-sina-discussion",
+      "sohu-white-idiot-general",
+      "melbourne-masters-role-catalog"
     ],
-    "related": [],
-    "notes": "目前可确认该身份列入京城大师赛身份图鉴，公开视频中也出现白神相关对局；但尚未找到足以确认完整技能、行动时点和限制的规则文本，不依据对局结果反推技能。",
-    "confidence": "中低"
+    "related": [
+      "role176-176"
+    ],
+    "notes": "京城大师赛预女猎白混赛局说明写明白神被公投出局会翻牌为白神，超话讨论亦提到公投后翻牌。现有证据没有说明翻牌后是否免死、留场、继续发言或保留投票权；不要将通用白痴/白神免死版本或Melbourne Masters翻牌并离场版本直接套用。",
+    "confidence": "中"
   },
   {
     "id": "role234-234",
@@ -5660,13 +5679,18 @@
     "faction": "村民阵营",
     "kind": "角色",
     "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
-    "status": "赛事身份图鉴收录；技能与图片授权待核验",
+    "status": "官方版型规则视频与实际对局录屏已确认；完整技能文本待核验",
     "sourceIds": [
-      "zfyou-jcms-role-card-gallery"
+      "zfyou-jcms-role-card-gallery",
+      "jcms-gangjing-official-video",
+      "jcms-gangjing-game-clip",
+      "douyin-gangjing-unverified-variant"
     ],
-    "related": [],
-    "notes": "目前可确认该身份列入京城大师赛身份图鉴；公开视频中出现玩家跳杠精的对局片段，但尚未找到可核验的完整技能文本、发动时机和限制，不依据对局剪辑推测规则。",
-    "confidence": "中低"
+    "related": [
+      "role168-168"
+    ],
+    "notes": "京城大师赛官方频道于2025-06-03发布《版型规则：针锋相杠》视频，Bilibili录屏确认该版型使用杠精；但可访问索引未提取出官方技能全文。抖音另有被刀/毒后说自己没死的同名说法，与Melbourne Masters辩论机制不同，尚不能确认属于京城大师赛版本。",
+    "confidence": "中"
   },
   {
     "id": "role247-247",
@@ -6027,8 +6051,10 @@
     "sourceIds": [
       "zfyou-jcms-role-card-gallery"
     ],
-    "related": [],
-    "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+    "related": [
+      "role267-267"
+    ],
+    "notes": "京城大师赛身份图鉴收录鬼魂新娘；官方频道于2025-11-05发布《版型规则：鬼魂新娘》视频，另有实战录屏记录新娘选择新郎和证婚人。可访问文本尚不足以确认该版型所有结算细节。同名角色与烂柯游艺社及其他平台版本不自动合并。",
     "confidence": "中低"
   },
   {
@@ -6041,14 +6067,18 @@
     "faction": "第三方阵营",
     "kind": "角色",
     "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
-    "status": "赛事身份图鉴收录；技能与图片授权待核验",
+    "status": "官方规则视频与实战选人记录已确认；证婚人完整机制待核验",
     "sourceIds": [
       "zfyou-jcms-role-card-gallery",
-      "jcms-ghost-bride-official-video"
+      "jcms-ghost-bride-official-video",
+      "jcms-ghost-bride-game-clip"
     ],
-    "related": [],
-    "notes": "目前可确认该身份列入京城大师赛身份图鉴；京城大师赛官方频道另有《鬼魂新娘》版型规则视频入口，但可访问文字说明未提供证婚人完整技能、发动时机和胜利条件。比赛片段或角色被选为证婚人的画面不足以推断技能，故暂不建立技能详情。",
-    "confidence": "中低"
+    "related": [
+      "role266-266",
+      "role166-166"
+    ],
+    "notes": "京城大师赛官方频道存在2025-11-05发布的《版型规则：鬼魂新娘》视频；2023-03-29的Bilibili录屏标题记录鬼魂新娘选择KS为新郎、JY为证婚人。现有文字未确认京城大师赛证婚人获知信息、原技能、接刀条件及胜利条件。烂柯游艺社规则单独记录于role166-166，不得移植。",
+    "confidence": "中"
   },
   {
     "id": "role268-268",

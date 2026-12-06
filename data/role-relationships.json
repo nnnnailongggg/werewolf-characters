@@ -12534,6 +12534,59 @@
       "direction": "both",
       "editionScope": "京城大师赛超话娱乐版型与国内跨平台角色索引",
       "evidenceType": "version-specific-rule-variant"
+    },
+    {
+      "id": "origin-map-role168-168-role246-246",
+      "source": "role168-168",
+      "target": "role246-246",
+      "group": "role-origin",
+      "type": "version-specific-variant",
+      "label": "杠精：独立社区版型与京城大师赛版分离",
+      "description": "role168-168记录Melbourne Masters三分钟辩论投票版本；role246-246是京城大师赛身份图鉴中的杠精，官方规则视频已找到但完整技能文本仍待核验。",
+      "status": "conditional",
+      "pages": "具体赛事/社区版型来源",
+      "sourceIds": [
+        "melbourne-masters-role-catalog"
+      ],
+      "direction": "both",
+      "editionScope": "独立社区版型与京城大师赛版本",
+      "evidenceType": "version-specific-rule-variant"
+    },
+    {
+      "id": "origin-map-role166-166-role267-267",
+      "source": "role166-166",
+      "target": "role267-267",
+      "group": "role-origin",
+      "type": "version-specific-variant",
+      "label": "证婚人：烂柯游艺社版与京城大师赛版分离",
+      "description": "role166-166记录烂柯游艺社《鬼魂新娘》版型证婚人规则；role267-267为京城大师赛身份图鉴版本，只有官方规则视频和选人实战线索，技能细则不得互相移植。",
+      "status": "conditional",
+      "pages": "具体赛事/社区版型来源",
+      "sourceIds": [
+        "lanke-ghost-bride-board"
+      ],
+      "direction": "both",
+      "editionScope": "独立社区版型与京城大师赛版本",
+      "evidenceType": "version-specific-rule-variant"
+    },
+    {
+      "id": "origin-map-role233-233-role176-176",
+      "source": "role233-233",
+      "target": "role176-176",
+      "group": "role-origin",
+      "type": "version-specific-variant",
+      "label": "白神：京城大师赛翻牌版本与通用白神分离",
+      "description": "role233-233记录京城大师赛赛局说明中的公投翻牌机制；role176-176保留跨平台白神/白痴索引，其他版本的免死或离场结算不能自动套用。",
+      "status": "conditional",
+      "pages": "具体赛事/社区版型来源",
+      "sourceIds": [
+        "jcms-white-god-s23-game-video",
+        "jcms-white-god-sina-discussion",
+        "melbourne-masters-role-catalog"
+      ],
+      "direction": "both",
+      "editionScope": "独立社区版型与京城大师赛版本",
+      "evidenceType": "version-specific-rule-variant"
     }
   ],
   "sourceIds": [
@@ -12586,6 +12639,14 @@
     "jcms-treasure-master-board-faq",
     "jcms-strange-detective-board",
     "jcms-wei-lin-shi-cong-qa",
-    "jcms-allstar-brawl-gravekeeper"
+    "jcms-allstar-brawl-gravekeeper",
+    "jcms-gangjing-official-video",
+    "jcms-gangjing-game-clip",
+    "jcms-white-god-s23-game-video",
+    "jcms-white-god-sina-discussion",
+    "lanke-ghost-bride-board",
+    "jcms-ghost-bride-game-clip",
+    "sohu-white-idiot-general",
+    "douyin-gangjing-unverified-variant"
   ]
 }

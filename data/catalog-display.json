@@ -2387,6 +2387,93 @@
           244
         ]
       }
+    ],
+    "role206-206": [
+      {
+        "url": "https://megapx-assets.dcard.tw/images/7d2c897a-3c8d-4aeb-9444-66442aee6166/640.jpeg",
+        "source": "https://www.dcard.tw/f/werewolf/p/237297885",
+        "kind": "网易狼人杀游戏内身份牌（玩家截图）",
+        "storage": "external",
+        "referenceName": "白猫",
+        "deck": "other",
+        "artType": "card",
+        "crop": [
+          311,
+          640,
+          123,
+          95,
+          184,
+          261
+        ]
+      }
+    ],
+    "role205-205": [
+      {
+        "url": "https://megapx-assets.dcard.tw/images/1e755411-bedf-4673-9c92-1e53a6c48186/640.jpeg",
+        "source": "https://www.dcard.tw/f/werewolf/p/237297885",
+        "kind": "网易狼人杀游戏内身份牌（玩家截图）",
+        "storage": "external",
+        "referenceName": "河豚",
+        "deck": "other",
+        "artType": "card",
+        "crop": [
+          311,
+          640,
+          123,
+          95,
+          184,
+          261
+        ]
+      }
+    ],
+    "role186-186": [
+      {
+        "url": "https://megapx-assets.dcard.tw/images/abddd9a1-1e6b-450d-9e90-746f87002eb4/640.jpeg",
+        "source": "https://www.dcard.tw/f/werewolf/p/245362667",
+        "kind": "网易狼人杀游戏内身份牌（玩家截图）",
+        "storage": "external",
+        "referenceName": "蚀日侍女",
+        "deck": "other",
+        "artType": "card",
+        "crop": [
+          311,
+          640,
+          123,
+          95,
+          184,
+          261
+        ]
+      }
+    ],
+    "role201-201": [
+      {
+        "url": "https://megapx-assets.dcard.tw/images/d0dfbd59-3023-4e7a-af42-1bff2326932c/640.jpeg",
+        "source": "https://www.dcard.tw/f/werewolf/p/245362667",
+        "kind": "网易狼人杀游戏内身份牌（玩家截图）",
+        "storage": "external",
+        "referenceName": "流光伯爵",
+        "deck": "other",
+        "artType": "card",
+        "crop": [
+          311,
+          640,
+          123,
+          95,
+          184,
+          261
+        ]
+      }
+    ],
+    "role224-224": [
+      {
+        "url": "https://megapx-assets.dcard.tw/images/f786ec78-e0bd-4db8-b0dc-53e2bc54b8c8/1280.jpeg",
+        "source": "https://www.dcard.tw/f/werewolf/p/235312503",
+        "kind": "网易狼人杀游戏内身份牌（玩家截图）",
+        "storage": "external",
+        "referenceName": "咒狐",
+        "deck": "other",
+        "artType": "card"
+      }
     ]
   }
 }

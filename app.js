@@ -9,24 +9,11 @@ function roleGroup(role){
  return "其他";
 }
 
-function skillText(role,detail={}){
- const primary=String(detail.mechanism||role.summary||"技能待核验。").trim();
- const parts=[primary];
- const normalize=s=>String(s).replace(/[，。！？；、：\s]/g,"");
- const add=(value)=>{
-   for(const sentence of (String(value||"").match(/[^。！？]+[。！？]?/g)||[])){
-     const clean=sentence.trim();
-     if(!clean)continue;
-     const key=normalize(clean);
-     if(!key||parts.some(p=>normalize(p).includes(key)))continue;
-     parts.push(clean.endsWith("。")||/[！？]$/.test(clean)?clean:clean+"。");
-   }
- };
- if(detail.mechanism){add(detail.timing);add(detail.limits);if(/第三方|独立|可变/.test(role.faction||""))add(detail.winCondition);}
- return parts.join("").replace(/\brole\d+-\d+\b/g,"相关版本");
+function skillText(role,detail={},media={}){
+ return media.skills?.[role.id]||role.summary||detail.mechanism||"技能待核验。";
 }
 
-function makeCatalog(roles,details){
+function makeCatalog(roles,details,media={}){
  const valid=roles.filter(r=>!r.canonicalId);
  const groups=new Map();
  for(const r of valid){const key=roleGroup(r)+"|"+r.name;groups.set(key,(groups.get(key)||0)+1);}
@@ -37,9 +24,9 @@ function makeCatalog(roles,details){
      const variant=String(r.version||r.sourcePack||"").replace(/^京城大师赛[：:]/,"");
      if(variant&&!name.includes(variant))name+="（"+variant+"）";
    }
-   const skill=skillText(r,detail);
+   const skill=skillText(r,detail,media);
    const aliases=Array.isArray(r.aliases)?r.aliases:[];
-   return {id:r.id,name,group,skill,search:[r.name,name,...aliases,r.english,skill,r.sourcePack,r.version].filter(Boolean).join(" ").toLowerCase()};
+   return {id:r.id,name,group,skill,image:media.images?.[r.id],search:[r.name,name,...aliases,r.english,skill,detail.mechanism,detail.limits,r.sourcePack,r.version].filter(Boolean).join(" ").toLowerCase()};
  }).sort((a,b)=>GROUPS.indexOf(a.group)-GROUPS.indexOf(b.group));
 }
 
@@ -74,13 +61,34 @@ function renderFilters(){
 }
 function card(role){
  const node=element("article","role-card");
+ const art=element("div","art-slot");
+ const missing=element("div","missing-art");
+ missing.setAttribute("aria-hidden","true");
+ const mark=element("span","moon-mark");
+ missing.append(mark);
+ art.append(missing);
+ if(role.image){
+   const frame=element("div","art-frame");
+   frame.hidden=true;
+   const img=element("img","role-image");
+   img.alt=role.name+" · "+role.image.kind;
+   img.loading="lazy";img.decoding="async";
+   img.referrerPolicy="no-referrer";
+   if(role.image.crop){
+     const [w,h,x,y,cw,ch]=role.image.crop;
+     frame.classList.add("cropped");
+     img.style.width=w/cw*100+"%";img.style.height=h/ch*100+"%";
+     img.style.left=-x/cw*100+"%";img.style.top=-y/ch*100+"%";
+   }
+   img.addEventListener("load",()=>{frame.hidden=false;missing.hidden=true;});
+   img.addEventListener("error",()=>{frame.remove();missing.hidden=false;});
+   frame.append(img);art.append(frame);img.src=role.image.url;
+ }
  const heading=element("h3","role-name",role.name);
  const body=element("div","skill-body");
  body.append(element("p","",role.skill));
- body.tabIndex=0;
- body.setAttribute("role","region");
- body.setAttribute("aria-label",role.name+"的技能");
- node.append(heading,body);return node;
+ body.tabIndex=0;body.setAttribute("role","region");body.setAttribute("aria-label",role.name+"的技能");
+ node.append(art,heading,body);return node;
 }
 function renderCards(roles){
  const root=$("role-grid");root.replaceChildren();
@@ -132,7 +140,7 @@ function render(){
  $("clear-search").hidden=!query;
  const found=filterCatalog(state.catalog,state.group,query);
  const result=pageSlice(found,state.page,PAGE_SIZE);state.page=result.current;
- $("result-count").textContent="共 "+found.length+" 个角色";
+ $("result-count").textContent="共 "+found.length+" 个角色 · 第 "+result.current+" / "+result.totalPages+" 页";
  $("empty").hidden=found.length!==0;
  renderCards(result.items);renderPagination(result.totalPages,result.current);
 }
@@ -144,9 +152,9 @@ $("clear-search").addEventListener("click",()=>{$("search").value="";state.page=
 $("reset").addEventListener("click",reset);
 async function init(){
  try{
-  const [r,d]=await Promise.all([fetch("data/roles.json"),fetch("data/role-details.json")]);
+  const [r,d,m]=await Promise.all([fetch("data/roles.json"),fetch("data/role-details.json"),fetch("data/catalog-display.json?v=6").catch(()=>null)]);
   if(!r.ok||!d.ok)throw new Error("数据读取失败");
-  const roles=await r.json(),details=await d.json();state.catalog=makeCatalog(roles,details);
+  const roles=await r.json(),details=await d.json();const media=m?.ok?await m.json():{};state.catalog=makeCatalog(roles,details,media);
   const id=new URLSearchParams(location.search).get("role");
   if(id){const original=roles.find(x=>x.id===id);const selected=state.catalog.find(x=>x.id===(original?.canonicalId||id));if(selected){state.group=selected.group;$("search").value=selected.name;}}
   state.loaded=true;renderFilters();render();

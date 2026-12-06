@@ -1,0 +1,1098 @@
+{
+  "images": {
+    "role1-1": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
+      "crop": [
+        400,
+        202,
+        200,
+        0,
+        100,
+        101
+      ],
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    },
+    "role2-2": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
+      "crop": [
+        400,
+        202,
+        300,
+        0,
+        100,
+        101
+      ],
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    },
+    "role3-3": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux4.jpg",
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    },
+    "role4-4": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
+      "crop": [
+        400,
+        202,
+        0,
+        0,
+        100,
+        101
+      ],
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    },
+    "role5-5": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
+      "crop": [
+        400,
+        202,
+        100,
+        101,
+        100,
+        101
+      ],
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    },
+    "role6-6": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
+      "crop": [
+        400,
+        202,
+        100,
+        0,
+        100,
+        101
+      ],
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    },
+    "role7-7": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux2.jpg",
+      "crop": [
+        400,
+        334,
+        183,
+        96,
+        54,
+        53
+      ],
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面（规则图示）",
+      "verified": true
+    },
+    "role8-8": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
+      "crop": [
+        400,
+        202,
+        300,
+        101,
+        100,
+        101
+      ],
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    },
+    "role9-9": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
+      "crop": [
+        400,
+        202,
+        0,
+        101,
+        100,
+        101
+      ],
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    },
+    "role10-10": {
+      "url": "https://123616.top/assets/card-bc-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "愚者"
+    },
+    "role12-12": {
+      "url": "https://123616.top/assets/card-sw-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "守卫"
+    },
+    "role16-16": {
+      "url": "https://123616.top/assets/card-wy-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "乌鸦"
+    },
+    "role32-32": {
+      "url": "https://123616.top/assets/card-bear-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "熊"
+    },
+    "role57-57": {
+      "url": "https://123616.top/assets/card-bear-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "熊"
+    },
+    "role68-68": {
+      "url": "https://123616.top/assets/card-qs-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "骑士"
+    },
+    "role88-88": {
+      "url": "https://123616.top/assets/card-lw-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "狼王"
+    },
+    "role89-89": {
+      "url": "https://123616.top/assets/card-blw-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "白狼王"
+    },
+    "role90-90": {
+      "url": "https://123616.top/assets/card-lmr-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "狼美人"
+    },
+    "role93-93": {
+      "url": "https://123616.top/assets/card-yl-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "隐狼"
+    },
+    "role104-104": {
+      "url": "https://123616.top/assets/card-smr-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "摄梦人"
+    },
+    "role111-111": {
+      "url": "https://123616.top/assets/card-emzy-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "噩梦之影"
+    },
+    "role114-114": {
+      "url": "https://123616.top/assets/card-elqs-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "恶夜骑士"
+    },
+    "role122-122": {
+      "url": "https://123616.top/assets/card-sxg-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "石像鬼"
+    },
+    "role126-126": {
+      "url": "https://123616.top/assets/card-fslf-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "蚀时狼妃"
+    },
+    "role127-127": {
+      "url": "https://123616.top/assets/card-dlwz-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "定序王子"
+    },
+    "role142-142": {
+      "url": "https://123616.top/assets/card-ljmnv-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "炼金魔女"
+    },
+    "role149-149": {
+      "url": "https://123616.top/assets/card-langwu-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "狼巫"
+    },
+    "role150-150": {
+      "url": "https://123616.top/assets/card-cbzn-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "纯白之女"
+    },
+    "role169-169": {
+      "url": "https://123616.top/assets/card-shoumr-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "守墓人"
+    },
+    "role178-178": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
+      "crop": [
+        400,
+        202,
+        200,
+        0,
+        100,
+        101
+      ],
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    },
+    "role179-179": {
+      "url": "https://123616.top/assets/card-mss-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "魔术师"
+    },
+    "role180-180": {
+      "url": "https://123616.top/assets/card-bear-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "熊"
+    },
+    "role184-184": {
+      "url": "https://123616.top/assets/card-jxyl-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "觉醒隐狼"
+    },
+    "role185-185": {
+      "url": "https://123616.top/assets/card-jxlw.png",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "觉醒狼王"
+    },
+    "role186-186": {
+      "url": "https://123616.top/assets/card-sssn.png",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "蚀日侍女"
+    },
+    "role187-187": {
+      "url": "https://123616.top/assets/card-jyds-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "寂夜导师"
+    },
+    "role188-188": {
+      "url": "https://123616.top/assets/card-lyzz-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "狼鸦之爪"
+    },
+    "role189-189": {
+      "url": "https://123616.top/assets/card-langwu-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "狼巫"
+    },
+    "role190-190": {
+      "url": "https://123616.top/assets/card-fslf-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "蚀时狼妃"
+    },
+    "role191-191": {
+      "url": "https://123616.top/assets/card-emzy-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "噩梦之影"
+    },
+    "role192-192": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
+      "crop": [
+        400,
+        202,
+        300,
+        0,
+        100,
+        101
+      ],
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    },
+    "role193-193": {
+      "url": "https://123616.top/assets/card-lmr-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "狼美人"
+    },
+    "role194-194": {
+      "url": "https://123616.top/assets/card-yl-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "隐狼"
+    },
+    "role195-195": {
+      "url": "https://123616.top/assets/card-lw-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "狼王"
+    },
+    "role196-196": {
+      "url": "https://123616.top/assets/card-blw-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "白狼王"
+    },
+    "role197-197": {
+      "url": "https://123616.top/assets/card-sxg-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "石像鬼"
+    },
+    "role198-198": {
+      "url": "https://123616.top/assets/card-elqs-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "恶夜骑士"
+    },
+    "role199-199": {
+      "url": "https://123616.top/assets/card-xyst-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "赤月使徒"
+    },
+    "role200-200": {
+      "url": "https://123616.top/assets/card-mjsn-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "魔镜少女"
+    },
+    "role201-201": {
+      "url": "https://123616.top/assets/card-lgbj.png",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "流光伯爵"
+    },
+    "role202-202": {
+      "url": "https://123616.top/assets/card-bzxz-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "白昼学者"
+    },
+    "role203-203": {
+      "url": "https://123616.top/assets/card-bear-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "熊"
+    },
+    "role204-204": {
+      "url": "https://123616.top/assets/card-zh-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "子狐"
+    },
+    "role205-205": {
+      "url": "https://123616.top/assets/card-ht-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "河豚"
+    },
+    "role206-206": {
+      "url": "https://123616.top/assets/card-cat-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "白猫"
+    },
+    "role207-207": {
+      "url": "https://123616.top/assets/card-ljmnv-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "炼金魔女"
+    },
+    "role208-208": {
+      "url": "https://123616.top/assets/card-cbzn-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "纯白之女"
+    },
+    "role209-209": {
+      "url": "https://123616.top/assets/card-dlwz-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "定序王子"
+    },
+    "role210-210": {
+      "url": "https://123616.top/assets/card-qjsr-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "奇迹商人"
+    },
+    "role211-211": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux4.jpg",
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    },
+    "role212-212": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
+      "crop": [
+        400,
+        202,
+        0,
+        0,
+        100,
+        101
+      ],
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    },
+    "role213-213": {
+      "url": "https://123616.top/assets/card-mss-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "魔术师"
+    },
+    "role214-214": {
+      "url": "https://123616.top/assets/card-smr-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "摄梦人"
+    },
+    "role215-215": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
+      "crop": [
+        400,
+        202,
+        100,
+        101,
+        100,
+        101
+      ],
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    },
+    "role216-216": {
+      "url": "https://123616.top/assets/card-bc-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "愚者"
+    },
+    "role217-217": {
+      "url": "https://123616.top/assets/card-yt-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "羊驼"
+    },
+    "role218-218": {
+      "url": "https://123616.top/assets/card-sw-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "守卫"
+    },
+    "role219-219": {
+      "url": "https://123616.top/assets/card-qs-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "骑士"
+    },
+    "role220-220": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
+      "crop": [
+        400,
+        202,
+        200,
+        0,
+        100,
+        101
+      ],
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    },
+    "role221-221": {
+      "url": "https://123616.top/assets/card-wy-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "乌鸦"
+    },
+    "role222-222": {
+      "url": "https://123616.top/assets/card-shoumr-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "守墓人"
+    },
+    "role223-223": {
+      "url": "https://123616.top/assets/card-liemr-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "猎魔人"
+    },
+    "role224-224": {
+      "url": "https://123616.top/assets/card-zhouhu-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "咒狐"
+    },
+    "role225-225": {
+      "url": "https://123616.top/assets/card-alz-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "孤独少女"
+    },
+    "role226-226": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
+      "crop": [
+        400,
+        202,
+        100,
+        0,
+        100,
+        101
+      ],
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    },
+    "role227-227": {
+      "url": "https://123616.top/assets/card-dz-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "千面人"
+    },
+    "role228-228": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
+      "crop": [
+        400,
+        202,
+        0,
+        101,
+        100,
+        101
+      ],
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    },
+    "role229-229": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
+      "crop": [
+        400,
+        202,
+        200,
+        0,
+        100,
+        101
+      ],
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    },
+    "role230-230": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux4.jpg",
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    },
+    "role231-231": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
+      "crop": [
+        400,
+        202,
+        0,
+        0,
+        100,
+        101
+      ],
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    },
+    "role232-232": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
+      "crop": [
+        400,
+        202,
+        100,
+        101,
+        100,
+        101
+      ],
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    },
+    "role235-235": {
+      "url": "https://123616.top/assets/card-sw-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "守卫"
+    },
+    "role237-237": {
+      "url": "https://123616.top/assets/card-mss-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "魔术师"
+    },
+    "role238-238": {
+      "url": "https://123616.top/assets/card-dlwz-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "定序王子"
+    },
+    "role240-240": {
+      "url": "https://123616.top/assets/card-smr-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "摄梦人"
+    },
+    "role244-244": {
+      "url": "https://123616.top/assets/card-qs-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "骑士"
+    },
+    "role245-245": {
+      "url": "https://123616.top/assets/card-shoumr-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "守墓人"
+    },
+    "role247-247": {
+      "url": "https://123616.top/assets/card-bear-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "熊"
+    },
+    "role249-249": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
+      "crop": [
+        400,
+        202,
+        300,
+        0,
+        100,
+        101
+      ],
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    },
+    "role253-253": {
+      "url": "https://123616.top/assets/card-lw-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "狼王"
+    },
+    "role255-255": {
+      "url": "https://123616.top/assets/card-emzy-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "噩梦之影"
+    },
+    "role258-258": {
+      "url": "https://123616.top/assets/card-blw-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "白狼王"
+    },
+    "role259-259": {
+      "url": "https://123616.top/assets/card-lmr-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": true,
+      "referenceName": "狼美人"
+    },
+    "role260-260": {
+      "url": "https://123616.top/assets/card-sxg-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "石像鬼"
+    },
+    "role262-262": {
+      "url": "https://123616.top/assets/card-yl-400.webp",
+      "source": "https://123616.top/?page=roles",
+      "kind": "网易角色立绘（卡面参考）",
+      "verified": false,
+      "referenceName": "隐狼"
+    },
+    "role268-268": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux2.jpg",
+      "crop": [
+        400,
+        334,
+        183,
+        96,
+        54,
+        53
+      ],
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面（规则图示）",
+      "verified": true
+    },
+    "role269-269": {
+      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
+      "crop": [
+        400,
+        202,
+        100,
+        0,
+        100,
+        101
+      ],
+      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
+      "kind": "米勒山谷原版卡面",
+      "verified": true
+    }
+  },
+  "skills": {
+    "role1-1": "无特殊技能，通过白天发言和投票寻找狼人。",
+    "role2-2": "每夜与其他狼人共同选择一名村民袭击。",
+    "role3-3": "每晚查验一名玩家，直接查看其身份牌。",
+    "role4-4": "拥有一瓶解药和一瓶毒药，夜间可救狼刀目标或毒杀一人，各限一次。",
+    "role5-5": "被狼杀、投票淘汰或因情侣殉情出局时，必须开枪带走一名玩家。",
+    "role6-6": "首夜指定两人成为情侣，可选自己；一方出局另一方殉情，跨阵营情侣可能获得独立胜利目标。",
+    "role7-7": "首夜查看两张额外身份牌，可交换身份；若两张都是狼人，必须选狼人。",
+    "role8-8": "狼人行动时可偷看；若被发现，可能成为当夜袭击目标。",
+    "role9-9": "由玩家竞选产生，通常拥有额外投票权或主持权；并非基础发牌身份。",
+    "role10-10": "被投票淘汰时翻牌免死，但失去投票权。",
+    "role11-11": "投票平局时替其他玩家出局，并决定下一轮的投票资格。",
+    "role12-12": "每晚守护一人免受狼刀，可自守，不能连续两晚守同一人；守护小女孩无效。",
+    "role13-13": "可抵挡第一次狼刀；若被村民投票或其技能杀死，村民阵营失去特殊能力。",
+    "role14-14": "每晚魅惑两名玩家；除自己外的所有存活者均被魅惑时独立获胜。",
+    "role15-15": "每局一次，夜间烧毁一座建筑，住户变为流浪汉；若烧中狼刀目标的建筑，最近的右侧狼人死亡且当夜狼刀失效。",
+    "role16-16": "每晚暗中指定一人，使其在下一次投票中额外获得两票。",
+    "role17-17": "每夜参与狼刀，隔一夜可额外杀死一名狼人；以成为唯一幸存者为目标。",
+    "role18-18": "第二轮起，农夫内部选举队长；队长出局后由存活农夫继任。",
+    "role19-19": "每天投票前可禁止最多两人投票，自己不投票，不能限制流浪汉。",
+    "role20-20": "有建筑空置时可安排流浪汉入住，取得相应建筑能力。",
+    "role21-21": "免疫狼刀和投票淘汰；若投票指向最终被淘汰者，则失去免疫。",
+    "role22-22": "狼人入睡后立即睁眼片刻，再按主持人指示闭眼。",
+    "role23-23": "白天可一次性处决一人；目标为狼则存活，否则自己出局；不能选择流浪汉。",
+    "role24-24": "没有建筑，免受部分职业技能；可接受或拒绝执达吏的入住安排。",
+    "role25-25": "身份牌两面都是村民，开局公开确认身份，无额外技能。",
+    "role26-26": "首夜两姐妹互认，进阶规则下可定期秘密协商。",
+    "role27-27": "首夜三兄弟互认，进阶规则下可定期秘密协商。",
+    "role28-28": "若首轮被淘汰则独立获胜；否则转为普通村民。",
+    "role29-29": "首夜与主持人约定手势，每局可触发一次额外投票。",
+    "role30-30": "被狼人袭击出局后，左侧最近的参与袭击的狼人于下一夜死亡。",
+    "role31-31": "每晚检查相邻三名存活玩家中是否有狼；若无狼，永久失去能力。",
+    "role32-32": "清晨若相邻的存活玩家中有狼，主持人发出熊吼。",
+    "role33-33": "从预备的三张角色牌中每夜选一张，临时使用其能力至次夜；用过的牌移除。",
+    "role34-34": "被投票淘汰者翻牌前，可亮明自己并秘密继承其身份。",
+    "role35-35": "开局将玩家分为两组；消灭与自己不同组的全部玩家即可独立获胜。",
+    "role36-36": "首夜选择榜样；榜样出局后，从下一夜起加入狼队。",
+    "role37-37": "首夜选择成为普通村民或狼人，之后按所选阵营行动。",
+    "role38-38": "与狼队完成普通袭击后，满足狼队存活条件时可额外袭击一人。",
+    "role39-39": "每局一次，将当夜狼刀目标感染为普通狼人，使其免于当夜被吞噬。",
+    "role40-40": "夜间选择灵媒卡上的问题并指定一人，次日由其向首位出局者提问，获得是或否的回答。",
+    "role41-41": "由警长任命，清晨可宣读一张事件卡并执行效果；警长可以撤换公告员。",
+    "role43-43": "被狼人选为袭击目标时，由木偶代替承受袭击，自身翻牌留场。",
+    "role44-44": "夜间可逐一查验玩家身份；查到村民可继续或停止，查到狼人则自己出局。",
+    "role45-45": "若被狼刀淘汰，夜晚结束时可带走一名狼人。",
+    "role46-46": "参与狼刀，前两夜各可指定一人；若其为有能力的村民，则永久失去能力。",
+    "role47-47": "首夜选择狼或村民形态。",
+    "role48-48": "普通狼刀之外可额外袭击，通常受狼人死亡条件限制。",
+    "role49-49": "可在特定条件下感染被袭击目标，使其转为狼人。",
+    "role50-50": "选择榜样；榜样死亡后可能转入狼人阵营。",
+    "role51-51": "身份牌正反面均为村民。",
+    "role52-52": "两名玩家首夜互认，夜间协商投票目标。",
+    "role53-53": "三名玩家首夜互认，夜间协商投票目标。",
+    "role54-54": "检查相邻座位范围是否存在狼人。",
+    "role55-55": "可触发一次额外投票。",
+    "role56-56": "夜间由主持人唤醒，吉普赛娘通过约定手势向主持人传达第二天早上是否触发新月事件。",
+    "role57-57": "通过相邻玩家情况提供狼人提示。",
+    "role58-58": "死亡后可能使相邻狼人延迟死亡。",
+    "role59-59": "可在特定投票结算节点继承出局角色。",
+    "role60-60": "首日/首夜被淘汰时可能独立获胜。",
+    "role61-61": "依据开局划分的两组玩家完成独立胜利条件。",
+    "role62-62": "临时获得预先准备的角色能力。",
+    "role63-63": "由警长任命，协助触发新月事件。",
+    "role64-64": "持有特殊药剂，可影响玩家能力或药剂资源。",
+    "role65-65": "根据累计投票或触发条件获得夜间击杀机会。",
+    "role66-66": "为指定目标承担死亡替代或转移效果。",
+    "role67-67": "指定玩家，使其当夜能力失效。",
+    "role68-68": "白天可亮身份挑战一名玩家，结果决定后续流程。",
+    "role69-69": "首夜与狼弟互认；通常随狼队行动。",
+    "role70-70": "首夜与狼兄互认；狼兄死亡后触发觉醒或额外袭击。",
+    "role71-71": "狼人死亡时可使一名玩家永久失去能力。",
+    "role72-72": "开局选择阵营；死亡时依阵营选择触发反击。",
+    "role73-73": "指定目标，目标死亡后可能继承其身份。",
+    "role74-74": "狼兄与狼弟首夜互认；狼兄参与狼队行动，狼弟通常暂不进入狼队行动；狼兄死亡后狼弟触发觉醒或额外袭击，具体版本存在差异。",
+    "role75-75": "在满足多人死亡等条件后，可能继承其中一名出局者的身份。",
+    "role76-76": "可在投票结算时调整票数或转移票数。",
+    "role77-77": "首夜受到袭击时可能获得邻近狼人信息或免死效果。",
+    "role78-78": "部分扩展目录将其列作角色；与基础版竞选警长职位分开记录。",
+    "role79-79": "可净化一名玩家，使其失去夜间主动能力。",
+    "role80-80": "可将面包标记交给玩家，影响狼人袭击目标选择。",
+    "role81-81": "女巫出局后继承有限药剂能力，使用可能存在失败风险。",
+    "role82-82": "标记目标；目标死亡后可触发反击。",
+    "role83-83": "被狼人袭击时触发后续回合的限制效果。",
+    "role84-84": "出局时触发额外白天。",
+    "role85-85": "出局时触发额外夜晚。",
+    "role86-86": "标记玩家并在其死亡时获得伤害来源信息。",
+    "role87-87": "两个分身同生共死，按特定投票结果达成独立目标。",
+    "role88-88": "出局或满足触发条件时可发动狼枪。",
+    "role89-89": "通常可在白天自爆并指定带走一名玩家。",
+    "role90-90": "可魅惑一名玩家；自身出局时可能触发殉情。",
+    "role91-91": "根据白天投票结果触发夜间追击。",
+    "role92-92": "夜间指定玩家，使其次日无法发言。",
+    "role93-93": "通常不参与狼队夜间沟通，可能隐藏在验人结果中。",
+    "role94-94": "开局选择支持对象，胜利条件随其变化。",
+    "role95-95": "对狼刀具有特殊抗性，但可能被特定查验击杀。",
+    "role96-96": "与狼队行动，并拥有额外查验或夜间防护能力。",
+    "role97-97": "具有特殊查验或夜间行动规则，平台版本差异较大。",
+    "role98-98": "向玩家提供一次额外技能交易。",
+    "role99-99": "依据好人阵营死亡数量或尾巴状态触发胜负。",
+    "role100-100": "通过指定目标形成特殊保护或死亡联动。",
+    "role101-101": "复制其他角色的身份或能力。",
+    "role102-102": "首夜与法官约定暗号；白天放逐投票后可触发本轮投票无效并重新投票。",
+    "role103-103": "夜间指定一名替死目标；若当夜被狼人杀害，目标代祭师死亡，祭师失去能力。",
+    "role104-104": "每晚必须指定一名非自身玩家成为梦游者；梦游者免疫夜间致死技能，连续两晚被摄会死亡。",
+    "role105-105": "被袭击后可能延迟死亡或需要重复伤害。",
+    "role106-106": "通过押注玩家阵营决定自身与目标的生死。",
+    "role107-107": "部分版本具有毒杀、封印或反击能力，名称同而技能异。",
+    "role108-108": "第0天向一名玩家祈求技能；来源列出预言家、女巫、猎人、白痴、平民五种能力分支。",
+    "role109-109": "死亡时可能对攻击者或投票者造成反伤。",
+    "role110-110": "第一夜鬼魂新娘选择一名玩家成为新郎；上帝唤醒新郎，两人交流信息后共同选择另一名玩家成为证婚人。证婚人单独醒来，只获知鬼魂新娘与新郎的号码。三人组成第三方阵营。情侣任意一人以任何方式死亡，另一人立即殉情，且殉情时不能发动技能。预言家查验鬼魂新娘时被告知为好人。第三方成员保留原有角色技能。",
+    "role111-111": "夜间恐惧目标，使其当夜技能失效。",
+    "role112-112": "夜间指定玩家，使其次日失去投票权。",
+    "role113-113": "对魅惑或伤害具有特殊抗性，可能延迟死亡。",
+    "role114-114": "对部分神职技能具有反制效果。",
+    "role115-115": "夜间拥抱一名非自身玩家，使其当夜非强制技能失效，并产生技能目标连带效果。",
+    "role116-116": "夜间单独行动，拥有一次额外击杀；首夜不能发动，且受占卜师限制。",
+    "role117-117": "被狼刀或毒药命中后，当日不立即出局，次日倒牌；其他伤害类型待核验。",
+    "role118-118": "每晚获知前一日被投票出局者是否为狼人。",
+    "role119-119": "免疫狼人夜间袭击；被查验会死亡，且查验反馈为好人。",
+    "role120-120": "首夜选择一名暗恋对象，胜利条件通常随对象变化；特定情侣板型另有链条结算。",
+    "role121-121": "一次性救援被神民夜间技能杀死的玩家，可救好人或狼人，但不能自救。",
+    "role122-122": "不与狼队相认，每晚查验具体身份；其他狼人全部出局后获得狼刀。",
+    "role123-123": "民间“by未知”版本：狼队减员后可隐身；残局满足条件后可每晚常规袭击两人。",
+    "role124-124": "可抵抗一次神职技能攻击；被放逐或自爆时可反制对手。",
+    "role125-125": "夜间查验目标是否被连链并可剪断链条；剪断后双方恢复单身，首夜被刀不死。",
+    "role126-126": "每晚先于狼队行动封锁一名玩家，使当晚好人阵营对其发动的查验、毒药、守护改为作用于施法者；全局限一次。",
+    "role127-127": "每个白天首次放逐投票后可翻牌重置投票，并在重投前额外发言；每局一次。",
+    "role128-128": "可在夜间学习一名玩家的技能；普通狼人全部出局后，机械狼可能继承狼刀，细则依板型而异。",
+    "role129-129": "夜间查验一名玩家的具体身份；与机械狼同局时，查验结果可能显示其学习的身份。",
+    "role130-130": "对神职技能伤害具有特殊抗性；可死亡方式在Bilibili整理与LyingMan节目版本中存在差异。",
+    "role131-131": "夜间标记一名玩家；目标被狼刀或放逐时命官可能连带出局，目标存活时则可能在投票后延迟出局。",
+    "role132-132": "每晚可吞噬一名玩家，使其次日免疫一次放逐；部分资料另记对投票给天狗的神职施加惩罚。",
+    "role133-133": "入夜后可率先发动一次日夜颠倒，提前进入白天放逐投票并跳过发言。",
+    "role134-134": "普通狼人非自爆出局后可进入隐身状态；狼外婆死亡后，剩余狼人可能获得夜间防护。",
+    "role135-135": "夜间选择两名玩家进行死亡置换；被置换目标在指定结算窗口内受到致命伤害时，死亡结果可能转移。",
+    "role136-136": "夜间邀请两名玩家共同裁决一名目标；裁决一致则目标当夜出局，每局一次。",
+    "role137-137": "可发动一次平安夜，使当夜死亡技能失效；自身另有一次夜间伤害抵御。",
+    "role138-138": "不与普通狼人共同睁眼，普通狼人全部出局后可能获得狼刀；与九天圣人共享纯阳、至阴状态机制。",
+    "role139-139": "拥有纯阳、至阴两种状态，分别使目标免疫白天或夜间伤害；使用次数与连续发动限制存在版本差异。",
+    "role140-140": "每晚标记一名玩家，并可对上一日投票给该玩家的人发动一次夺魂；被夺魂出局的神职通常不能发动死亡技能。",
+    "role141-141": "夜间复活一名已出局玩家；被复活者保留原阵营但失去原技能，狼人复活后仍受行动限制。",
+    "role142-142": "拥有未明之雾与法老之蛇两种一次性药剂：前者限制狼队刀口，后者可在公布死亡前救回狼刀目标。",
+    "role143-143": "每晚在狼队行动前检查自己两侧存活玩家；其中存在神职则公开嗥叫，否则不嗥叫。",
+    "role144-144": "首夜指定一名傀儡，与其组成第三方；每晚共同吸噬并标记一名玩家，标记全部其他存活玩家且吸血鬼存活时获胜。",
+    "role145-145": "庇护一名玩家；该玩家受到特定夜间技能时，技能可能反弹并导致施法者出局。",
+    "role146-146": "首夜被预言家查验为好人；从第二夜起可一次性颠倒黑白，使预言家当夜查验结果反转。",
+    "role147-147": "夜间最先行动，可预测当夜死亡人数并指定一名玩家；预测成功与失败会获得不同信息。",
+    "role148-148": "放逐票数公布后可将即将被处决玩家的一票转移给另一名玩家，再重新计算处决结果。",
+    "role149-149": "至少存在查验型与诅咒型两种狼巫规则：前者查验具体身份并可从第二夜验杀纯白之女，后者封锁好人技能且隔夜冷却。",
+    "role150-150": "每晚查验一名玩家的具体身份；从第二夜起查验到狼人时可将其验杀。",
+    "role151-151": "每局可放弃一次狼刀，改为感染一名玩家使其转入狼人阵营；被感染者保留原有技能。",
+    "role152-152": "夜间指定一名玩家成为幻象；若幻术师当夜被狼人击杀或女巫毒杀，由幻象代替死亡。发动后下一夜冷却。",
+    "role153-153": "首夜学习一名好人角色能力，后续按预言家、女巫、猎人、守卫或平民获得不同效果。",
+    "role154-154": "假面舞会版型中不与普通狼人互认，查看舞池并授予面具，改变目标在当夜舞池结算中的阵营。",
+    "role155-155": "诡术之境版型中夜间交换两名玩家号码，置换次日放逐出局结果。",
+    "role156-156": "京城大师赛版本首夜查看三张底牌，底牌含狼则归狼人阵营，不含狼则归好人阵营；每夜选择一张底牌使用其技能。",
+    "role157-157": "魔幻赏金版本在狼队共同击杀后单独交换两名玩家号码，每个号码每局限交换一次；另有魔幻对决换座版本。",
+    "role158-158": "黑白使者社区版型中每晚庇护一名狼人，使其免受夜间伤害并反杀特定技能使用者。",
+    "role159-159": "孤注一掷社区版本中次夜起选择两人交易或背叛，按双方选择结算免伤、技能目标或淘汰。",
+    "role160-160": "白夜使者可在两个夜晚后、放逐投票前发动一次回溯，使全体玩家重新执行前一夜流程。",
+    "role161-161": "盗宝大师版型中夜间被刀、毒或摄梦时延迟至次日个人发言结束后死亡；盗宝蒙面狼最后一狼时有特殊抗推与额外狼刀效果。",
+    "role162-162": "青丘夜影社区版本：每夜选择一名玩家，清除该玩家身上的所有标记。白泽出局时翻牌并指定一名存活玩家作为继承人：若继承人为平民，则成为“神民双阵营”；若为神职，其夜间倒牌延迟到白天放逐投票结束后；若为狼人或九尾狐，则不发生效果。",
+    "role163-163": "次夜起选择三人共舞，混合阵营时少数方出局；若舞者自己入舞，三人当夜免疫狼刀。",
+    "role164-164": "毒师在不同平台和赛事版型中可能属于不同阵营，毒药次数与行动窗口并不统一。",
+    "role165-165": "傀儡的阵营与技能效果依具体板型变化；《唯邻是从》隐性转狼版本单独归档。",
+    "role166-166": "烂柯游艺社版证婚人首夜只获知情侣号码；所有狼与情侣均死亡后接管夜间刀权。京城大师赛版独立待核验。",
+    "role167-167": "由丘比特或其他机制建立的关系状态，不总是独立身份牌。",
+    "role168-168": "杠精存在不同版型；本条补录Melbourne Masters三分钟辩论与匿名投票版本，不等同于京城大师赛《针锋相杠》。",
+    "role169-169": "查验或获取出局者的身份/阵营信息。",
+    "role170-170": "《假面舞会》版型中的假面，与狼人互不见面，可验证舞池状态并改变玩家当夜舞池阵营。",
+    "role171-171": "《盗宝大师》版型中的特殊身份；阵营取决于首夜剩余牌堆身份，具体规则按该版型记录。",
+    "role172-172": "《黑白使者》版型中的狼人身份，可庇护一名狼人并反制特定夜间技能。",
+    "role173-173": "《魔幻对决》版型中的狼术师，行动顺序位于魔术师之后。",
+    "role174-174": "《诡术之境》版型中的诡术师，夜间交换玩家号码并影响出局信息。",
+    "role175-175": "《孤注一掷》版型中的典狱长，通过交易与背叛机制改变夜间结算。",
+    "role176-176": "白神／白痴在不同规则中可能是翻牌免死或翻牌离场；京城大师赛公投翻牌版本单独记录。",
+    "role177-177": "《黑白使者》版型中的白夜使者，可在限定阶段发动一次性回溯。",
+    "role178-178": "京城大师赛身份指南中的平民，无夜间主动技能。",
+    "role179-179": "京城大师赛《诡术之境》《魔幻对决》均收录魔术师，但换位机制与限制不同，详情分版型记录。",
+    "role180-180": "《熊隐狼》版型中的熊，根据相邻座位信息触发次日咆哮反馈；具体判定边界待核验。",
+    "role181-181": "白天可要求一人秘密展示身份牌，每局一次。",
+    "role182-182": "白天可恢复另一名玩家已经用掉的一次性建筑能力。",
+    "role183-183": "投票后可应请求赦免一名待淘汰者（可选自己），每局一次。",
+    "role184-184": "技能待核验。",
+    "role185-185": "技能待核验。",
+    "role186-186": "技能待核验。",
+    "role187-187": "技能待核验。",
+    "role188-188": "技能待核验。",
+    "role189-189": "网易手游纯白夜影板型中的狼巫：每晚查验一名非狼人阵营玩家的具体身份，从第二夜起查验到纯白之女时将其验杀。",
+    "role190-190": "技能待核验。",
+    "role191-191": "技能待核验。",
+    "role192-192": "技能待核验。",
+    "role193-193": "技能待核验。",
+    "role194-194": "技能待核验。",
+    "role195-195": "技能待核验。",
+    "role196-196": "技能待核验。",
+    "role197-197": "技能待核验。",
+    "role198-198": "技能待核验。",
+    "role199-199": "技能待核验。",
+    "role200-200": "技能待核验。",
+    "role201-201": "技能待核验。",
+    "role202-202": "技能待核验。",
+    "role203-203": "技能待核验。",
+    "role204-204": "技能待核验。",
+    "role205-205": "技能待核验。",
+    "role206-206": "技能待核验。",
+    "role207-207": "网易手游迷雾鸦影板型中的炼金魔女，拥有未明之雾与法老之蛇两种各限一次的药剂。",
+    "role208-208": "网易手游纯白夜影板型中的纯白之女：每晚查验具体身份，从第二夜起查验到狼人时将其验杀。",
+    "role209-209": "技能待核验。",
+    "role210-210": "技能待核验。",
+    "role211-211": "技能待核验。",
+    "role212-212": "技能待核验。",
+    "role213-213": "技能待核验。",
+    "role214-214": "技能待核验。",
+    "role215-215": "技能待核验。",
+    "role216-216": "技能待核验。",
+    "role217-217": "技能待核验。",
+    "role218-218": "技能待核验。",
+    "role219-219": "技能待核验。",
+    "role220-220": "技能待核验。",
+    "role221-221": "技能待核验。",
+    "role222-222": "技能待核验。",
+    "role223-223": "技能待核验。",
+    "role224-224": "技能待核验。",
+    "role225-225": "技能待核验。",
+    "role226-226": "技能待核验。",
+    "role227-227": "技能待核验。",
+    "role228-228": "技能待核验。",
+    "role229-229": "技能待核验。",
+    "role230-230": "技能待核验。",
+    "role231-231": "技能待核验。",
+    "role232-232": "技能待核验。",
+    "role233-233": "京城大师赛赛局说明支持被公投出局时翻牌显示白神身份；翻牌后是否免死或继续留场尚待核验。",
+    "role234-234": "技能待核验。",
+    "role235-235": "技能待核验。",
+    "role236-236": "技能待核验。",
+    "role237-237": "技能待核验。",
+    "role238-238": "技能待核验。",
+    "role239-239": "京城大师赛不同版型的毒师存在阵营、药剂数量和发动时点差异，已将《盗宝大师》与《奇侦妙探》分别记录。",
+    "role240-240": "技能待核验。",
+    "role241-241": "技能待核验。",
+    "role242-242": "技能待核验。",
+    "role243-243": "技能待核验。",
+    "role244-244": "技能待核验。",
+    "role245-245": "《全明星大乱斗》版型中，每夜获知前一日放逐者的阵营；混血儿统一反馈为好人。",
+    "role246-246": "京城大师赛《针锋相杠》版型：第三方指南记载白天翻牌开杠、3分钟辩论及不记名投票；成功时目标本轮发言中止并失去投票权，警长目标由杠精接任；失败时杠精失去本轮投票权。官方条款仍待核验。",
+    "role247-247": "技能待核验。",
+    "role248-248": "技能待核验。",
+    "role249-249": "技能待核验。",
+    "role250-250": "技能待核验。",
+    "role251-251": "技能待核验。",
+    "role252-252": "技能待核验。",
+    "role253-253": "技能待核验。",
+    "role254-254": "技能待核验。",
+    "role255-255": "技能待核验。",
+    "role256-256": "技能待核验。",
+    "role257-257": "技能待核验。",
+    "role258-258": "技能待核验。",
+    "role259-259": "技能待核验。",
+    "role260-260": "技能待核验。",
+    "role261-261": "技能待核验。",
+    "role262-262": "技能待核验。",
+    "role263-263": "技能待核验。",
+    "role264-264": "技能待核验。",
+    "role265-265": "京城大师赛《唯邻是从》版型中的傀儡会在首夜被狼队选中后隐性转入狼人阵营；其他同名版本须分开核验。",
+    "role266-266": "技能待核验。",
+    "role267-267": "技能待核验。",
+    "role268-268": "技能待核验。",
+    "role269-269": "技能待核验。",
+    "role270-270": "技能待核验。"
+  }
+}

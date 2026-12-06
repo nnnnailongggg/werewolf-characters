@@ -1,250 +1,138 @@
-const PAGE_SIZE = 24;
-let roles = [];
-let sources = [];
-let roleDetails = {};
-let activeSource = "all";
-let activeFaction = "all";
-let activeVersion = "all";
-let savedOnly = false;
-let page = 1;
-let saved = new Set(JSON.parse(localStorage.getItem("werewolf-saved") || "[]"));
-
-const $ = (selector) => document.querySelector(selector);
-const escapeHTML = (value = "") => String(value).replace(/[&<>"']/g, (char) => ({
-  "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
-}[char]));
-const roleDetailText = (role) => {
-  const detail = roleDetails[role.id] || {};
-  return [role.name, (role.aliases || []).join(" "), role.english, role.summary, role.notes,
-    detail.overview, detail.mechanism, detail.timing, detail.limits,
-    detail.winCondition, detail.versionNotes, role.originLabel, role.originNote, role.sourcePackClaim].filter(Boolean).join(" ").toLowerCase();
-};
-const roleSourceText = (role) => (role.sourceGroup || "") + " " + (role.originLabel || role.sourcePack || "");
-const catalogRoles = () => roles.filter((role) => !role.canonicalId);
-const factionLabel = (value = "") => value.replace("阵营", "").replace("特殊/", "");
-const statusLabel = (value = "") => {
-  if (/待.*(核验|补充)|待原始/.test(value)) return "待核验";
-  if (value.includes("已核验")) return "规则核验";
-  if (value.includes("目录已收录")) return "目录收录";
-  if (value.includes("官方确认")) return "官方来源";
-  if (value.includes("已区分")) return "已区分";
-  if (value.includes("已收录")) return "已收录";
-  return "待核验";
-};
-
-function persistSaved() {
-  localStorage.setItem("werewolf-saved", JSON.stringify([...saved]));
-  $("#saved-count").textContent = saved.size;
-  $("#saved-toggle").setAttribute("aria-pressed", String(savedOnly));
+"use strict";
+const GROUPS=["米勒山谷狼人","国内扩展","网易狼人杀手游","京城大师赛","其他"];
+const PAGE_SIZE=24;
+function roleGroup(role){
+ if(role.sourceGroup==="米勒山谷狼人")return "米勒山谷狼人";
+ if(role.sourceGroup==="赛事与平台")return "京城大师赛";
+ if(role.sourcePack==="网易狼人杀手游")return "网易狼人杀手游";
+ if(role.sourceGroup==="国内狼人杀")return "国内扩展";
+ return "其他";
 }
 
-function isVisualReferenceSource(source = {}) {
-  const mediaType = String(source.mediaType || "");
-  const textualMediaTypes = new Set(["tournament-video-index","community-wiki-index"]);
-  if (mediaType) return !textualMediaTypes.has(mediaType);
-  const sourceType = String(source.type || "");
-  const sourceUrl = String(source.url || "");
-  return /(图片|卡图|照片|插画|图像|组件图|卡面|立绘)/.test(sourceType)
-    || /\.(?:png|jpe?g|webp|gif|svg)(?:[?#]|$)/i.test(sourceUrl);
+function skillText(role,detail={}){
+ const primary=String(detail.mechanism||role.summary||"技能待核验。").trim();
+ const parts=[primary];
+ const normalize=s=>String(s).replace(/[，。！？；、：\s]/g,"");
+ const add=(value)=>{
+   for(const sentence of (String(value||"").match(/[^。！？]+[。！？]?/g)||[])){
+     const clean=sentence.trim();
+     if(!clean)continue;
+     const key=normalize(clean);
+     if(!key||parts.some(p=>normalize(p).includes(key)))continue;
+     parts.push(clean.endsWith("。")||/[！？]$/.test(clean)?clean:clean+"。");
+   }
+ };
+ if(detail.mechanism){add(detail.timing);add(detail.limits);if(/第三方|独立|可变/.test(role.faction||""))add(detail.winCondition);}
+ return parts.join("").replace(/\brole\d+-\d+\b/g,"相关版本");
 }
 
-function createCard(role, index) {
-  const article = document.createElement("article");
-  article.className = "role-card";
-  const sourceName = role.sourceGroup || "来源待整理";
-  const packName = role.originLabel || role.sourcePack || "版本待核验";
-  const status = role.status || "待核验";
-  const isSaved = saved.has(role.id);
-  article.innerHTML =
-    '<a class="role-card-main" href="role.html?id=' + encodeURIComponent(role.id) + '">' +
-      '<div class="role-card-content">' +
-        '<div class="card-head"><span class="card-index">FILE / ' + String(index + 1).padStart(3, "0") + '</span>' +
-        '<span class="faction-chip ' + ((role.faction || "").includes("狼人") ? "wolf" : ((role.faction || "").includes("第三方") || (role.faction || "").includes("独立") ? "third" : "")) + '">' + escapeHTML(factionLabel(role.faction || "阵营待核验")) + '</span></div>' +
-        '<h3>' + escapeHTML(role.name) + '</h3>' +
-        (role.english ? '<p class="role-english">' + escapeHTML(role.english) + '</p>' : '') +
-        '<p class="role-summary">' + escapeHTML(role.summary || "角色说明待补充。") + '</p>' +
-        '<div class="card-foot"><span>' + escapeHTML(sourceName) + ' · ' + escapeHTML(packName) + '</span><span class="status-text" title="' + escapeHTML(status) + '">' + escapeHTML(statusLabel(status)) + '</span></div>' +
-      '</div></a>' +
-      '<button class="card-star ' + (isSaved ? "is-saved" : "") + '" data-save="' + escapeHTML(role.id) + '" aria-label="' + (isSaved ? "取消收藏" : "加入收藏") + '">' + (isSaved ? "★" : "☆") + '</button>';
-  article.querySelector("[data-save]").addEventListener("click", (event) => {
-    event.preventDefault();
-    event.stopPropagation();
-    toggleSaved(role.id);
-  });
-  return article;
+function makeCatalog(roles,details){
+ const valid=roles.filter(r=>!r.canonicalId);
+ const groups=new Map();
+ for(const r of valid){const key=roleGroup(r)+"|"+r.name;groups.set(key,(groups.get(key)||0)+1);}
+ return valid.map(r=>{
+   const group=roleGroup(r), detail=details[r.id]||{};
+   let name=r.name;
+   if(groups.get(group+"|"+r.name)>1){
+     const variant=String(r.version||r.sourcePack||"").replace(/^京城大师赛[：:]/,"");
+     if(variant&&!name.includes(variant))name+="（"+variant+"）";
+   }
+   const skill=skillText(r,detail);
+   const aliases=Array.isArray(r.aliases)?r.aliases:[];
+   return {id:r.id,name,group,skill,search:[r.name,name,...aliases,r.english,skill,r.sourcePack,r.version].filter(Boolean).join(" ").toLowerCase()};
+ }).sort((a,b)=>GROUPS.indexOf(a.group)-GROUPS.indexOf(b.group));
 }
 
-function toggleSaved(id) {
-  if (saved.has(id)) saved.delete(id);
-  else saved.add(id);
-  persistSaved();
-  render();
+function filterCatalog(catalog,group,query){
+ const terms=query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+ return catalog.filter(r=>(group==="all"||r.group===group)&&terms.every(term=>r.search.includes(term)));
 }
 
-function matches(role) {
-  if (activeSource !== "all" && role.sourceGroup !== activeSource) return false;
-  if (activeFaction !== "all" && !(role.faction || "").includes(activeFaction)) return false;
-  if (activeVersion !== "all" && role.sourcePack !== activeVersion) return false;
-  if (savedOnly && !saved.has(role.id)) return false;
-  const query = $("#search").value.trim().toLowerCase();
-  if (query && !roleDetailText(role).includes(query)) return false;
-  return true;
+function pageSlice(items,page,size=24){
+ const totalPages=Math.max(1,Math.ceil(items.length/size));
+ const current=Math.max(1,Math.min(page,totalPages));
+ return {current,totalPages,items:items.slice((current-1)*size,current*size)};
 }
 
-function getFilteredRoles() {
-  const filtered = catalogRoles().filter(matches);
-  const sort = $("#sort").value;
-  if (sort === "name") filtered.sort((a, b) => a.name.localeCompare(b.name, "zh-CN"));
-  if (sort === "source") filtered.sort((a, b) => roleSourceText(a).localeCompare(roleSourceText(b), "zh-CN"));
-  if (sort === "confidence") filtered.sort((a, b) => (a.status || "").localeCompare(b.status || ""));
-  return filtered;
+const $=id=>document.getElementById(id);
+const state={catalog:[],group:"all",page:1,loaded:false};
+function element(tag,cls,content){
+ const node=document.createElement(tag);
+ if(cls)node.className=cls;
+ if(content!==undefined)node.textContent=content;
+ return node;
 }
-
-function renderPagination(total) {
-  const nav = $("#pagination");
-  const pageCount = Math.max(1, Math.ceil(total / PAGE_SIZE));
-  page = Math.min(Math.max(page, 1), pageCount);
-  nav.hidden = pageCount <= 1;
-  if (pageCount <= 1) {
-    nav.innerHTML = "";
-    return;
-  }
-  const start = Math.max(1, Math.min(page - 3, pageCount - 6));
-  const end = Math.min(pageCount, start + 6);
-  const numbers = [];
-  if (start > 1) numbers.push('<button data-page="1">1</button><span class="page-ellipsis">…</span>');
-  for (let n = start; n <= end; n++) {
-    numbers.push('<button data-page="' + n + '" class="' + (n === page ? "active" : "") + '"' + (n === page ? ' aria-current="page"' : "") + '>' + n + '</button>');
-  }
-  if (end < pageCount) numbers.push('<span class="page-ellipsis">…</span><button data-page="' + pageCount + '">' + pageCount + '</button>');
-  nav.innerHTML =
-    '<button class="page-arrow" data-page="' + (page - 1) + '"' + (page === 1 ? " disabled" : "") + '>← 上一页</button>' +
-    '<div class="page-numbers">' + numbers.join("") + '</div>' +
-    '<button class="page-arrow" data-page="' + (page + 1) + '"' + (page === pageCount ? " disabled" : "") + '>下一页 →</button>' +
-    '<span class="page-meta">第 ' + page + ' / ' + pageCount + ' 页</span>';
-  nav.querySelectorAll("[data-page]").forEach((button) => {
-    button.addEventListener("click", () => {
-      const next = Number(button.dataset.page);
-      if (!Number.isFinite(next) || next < 1 || next > pageCount || next === page) return;
-      page = next;
-      render();
-      $("#catalog").scrollIntoView({ behavior: "smooth", block: "start" });
-    });
-  });
+function renderFilters(){
+ const nav=$("filters");
+ nav.replaceChildren();
+ for(const [value,label] of [["all","全部"],...GROUPS.filter(g=>state.catalog.some(r=>r.group===g)).map(g=>[g,g])]){
+   const button=element("button","",label);button.type="button";
+   button.setAttribute("aria-pressed",String(state.group===value));
+   button.addEventListener("click",()=>{state.group=value;state.page=1;renderFilters();render();});
+   nav.append(button);
+ }
 }
-
-function render() {
-  const filtered = getFilteredRoles();
-  const pageCount = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
-  if (page > pageCount) page = pageCount;
-  const startIndex = (page - 1) * PAGE_SIZE;
-  const visible = filtered.slice(startIndex, startIndex + PAGE_SIZE);
-  $("#role-grid").replaceChildren(...visible.map((role, index) => createCard(role, startIndex + index)));
-  $("#empty-state").hidden = filtered.length !== 0;
-  const rangeStart = filtered.length ? startIndex + 1 : 0;
-  const rangeEnd = Math.min(startIndex + PAGE_SIZE, filtered.length);
-  $("#result-count").textContent = filtered.length
-    ? "筛选到 " + filtered.length + " 条档案 · 当前显示 " + rangeStart + "–" + rangeEnd
-    : "没有符合条件的角色档案";
-  $("#result-note").textContent = "每页 " + PAGE_SIZE + " 条 · 点击卡片查看完整角色档案 ↗";
-  $("#all-count").textContent = catalogRoles().length;
-  renderPagination(filtered.length);
-  persistSaved();
+function card(role){
+ const node=element("article","role-card");
+ node.append(element("h3","",role.name),element("p","",role.skill));return node;
 }
-
-function renderStats() {
-  $("#stat-roles").textContent = catalogRoles().length;
-  $("#stat-sources").textContent = sources.filter((source) => !isVisualReferenceSource(source)).length;
-  $("#stat-groups").textContent = new Set(catalogRoles().map((role) => role.sourceGroup)).size;
-  $("#stat-pending").textContent = catalogRoles().filter((role) => (role.status || "").includes("待")).length;
+function renderCards(roles){
+ const root=$("role-grid");root.replaceChildren();
+ const grouped=new Map();
+ for(const role of roles){if(!grouped.has(role.group))grouped.set(role.group,[]);grouped.get(role.group).push(role);}
+ for(const [group,items] of grouped){
+   const section=element("section","group");
+   const heading=element("h2","",group), grid=element("div","cards");
+   grid.append(...items.map(card));section.append(heading,grid);root.append(section);
+ }
 }
-
-function renderVersions() {
-  const select = $("#version");
-  const versions = [...new Set(catalogRoles().map((role) => role.sourcePack).filter(Boolean))].sort((a, b) => a.localeCompare(b, "zh-CN"));
-  select.innerHTML = '<option value="all">全部版本</option>' + versions.map((version) => {
-    const representative = catalogRoles().find((role) => role.sourcePack === version && role.originLabel);
-    const label = representative ? representative.originLabel : version;
-    return '<option value="' + escapeHTML(version) + '">' + escapeHTML(label) + '</option>';
-  }).join("");
+function renderPagination(total,current){
+ const nav=$("pagination");nav.replaceChildren();nav.hidden=total<=1;
+ if(total<=1)return;
+ function go(page){
+   if(page<1||page>total||page===state.page)return;
+   state.page=page;render();
+   $("catalog").scrollIntoView({block:"start",behavior:"instant"});
+ }
+ function button(label,page,cls="",disabled=false){
+   const b=element("button",cls,label);b.type="button";b.disabled=disabled;
+   if(cls==="page-number"&&page===current)b.setAttribute("aria-current","page");
+   b.addEventListener("click",()=>go(page));nav.append(b);
+ }
+ button("上一页",current-1,"page-arrow",current===1);
+ const nums=[...new Set([1,current-1,current,current+1,total].filter(n=>n>=1&&n<=total))].sort((a,b)=>a-b);
+ let previous=0;
+ for(const n of nums){if(previous&&n-previous>1)nav.append(element("span","page-ellipsis","…"));button(String(n),n,"page-number");previous=n;}
+ nav.append(element("span","page-meta",current+" / "+total));
+ button("下一页",current+1,"page-arrow",current===total);
 }
-
-function renderSources() {
-  const visibleSources = sources.filter((source) => !isVisualReferenceSource(source));
-  $("#source-list").innerHTML = visibleSources.map((source, index) =>
-    '<a class="source-item" href="' + escapeHTML(source.url) + '" target="_blank" rel="noopener noreferrer">' +
-      '<span class="source-number">' + String(index + 1).padStart(2, "0") + '</span>' +
-      '<span class="source-main"><strong>' + escapeHTML(source.name) + '</strong><small>' + escapeHTML(source.note || "") + '</small></span>' +
-      '<span class="source-type">' + escapeHTML(source.type || "资料") + '</span><span class="source-arrow">↗</span></a>'
-  ).join("");
+function render(){
+ if(!state.loaded)return;
+ const query=$("search").value;
+ $("clear-search").hidden=!query;
+ const found=filterCatalog(state.catalog,state.group,query);
+ const result=pageSlice(found,state.page,PAGE_SIZE);state.page=result.current;
+ $("result-count").textContent="共 "+found.length+" 个角色";
+ $("empty").hidden=found.length!==0;
+ renderCards(result.items);renderPagination(result.totalPages,result.current);
 }
-
-function resetFilters() {
-  activeSource = "all";
-  activeFaction = "all";
-  activeVersion = "all";
-  savedOnly = false;
-  page = 1;
-  $("#search").value = "";
-  $("#version").value = "all";
-  $("#sort").value = "default";
-  document.querySelectorAll("[data-source]").forEach((button) => button.classList.toggle("active", button.dataset.source === "all"));
-  document.querySelectorAll("[data-faction]").forEach((button) => button.classList.toggle("active", button.dataset.faction === "all"));
-  $("#saved-toggle").classList.remove("active");
-  render();
+function reset(){
+ state.group="all";state.page=1;$("search").value="";renderFilters();render();
 }
-
-async function init() {
-  try {
-    const [roleResponse, sourceResponse, detailResponse] = await Promise.all([
-      fetch("data/roles.json"),
-      fetch("data/sources.json"),
-      fetch("data/role-details.json").catch(() => null)
-    ]);
-    if (!roleResponse.ok || !sourceResponse.ok) throw new Error("角色数据或来源数据加载失败");
-    roles = await roleResponse.json();
-    sources = await sourceResponse.json();
-    if (detailResponse && detailResponse.ok) roleDetails = await detailResponse.json();
-    renderStats();
-    renderVersions();
-    renderSources();
-    render();
-  } catch (error) {
-    $("#result-count").textContent = "资料加载失败，请刷新页面重试。";
-    console.error(error);
-  }
+$("search").addEventListener("input",()=>{state.page=1;render();});
+$("clear-search").addEventListener("click",()=>{$("search").value="";state.page=1;render();$("search").focus();});
+$("reset").addEventListener("click",reset);
+async function init(){
+ try{
+  const [r,d]=await Promise.all([fetch("data/roles.json"),fetch("data/role-details.json")]);
+  if(!r.ok||!d.ok)throw new Error("数据读取失败");
+  const roles=await r.json(),details=await d.json();state.catalog=makeCatalog(roles,details);
+  const id=new URLSearchParams(location.search).get("role");
+  if(id){const original=roles.find(x=>x.id===id);const selected=state.catalog.find(x=>x.id===(original?.canonicalId||id));if(selected){state.group=selected.group;$("search").value=selected.name;}}
+  state.loaded=true;renderFilters();render();
+ }catch(error){
+  $("result-count").textContent="角色资料加载失败，请刷新页面重试。";
+  console.error(error);
+ }
 }
-
-document.querySelectorAll("[data-source]").forEach((button) => {
-  button.addEventListener("click", () => {
-    activeSource = button.dataset.source;
-    page = 1;
-    document.querySelectorAll("[data-source]").forEach((item) => item.classList.toggle("active", item === button));
-    render();
-  });
-});
-document.querySelectorAll("[data-faction]").forEach((button) => {
-  button.addEventListener("click", () => {
-    activeFaction = button.dataset.faction;
-    page = 1;
-    document.querySelectorAll("[data-faction]").forEach((item) => item.classList.toggle("active", item === button));
-    render();
-  });
-});
-$("#search").addEventListener("input", () => { page = 1; render(); });
-$("#sort").addEventListener("change", () => { page = 1; render(); });
-$("#version").addEventListener("change", () => { activeVersion = $("#version").value; page = 1; render(); });
-$("#saved-toggle").addEventListener("click", () => {
-  savedOnly = !savedOnly;
-  page = 1;
-  $("#saved-toggle").classList.toggle("active", savedOnly);
-  render();
-});
-$("#reset-filters").addEventListener("click", resetFilters);
-document.addEventListener("keydown", (event) => {
-  if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
-    event.preventDefault();
-    $("#search").focus();
-  }
-});
 init();

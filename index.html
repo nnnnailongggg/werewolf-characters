@@ -1,70 +1,34 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f4f1e8">
-<meta name="description" content="狼人杀角色集：米勒山谷狼人、国内狼人杀扩展、赛事身份与平台原创角色的分类图鉴。">
-<title>狼人杀角色集 · WEREWOLF INDEX</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Serif+SC:wght@400;500;600;700;900&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#20263e">
+<meta name="description" content="狼人杀角色集，按来源查找角色与技能。">
+<title>狼人杀角色集</title>
+<link rel="stylesheet" href="style.css?v=2">
+<script src="app.js?v=2" defer></script>
 </head>
 <body>
-<div class="topline"><span>FIELD NOTES / NO. 001</span><span>AN ENCYCLOPEDIA OF HIDDEN ROLES</span><span>EST. 2026</span></div>
-<header class="site-header">
- <a class="brand" href="./" aria-label="狼人杀角色集首页"><span class="brand-mark"><i></i><b>W</b></span><span><strong>狼人杀角色集</strong><small>WEREWOLF CHARACTER INDEX</small></span></a>
- <nav class="main-nav"><a class="active" href="#catalog">角色图鉴</a><a href="editions.html">版本与扩展</a><a href="buildings.html">建筑与职业</a><a href="relations.html">关系图谱</a><a href="#sources">资料来源</a><a href="#about">关于本站</a></nav>
- <button class="saved-nav" id="saved-toggle" aria-pressed="false"><span>☆</span> 我的收藏 <b id="saved-count">0</b></button>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <h1>狼人杀角色集<span aria-hidden="true" class="title-dot"></span></h1>
+    <p>发现角色，查阅技能。</p>
+    <div class="search">
+      <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4 4"/></svg>
+      <input id="search" type="search" aria-label="搜索角色名称或技能" placeholder="搜索角色名称或技能" autocomplete="off">
+      <button id="clear-search" type="button" aria-label="清除搜索" hidden>×</button>
+    </div>
+  </div>
 </header>
-<main>
- <section class="hero">
-  <div class="hero-copy">
-   <div class="eyebrow"><span class="rule"></span> THE WEREWOLF ARCHIVE <span class="rule"></span></div>
-   <h1>狼人杀<br><em>角色集</em></h1>
-   <p class="hero-lead">每一张身份牌，都是一段隐藏的规则。<br>从米勒山谷，到扩展牌桌与赛事舞台。</p>
-   <a class="hero-link" href="#catalog">探索角色图鉴 <span>↗</span></a>
-  </div>
-  <div class="hero-art" aria-hidden="true">
-   <div class="moon"></div><div class="hill hill-back"></div><div class="hill hill-front"></div>
-   <div class="pine pine-one"></div><div class="pine pine-two"></div><div class="pine pine-three"></div>
-   <div class="wolf-seal"><span>W</span><small>NOCTURNE<br>ARCHIVE</small></div>
-   <div class="hero-caption">THE VILLAGE IS NEVER ASLEEP.</div>
-  </div>
-  <div class="hero-index"><span>01</span><span>角色档案 / CHARACTER FILES</span><span>↘</span></div>
- </section>
- <section class="stats" aria-label="图鉴统计">
-  <div><span class="stat-number" id="stat-roles">—</span><span class="stat-label">角色档案</span></div>
-  <div><span class="stat-number" id="stat-sources">—</span><span class="stat-label">资料来源</span></div>
-  <div><span class="stat-number" id="stat-groups">—</span><span class="stat-label">收录体系</span></div>
-  <div><span class="stat-number" id="stat-pending">—</span><span class="stat-label">待核验条目</span></div>
-  <p>持续整理 · 版本分层 · 来源可追溯</p>
- </section>
- <section class="catalog" id="catalog">
-  <div class="section-intro"><div><div class="eyebrow dark"><span class="rule"></span> THE INDEX / 01</div><h2>角色图鉴 <small>ROLE DIRECTORY</small></h2></div><p>按来源与版本浏览。<br>同名异版不强行合并，待核验内容明确标记。</p></div>
-  <div class="toolbar">
-   <label class="searchbox"><span class="search-icon">⌕</span><input id="search" type="search" placeholder="搜索角色名称、别名或技能关键词…" autocomplete="off"><kbd>⌘ K</kbd></label>
-   <label class="sortbox"><span>排序</span><select id="sort"><option value="default">默认排序</option><option value="name">名称 A—Z</option><option value="source">按来源分组</option><option value="confidence">优先查看已核验</option></select></label>
-  </div>
-  <div class="source-tabs" id="source-tabs" role="tablist" aria-label="按来源筛选">
-   <button class="active" data-source="all">全部角色 <span id="all-count"></span></button>
-   <button data-source="米勒山谷狼人">米勒山谷狼人</button>
-   <button data-source="国内狼人杀">国内扩展体系</button>
-   <button data-source="赛事与平台">赛事与平台</button>
-  </div>
-  <div class="filter-row">
-   <div class="faction-filters" id="faction-filters"><span>阵营</span><button class="active" data-faction="all">全部</button><button data-faction="村民阵营">村民</button><button data-faction="狼人阵营">狼人</button><button data-faction="第三方">第三方</button><button data-faction="可变阵营">可变</button></div>
-   <label class="version-filter"><span>版本</span><select id="version"><option value="all">全部版本</option></select></label>
-  </div>
-  <div class="result-line"><span id="result-count">正在整理角色档案…</span><span id="result-note">每页 24 条 · 点击卡片查看完整角色档案 ↗</span></div>
-  <div class="role-grid" id="role-grid" aria-live="polite"></div>
-  <nav class="pagination" id="pagination" aria-label="角色图鉴分页" hidden></nav>
-  <div class="empty-state" id="empty-state" hidden><div class="empty-seal">?</div><h3>没有找到对应角色</h3><p>试试其他关键词，或清除筛选条件。</p><button id="reset-filters">重置筛选</button></div>
- </section>
- <section class="sources-section" id="sources">
-  <div class="section-intro"><div><div class="eyebrow dark"><span class="rule"></span> REFERENCES / 02</div><h2>资料来源 <small>SOURCE NOTES</small></h2></div><p>优先采用出版方资料，<br>社区与玩家整理用于补充线索。</p></div>
-  <div class="source-list" id="source-list"></div>
- </section>
- <section class="about-section" id="about"><div class="about-number">03 / ABOUT</div><div><h2>一份持续生长的<br>狼人杀身份档案。</h2><p>本站收录米勒山谷狼人原版与扩展、国内狼人杀扩展体系、赛事身份、平台角色及民间原创。角色名称、别名、技能描述与版本出处分开记录；当规则尚未找到可靠依据时，会保留“待核验”标记，而不是把不同玩法拼成一个所谓标准答案。</p></div><div class="about-stamp">OPEN<br>ARCHIVE<br>2026</div></section>
+<main class="wrap" id="catalog">
+  <nav class="filters" id="filters" aria-label="按来源分类"></nav>
+  <div class="results-bar"><span id="result-count" role="status" aria-live="polite">正在加载角色…</span></div>
+  <div id="role-grid"></div>
+  <section class="empty" id="empty" hidden><h2>没有找到角色</h2><p>换一个关键词，或查看全部角色。</p><button type="button" id="reset">查看全部</button></section>
+  <nav class="pagination" id="pagination" aria-label="分页" hidden></nav>
+  <noscript>请启用 JavaScript 后查看角色图鉴。</noscript>
 </main>
-<footer><div class="footer-brand">狼人杀角色集 <small>WEREWOLF CHARACTER INDEX</small></div><p>独立整理项目 · 非官方出版物 · 角色与游戏名称归其权利人所有</p><span>BUILT FOR THE CURIOUS.</span></footer>
-</body></html>
+<footer class="wrap">狼人杀角色集 · 非官方整理</footer>
+</body>
+</html>

@@ -141,32 +141,6 @@
 }
 .role-card .card-star:hover{background:#eee8d9;border-color:#b8a57c}
 .role-card .card-star.is-saved{color:#9b7040;background:#eee7d8}
-.role-card .card-art.missing{
-  box-sizing:border-box;
-  padding:9px;
-  text-align:center;
-  align-items:center;
-  justify-content:center;
-  gap:6px;
-}
-.role-card .card-art.missing span{
-  display:block;
-  width:100%;
-  white-space:nowrap;
-  text-align:center;
-  line-height:1.45;
-}
-.role-card .card-art.missing small{
-  display:block;
-  width:100%;
-  max-width:100%;
-  text-align:center;
-  line-height:1.5;
-  white-space:normal;
-  word-break:keep-all;
-  overflow-wrap:normal;
-  letter-spacing:.04em;
-}
 .role-card .card-foot{min-width:0;gap:7px}
 .role-card .card-foot>span:first-child{flex:1;min-width:0}
 .role-card .status-text{flex:0 0 auto;padding-left:5px}

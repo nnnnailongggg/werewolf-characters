@@ -77,7 +77,9 @@
       "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
       "kind": "米勒山谷原版卡面",
       "verified": true,
-      "deck": "miller"
+      "deck": "miller",
+      "storage": "external",
+      "artType": "card"
     },
     "role10-10": {
       "url": "assets/cards/miller/fou.png",
@@ -174,7 +176,8 @@
       "verified": false,
       "referenceName": "噩梦之影",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role114-114": {
       "url": "assets/cards/domestic/evil-knight.png",
@@ -199,7 +202,8 @@
       "verified": false,
       "referenceName": "蚀时狼妃",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role127-127": {
       "url": "https://123616.top/assets/card-dlwz-400.webp",
@@ -208,7 +212,8 @@
       "verified": true,
       "referenceName": "定序王子",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role142-142": {
       "url": "https://123616.top/assets/card-ljmnv-400.webp",
@@ -217,7 +222,8 @@
       "verified": true,
       "referenceName": "炼金魔女",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role149-149": {
       "url": "https://123616.top/assets/card-langwu-400.webp",
@@ -226,7 +232,8 @@
       "verified": false,
       "referenceName": "狼巫",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role150-150": {
       "url": "https://123616.top/assets/card-cbzn-400.webp",
@@ -235,7 +242,8 @@
       "verified": true,
       "referenceName": "纯白之女",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role169-169": {
       "url": "https://123616.top/assets/card-shoumr-400.webp",
@@ -244,7 +252,8 @@
       "verified": true,
       "referenceName": "守墓人",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role178-178": {
       "url": "assets/cards/miller/villageois.png",
@@ -277,7 +286,8 @@
       "verified": true,
       "referenceName": "觉醒隐狼",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role185-185": {
       "url": "https://123616.top/assets/card-jxlw.png",
@@ -286,7 +296,8 @@
       "verified": false,
       "referenceName": "觉醒狼王",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role186-186": {
       "url": "https://123616.top/assets/card-sssn.png",
@@ -295,7 +306,8 @@
       "verified": false,
       "referenceName": "蚀日侍女",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role187-187": {
       "url": "https://123616.top/assets/card-jyds-400.webp",
@@ -304,7 +316,8 @@
       "verified": true,
       "referenceName": "寂夜导师",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role188-188": {
       "url": "https://123616.top/assets/card-lyzz-400.webp",
@@ -313,7 +326,8 @@
       "verified": false,
       "referenceName": "狼鸦之爪",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role189-189": {
       "url": "https://123616.top/assets/card-langwu-400.webp",
@@ -322,7 +336,8 @@
       "verified": false,
       "referenceName": "狼巫",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role190-190": {
       "url": "https://123616.top/assets/card-fslf-400.webp",
@@ -331,7 +346,8 @@
       "verified": false,
       "referenceName": "蚀时狼妃",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role191-191": {
       "url": "https://123616.top/assets/card-emzy-400.webp",
@@ -340,7 +356,8 @@
       "verified": false,
       "referenceName": "噩梦之影",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role192-192": {
       "url": "assets/cards/miller/loup-garou.png",
@@ -397,7 +414,8 @@
       "verified": true,
       "referenceName": "恶夜骑士",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role199-199": {
       "url": "https://123616.top/assets/card-xyst-400.webp",
@@ -406,7 +424,8 @@
       "verified": false,
       "referenceName": "赤月使徒",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role200-200": {
       "url": "https://123616.top/assets/card-mjsn-400.webp",
@@ -415,7 +434,8 @@
       "verified": true,
       "referenceName": "魔镜少女",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role201-201": {
       "url": "https://123616.top/assets/card-lgbj.png",
@@ -424,7 +444,8 @@
       "verified": true,
       "referenceName": "流光伯爵",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role202-202": {
       "url": "https://123616.top/assets/card-bzxz-400.webp",
@@ -433,7 +454,8 @@
       "verified": true,
       "referenceName": "白昼学者",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role203-203": {
       "url": "assets/cards/miller/ours.png",
@@ -450,7 +472,8 @@
       "verified": true,
       "referenceName": "子狐",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role205-205": {
       "url": "https://123616.top/assets/card-ht-400.webp",
@@ -459,7 +482,8 @@
       "verified": false,
       "referenceName": "河豚",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role206-206": {
       "url": "https://123616.top/assets/card-cat-400.webp",
@@ -468,7 +492,8 @@
       "verified": true,
       "referenceName": "白猫",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role207-207": {
       "url": "https://123616.top/assets/card-ljmnv-400.webp",
@@ -477,7 +502,8 @@
       "verified": true,
       "referenceName": "炼金魔女",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role208-208": {
       "url": "https://123616.top/assets/card-cbzn-400.webp",
@@ -486,7 +512,8 @@
       "verified": true,
       "referenceName": "纯白之女",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role209-209": {
       "url": "https://123616.top/assets/card-dlwz-400.webp",
@@ -495,7 +522,8 @@
       "verified": true,
       "referenceName": "定序王子",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role210-210": {
       "url": "https://123616.top/assets/card-qjsr-400.webp",
@@ -504,7 +532,8 @@
       "verified": true,
       "referenceName": "奇迹商人",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role211-211": {
       "url": "assets/cards/miller/voyante.png",
@@ -553,7 +582,8 @@
       "verified": true,
       "referenceName": "愚者",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role217-217": {
       "url": "https://123616.top/assets/card-yt-400.webp",
@@ -562,7 +592,8 @@
       "verified": true,
       "referenceName": "羊驼",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role218-218": {
       "url": "assets/cards/miller/salvateur.png",
@@ -603,7 +634,8 @@
       "verified": true,
       "referenceName": "守墓人",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role223-223": {
       "url": "assets/cards/domestic/demon-hunter.png",
@@ -620,7 +652,8 @@
       "verified": true,
       "referenceName": "咒狐",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role225-225": {
       "url": "https://123616.top/assets/card-alz-400.webp",
@@ -629,7 +662,8 @@
       "verified": true,
       "referenceName": "孤独少女",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role226-226": {
       "url": "assets/cards/miller/cupidon.png",
@@ -646,7 +680,8 @@
       "verified": true,
       "referenceName": "千面人",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role228-228": {
       "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
@@ -718,7 +753,8 @@
       "verified": true,
       "referenceName": "定序王子",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role240-240": {
       "url": "assets/cards/domestic/dreamer-blue.png",
@@ -743,7 +779,8 @@
       "verified": true,
       "referenceName": "守墓人",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role247-247": {
       "url": "assets/cards/miller/ours.png",
@@ -776,7 +813,8 @@
       "verified": false,
       "referenceName": "噩梦之影",
       "deck": "other",
-      "storage": "external"
+      "storage": "reference-only",
+      "artType": "character-illustration"
     },
     "role258-258": {
       "url": "assets/cards/domestic/white-wolf-king.png",
@@ -1907,6 +1945,200 @@
         "storage": "external",
         "referenceName": "恶魔",
         "deck": "other"
+      }
+    ],
+    "role22-22": [
+      {
+        "url": "https://www.jeuxdenim.be/images/jeux/LoupsGarousVillage_large02.jpg",
+        "source": "https://www.jeuxdenim.be/jeu-LoupsGarousVillage",
+        "kind": "米勒山谷《村庄》面包房原版建筑组件",
+        "storage": "external",
+        "referenceName": "面包师",
+        "deck": "miller",
+        "artType": "card",
+        "crop": [
+          600,
+          600,
+          193,
+          62,
+          134,
+          230
+        ]
+      }
+    ],
+    "role69-69": [
+      {
+        "url": "https://image.9game.cn/2017/2/22/16048769.jpg",
+        "source": "https://www.9game.cn/lrs/1581078.html",
+        "kind": "四扩狼兄实体牌实拍裁切（卡面名称细节待复核）",
+        "storage": "external",
+        "referenceName": "狼兄",
+        "deck": "other",
+        "artType": "card",
+        "crop": [
+          550,
+          410,
+          54,
+          110,
+          218,
+          207
+        ],
+        "rotate": 180
+      }
+    ],
+    "role70-70": [
+      {
+        "url": "https://5b0988e595225.cdn.sohucs.com/q_70%2Cc_zoom%2Cw_640/images/20190517/966a8100f9bd4a3888cc69e660893030.jpeg",
+        "source": "https://m.sohu.com/a/314582264_120099877/",
+        "kind": "四扩狼弟实体卡面参考（卡面名称细节待复核）",
+        "storage": "external",
+        "referenceName": "狼弟",
+        "deck": "other",
+        "artType": "card"
+      }
+    ],
+    "role107-107": [
+      {
+        "url": "https://5b0988e595225.cdn.sohucs.com/q_70%2Cc_zoom%2Cw_640/images/20190517/d76174fd7be5450285524dc3a4e7a70f.jpeg",
+        "source": "https://m.sohu.com/a/314582264_120099877/",
+        "kind": "毒狼实体卡面（狼王/毒狼版本参考）",
+        "storage": "external",
+        "referenceName": "毒狼",
+        "deck": "other",
+        "artType": "card"
+      }
+    ],
+    "role127-127": [
+      {
+        "url": "https://p7.itc.cn/images01/20211227/1a29b5bbe6db4032a770f07dec803bb2.jpeg",
+        "source": "https://www.sohu.com/a/512014446_100077559",
+        "kind": "网易2021蒸汽朋克实体身份牌",
+        "storage": "external",
+        "referenceName": "定序王子",
+        "deck": "other",
+        "artType": "card",
+        "crop": [
+          456,
+          1000,
+          60,
+          254,
+          155,
+          220
+        ]
+      }
+    ],
+    "role126-126": [
+      {
+        "url": "https://p7.itc.cn/images01/20211227/1a29b5bbe6db4032a770f07dec803bb2.jpeg",
+        "source": "https://www.sohu.com/a/512014446_100077559",
+        "kind": "网易2021蒸汽朋克实体身份牌",
+        "storage": "external",
+        "referenceName": "蚀时狼妃",
+        "deck": "other",
+        "artType": "card",
+        "crop": [
+          456,
+          1000,
+          241,
+          254,
+          157,
+          220
+        ]
+      }
+    ],
+    "role189-189": [
+      {
+        "url": "https://p7.itc.cn/images01/20211227/1a29b5bbe6db4032a770f07dec803bb2.jpeg",
+        "source": "https://www.sohu.com/a/512014446_100077559",
+        "kind": "网易2021蒸汽朋克实体身份牌",
+        "storage": "external",
+        "referenceName": "狼巫",
+        "deck": "other",
+        "artType": "card",
+        "crop": [
+          456,
+          1000,
+          57,
+          664,
+          157,
+          225
+        ]
+      }
+    ],
+    "role150-150": [
+      {
+        "url": "https://p7.itc.cn/images01/20211227/1a29b5bbe6db4032a770f07dec803bb2.jpeg",
+        "source": "https://www.sohu.com/a/512014446_100077559",
+        "kind": "网易2021蒸汽朋克实体身份牌",
+        "storage": "external",
+        "referenceName": "纯白之女",
+        "deck": "other",
+        "artType": "card",
+        "crop": [
+          456,
+          1000,
+          244,
+          664,
+          158,
+          225
+        ]
+      }
+    ],
+    "role210-210": [
+      {
+        "url": "https://img2-tc.tapimg.com/bbcode/images/983101588b717a31eaaaa11ca760547f.png/_tap_ugc.jpg",
+        "source": "https://www.taptap.cn/moment/325771789269468488",
+        "kind": "网易2021蒸汽朋克实体身份牌",
+        "storage": "external",
+        "referenceName": "奇迹商人",
+        "deck": "other",
+        "artType": "card",
+        "crop": [
+          565,
+          644,
+          0,
+          484,
+          111,
+          160
+        ]
+      }
+    ],
+    "role191-191": [
+      {
+        "url": "https://img2-tc.tapimg.com/bbcode/images/983101588b717a31eaaaa11ca760547f.png/_tap_ugc.jpg",
+        "source": "https://www.taptap.cn/moment/325771789269468488",
+        "kind": "网易2021蒸汽朋克实体身份牌",
+        "storage": "external",
+        "referenceName": "噩梦之影",
+        "deck": "other",
+        "artType": "card",
+        "crop": [
+          565,
+          644,
+          228,
+          484,
+          109,
+          160
+        ]
+      }
+    ],
+    "role216-216": [
+      {
+        "url": "https://img2-tc.tapimg.com/bbcode/images/983101588b717a31eaaaa11ca760547f.png/_tap_ugc.jpg",
+        "source": "https://www.taptap.cn/moment/325771789269468488",
+        "kind": "网易蒸汽朋克实体身份牌（白痴/愚者）",
+        "storage": "external",
+        "referenceName": "愚者",
+        "deck": "other",
+        "artType": "card",
+        "crop": [
+          565,
+          644,
+          455,
+          321,
+          110,
+          159
+        ]
       }
     ]
   }

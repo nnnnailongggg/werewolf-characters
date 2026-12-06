@@ -35,11 +35,6 @@
 .building-card-footer{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:13px;border-top:1px solid #e5e0d5}
 .building-card-footer span{font:10px var(--mono);color:#8e8b7d}
 .building-card-footer a,.vagabond-copy>a{font:10px var(--sans);color:#8c7042;border-bottom:1px solid #c8b48c;padding-bottom:2px;white-space:nowrap}
-.building-image-links{margin-top:12px;padding-top:10px;border-top:1px dashed #d8d1c1}
-.building-image-links>strong{display:block;font:9px var(--mono);color:#8e897a;margin-bottom:7px;letter-spacing:.08em}
-.building-source-link{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:5px 0}
-.building-source-link small{font:9px var(--sans);color:#9b9585}
-.building-source-link a{font:9px var(--sans);color:#8b7045;border-bottom:1px solid #c8b48c;margin-left:5px;white-space:nowrap}
 .building-empty{grid-column:1/-1;padding:36px;border:1px dashed #cbc6b7;text-align:center;color:#8a887c;font:13px var(--serif)}
 .vagabond-panel{display:grid;grid-template-columns:70px 1fr 110px;gap:18px;align-items:center;margin-top:18px;padding:22px;border:1px solid #d6d0c0;background:#eeeade}
 .vagabond-icon{width:60px;height:60px;border:1px solid #c8b78f;border-radius:50%;display:grid;place-items:center;color:#947444;font:24px var(--mono)}
@@ -64,12 +59,7 @@
 .special-role-card strong{font:650 22px var(--serif);color:var(--green);margin-top:18px}
 .special-role-card>span:nth-child(3){font:9px var(--mono);color:#9b9688;margin-top:5px}
 .special-role-card p{font:11px/1.8 var(--sans);color:#72776c;margin:12px 0}.special-role-card>small{margin-top:auto;font:10px var(--sans);color:#927444}
-.village-image-sources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.village-image-source{padding:15px;border:1px solid #d8d2c4;background:#f8f6ef}
-.village-image-source strong{font:600 13px var(--serif);color:var(--green)}
-.village-image-source p{font:11px/1.8 var(--sans);color:#7d7d70;margin:8px 0}
-.village-image-source>div{display:flex;flex-wrap:wrap;gap:12px}.village-image-source a{font:10px var(--sans);color:#8b7045;border-bottom:1px solid #c8b48c}
-.village-image-source>small{display:block;margin-top:9px;font:9px var(--mono);color:#a0947a}
+.village-image-source a{font:10px var(--sans);color:#8b7045;border-bottom:1px solid #c8b48c}
 .edition-notes{border-top:1px solid var(--line)}.edition-note{display:grid;grid-template-columns:40px 1fr;gap:12px;border-bottom:1px solid var(--line);padding:14px 0}
 .edition-note>span{font:10px var(--mono);color:#a0804a;padding-top:3px}.edition-note p{font:12px/1.9 var(--sans);color:#74766b;margin:0}
 .rulebook-link{display:flex;flex-wrap:wrap;gap:18px;margin-top:20px}.rulebook-link a{font:11px var(--sans);color:#8b7045;border-bottom:1px solid #c8b48c;padding-bottom:3px}
@@ -84,72 +74,8 @@
  .building-search,.building-power-filter{height:41px}.building-grid{grid-template-columns:1fr}.building-card{padding:16px}
  .vagabond-panel{grid-template-columns:52px 1fr;gap:12px;padding:15px}.vagabond-icon{width:48px;height:48px;font-size:20px}
  .vagabond-token{grid-column:1/-1;display:flex;align-items:center;gap:10px;border-left:0;border-top:1px solid #d6d0c0;padding:10px 0 0;text-align:left}
- .vagabond-token strong{font-size:22px}.token-grid,.village-image-sources{grid-template-columns:1fr}
+ .vagabond-token strong{font-size:22px}.token-grid{grid-template-columns:1fr}
  .marker-strip,.special-role-grid{grid-template-columns:1fr}.rulebook-link{flex-direction:column;gap:10px}
-}
-
-/* M1.8: official Village building and visible-role component atlas */
-.building-atlas{
-  margin:22px 0 24px;
-  border:1px solid #d8d2c4;
-  background:#f8f6ef;
-}
-.building-atlas>summary{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:12px;
-  padding:16px 18px;
-  cursor:pointer;
-  color:var(--green);
-  list-style:none;
-  font:600 14px var(--serif);
-}
-.building-atlas>summary::-webkit-details-marker{display:none}
-.building-atlas>summary:after{content:"＋";color:#9a8053;font:16px var(--mono)}
-.building-atlas[open]>summary:after{content:"−"}
-.building-atlas>summary small{margin-left:auto;color:#9b927f;font:9px var(--mono);letter-spacing:.1em}
-.building-atlas-note{
-  margin:0;
-  padding:0 18px 14px;
-  color:#888476;
-  font:11px/1.8 var(--sans);
-}
-.building-atlas-grid{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:12px;
-  padding:0 14px 14px;
-}
-.building-atlas-grid article{
-  min-width:0;
-  border:1px solid #ded8ca;
-  background:#fff;
-}
-.building-atlas-grid article>div{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:8px;
-  padding:10px;
-  border-bottom:1px solid #e7e2d8;
-}
-.building-atlas-grid article strong{font:600 11px var(--serif);color:var(--green)}
-.building-atlas-grid article a{font:9px var(--sans);color:#8b7045;text-decoration:none;border-bottom:1px solid #c8b48c}
-.building-atlas-grid iframe{
-  display:block;
-  width:100%;
-  height:410px;
-  border:0;
-  background:#f3efe6;
-}
-@media(max-width:900px){.building-atlas-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:760px){
-  .building-atlas>summary{align-items:flex-start;flex-wrap:wrap;padding:13px}
-  .building-atlas>summary small{margin-left:0;width:100%}
-  .building-atlas-grid{grid-template-columns:1fr;padding:0 10px 10px}
-  .building-atlas-grid iframe{height:480px}
-  .building-atlas-note{padding:0 13px 12px}
 }
 
 /* M1.22.2 — layered identity and honorific positions */

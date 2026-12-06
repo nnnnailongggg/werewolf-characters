@@ -41,3 +41,42 @@ footer{border-top:1px solid var(--line);padding-block:15px 25px;color:var(--mute
 @media(max-width:480px){.wrap{padding-inline:13px}.cards{gap:12px 10px}.role-card{padding:7px 7px 10px;border-radius:9px;gap:7px;grid-template-rows:auto 2.85em 140px}.role-name{font-size:16px;line-height:1.38}.skill-body p{font-size:13px;line-height:1.7}.role-image{padding:2px}.filters{gap:6px}.filters button{font-size:13px;padding:6px 10px}.page-numbers button{min-width:30px;padding:4px 6px}.page-meta{width:100%;text-align:center}}
 @media(max-width:720px){.page-numbers{order:-1;flex-basis:100%}.page-meta{flex-basis:100%;text-align:center}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* Compact mobile catalog. Full-size artwork and complete skills remain available in a dialog. */
+.role-detail-trigger{display:none}
+.role-dialog{width:min(480px,calc(100% - 28px));max-height:85vh;max-height:85dvh;overflow:auto;padding:18px;border:1px solid var(--line);border-radius:14px;background:#fdfcfe;color:var(--ink);box-shadow:0 12px 48px #29283d30}
+.role-dialog::backdrop{background:#25243988}
+.role-dialog-header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:12px}
+.role-dialog-title{margin:0;font-size:22px;line-height:1.4;overflow-wrap:anywhere}
+.role-dialog-close{flex:none;background:#eeebf4;border:1px solid var(--line);border-radius:8px;padding:7px 12px;min-height:38px;font-size:14px}
+.role-dialog-art{display:block;max-width:100%;width:auto;max-height:34vh;margin:0 auto 14px;object-fit:contain;border-radius:6px}
+.role-dialog-skill{margin:0;white-space:pre-line;overflow-wrap:anywhere;font-size:15px;line-height:1.75;color:var(--body)}
+@media(max-width:780px){
+ .wrap{padding-inline:10px}
+ .masthead-inner{padding-block:14px 12px}
+ .masthead h1{font-size:25px}
+ .masthead p{display:none}
+ .search{margin-top:9px;height:38px;padding-inline:9px}
+ .filters{flex-wrap:nowrap;overflow-x:auto;gap:6px;padding:9px 0;scrollbar-width:none}
+ .filters::-webkit-scrollbar{display:none}
+ .filters button{flex:none;font-size:12px;padding:6px 10px}
+ .results-bar{margin:8px 0 10px;font-size:12px}
+ .cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;grid-auto-rows:auto}
+ .role-card{grid-template-rows:clamp(76px,22vw,106px) 30px 34px 30px;gap:4px;padding:5px 6px 6px;border-radius:8px;align-content:start}
+ .art-slot{aspect-ratio:auto;height:100%;border-radius:5px}
+ .role-image{padding:1px}
+ .card-placeholder{inset:2px;gap:4px}
+ .placeholder-emblem{width:21px;height:21px;box-shadow:-5px 3px 0 0 #e5dfed}
+ .placeholder-label{font-size:10px;letter-spacing:0}
+ .role-name{font-size:13px;line-height:15px;max-height:30px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+ .skill-body{overflow:hidden;padding:0;pointer-events:none}
+ .skill-body p{font-size:12px;line-height:17px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;white-space:normal}
+ .role-detail-trigger{display:block;min-width:0;width:100%;height:30px;padding:0 2px;border:1px solid #d7d2e2;background:#ffffff75;border-radius:5px;font-size:11px;font-weight:600;color:#514467;white-space:nowrap}
+ .pagination{padding:14px 0 18px;gap:5px}
+}
+@media(max-width:350px){
+ .wrap{padding-inline:7px}
+ .cards{gap:5px}
+ .role-card{padding-inline:4px}
+ .role-detail-trigger{font-size:10px}
+}

@@ -5,14 +5,14 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.role-card{transition:none}}
 
 
-/* M1.1 — 原版卡图、分页与独立角色档案 */
+/* M1.1 — 纯文字角色卡、分页与独立角色档案 */
 .role-card{padding:0;min-height:330px;overflow:hidden;display:flex;flex-direction:column;background:#f8f6ef}
 .role-card-main{display:flex;flex-direction:column;flex:1;min-width:0}
-.card-art{width:112px;height:112px;margin:16px auto 12px;position:relative;overflow:hidden;border:1px solid #c9c3b3;background:#e8e3d6;flex:0 0 auto}
-.card-art img{position:absolute;width:300%;height:300%;max-width:none;object-fit:fill;display:block}
-.card-art.missing{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;color:#888475;background:repeating-linear-gradient(135deg,#eeeae0,#eeeae0 7px,#e8e3d7 7px,#e8e3d7 14px);font-family:var(--serif)}
-.card-art.missing span{font-size:13px;letter-spacing:.08em}
-.card-art.missing small{font:9px var(--mono);color:#a18b63;letter-spacing:.12em}
+
+
+
+
+
 .role-card-content{padding:0 15px 14px;display:flex;flex-direction:column;flex:1;min-width:0}
 .card-head{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:22px}
 .card-index{font:9px var(--mono);letter-spacing:.1em;color:#a39b87}
@@ -24,7 +24,7 @@
 .status-text{font:9px var(--mono);color:#a07a43;white-space:nowrap}
 .card-star{position:absolute;top:144px;right:13px;z-index:3;border:0;background:transparent;color:#b2a17d;font-size:19px;padding:2px 4px}
 .card-star.is-saved{color:#9b7040}
-.role-card:hover .card-art{border-color:#a89b7e}
+
 .role-card-main:focus-visible,.card-star:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .pagination{display:flex;align-items:center;justify-content:center;gap:9px;padding:28px 0 10px;flex-wrap:wrap}
 .pagination[hidden]{display:none}
@@ -52,8 +52,8 @@
 .detail-art.missing{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;background:repeating-linear-gradient(135deg,#eeeae0,#eeeae0 10px,#e8e3d7 10px,#e8e3d7 20px);color:#8b8577;font-family:var(--serif)}
 .detail-art.missing strong{font-size:18px;font-weight:500}
 .detail-art.missing small{font:10px var(--mono);color:#a18b63;letter-spacing:.12em}
-.detail-image-note{font:10px/1.7 var(--sans);color:#8c897d;margin:10px 0 0}
-.detail-image-note a{color:#8b7045;border-bottom:1px solid #c8b48c}
+
+
 .detail-kicker{font:10px var(--mono);letter-spacing:.14em;color:#a17e45;text-transform:uppercase;margin-bottom:10px}
 .detail-title{font:700 clamp(28px,4vw,42px)/1.3 var(--serif);color:var(--green);margin:0 0 7px}
 .detail-english{font:11px var(--mono);color:#9b9687;margin:0 0 14px}
@@ -89,7 +89,7 @@
 @media(max-width:760px){
  .role-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
  .role-card{min-height:315px}
- .card-art{width:94px;height:94px;margin:13px auto 10px}
+
  .card-star{top:122px;right:9px}
  .role-card-content{padding:0 11px 12px}
  .role-card h3{font-size:16px}
@@ -102,7 +102,7 @@
  .role-detail-shell{grid-template-columns:1fr;gap:24px}
  .detail-art-column{position:static}
  .detail-art{max-width:280px;margin:0 auto}
- .detail-image-note{text-align:center}
+
  .detail-sections{grid-template-columns:1fr}
  .detail-section.wide{grid-column:auto}
  .detail-source-list{grid-template-columns:1fr}
@@ -110,7 +110,7 @@
 @media(max-width:420px){
  .role-grid{grid-template-columns:1fr}
  .role-card{min-height:300px}
- .card-art{width:108px;height:108px}
+
  .card-star{top:137px}
  .role-card-content{padding:0 15px 13px}
  .role-card h3{font-size:18px}
@@ -177,7 +177,7 @@
 }
 .detail-art.missing strong{display:block;line-height:1.6}
 .detail-art.missing small{display:block;max-width:100%;text-align:center;line-height:1.7;white-space:normal}
-.detail-image-note{max-width:380px;margin:11px auto 0;text-align:center}
+
 @media(max-width:760px){
   .role-card{--card-star-top:117px}
 }
@@ -188,187 +188,6 @@
 .detail-art.missing small{font:12px/1.7 var(--sans);letter-spacing:.06em;color:#a18b63}
 
 
-/* M1.3: non-official image source references */
-.image-reference-panel{
-  margin-top:18px;
-  padding:16px 18px;
-  border:1px solid var(--line,#ddd7c8);
-  background:rgba(255,255,255,.34);
-}
-.image-reference-panel h3{
-  margin:0 0 8px;
-  color:var(--ink,#31483c);
-  font-family:var(--serif,Georgia,serif);
-  font-size:17px;
-  font-weight:500;
-}
-.image-reference-panel h3 small{
-  margin-left:8px;
-  color:var(--muted,#9b927f);
-  font-family:var(--mono,monospace);
-  font-size:10px;
-  letter-spacing:.1em;
-}
-.image-reference-panel>p{
-  margin:0 0 12px;
-  color:var(--muted,#817c6d);
-  font-size:12px;
-  line-height:1.8;
-}
-.image-source-list{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:8px;
-}
-.image-source-item{
-  display:flex;
-  flex-direction:column;
-  gap:5px;
-  min-width:0;
-  padding:10px 12px;
-  border:1px solid rgba(170,157,127,.35);
-  color:var(--ink,#31483c);
-  background:rgba(248,246,239,.72);
-  text-decoration:none;
-  transition:background .2s,border-color .2s;
-}
-.image-source-item:hover{
-  background:#eee9dc;
-  border-color:#b69a61;
-}
-.image-source-item span{
-  font-size:12px;
-  line-height:1.55;
-}
-.image-source-item small{
-  color:#9b875d;
-  font-size:10px;
-  line-height:1.5;
-}
-@media(max-width:640px){
-  .image-reference-panel{padding:13px}
-  .image-source-list{grid-template-columns:1fr}
-}
-
-.image-source-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:3px}
-.image-source-actions a{color:#8b7045;font-size:10px;text-decoration:none;border-bottom:1px solid #c8b48c}
-.image-source-actions a:hover{color:var(--green,#31483c);border-color:var(--green,#31483c)}
-
-.role-timeline{margin:30px 0 0;padding:24px 0;border-top:1px solid #ded9cc}
-.role-timeline-heading{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px}
-.role-timeline-heading h2{font:600 17px var(--serif);color:var(--ink);margin:0}
-.role-timeline-heading h2 small{font:9px var(--mono);letter-spacing:.12em;color:#a18d68;margin-left:8px}
-.role-timeline-heading p{font:11px/1.7 var(--sans);color:#888273;margin:0}
-.role-timeline-heading p strong{color:var(--green);font-weight:600}
-.role-timeline-list{list-style:none;padding:8px 0 0;margin:0 0 0 5px;position:relative}
-.role-timeline-list:before{content:"";position:absolute;left:5px;top:16px;bottom:14px;width:1px;background:#d8d0bd}
-.role-timeline-list li{display:grid;grid-template-columns:12px 1fr;gap:13px;position:relative;padding:9px 0}
-.timeline-marker{width:9px;height:9px;border:1px solid #9a845d;border-radius:50%;background:#f7f4ec;z-index:1;margin-top:5px}
-.timeline-entry{padding:0 0 10px;border-bottom:1px solid #eee9df}
-.timeline-entry-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-.timeline-entry-top strong{font:600 13px var(--serif);color:var(--ink)}
-.timeline-entry-top>span{font:10px var(--mono);color:#9a917f}
-.timeline-entry-top .timeline-count{font:10px var(--mono);color:#987749;margin-left:auto}
-.timeline-entry>p{font:10px/1.6 var(--sans);color:#827b6e;margin:4px 0}
-.timeline-entry>small{display:block;font:10px/1.7 var(--sans);color:#9a907d;margin-top:3px}
-.timeline-sources{display:flex;flex-wrap:wrap;gap:5px 12px;margin-top:6px}
-.timeline-sources a{font:9px var(--sans);color:#987749;text-decoration:none;border-bottom:1px solid #d8c8a6}
-@media(max-width:760px){.role-timeline{margin-top:22px;padding-top:19px}.role-timeline-heading{display:block}.role-timeline-heading p{margin-top:5px}.timeline-entry-top strong{font-size:12px}}
-
-
-/* M1.8: official rulebook image preview, streamed from publisher-hosted PDF */
-.detail-pdf-preview{
-  width:100%;
-  overflow:hidden;
-  border:1px solid #d4cbb7;
-  background:#f8f6ef;
-  box-shadow:0 14px 35px #343c2d12;
-}
-.detail-pdf-preview-heading{
-  display:flex;
-  flex-direction:column;
-  gap:5px;
-  padding:12px 14px;
-  border-bottom:1px solid #e3ddcf;
-}
-.detail-pdf-preview-heading>span{
-  color:#9b875d;
-  font:9px var(--mono);
-  letter-spacing:.12em;
-}
-.detail-pdf-preview-heading>strong{
-  color:var(--green,#31483c);
-  font:600 14px var(--serif,Georgia,serif);
-}
-.detail-pdf-preview iframe{
-  display:block;
-  width:100%;
-  height: min(70vh, 620px);
-  min-height:470px;
-  border:0;
-  background:#f2eee4;
-}
-.detail-pdf-preview-footer{
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:space-between;
-  align-items:center;
-  gap:8px;
-  padding:10px 13px;
-  border-top:1px solid #e3ddcf;
-  color:#9b927f;
-  font:9px var(--mono);
-}
-.detail-pdf-preview-footer a{
-  color:#8b7045;
-  text-decoration:none;
-  border-bottom:1px solid #c8b48c;
-}
-.detail-pdf-preview>p{
-  margin:0;
-  padding:0 13px 11px;
-  color:#8c897d;
-  font:10px/1.7 var(--sans);
-}
-.image-source-overview{margin-bottom:8px}
-@media(max-width:760px){
-  .detail-pdf-preview iframe{height:560px;min-height:430px}
-}
-
-
-/* M1.8: catalog status for roles with verified official artwork previews */
-.card-art.reference-ready{
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  gap:7px;
-  padding:12px;
-  color:#e8e1d1;
-  background:
-    radial-gradient(circle at 50% 28%,#8c8064 0,#5b614e 34%,#34483c 72%,#283a32 100%);
-  border:1px solid #a99770;
-  box-shadow:inset 0 0 0 5px #34483c,inset 0 0 0 6px #8f805d;
-  text-align:center;
-}
-.card-art.reference-ready>span{
-  font:600 16px var(--serif);
-  letter-spacing:.06em;
-  color:#f3ead5;
-}
-.card-art.reference-ready>small{
-  color:#e1d8c4;
-  font:10px/1.7 var(--sans);
-}
-.card-art.reference-ready>b{
-  margin-top:3px;
-  padding-top:6px;
-  border-top:1px solid #a99b7a;
-  color:#d6c6a1;
-  font:8px var(--mono);
-  letter-spacing:.14em;
-}
-
 /* M1.12: keep the expanded site navigation readable on medium desktop widths */
 @media(max-width:1100px){
  .site-header{gap:12px}
@@ -378,17 +197,6 @@
  .saved-nav{padding:7px 9px;font-size:12px}
 }
 
-
-/* M1.18: distinguish rulebook artwork references from physical card scans */
-.detail-image-preview-panel{margin-top:16px;padding-top:15px;border-top:1px solid #e1dbcf}
-.detail-image-preview-panel h3{margin:0 0 9px;color:#353228;font:600 13px var(--serif)}
-.detail-image-preview-panel h3 small{margin-left:6px;color:#9a927f;font:9px var(--mono);letter-spacing:.12em}
-.detail-image-preview-panel>p{margin:0 0 10px;color:#898476;font:10px/1.7 var(--sans)}
-.detail-image-preview-list{display:grid;gap:8px}
-.detail-image-preview-link{display:block;padding:10px 11px;border:1px solid #e4ded2;background:#fbfaf6;text-decoration:none}
-.detail-image-preview-link strong{display:block;color:#5f523a;font:600 11px var(--sans)}
-.detail-image-preview-link small{display:block;margin-top:4px;color:#9b927f;font:9px/1.5 var(--sans)}
-.detail-image-preview-link p{margin:5px 0 0;color:#7f7a6d;font:10px/1.65 var(--sans)}
 
 /* M1.21.2-A — official rulebook verification on role detail pages */
 .rulebook-verification-panel{margin:18px 0 22px;padding:14px 16px;border:1px solid #d8d2c4;background:#f8f6ef}

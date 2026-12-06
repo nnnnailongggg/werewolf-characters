@@ -61,18 +61,13 @@ function renderFilters(){
 }
 function card(role){
  const node=element("article","role-card");
- const art=element("div","art-slot");
- const missing=element("div","missing-art");
- missing.setAttribute("aria-hidden","true");
- const mark=element("span","moon-mark");
- missing.append(mark);
- art.append(missing);
  if(role.image){
+   const art=element("div","art-slot");
    const frame=element("div","art-frame");
-   frame.hidden=true;
    const img=element("img","role-image");
+   art.hidden=true;
    img.alt=role.name+" · "+role.image.kind;
-   img.loading="lazy";img.decoding="async";
+   img.loading="eager";img.decoding="async";
    img.referrerPolicy="no-referrer";
    if(role.image.crop){
      const [w,h,x,y,cw,ch]=role.image.crop;
@@ -80,15 +75,14 @@ function card(role){
      img.style.width=w/cw*100+"%";img.style.height=h/ch*100+"%";
      img.style.left=-x/cw*100+"%";img.style.top=-y/ch*100+"%";
    }
-   img.addEventListener("load",()=>{frame.hidden=false;missing.hidden=true;});
-   img.addEventListener("error",()=>{frame.remove();missing.hidden=false;});
-   frame.append(img);art.append(frame);img.src=role.image.url;
+   img.addEventListener("load",()=>{art.hidden=false;node.classList.add("has-art");},{once:true});
+   img.addEventListener("error",()=>{art.remove();},{once:true});
+   frame.append(img);art.append(frame);node.append(art);img.src=role.image.url;
  }
  const heading=element("h3","role-name",role.name);
  const body=element("div","skill-body");
  body.append(element("p","",role.skill));
- body.tabIndex=0;body.setAttribute("role","region");body.setAttribute("aria-label",role.name+"的技能");
- node.append(art,heading,body);return node;
+ node.append(heading,body);return node;
 }
 function renderCards(roles){
  const root=$("role-grid");root.replaceChildren();
@@ -152,7 +146,7 @@ $("clear-search").addEventListener("click",()=>{$("search").value="";state.page=
 $("reset").addEventListener("click",reset);
 async function init(){
  try{
-  const [r,d,m]=await Promise.all([fetch("data/roles.json"),fetch("data/role-details.json"),fetch("data/catalog-display.json?v=6").catch(()=>null)]);
+  const [r,d,m]=await Promise.all([fetch("data/roles.json"),fetch("data/role-details.json"),fetch("data/catalog-display.json?v=7").catch(()=>null)]);
   if(!r.ok||!d.ok)throw new Error("数据读取失败");
   const roles=await r.json(),details=await d.json();const media=m?.ok?await m.json():{};state.catalog=makeCatalog(roles,details,media);
   const id=new URLSearchParams(location.search).get("role");

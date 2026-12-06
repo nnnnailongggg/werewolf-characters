@@ -1,108 +1,60 @@
 {
   "images": {
     "role1-1": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
-      "crop": [
-        400,
-        202,
-        200,
-        0,
-        100,
-        101
-      ],
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面",
-      "verified": true
+      "url": "assets/cards/miller/villageois.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/villageois.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "de6a03bfd7dff85663d5965b6deb3237ee523e75"
     },
     "role2-2": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
-      "crop": [
-        400,
-        202,
-        300,
-        0,
-        100,
-        101
-      ],
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面",
-      "verified": true
+      "url": "assets/cards/miller/loup-garou.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/loup-garou.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "cdc94652661f0d05ae4855759396dd45c2249819"
     },
     "role3-3": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux4.jpg",
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面",
-      "verified": true
+      "url": "assets/cards/miller/voyante.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/voyante.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "9302bbc38a2eec670016a586c95dfb250b9f3d77"
     },
     "role4-4": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
-      "crop": [
-        400,
-        202,
-        0,
-        0,
-        100,
-        101
-      ],
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面",
-      "verified": true
+      "url": "assets/cards/miller/sorciere.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/sorciere.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "0f9e6894376153afe8b567783e54859ab831c43f"
     },
     "role5-5": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
-      "crop": [
-        400,
-        202,
-        100,
-        101,
-        100,
-        101
-      ],
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面",
-      "verified": true
+      "url": "assets/cards/miller/chasseur.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/chasseur.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "c52de8f184e640a83183a2642133e24c66daa914"
     },
     "role6-6": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
-      "crop": [
-        400,
-        202,
-        100,
-        0,
-        100,
-        101
-      ],
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面",
-      "verified": true
+      "url": "assets/cards/miller/cupidon.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/cupidon.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "caa422d64531e49dbe0d5b373fd7e3b3dc624297"
     },
     "role7-7": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux2.jpg",
-      "crop": [
-        400,
-        334,
-        183,
-        96,
-        54,
-        53
-      ],
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面（规则图示）",
-      "verified": true
+      "url": "assets/cards/miller/voleur.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/voleur.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "f18c8cbe4079f696156d57db17fcf79a4e5ca145"
     },
     "role8-8": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
-      "crop": [
-        400,
-        202,
-        300,
-        101,
-        100,
-        101
-      ],
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面",
-      "verified": true
+      "url": "assets/cards/miller/petit-fille.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/petit-fille.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "61f436c878f86d581334e2ff9e2ac91598ad0b1e"
     },
     "role9-9": {
       "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
@@ -119,39 +71,39 @@
       "verified": true
     },
     "role10-10": {
-      "url": "https://123616.top/assets/card-bc-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": true,
-      "referenceName": "愚者"
+      "url": "assets/cards/miller/fou.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/fou.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "5951094fe9edec96594be098503ad2958ac8f679"
     },
     "role12-12": {
-      "url": "https://123616.top/assets/card-sw-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": true,
-      "referenceName": "守卫"
+      "url": "assets/cards/miller/salvateur.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/salvateur.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "8442ec035d7b37fb9d1b500373a261b3d2a1a9d0"
     },
     "role16-16": {
-      "url": "https://123616.top/assets/card-wy-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": true,
-      "referenceName": "乌鸦"
+      "url": "assets/cards/miller/corbeau.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/corbeau.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "373b09af095e2a214c7c00700b7a967eaa5abcfc"
     },
     "role32-32": {
-      "url": "https://123616.top/assets/card-bear-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": false,
-      "referenceName": "熊"
+      "url": "assets/cards/miller/ours.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/ours.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "f812060419aebb667a40d9a00c54aa0810b76b63"
     },
     "role57-57": {
-      "url": "https://123616.top/assets/card-bear-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": false,
-      "referenceName": "熊"
+      "url": "assets/cards/miller/ours.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/ours.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "f812060419aebb667a40d9a00c54aa0810b76b63"
     },
     "role68-68": {
       "url": "https://123616.top/assets/card-qs-400.webp",
@@ -259,18 +211,11 @@
       "referenceName": "守墓人"
     },
     "role178-178": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
-      "crop": [
-        400,
-        202,
-        200,
-        0,
-        100,
-        101
-      ],
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面",
-      "verified": true
+      "url": "assets/cards/miller/villageois.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/villageois.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "de6a03bfd7dff85663d5965b6deb3237ee523e75"
     },
     "role179-179": {
       "url": "https://123616.top/assets/card-mss-400.webp",
@@ -280,11 +225,11 @@
       "referenceName": "魔术师"
     },
     "role180-180": {
-      "url": "https://123616.top/assets/card-bear-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": false,
-      "referenceName": "熊"
+      "url": "assets/cards/miller/ours.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/ours.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "f812060419aebb667a40d9a00c54aa0810b76b63"
     },
     "role184-184": {
       "url": "https://123616.top/assets/card-jxyl-400.webp",
@@ -343,18 +288,11 @@
       "referenceName": "噩梦之影"
     },
     "role192-192": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
-      "crop": [
-        400,
-        202,
-        300,
-        0,
-        100,
-        101
-      ],
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面",
-      "verified": true
+      "url": "assets/cards/miller/loup-garou.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/loup-garou.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "cdc94652661f0d05ae4855759396dd45c2249819"
     },
     "role193-193": {
       "url": "https://123616.top/assets/card-lmr-400.webp",
@@ -427,11 +365,11 @@
       "referenceName": "白昼学者"
     },
     "role203-203": {
-      "url": "https://123616.top/assets/card-bear-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": false,
-      "referenceName": "熊"
+      "url": "assets/cards/miller/ours.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/ours.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "f812060419aebb667a40d9a00c54aa0810b76b63"
     },
     "role204-204": {
       "url": "https://123616.top/assets/card-zh-400.webp",
@@ -483,24 +421,18 @@
       "referenceName": "奇迹商人"
     },
     "role211-211": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux4.jpg",
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面",
-      "verified": true
+      "url": "assets/cards/miller/voyante.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/voyante.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "9302bbc38a2eec670016a586c95dfb250b9f3d77"
     },
     "role212-212": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
-      "crop": [
-        400,
-        202,
-        0,
-        0,
-        100,
-        101
-      ],
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面",
-      "verified": true
+      "url": "assets/cards/miller/sorciere.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/sorciere.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "0f9e6894376153afe8b567783e54859ab831c43f"
     },
     "role213-213": {
       "url": "https://123616.top/assets/card-mss-400.webp",
@@ -517,18 +449,11 @@
       "referenceName": "摄梦人"
     },
     "role215-215": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
-      "crop": [
-        400,
-        202,
-        100,
-        101,
-        100,
-        101
-      ],
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面",
-      "verified": true
+      "url": "assets/cards/miller/chasseur.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/chasseur.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "c52de8f184e640a83183a2642133e24c66daa914"
     },
     "role216-216": {
       "url": "https://123616.top/assets/card-bc-400.webp",
@@ -545,11 +470,11 @@
       "referenceName": "羊驼"
     },
     "role218-218": {
-      "url": "https://123616.top/assets/card-sw-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": true,
-      "referenceName": "守卫"
+      "url": "assets/cards/miller/salvateur.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/salvateur.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "8442ec035d7b37fb9d1b500373a261b3d2a1a9d0"
     },
     "role219-219": {
       "url": "https://123616.top/assets/card-qs-400.webp",
@@ -559,25 +484,18 @@
       "referenceName": "骑士"
     },
     "role220-220": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
-      "crop": [
-        400,
-        202,
-        200,
-        0,
-        100,
-        101
-      ],
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面",
-      "verified": true
+      "url": "assets/cards/miller/villageois.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/villageois.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "de6a03bfd7dff85663d5965b6deb3237ee523e75"
     },
     "role221-221": {
-      "url": "https://123616.top/assets/card-wy-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": true,
-      "referenceName": "乌鸦"
+      "url": "assets/cards/miller/corbeau.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/corbeau.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "373b09af095e2a214c7c00700b7a967eaa5abcfc"
     },
     "role222-222": {
       "url": "https://123616.top/assets/card-shoumr-400.webp",
@@ -608,18 +526,11 @@
       "referenceName": "孤独少女"
     },
     "role226-226": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
-      "crop": [
-        400,
-        202,
-        100,
-        0,
-        100,
-        101
-      ],
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面",
-      "verified": true
+      "url": "assets/cards/miller/cupidon.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/cupidon.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "caa422d64531e49dbe0d5b373fd7e3b3dc624297"
     },
     "role227-227": {
       "url": "https://123616.top/assets/card-dz-400.webp",
@@ -643,59 +554,39 @@
       "verified": true
     },
     "role229-229": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
-      "crop": [
-        400,
-        202,
-        200,
-        0,
-        100,
-        101
-      ],
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面",
-      "verified": true
+      "url": "assets/cards/miller/villageois.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/villageois.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "de6a03bfd7dff85663d5965b6deb3237ee523e75"
     },
     "role230-230": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux4.jpg",
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面",
-      "verified": true
+      "url": "assets/cards/miller/voyante.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/voyante.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "9302bbc38a2eec670016a586c95dfb250b9f3d77"
     },
     "role231-231": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
-      "crop": [
-        400,
-        202,
-        0,
-        0,
-        100,
-        101
-      ],
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面",
-      "verified": true
+      "url": "assets/cards/miller/sorciere.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/sorciere.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "0f9e6894376153afe8b567783e54859ab831c43f"
     },
     "role232-232": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
-      "crop": [
-        400,
-        202,
-        100,
-        101,
-        100,
-        101
-      ],
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面",
-      "verified": true
+      "url": "assets/cards/miller/chasseur.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/chasseur.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "c52de8f184e640a83183a2642133e24c66daa914"
     },
     "role235-235": {
-      "url": "https://123616.top/assets/card-sw-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": true,
-      "referenceName": "守卫"
+      "url": "assets/cards/miller/salvateur.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/salvateur.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "8442ec035d7b37fb9d1b500373a261b3d2a1a9d0"
     },
     "role237-237": {
       "url": "https://123616.top/assets/card-mss-400.webp",
@@ -733,25 +624,18 @@
       "referenceName": "守墓人"
     },
     "role247-247": {
-      "url": "https://123616.top/assets/card-bear-400.webp",
-      "source": "https://123616.top/?page=roles",
-      "kind": "网易角色立绘（卡面参考）",
-      "verified": false,
-      "referenceName": "熊"
+      "url": "assets/cards/miller/ours.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/ours.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "f812060419aebb667a40d9a00c54aa0810b76b63"
     },
     "role249-249": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
-      "crop": [
-        400,
-        202,
-        300,
-        0,
-        100,
-        101
-      ],
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面",
-      "verified": true
+      "url": "assets/cards/miller/loup-garou.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/loup-garou.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "cdc94652661f0d05ae4855759396dd45c2249819"
     },
     "role253-253": {
       "url": "https://123616.top/assets/card-lw-400.webp",
@@ -796,32 +680,193 @@
       "referenceName": "隐狼"
     },
     "role268-268": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux2.jpg",
-      "crop": [
-        400,
-        334,
-        183,
-        96,
-        54,
-        53
-      ],
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面（规则图示）",
-      "verified": true
+      "url": "assets/cards/miller/voleur.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/voleur.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "f18c8cbe4079f696156d57db17fcf79a4e5ca145"
     },
     "role269-269": {
-      "url": "https://bibliojeu.net/images/les-loups-garous-de-thiercelieux/les-loups-garous-de-thiercelieux3.jpg",
-      "crop": [
-        400,
-        202,
-        100,
-        0,
-        100,
-        101
-      ],
-      "source": "https://bibliojeu.net/jeux-de-societe/les-loups-garous-de-thiercelieux",
-      "kind": "米勒山谷原版卡面",
-      "verified": true
+      "url": "assets/cards/miller/cupidon.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/cupidon.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "caa422d64531e49dbe0d5b373fd7e3b3dc624297"
+    },
+    "role13-13": {
+      "url": "assets/cards/miller/ancient.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/ancient.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "c728d4e7f684189ae3460ed6c383d23897528739"
+    },
+    "role14-14": {
+      "url": "assets/cards/miller/joueur-de-flutte.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/joueur-de-flutte.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "1c3f2cd965c38f8d719472ef5824a0de2d15dbf6"
+    },
+    "role17-17": {
+      "url": "assets/cards/miller/loup-blanc.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/loup-blanc.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "22152b24856265d0605ba96a6726578ed3ac1dd9"
+    },
+    "role25-25": {
+      "url": "assets/cards/miller/villageois.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/villageois.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "de6a03bfd7dff85663d5965b6deb3237ee523e75"
+    },
+    "role26-26": {
+      "url": "assets/cards/miller/deux-soeur.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/deux-soeur.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "7ac59c1e24e8c396aab2a2d1a1db5777d9fb0b0c"
+    },
+    "role27-27": {
+      "url": "assets/cards/miller/trois-freres.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/trois-freres.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "e42de4d0a605732b7890afae3277983c907cb7a8"
+    },
+    "role28-28": {
+      "url": "assets/cards/miller/ange.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/ange.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "d51a646eb4fb1e797aa275d0b90c9cc466c8dc41"
+    },
+    "role29-29": {
+      "url": "assets/cards/miller/juge.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/juge.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "062e0c3b843ef0d8c98df38df002d96c903b5b81"
+    },
+    "role30-30": {
+      "url": "assets/cards/miller/chevalier.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/chevalier.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "e3f3520156a14511cbfb4b05529c00404f7f096d"
+    },
+    "role31-31": {
+      "url": "assets/cards/miller/renard.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/renard.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "be132116cf9c6a1dec007d59e21c6c1781af84b2"
+    },
+    "role36-36": {
+      "url": "assets/cards/miller/enfant-sauvage.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/enfant-sauvage.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "3bb5176f5dab7c07b9634b05058b75549c454f4b"
+    },
+    "role37-37": {
+      "url": "assets/cards/miller/chien-loup.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/chien-loup.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "72286d31ad7e56227912c4b32838028c59fe6d7f"
+    },
+    "role38-38": {
+      "url": "assets/cards/miller/grand-mechant.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/grand-mechant.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "eddc73ce2482a5b53a61e749d1954ceecc227cd8"
+    },
+    "role39-39": {
+      "url": "assets/cards/miller/pere-infecte.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/pere-infecte.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "7a888f1501ac3cd7e8ba703df77987c1d78f0a56"
+    },
+    "role47-47": {
+      "url": "assets/cards/miller/chien-loup.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/chien-loup.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "72286d31ad7e56227912c4b32838028c59fe6d7f"
+    },
+    "role48-48": {
+      "url": "assets/cards/miller/grand-mechant.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/grand-mechant.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "eddc73ce2482a5b53a61e749d1954ceecc227cd8"
+    },
+    "role49-49": {
+      "url": "assets/cards/miller/pere-infecte.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/pere-infecte.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "7a888f1501ac3cd7e8ba703df77987c1d78f0a56"
+    },
+    "role50-50": {
+      "url": "assets/cards/miller/enfant-sauvage.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/enfant-sauvage.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "3bb5176f5dab7c07b9634b05058b75549c454f4b"
+    },
+    "role51-51": {
+      "url": "assets/cards/miller/villageois.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/villageois.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "de6a03bfd7dff85663d5965b6deb3237ee523e75"
+    },
+    "role52-52": {
+      "url": "assets/cards/miller/deux-soeur.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/deux-soeur.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "7ac59c1e24e8c396aab2a2d1a1db5777d9fb0b0c"
+    },
+    "role53-53": {
+      "url": "assets/cards/miller/trois-freres.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/trois-freres.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "e42de4d0a605732b7890afae3277983c907cb7a8"
+    },
+    "role54-54": {
+      "url": "assets/cards/miller/renard.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/renard.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "be132116cf9c6a1dec007d59e21c6c1781af84b2"
+    },
+    "role55-55": {
+      "url": "assets/cards/miller/juge.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/juge.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "062e0c3b843ef0d8c98df38df002d96c903b5b81"
+    },
+    "role58-58": {
+      "url": "assets/cards/miller/chevalier.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/chevalier.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "e3f3520156a14511cbfb4b05529c00404f7f096d"
+    },
+    "role60-60": {
+      "url": "assets/cards/miller/ange.png",
+      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/ange.png",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "d51a646eb4fb1e797aa275d0b90c9cc466c8dc41"
     }
   },
   "skills": {

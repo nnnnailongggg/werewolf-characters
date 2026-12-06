@@ -38,3 +38,11 @@ footer{border-top:1px solid var(--line);padding-block:15px 25px;color:var(--mute
 @media(max-width:480px){.wrap{padding-inline:15px}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.role-name{font-size:16px;min-height:2.76em}.skill-body{height:125px}.skill-body p{font-size:13px;line-height:1.65}.filters{gap:6px}.filters button{font-size:13px;padding:6px 10px}.page-numbers button{min-width:30px;padding:4px 6px}.page-meta{width:100%;text-align:center}}
 @media(max-width:720px){.page-numbers{order:-1;flex-basis:100%}.page-meta{flex-basis:100%;text-align:center}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* Only successfully loaded illustrations occupy space; no empty moon cards. */
+.role-card{padding-bottom:12px;align-self:stretch}
+.role-name{min-height:0;margin:8px 0 5px}
+.skill-body{height:auto;min-height:0;overflow:visible;padding-right:0}
+.art-slot{aspect-ratio:1/1;background:#eeedf4}
+.role-card:not(.has-art){justify-content:flex-start}
+@media(max-width:480px){.role-name{min-height:0;margin:8px 0 4px}.skill-body{height:auto;min-height:0}.cards{gap:16px 12px}}

@@ -715,11 +715,11 @@
       "sha": "22152b24856265d0605ba96a6726578ed3ac1dd9"
     },
     "role25-25": {
-      "url": "assets/cards/miller/villageois.png",
-      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/villageois.png",
+      "url": "assets/cards/miller/villagervillager.webp",
+      "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/villagervillager.webp",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "de6a03bfd7dff85663d5965b6deb3237ee523e75"
+      "sha": "fe37f5947e5c05e39aac533181813b4955271d61"
     },
     "role26-26": {
       "url": "assets/cards/miller/deux-soeur.png",
@@ -820,11 +820,11 @@
       "sha": "3bb5176f5dab7c07b9634b05058b75549c454f4b"
     },
     "role51-51": {
-      "url": "assets/cards/miller/villageois.png",
-      "source": "https://github.com/RiadhAdrani/werewolves/blob/HEAD/assets/icons/villageois.png",
+      "url": "assets/cards/miller/villagervillager.webp",
+      "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/villagervillager.webp",
       "kind": "米勒山谷卡面参考",
       "storage": "local",
-      "sha": "de6a03bfd7dff85663d5965b6deb3237ee523e75"
+      "sha": "fe37f5947e5c05e39aac533181813b4955271d61"
     },
     "role52-52": {
       "url": "assets/cards/miller/deux-soeur.png",
@@ -867,6 +867,97 @@
       "kind": "米勒山谷卡面参考",
       "storage": "local",
       "sha": "d51a646eb4fb1e797aa275d0b90c9cc466c8dc41"
+    },
+    "role11-11": {
+      "url": "assets/cards/miller/scapegoat.webp",
+      "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/scapegoat.webp",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "83e53f083a55556cfd059bea282ce396693d16ad"
+    },
+    "role15-15": {
+      "url": "assets/cards/miller/fireman.webp",
+      "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/fireman.webp",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "1029187bd110d0a7dba36006290cfbe4f45c8d98"
+    },
+    "role33-33": {
+      "url": "assets/cards/miller/actor.webp",
+      "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/actor.webp",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "2bd87269645a14993272e9952f9f8e9c63d6d6dd"
+    },
+    "role34-34": {
+      "url": "assets/cards/miller/servant.webp",
+      "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/servant.webp",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "748aa990d3e591653bf487dfafe3fc49971a50cd"
+    },
+    "role35-35": {
+      "url": "assets/cards/miller/manipulator.webp",
+      "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/manipulator.webp",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "557647c4c843b75b9fbfaaa5af1841527dc304c8"
+    },
+    "role40-40": {
+      "url": "assets/cards/miller/gypsy.webp",
+      "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/gypsy.webp",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "a772c0c4722ecf043ed0cef55d0fc0621823ef9d"
+    },
+    "role43-43": {
+      "url": "assets/cards/miller/puppeteer.webp",
+      "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/puppeteer.webp",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "94ba60e900ef671b44ccb5240478b82ca447b187"
+    },
+    "role44-44": {
+      "url": "assets/cards/miller/trainedmonkey.webp",
+      "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/trainedmonkey.webp",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "24210ac0138800bdc993770468eb44329021a7b4"
+    },
+    "role45-45": {
+      "url": "assets/cards/miller/colossus.webp",
+      "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/colossus.webp",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "f84b8ac16e1d3c8984435830a3af9df50ae2dfda"
+    },
+    "role46-46": {
+      "url": "assets/cards/miller/powerfulmotherofwolves.webp",
+      "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/powerfulmotherofwolves.webp",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "ed81b933befcd22c5d38f6c71cffa3280ed117c8"
+    },
+    "role59-59": {
+      "url": "assets/cards/miller/servant.webp",
+      "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/servant.webp",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "748aa990d3e591653bf487dfafe3fc49971a50cd"
+    },
+    "role61-61": {
+      "url": "assets/cards/miller/manipulator.webp",
+      "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/manipulator.webp",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "557647c4c843b75b9fbfaaa5af1841527dc304c8"
+    },
+    "role62-62": {
+      "url": "assets/cards/miller/actor.webp",
+      "source": "https://github.com/Mouii/WerewolfThiercelieux/blob/HEAD/app/src/main/res/drawable/actor.webp",
+      "kind": "米勒山谷卡面参考",
+      "storage": "local",
+      "sha": "2bd87269645a14993272e9952f9f8e9c63d6d6dd"
     }
   },
   "skills": {
@@ -1139,5 +1230,86 @@
     "role268-268": "技能待核验。",
     "role269-269": "技能待核验。",
     "role270-270": "技能待核验。"
+  },
+  "merge": {
+    "role47-47": "role37-37",
+    "role48-48": "role38-38",
+    "role49-49": "role39-39",
+    "role50-50": "role36-36",
+    "role51-51": "role25-25",
+    "role52-52": "role26-26",
+    "role53-53": "role27-27",
+    "role54-54": "role31-31",
+    "role55-55": "role29-29",
+    "role57-57": "role32-32",
+    "role58-58": "role30-30",
+    "role59-59": "role34-34",
+    "role60-60": "role28-28",
+    "role61-61": "role35-35",
+    "role62-62": "role33-33",
+    "role63-63": "role41-41",
+    "role170-170": "role154-154",
+    "role171-171": "role156-156",
+    "role172-172": "role158-158",
+    "role174-174": "role155-155",
+    "role175-175": "role159-159",
+    "role177-177": "role160-160",
+    "role178-178": "role1-1",
+    "role190-190": "role126-126",
+    "role192-192": "role2-2",
+    "role193-193": "role90-90",
+    "role194-194": "role93-93",
+    "role195-195": "role88-88",
+    "role196-196": "role89-89",
+    "role197-197": "role122-122",
+    "role207-207": "role142-142",
+    "role208-208": "role150-150",
+    "role209-209": "role127-127",
+    "role211-211": "role3-3",
+    "role212-212": "role4-4",
+    "role213-213": "role179-179",
+    "role214-214": "role104-104",
+    "role215-215": "role5-5",
+    "role218-218": "role12-12",
+    "role219-219": "role68-68",
+    "role220-220": "role1-1",
+    "role221-221": "role16-16",
+    "role222-222": "role169-169",
+    "role226-226": "role6-6",
+    "role228-228": "role9-9",
+    "role229-229": "role1-1",
+    "role230-230": "role3-3",
+    "role231-231": "role4-4",
+    "role232-232": "role5-5",
+    "role235-235": "role12-12",
+    "role236-236": "role163-163",
+    "role237-237": "role179-179",
+    "role238-238": "role127-127",
+    "role240-240": "role104-104",
+    "role241-241": "role161-161",
+    "role242-242": "role160-160",
+    "role243-243": "role92-92",
+    "role244-244": "role68-68",
+    "role247-247": "role180-180",
+    "role248-248": "role162-162",
+    "role249-249": "role2-2",
+    "role250-250": "role128-128",
+    "role251-251": "role154-154",
+    "role252-252": "role155-155",
+    "role253-253": "role88-88",
+    "role254-254": "role156-156",
+    "role255-255": "role111-111",
+    "role257-257": "role158-158",
+    "role258-258": "role89-89",
+    "role259-259": "role90-90",
+    "role260-260": "role122-122",
+    "role261-261": "role159-159",
+    "role262-262": "role93-93",
+    "role264-264": "role94-94",
+    "role266-266": "role110-110",
+    "role267-267": "role166-166",
+    "role268-268": "role7-7",
+    "role269-269": "role6-6",
+    "role270-270": "role167-167"
   }
 }

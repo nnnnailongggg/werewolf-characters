@@ -14,25 +14,32 @@ function skillText(role,detail={},media={}){
 }
 
 function makeCatalog(roles,details,media={}){
- const valid=roles.filter(r=>!r.canonicalId);
- const groups=new Map();
- for(const r of valid){const key=roleGroup(r)+"|"+r.name;groups.set(key,(groups.get(key)||0)+1);}
+ const merge=media.merge||{};
+ const canonical=r=>merge[r.id]||r.canonicalId||r.id;
+ const families=new Map();
+ for(const r of roles){const key=canonical(r);if(!families.has(key))families.set(key,[]);families.get(key).push(r);}
+ const valid=roles.filter(r=>canonical(r)===r.id);
+ const same=new Map();
+ const simpleName=r=>r.name.replace(/（京城大师赛）$/,"");
+ for(const r of valid){const key=simpleName(r);same.set(key,(same.get(key)||0)+1);}
  return valid.map(r=>{
-   const group=roleGroup(r), detail=details[r.id]||{};
-   let name=r.name;
-   if(groups.get(group+"|"+r.name)>1){
-     const variant=String(r.version||r.sourcePack||"").replace(/^京城大师赛[：:]/,"");
+   const group=roleGroup(r), detail=details[r.id]||{}, family=families.get(r.id)||[r];
+   const groups=[...new Set(family.map(roleGroup))];
+   let name=simpleName(r);
+   if(same.get(name)>1){
+     const variant=String(r.version||r.sourcePack||group).replace(/^京城大师赛[：:]/,"");
      if(variant&&!name.includes(variant))name+="（"+variant+"）";
    }
    const skill=skillText(r,detail,media);
-   const aliases=Array.isArray(r.aliases)?r.aliases:[];
-   return {id:r.id,name,group,skill,image:media.images?.[r.id],search:[r.name,name,...aliases,r.english,skill,detail.mechanism,detail.limits,r.sourcePack,r.version].filter(Boolean).join(" ").toLowerCase()};
+   const imgs=family.map(x=>media.images?.[x.id]).filter(Boolean);
+   const art=imgs.find(x=>x.storage==="local"&&x.kind.startsWith("米勒"))||imgs.find(x=>x.storage==="local")||media.images?.[r.id]||imgs[0];
+   return {id:r.id,name,group,groups,skill,image:art,search:[name,skill,...family.flatMap(x=>[x.name,...(Array.isArray(x.aliases)?x.aliases:[]),x.sourcePack,x.version,details[x.id]?.mechanism,details[x.id]?.limits])].filter(Boolean).join(" ").toLowerCase()};
  }).sort((a,b)=>GROUPS.indexOf(a.group)-GROUPS.indexOf(b.group));
 }
 
 function filterCatalog(catalog,group,query){
  const terms=query.trim().toLowerCase().split(/\s+/).filter(Boolean);
- return catalog.filter(r=>(group==="all"||r.group===group)&&terms.every(term=>r.search.includes(term)));
+ return catalog.filter(r=>(group==="all"||r.groups.includes(group))&&terms.every(term=>r.search.includes(term)));
 }
 
 function pageSlice(items,page,size=24){
@@ -52,7 +59,7 @@ function element(tag,cls,content){
 function renderFilters(){
  const nav=$("filters");
  nav.replaceChildren();
- for(const [value,label] of [["all","全部"],...GROUPS.filter(g=>state.catalog.some(r=>r.group===g)).map(g=>[g,g])]){
+ for(const [value,label] of [["all","全部"],...GROUPS.filter(g=>state.catalog.some(r=>r.groups.includes(g))).map(g=>[g,g])]){
    const button=element("button","",label);button.type="button";
    button.setAttribute("aria-pressed",String(state.group===value));
    button.addEventListener("click",()=>{state.group=value;state.page=1;renderFilters();render();});
@@ -61,33 +68,26 @@ function renderFilters(){
 }
 function card(role){
  const node=element("article","role-card");
+ const header=element("div","role-header");
+ header.append(element("h3","role-name",role.name));
  if(role.image){
    const art=element("div","art-slot");
    const frame=element("div","art-frame");
    const img=element("img","role-image");
    art.hidden=true;
-   img.alt=role.name+" · "+role.image.kind;
-   img.loading="eager";img.decoding="async";
-   img.referrerPolicy="no-referrer";
-   if(role.image.crop){
-     const [w,h,x,y,cw,ch]=role.image.crop;
-     frame.classList.add("cropped");
-     img.style.width=w/cw*100+"%";img.style.height=h/ch*100+"%";
-     img.style.left=-x/cw*100+"%";img.style.top=-y/ch*100+"%";
-   }
-   img.addEventListener("load",()=>{art.hidden=false;node.classList.add("has-art");},{once:true});
+   img.alt=role.name+" · "+role.image.kind;img.loading="eager";img.decoding="async";img.referrerPolicy="no-referrer";
+   if(role.image.crop){const [w,h,x,y,cw,ch]=role.image.crop;frame.classList.add("cropped");img.style.width=w/cw*100+"%";img.style.height=h/ch*100+"%";img.style.left=-x/cw*100+"%";img.style.top=-y/ch*100+"%";}
+   img.addEventListener("load",()=>{art.hidden=false;},{once:true});
    img.addEventListener("error",()=>{art.remove();},{once:true});
-   frame.append(img);art.append(frame);node.append(art);img.src=role.image.url;
+   frame.append(img);art.append(frame);header.append(art);img.src=role.image.url;
  }
- const heading=element("h3","role-name",role.name);
- const body=element("div","skill-body");
- body.append(element("p","",role.skill));
- node.append(heading,body);return node;
+ const body=element("div","skill-body");body.append(element("p","",role.skill));
+ node.append(header,body);return node;
 }
 function renderCards(roles){
  const root=$("role-grid");root.replaceChildren();
  const grouped=new Map();
- for(const role of roles){if(!grouped.has(role.group))grouped.set(role.group,[]);grouped.get(role.group).push(role);}
+ for(const role of roles){const group=state.group==="all"?role.group:state.group;if(!grouped.has(group))grouped.set(group,[]);grouped.get(group).push(role);}
  for(const [group,items] of grouped){
    const section=element("section","group");
    const heading=element("h2","",group), grid=element("div","cards");
@@ -146,11 +146,11 @@ $("clear-search").addEventListener("click",()=>{$("search").value="";state.page=
 $("reset").addEventListener("click",reset);
 async function init(){
  try{
-  const [r,d,m]=await Promise.all([fetch("data/roles.json"),fetch("data/role-details.json"),fetch("data/catalog-display.json?v=7").catch(()=>null)]);
+  const [r,d,m]=await Promise.all([fetch("data/roles.json"),fetch("data/role-details.json"),fetch("data/catalog-display.json?v=8").catch(()=>null)]);
   if(!r.ok||!d.ok)throw new Error("数据读取失败");
   const roles=await r.json(),details=await d.json();const media=m?.ok?await m.json():{};state.catalog=makeCatalog(roles,details,media);
   const id=new URLSearchParams(location.search).get("role");
-  if(id){const original=roles.find(x=>x.id===id);const selected=state.catalog.find(x=>x.id===(original?.canonicalId||id));if(selected){state.group=selected.group;$("search").value=selected.name;}}
+  if(id){const original=roles.find(x=>x.id===id);const selected=state.catalog.find(x=>x.id===(media.merge?.[id]||original?.canonicalId||id));if(selected){state.group=selected.group;$("search").value=selected.name;}}
   state.loaded=true;renderFilters();render();
  }catch(error){
   $("result-count").textContent="角色资料加载失败，请刷新页面重试。";

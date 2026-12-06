@@ -2,6 +2,16 @@ const $ = (selector) => document.querySelector(selector);
 const escapeHTML = (value = "") => String(value).replace(/[&<>"]/g, (char) => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"
 }[char]));
+
+function isVisualReferenceSource(source = {}) {
+  const mediaType = String(source.mediaType || "");
+  const textualMediaTypes = new Set(["tournament-video-index","community-wiki-index"]);
+  if (mediaType) return !textualMediaTypes.has(mediaType);
+  const sourceType = String(source.type || "");
+  const sourceUrl = String(source.url || "");
+  return /(图片|卡图|照片|插画|图像|组件图|卡面|立绘)/.test(sourceType)
+    || /\.(?:png|jpe?g|webp|gif|svg)(?:[?#]|$)/i.test(sourceUrl);
+}
 let data = null;
 let sources = [];
 let roles = [];
@@ -13,7 +23,7 @@ function renderCompatibilityMatrix(matrix) {
   transfer:"转让/接管","special-resolution":"特殊结算"
  };
  const renderRows = (items) => (items || []).map((item) => {
-  const links = (item.sourceIds || []).map(id => sources.find(s=>s.id===id)).filter(Boolean).map(s =>
+  const links = (item.sourceIds || []).map(id => sources.find(s=>s.id===id)).filter(Boolean).filter(s => !isVisualReferenceSource(s)).map(s =>
    '<a href="' + escapeHTML(s.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHTML(s.name) + ' ↗</a>'
   ).join("");
   return '<article class="compatibility-row"><div class="compatibility-row-top"><strong>' +
@@ -25,7 +35,7 @@ function renderCompatibilityMatrix(matrix) {
  const transitions=(matrix.honorificTransitions||[]).map((item,index)=>
   '<article class="compatibility-transition"><span>POSITION / ' + String(index+1).padStart(2,"0") +
   '</span><p>' + escapeHTML(item.rule) + '</p>' +
-  (item.sourceIds||[]).map(id=>sources.find(s=>s.id===id)).filter(Boolean).map(s=>
+  (item.sourceIds||[]).map(id=>sources.find(s=>s.id===id)).filter(Boolean).filter(s => !isVisualReferenceSource(s)).map(s =>
    '<a href="' + escapeHTML(s.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHTML(s.name) + ' ↗</a>'
   ).join("") + '</article>'
  ).join("");
@@ -67,7 +77,7 @@ function renderIdentitySystem() {
    escapeHTML(position.villageInteraction) + '</p></div><div class="honorific-component">' +
    escapeHTML(position.component) + '</div>' +
    (role ? '<a href="role.html?id=' + encodeURIComponent(role.id) + '">角色档案 ↗</a>' : '') +
-   '<div class="honorific-sources">' + (position.sourceIds || []).map(id => sources.find(s=>s.id===id)).filter(Boolean).map(s =>
+   '<div class="honorific-sources">' + (position.sourceIds || []).map(id => sources.find(s=>s.id===id)).filter(Boolean).filter(s => !isVisualReferenceSource(s)).map(s =>
     '<a href="' + escapeHTML(s.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHTML(s.name) + ' ↗</a>'
    ).join("") + '</div></article>';
  }).join("");

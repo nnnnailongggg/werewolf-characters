@@ -27,7 +27,7 @@ function skillText(role,detail={},media={}){
  return [mechanism,...extra].join("\n");
 }
 function chooseImage(images){
- const accepted=images.filter(x=>x&&typeof x.url==="string"&&((x.storage==="local"&&x.url.startsWith("assets/cards/"))||(x.storage==="external"&&/^(https:\/\/zf-you\.github\.io\/werewolf-guide\/images\/identities\/[a-z0-9-]+\.png|https:\/\/5b0988e595225\.cdn\.sohucs\.com\/q_70%2Cc_zoom%2Cw_640\/images\/20190517\/[a-f0-9]{32}\.jpeg|https:\/\/bibliojeu\.net\/images\/les-loups-garous-de-thiercelieux\/les-loups-garous-de-thiercelieux3\.jpg|https:\/\/www\.jeuxdenim\.be\/images\/jeux\/LoupsGarousVillage_large02\.jpg|https:\/\/image\.9game\.cn\/2017\/2\/22\/16048769\.jpg|https:\/\/p7\.itc\.cn\/images01\/20211227\/1a29b5bbe6db4032a770f07dec803bb2\.jpeg|https:\/\/img2-tc\.tapimg\.com\/bbcode\/images\/983101588b717a31eaaaa11ca760547f\.png\/_tap_ugc\.jpg)$/.test(x.url))));
+ const accepted=images.filter(x=>x&&typeof x.url==="string"&&((x.storage==="local"&&x.url.startsWith("assets/cards/"))||(x.storage==="external"&&/^(https:\/\/zf-you\.github\.io\/werewolf-guide\/images\/identities\/[a-z0-9-]+\.png|https:\/\/5b0988e595225\.cdn\.sohucs\.com\/q_70%2Cc_zoom%2Cw_640\/images\/20190517\/[a-f0-9]{32}\.jpeg|https:\/\/bibliojeu\.net\/images\/les-loups-garous-de-thiercelieux\/les-loups-garous-de-thiercelieux3\.jpg|https:\/\/www\.jeuxdenim\.be\/images\/jeux\/LoupsGarousVillage_large02\.jpg|https:\/\/image\.9game\.cn\/2017\/2\/22\/16048769\.jpg|https:\/\/p7\.itc\.cn\/images01\/20211227\/1a29b5bbe6db4032a770f07dec803bb2\.jpeg|https:\/\/img2-tc\.tapimg\.com\/bbcode\/images\/983101588b717a31eaaaa11ca760547f\.png\/_tap_ugc\.jpg|https:\/\/pimg\.1px\.tw\/punchboardgame\/(?:1740634871-2176995368|1740634872-3149703490|1740634875-138815951|1740634878-1300303643)-g\.jpg)$/.test(x.url))));
  const priority=x=>x.deck==="miller"||x.kind?.startsWith("米勒")?0:x.deck==="esports-werewolf"?1:2;
  return accepted.sort((a,b)=>priority(a)-priority(b)||Number(a.storage!=="local")-Number(b.storage!=="local"))[0];
 }
@@ -225,7 +225,7 @@ $("clear-search").addEventListener("click",()=>{$("search").value="";state.page=
 $("reset").addEventListener("click",reset);
 async function init(){
  try{
-  const [r,d,m]=await Promise.all([fetch("data/roles.json"),fetch("data/role-details.json"),fetch("data/catalog-display.json?v=14").catch(()=>null)]);
+  const [r,d,m]=await Promise.all([fetch("data/roles.json"),fetch("data/role-details.json"),fetch("data/catalog-display.json?v=15").catch(()=>null)]);
   if(!r.ok||!d.ok)throw new Error("数据读取失败");
   const roles=await r.json(),details=await d.json();const media=m?.ok?await m.json():{};state.catalog=makeCatalog(roles,details,media);
   const id=new URLSearchParams(location.search).get("role");

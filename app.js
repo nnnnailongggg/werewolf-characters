@@ -52,7 +52,8 @@ function makeCatalog(roles,details,media={}){
    const skill=skillText(r,detail,media);
    const imgs=family.flatMap(x=>[media.images?.[x.id],...(media.imageCandidates?.[x.id]||[])]).filter(Boolean);
    const art=chooseImage(imgs);
-   return {id:r.id,name,group,groups,skill,image:art,search:[name,skill,...family.flatMap(x=>[x.name,...(Array.isArray(x.aliases)?x.aliases:[]),x.sourcePack,x.version,details[x.id]?.mechanism,details[x.id]?.limits])].filter(Boolean).join(" ").toLowerCase()};
+   const sourceLinks=[...new Map(family.flatMap(x=>media.cardSourceLinks?.[x.id]||[]).filter(x=>x.rightsStatus==="link-only"&&/^https:\/\/img(?:0[1-4])?\.wlgou\.com\//.test(x.url)).map(x=>[x.url,x])).values()];
+   return {id:r.id,name,group,groups,skill,image:art,sourceLinks,search:[name,skill,...family.flatMap(x=>[x.name,...(Array.isArray(x.aliases)?x.aliases:[]),x.sourcePack,x.version,details[x.id]?.mechanism,details[x.id]?.limits])].filter(Boolean).join(" ").toLowerCase()};
  }).sort((a,b)=>GROUPS.indexOf(a.group)-GROUPS.indexOf(b.group));
 }
 
@@ -121,6 +122,13 @@ function card(role){
  const emblem=element("span","placeholder-emblem");
  placeholder.append(emblem,element("span","placeholder-label","暂无卡面"));
  art.append(placeholder);
+ if(!role.image&&role.sourceLinks?.length){
+   placeholder.querySelector(".placeholder-label").textContent="已找到卡面";
+   const link=element("a","card-source-link","查看原图");
+   link.href=role.sourceLinks[0].url;link.target="_blank";link.rel="noopener noreferrer";
+   link.style.cssText="font-size:12px;color:inherit;text-decoration:underline;";
+   placeholder.append(link);placeholder.removeAttribute("aria-hidden");
+ }
  if(role.image){
    art.append(renderRoleArt(role,"role-image",img=>{placeholder.hidden=true;img.classList.add("loaded");}));
  }
@@ -160,6 +168,12 @@ function showRoleDetails(role){
    source.href=role.image.source;source.target="_blank";source.rel="noopener noreferrer";
    source.style.cssText="display:block;margin:0 0 10px;font-size:12px;color:#757288;";
    dialog.append(source);
+ }
+ if(role.sourceLinks?.length){
+   const sources=element("div","role-card-source-links");
+   sources.style.cssText="display:grid;gap:6px;margin:0 0 10px;font-size:12px;";
+   for(const ref of role.sourceLinks){const link=element("a","role-image-source",ref.kind+" · 查看图册");link.href=ref.url;link.target="_blank";link.rel="noopener noreferrer";sources.append(link);}
+   dialog.append(sources);
  }
  dialog.append(element("p","role-dialog-skill",role.skill));
  dialog.showModal();
@@ -225,7 +239,7 @@ $("clear-search").addEventListener("click",()=>{$("search").value="";state.page=
 $("reset").addEventListener("click",reset);
 async function init(){
  try{
-  const [r,d,m]=await Promise.all([fetch("data/roles.json"),fetch("data/role-details.json"),fetch("data/catalog-display.json?v=16").catch(()=>null)]);
+  const [r,d,m]=await Promise.all([fetch("data/roles.json"),fetch("data/role-details.json"),fetch("data/catalog-display.json?v=17").catch(()=>null)]);
   if(!r.ok||!d.ok)throw new Error("数据读取失败");
   const roles=await r.json(),details=await d.json();const media=m?.ok?await m.json():{};state.catalog=makeCatalog(roles,details,media);
   const id=new URLSearchParams(location.search).get("role");

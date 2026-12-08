@@ -1558,7 +1558,7 @@
       "langrensha-roles-2021"
     ],
     "related": [],
-    "notes": "",
+    "notes": " 与米勒山谷官方《新月》奖励角色“吉普赛人”（role40）名称相近，但现有资料所记技能不同：本条为国内社区三扩吉普赛娘，以手势告知次日是否触发新月事件；米勒山谷吉普赛人使用灵媒卡选择问题并指定提问者。证据不足以认定为同一角色，故保留独立档案。",
     "confidence": "待核验",
     "originLabel": "社区资料所称三扩",
     "originClassification": "community-claimed-expansion",
@@ -1886,7 +1886,9 @@
   {
     "id": "role69-69",
     "name": "狼兄",
-    "aliases": [],
+    "aliases": [
+      "狼兄弟（狼兄）"
+    ],
     "sourceGroup": "国内狼人杀",
     "sourcePack": "四扩",
     "version": "四扩",
@@ -1913,7 +1915,9 @@
   {
     "id": "role70-70",
     "name": "狼弟",
-    "aliases": [],
+    "aliases": [
+      "狼兄弟（狼弟）"
+    ],
     "sourceGroup": "国内狼人杀",
     "sourcePack": "四扩",
     "version": "四扩",
@@ -2026,7 +2030,7 @@
     "faction": "狼人阵营",
     "kind": "组合关系",
     "summary": "狼兄与狼弟首夜互认；狼兄参与狼队行动，狼弟通常暂不进入狼队行动；狼兄死亡后狼弟触发觉醒或额外袭击，具体版本存在差异。",
-    "status": "社区资料记载组合关系；非独立身份卡",
+    "status": "组合关系索引，非独立身份卡；已由狼兄、狼弟两张角色卡分别展示。",
     "sourceIds": [
       "bilibili-roles",
       "wolfbrothers",
@@ -2037,13 +2041,14 @@
       "狼兄",
       "狼弟"
     ],
-    "notes": "另有玩家资料描述为“狼兄与狼姐/狼妹”变体，暂列规则异版，不与本条强行合并。",
+    "notes": "另有玩家资料描述为“狼兄与狼姐/狼妹”变体，暂列规则异版，不与本条强行合并。 本记录保留组合规则与来源，不作为独立角色卡展示。",
     "confidence": "中低",
     "originLabel": "组合关系（非独立身份卡）",
     "originClassification": "composite-record",
     "originStatus": "community-record",
     "sourcePackClaim": "四扩/组合角色（旧归档称谓）",
-    "originNote": "狼兄弟是狼兄（role69）与狼弟（role70）的组合关系记录，不是第三张独立身份卡；也不能与三兄弟（role53）混淆。"
+    "originNote": "狼兄弟是狼兄（role69）与狼弟（role70）的组合关系记录，不是第三张独立身份卡；也不能与三兄弟（role53）混淆。",
+    "catalogHidden": true
   },
   {
     "id": "role75-75",
@@ -2676,7 +2681,7 @@
     "faction": "村民/神职",
     "kind": "角色",
     "summary": "通过指定目标形成特殊保护或死亡联动。",
-    "status": "社区资料已整理；同名角色/平台版本差异待核验",
+    "status": "同义别称记录：名媛已并入摄梦人主档案，保留原始来源与规则资料。",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
@@ -2753,21 +2758,23 @@
     "id": "role104-104",
     "name": "摄梦人",
     "aliases": [
-      "Dreamcatcher"
+      "Dreamcatcher",
+      "名媛"
     ],
     "sourceGroup": "国内狼人杀",
     "sourcePack": "平台/民间原创与后续扩展",
     "version": "平台/民间原创与后续扩展",
     "faction": "村民",
     "kind": "角色",
-    "summary": "每晚必须指定一名非自身玩家成为梦游者；梦游者免疫夜间致死技能，连续两晚被摄会死亡。",
+    "summary": "社区版（又称名媛）：每晚指定一名其他玩家成为梦游者，目标当夜免疫夜间致死技能；连续两晚指定同一人，或摄梦人夜间死亡时，会触发相应死亡联动。其他平台同名版本按具体版型核验。",
     "status": "社区资料已补充详情；原始板型规则待核验",
     "sourceIds": [
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "wikiversity-dreamwalker"
     ],
     "related": [],
-    "notes": "技能依据2023年Bilibili个人整理记录。与网易手游role214-214及赛事同名摄梦人保持独立档案，不自动合并或移植规则。",
+    "notes": "技能依据2023年Bilibili个人整理记录。与网易手游role214-214及赛事同名摄梦人保持独立档案，不自动合并或移植规则。 名媛是摄梦人的社区别称，现已归并至本档案；网易手游与京城大师赛同名来源只合并索引，不将社区版技能自动套用于其他平台。",
     "confidence": "中低"
   },
   {
@@ -3334,7 +3341,8 @@
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "jingcheng-guide"
+      "jingcheng-guide",
+      "zfyou-jcms-role-card-gallery"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -3755,7 +3763,8 @@
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "baidu-netease-game-roles"
+      "baidu-netease-game-roles",
+      "jiuchiroulin-netease-role-catalog"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
@@ -3939,7 +3948,8 @@
       "werewolf-community",
       "jingcheng-guide",
       "jcms-wolf-sorcerer-magic-bounty",
-      "melbourne-masters-role-catalog"
+      "melbourne-masters-role-catalog",
+      "zfyou-jcms-role-card-gallery"
     ],
     "related": [],
     "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
@@ -4097,12 +4107,15 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "多版本／依版型",
     "kind": "角色",
-    "summary": "毒师在不同平台和赛事版型中可能属于不同阵营，毒药次数与行动窗口并不统一。",
+    "summary": "《盗宝大师》版型中，梦游者免疫夜间伤害，不会被毒师毒杀；《奇侦妙探》玩家整理版记载毒师为狼队一瓶毒，第二天起发动。不同版型的阵营与药剂规则不能混用。",
     "status": "同名异版已确认；京城大师赛具体版型已分层记录",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "jingcheng-guide"
+      "jingcheng-guide",
+      "zfyou-jcms-role-card-gallery",
+      "jcms-treasure-master-board-faq",
+      "jcms-strange-detective-board"
     ],
     "related": [
       "role239-239"
@@ -4121,12 +4134,14 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "多版本／依版型",
     "kind": "角色",
-    "summary": "傀儡的阵营与技能效果依具体板型变化；《唯邻是从》隐性转狼版本单独归档。",
+    "summary": "《唯邻是从》版型：首夜狼队可在首刀前选择傀儡，使其隐性转入狼人阵营；傀儡仍按原底牌行动，但原技能可能失效或反馈反转，不知狼队身份、不参与狼刀且不能自爆。其他版本待核验。",
     "status": "已确认存在不同版型记录；技能按版本拆分",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "jingcheng-guide"
+      "jingcheng-guide",
+      "zfyou-jcms-role-card-gallery",
+      "jcms-wei-lin-shi-cong-qa"
     ],
     "related": [
       "role265-265"
@@ -4222,12 +4237,14 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "村民",
     "kind": "角色",
-    "summary": "查验或获取出局者的身份/阵营信息。",
+    "summary": "《全明星大乱斗》版型：每夜获知前一日被放逐者的阵营；混血儿无论倾向均反馈为好人。其他版本的守墓人可能提供身份或阵营信息，须按版型区分。",
     "status": "社区/平台目录收录；同名角色存在多版本，待逐项核验",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "jingcheng-guide"
+      "jingcheng-guide",
+      "zfyou-jcms-role-card-gallery",
+      "jcms-allstar-brawl-gravekeeper"
     ],
     "related": [
       "role245-245"
@@ -4378,12 +4395,17 @@
     "version": "平台/民间原创与后续扩展",
     "faction": "多版本／依版型",
     "kind": "角色",
-    "summary": "白神／白痴在不同规则中可能是翻牌免死或翻牌离场；京城大师赛公投翻牌版本单独记录。",
+    "summary": "京城大师赛相关版型：被公投出局时翻牌显示白神；翻牌后是否免死、留场、继续发言或保留投票权尚待核验。其他版本规则不能直接套用。",
     "status": "同名异版已确认；具体结算依版型",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
-      "jingcheng-guide"
+      "jingcheng-guide",
+      "zfyou-jcms-role-card-gallery",
+      "jcms-white-god-s23-game-video",
+      "jcms-white-god-sina-discussion",
+      "sohu-white-idiot-general",
+      "melbourne-masters-role-catalog"
     ],
     "related": [
       "role233-233"

@@ -9,7 +9,7 @@ function roleGroup(role){
  return "其他";
 }
 
-const reviewedSkills=new Set([8,10,12,13,14,38,43,64,65,66,68,69,70,71,72,73,75,76,79,80,81,82,83,98,104,128,156]);
+const reviewedSkills=new Set([8,10,12,13,14,38,43,64,65,66,68,69,70,71,72,73,75,76,79,80,81,82,83,98,104,128,156,129,149,157,164,165,169,176]);
 function skillText(role,detail={},media={}){
  const n=Number(role.id.match(/\d+/)?.[0]);
  const curated=media.skills?.[role.id]||role.summary||"技能待核验。";
@@ -37,7 +37,7 @@ function makeCatalog(roles,details,media={}){
  const canonical=r=>merge[r.id]||r.canonicalId||r.id;
  const families=new Map();
  for(const r of roles){const key=canonical(r);if(!families.has(key))families.set(key,[]);families.get(key).push(r);}
- const valid=roles.filter(r=>canonical(r)===r.id);
+ const valid=roles.filter(r=>canonical(r)===r.id&&!r.catalogHidden);
  const same=new Map();
  const simpleName=r=>r.name.replace(/（京城大师赛）$/,"");
  for(const r of valid){const key=simpleName(r);same.set(key,(same.get(key)||0)+1);}
@@ -239,7 +239,7 @@ $("clear-search").addEventListener("click",()=>{$("search").value="";state.page=
 $("reset").addEventListener("click",reset);
 async function init(){
  try{
-  const [r,d,m]=await Promise.all([fetch("data/roles.json"),fetch("data/role-details.json"),fetch("data/catalog-display.json?v=18").catch(()=>null)]);
+  const [r,d,m]=await Promise.all([fetch("data/roles.json"),fetch("data/role-details.json"),fetch("data/catalog-display.json?v=19").catch(()=>null)]);
   if(!r.ok||!d.ok)throw new Error("数据读取失败");
   const roles=await r.json(),details=await d.json();const media=m?.ok?await m.json():{};state.catalog=makeCatalog(roles,details,media);
   const id=new URLSearchParams(location.search).get("role");

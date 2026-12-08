@@ -62,7 +62,98 @@
       ],
       "verifiedAt": "2026-12-05",
       "note": "普通村民没有特殊能力；依靠讨论和投票参与村民阵营目标。"
-    }
+    },
+    "mergedRecords": [
+      "role178-178",
+      "role220-220",
+      "role229-229"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role178-178",
+        "name": "平民",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份库",
+        "version": "京城大师赛身份库",
+        "faction": "村民",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份指南中的平民，无夜间主动技能。",
+        "status": "社区资料已补充；官方规则待核验",
+        "sourceIds": [
+          "jingcheng-guide"
+        ],
+        "notes": "",
+        "confidence": "中低",
+        "detail": {
+          "overview": "本条记录京城大师赛身份指南中的平民身份。该页面明确写明平民没有夜间技能；不同版型的整体胜负条件仍需分别读取。",
+          "mechanism": "没有夜间主动技能。",
+          "timing": "无夜间行动。",
+          "limits": "来源只明确无夜间技能，没有列出额外被动能力、特殊免疫或例外条件；不自行补写。",
+          "winCondition": "作为村民阵营身份，按所在具体版型的好人阵营胜负条件结算。该身份索引页没有为平民单独列出一套通用胜利条件。",
+          "versionNotes": "本条是京城大师赛身份库中的通用平民档案，不代表所有平台的平民规则完全相同。特殊房规以当局法官解释为准。",
+          "sourceIds": [
+            "jingcheng-guide"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "jingcheng-guide"
+            ],
+            "verifiedAt": "2026-12-06",
+            "note": "依据第三方《狼人杀入坑指南》的京城大师赛版型身份页。该页面自述收录京城大师赛版型、身份与扩展身份牌，并提示特殊房规以当局法官解释为准；它不是赛事官方规则书。本条只代表所列具体版型，标记为社区资料记载，不计入官方规则书核验。"
+          }
+        }
+      },
+      {
+        "id": "role220-220",
+        "name": "平民",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ]
+        }
+      },
+      {
+        "id": "role229-229",
+        "name": "平民",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role2-2": {
     "overview": "基础版狼人阵营的普通狼人。夜晚与其他狼人共同确认目标并袭击，白天则隐藏真实身份，努力避免被村民投票淘汰。",
@@ -128,7 +219,61 @@
       "verifiedAt": "2026-12-05",
       "note": "普通狼人每夜与狼队共同袭击村民；不能袭击狼人。胜利目标按狼人阵营处理。",
       "editionLabel": "2014《The Pact》法文规则书"
-    }
+    },
+    "mergedRecords": [
+      "role192-192",
+      "role249-249"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role192-192",
+        "name": "狼人",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ]
+        }
+      },
+      {
+        "id": "role249-249",
+        "name": "狼人",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role3-3": {
     "overview": "村民阵营的信息角色。预言家每夜可以查看一名玩家的身份牌，利用获得的信息帮助村庄判断谁是狼人。",
@@ -194,7 +339,61 @@
       ],
       "verifiedAt": "2026-12-05",
       "note": "预言家每夜查看自己选择的一名玩家的角色卡；规则书明确是查看角色卡，不应改写为只查看阵营。"
-    }
+    },
+    "mergedRecords": [
+      "role211-211",
+      "role230-230"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role211-211",
+        "name": "预言家",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ]
+        }
+      },
+      {
+        "id": "role230-230",
+        "name": "预言家",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role4-4": {
     "overview": "村民阵营的药剂角色，拥有一瓶治疗药剂和一瓶毒药。她可以救回狼人当夜袭击的玩家，也可以在夜间毒杀自己怀疑的玩家。",
@@ -260,7 +459,61 @@
       ],
       "verifiedAt": "2026-12-05",
       "note": "女巫拥有治疗与毒杀两瓶药剂，各限用一次；可以同一夜使用两瓶，也可以用治疗药剂自救。规则书明确女巫不能解除吹笛者魅惑；是否能解除狼教父感染，本段未明确，不作推断。"
-    }
+    },
+    "mergedRecords": [
+      "role212-212",
+      "role231-231"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role212-212",
+        "name": "女巫",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ]
+        }
+      },
+      {
+        "id": "role231-231",
+        "name": "女巫",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role5-5": {
     "overview": "村民阵营的反击角色。猎人被狼人袭击或被村民投票淘汰时，可以在离场前选择一名玩家一同淘汰。",
@@ -326,7 +579,61 @@
       ],
       "verifiedAt": "2026-12-05",
       "note": "猎人被狼人吞噬或被村民投票淘汰时，可以立即选择另一名玩家淘汰；若其情侣出局，猎人也必须在离场前射杀一名玩家。若最终无人存活，则没有阵营获胜。"
-    }
+    },
+    "mergedRecords": [
+      "role215-215",
+      "role232-232"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role215-215",
+        "name": "猎人",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ]
+        }
+      },
+      {
+        "id": "role232-232",
+        "name": "猎人",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role6-6": {
     "overview": "丘比特在准备阶段建立一对情侣关系。情侣会相互牵连：其中一人出局，另一人立即殉情；若情侣跨越阵营，胜利目标也会改变。",
@@ -392,7 +699,61 @@
       ],
       "verifiedAt": "2026-12-05",
       "note": "丘比特第一夜指定两名玩家成为情侣，可以指定自己；一名情侣出局，另一名立即殉情。若一方为村民、另一方为狼人或吹笛者，情侣共同目标改为淘汰所有其他玩家。"
-    }
+    },
+    "mergedRecords": [
+      "role226-226",
+      "role269-269"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role226-226",
+        "name": "丘比特",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "第三方阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ]
+        }
+      },
+      {
+        "id": "role269-269",
+        "name": "丘比特",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "第三方阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role7-7": {
     "overview": "盗贼是开局可改变身份的特殊角色。主持人需要额外准备两张普通村民牌，分发后把剩余两张牌背面朝上放在桌面中央。",
@@ -400,12 +761,15 @@
     "timing": "第一夜；主持人将两张未分配的身份牌背面朝上放在桌面中央后，盗贼查看并决定是否交换。",
     "limits": "若桌面两张备用牌都是狼人，盗贼必须选择其中一张狼人牌。需要额外加入两张普通村民牌来保证配置。",
     "winCondition": "交换后按所获得的角色所属阵营及其胜利条件结算。",
-    "versionNotes": "不同版本对盗贼可选牌、是否必须交换以及额外牌组数量可能有差异。",
+    "versionNotes": "不同版本对盗贼可选牌、是否必须交换以及额外牌组数量可能有差异。\n\n“千面人”是网易手游中盗贼角色的名称版本。各版本的备用牌数量、牌池构成和强制选狼条件按具体规则保留。",
     "sourceIds": [
       "asmodee-pact-rulebook",
       "wikiversity-roles",
       "bgg-base-all-cards-user",
-      "zygomatic-base-rulebook"
+      "zygomatic-base-rulebook",
+      "baidu-netease-game-roles",
+      "jiuchiroulin-netease-role-catalog",
+      "werewolf-community"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/loups_garous_de_thiercelieux_jeu_lui_meme_cartes.png",
@@ -443,7 +807,82 @@
       "verifiedAt": "2026-12-05",
       "note": "需额外加入两张普通村民牌；发牌后将两张未分配牌背面朝上放在桌面中央。第一夜盗贼查看并可与其中一张交换；若两张都是狼人，必须交换其中一张。",
       "editionLabel": "2014《The Pact》法文规则书"
-    }
+    },
+    "mergedRecords": [
+      "role268-268",
+      "role227-227"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role268-268",
+        "name": "盗贼",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "第三方阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。\n\n此京城大师赛身份图鉴条目已并入米勒山谷盗贼／千面人角色家族；赛事版本的具体底牌配置仍待核验。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ],
+          "versionNotes": "此京城大师赛身份图鉴条目已并入米勒山谷盗贼／千面人角色家族；赛事版本的具体底牌配置仍待核验。"
+        }
+      },
+      {
+        "id": "role227-227",
+        "name": "千面人",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "第三方阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。\n\n千面人是盗贼角色家族的网易手游名称版本；备用身份牌的具体配置按版本区分。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ],
+          "overview": "网易狼人杀手游中的“千面人”也称“盗贼”，与米勒山谷盗贼属于同一开局选择备用身份的角色家族。",
+          "mechanism": "首夜先于其他玩家行动，从两张额外身份牌中选择一张作为自己的身份；若其中有狼人，必须选择狼人。",
+          "timing": "第一夜，正常身份发放后、其他角色行动前。",
+          "limits": "备用牌数量、牌池构成及是否强制选狼依具体游戏版本；米勒山谷规则书要求额外加入两张村民牌。",
+          "winCondition": "按最终选择的身份及其阵营胜利条件结算。",
+          "versionNotes": "网易手游角色表与玩家资料使用“千面人／盗贼”并列名称；与米勒山谷基础版盗贼属于同一角色家族，保留各版本的备用牌设置差异。\n\n千面人是盗贼角色家族的网易手游名称版本；备用身份牌的具体配置按版本区分。",
+          "sourceIds": [
+            "baidu-netease-game-roles",
+            "jiuchiroulin-netease-role-catalog",
+            "werewolf-community"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "baidu-netease-game-roles",
+              "werewolf-community"
+            ],
+            "verifiedAt": "2026-12-08",
+            "note": "第三方手游角色表将千面人标注为盗贼；社区百科亦以盗贼／千面人并列描述。"
+          }
+        }
+      }
+    ]
   },
   "role8-8": {
     "overview": "小女孩可以在狼人夜间行动时冒险偷看，以获取狼队信息。她若被狼人发现，可能直接成为当晚的牺牲者。",
@@ -517,14 +956,16 @@
     "timing": "白天投票结算阶段。",
     "limits": "公开身份后失去投票权；若被狼人吞噬或被猎人射杀，仍会出局。若白痴担任队长，其出局后不传递队长职务，该职务永久失去。",
     "winCondition": "与村民阵营共同消灭狼人。",
-    "versionNotes": "国内平台常将其简化为“被投票出局可免死”，但后续投票权和其他出局方式需要分开说明。",
+    "versionNotes": "国内平台常将其简化为“被投票出局可免死”，但后续投票权和其他出局方式需要分开说明。\n\n网易手游版以“愚者”称呼：被放逐时翻牌免除此次放逐，但技能发动后不能参与放逐投票，也不能被投票；与米勒山谷白痴版保留结算差异。",
     "sourceIds": [
       "asmodee-pact-rulebook",
       "wikiversity-roles",
       "asmodee-newmoon-rulebook-2020",
       "zygomatic-newmoon-components-image",
       "zygomatic-25-official",
-      "zygomatic-25-rulebook"
+      "zygomatic-25-rulebook",
+      "baidu-netease-game-roles",
+      "jiuchiroulin-netease-role-catalog"
     ],
     "imageSourceIds": [
       "newmoon-okkazeo-player-photo",
@@ -571,7 +1012,54 @@
       ],
       "verifiedAt": "2026-12-05",
       "note": "白痴被村庄投票淘汰时翻开身份牌并被赦免，继续留场但失去投票权；若被狼人吞噬或被猎人射杀仍会出局；若其担任队长，出局后队长职务不传递并永久失去。"
-    }
+    },
+    "mergedRecords": [
+      "role216-216"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role216-216",
+        "name": "愚者",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。\n\n愚者是白痴角色家族的网易手游名称版本；手游翻牌后的投票结算单独保留。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ],
+          "overview": "网易狼人杀手游将该角色称为“愚者”，与米勒山谷“白痴”属于同一翻牌免死角色家族。",
+          "mechanism": "被放逐时翻牌免除本次放逐；技能发动后本局剩余时间不能参与放逐投票，也不能被投票。",
+          "timing": "白天放逐投票结算时。",
+          "limits": "网易手游资料记载翻牌后不能投票，也不能被其他玩家投票；与米勒山谷版本的后续结算保留版本差异。",
+          "winCondition": "好人阵营，按网易手游对应板型的胜利条件结算。",
+          "versionNotes": "第三方百科将角色写作“白痴／愚者”；此版本归入白痴角色家族，翻牌后的投票和被投票状态按网易手游版本。\n\n愚者是白痴角色家族的网易手游名称版本；手游翻牌后的投票结算单独保留。",
+          "sourceIds": [
+            "baidu-netease-game-roles",
+            "jiuchiroulin-netease-role-catalog"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "baidu-netease-game-roles"
+            ],
+            "verifiedAt": "2026-12-08",
+            "note": "百度百科网易手游角色表将其写作“白痴／愚者”；该来源是第三方百科，不是出版方完整规则书。"
+          }
+        }
+      }
+    ]
   },
   "role11-11": {
     "overview": "替罪羊在村庄投票出现平局时承担代价，代替平票玩家被淘汰；出局前还可以决定下一天谁有投票权。",
@@ -691,7 +1179,61 @@
       ],
       "verifiedAt": "2026-12-05",
       "note": "守卫每夜在狼人之前行动，指定一名玩家免受当夜狼人袭击；可自保，但不能连续两夜保护同一玩家。保护不阻止小女孩被发现、吹笛者魅惑或狼教父感染。"
-    }
+    },
+    "mergedRecords": [
+      "role218-218",
+      "role235-235"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role218-218",
+        "name": "守卫",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ]
+        }
+      },
+      {
+        "id": "role235-235",
+        "name": "守卫",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role13-13": {
     "overview": "长老拥有额外生命，第一次被狼人袭击时不会出局，第二次遭到狼人袭击才会被淘汰。",
@@ -905,7 +1447,36 @@
       ],
       "verifiedAt": "2026-12-05",
       "note": "乌鸦在狼人入睡后的夜晚末尾可指定一名非流浪汉玩家；其建筑前放置乌鸦标记，该玩家下一次投票自动多承受两票。"
-    }
+    },
+    "mergedRecords": [
+      "role221-221"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role221-221",
+        "name": "乌鸦",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ]
+        }
+      }
+    ]
   },
   "role17-17": {
     "overview": "白狼表面上与普通狼人协作，实际拥有独立的唯一幸存者目标。",
@@ -1151,7 +1722,54 @@
       ],
       "verifiedAt": "2026-12-05",
       "note": "Villageois-Villageois的卡片正反面都使用普通村民图案；发牌后村庄可以确定持有者确为普通村民。"
-    }
+    },
+    "mergedRecords": [
+      "role51-51"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role51-51",
+        "name": "村民中的村民",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "三扩",
+        "version": "三扩",
+        "faction": "村民",
+        "kind": "角色",
+        "aliases": [
+          "高级村民"
+        ],
+        "summary": "身份牌正反面均为村民。",
+        "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "wikiversity-roles",
+          "langrensha-roles-2021"
+        ],
+        "notes": "",
+        "confidence": "待核验",
+        "detail": {
+          "overview": "国内社区资料所称三扩特殊村民身份；持牌者翻开身份牌时，用以表明自己是资料所称的“绝对好人”。",
+          "mechanism": "来源仅说明翻开身份牌可以表明玩家是村中的绝对好人；没有给出查验、免疫或其他额外技能细节。",
+          "timing": "原文没有明确何时可以或必须翻牌，具体时点待核验。",
+          "limits": "来源没有说明是否强制翻牌、翻牌后是否免疫其他技能或是否影响投票，不对这些效果作推测。",
+          "winCondition": "社区资料未单独列出胜利条件；应按该身份在具体板型中的阵营归属和胜利规则核验。",
+          "versionNotes": "国内社区三扩记录；与米勒山谷狼人特殊身份扩展中的高级村民/村民中的村民（role25-25）有名称对应线索，但卡牌和机制是否完全一致尚未确认。",
+          "sourceIds": [
+            "langrensha-roles-2021",
+            "bilibili-roles"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "langrensha-roles-2021",
+              "bilibili-roles"
+            ],
+            "verifiedAt": "2026-12-05",
+            "note": "本档案依据玩家整理与社区角色汇编交叉整理，只记录相应社区板型的角色描述，不等同于出版方官方规则书核验。未被来源明确说明的发动条件、限制、胜利条件和特殊结算均保留待核验。"
+          }
+        }
+      }
+    ]
   },
   "role26-26": {
     "overview": "两姐妹是村民阵营的协作身份。她们在第一夜互相确认，建立一条可信的信息联系。",
@@ -1206,7 +1824,52 @@
       ],
       "verifiedAt": "2026-12-05",
       "note": "两姐妹第一夜同时醒来互认；进阶玩法中可每隔一轮或按主持人安排再次短暂醒来协商。"
-    }
+    },
+    "mergedRecords": [
+      "role52-52"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role52-52",
+        "name": "两姐妹",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "三扩",
+        "version": "三扩",
+        "faction": "村民",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "两名玩家首夜互认，夜间协商投票目标。",
+        "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "wikiversity-roles",
+          "langrensha-roles-2021"
+        ],
+        "notes": "",
+        "confidence": "待核验",
+        "detail": {
+          "overview": "由两名玩家组成的身份组合。首夜互相确认，之后每晚共同决定次日投票目标，白天只能投给该目标。",
+          "mechanism": "首夜主持人唤醒两名姐妹并让彼此认识；之后每晚再次醒来，协商确定第二天的投票对象，次日投票被限制为该对象。",
+          "timing": "首夜确认身份；之后每夜决定次日的投票对象。",
+          "limits": "来源未说明两人意见不一致时如何处理、其中一人出局后另一人是否继续受限，以及弃票如何结算。",
+          "winCondition": "社区资料将其列入三扩村民角色，但没有单独说明胜利条件；具体按该板型的阵营与胜利规则核验。",
+          "versionNotes": "国内社区三扩角色组合；与米勒山谷狼人《Personnages》两姐妹（role26-26）存在名称及机制对应线索，仍保留独立来源记录。",
+          "sourceIds": [
+            "langrensha-roles-2021",
+            "bilibili-roles"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "langrensha-roles-2021",
+              "bilibili-roles"
+            ],
+            "verifiedAt": "2026-12-05",
+            "note": "本档案依据玩家整理与社区角色汇编交叉整理，只记录相应社区板型的角色描述，不等同于出版方官方规则书核验。未被来源明确说明的发动条件、限制、胜利条件和特殊结算均保留待核验。"
+          }
+        }
+      }
+    ]
   },
   "role27-27": {
     "overview": "三兄弟是村民阵营的协作身份。三名玩家在第一夜互相确认，获得可靠的队友信息。",
@@ -1255,7 +1918,52 @@
       ],
       "verifiedAt": "2026-12-05",
       "note": "三兄弟第一夜同时醒来互认；进阶玩法中可每隔一轮或按主持人安排再次短暂醒来协商，规则书建议只用于较大的村庄。"
-    }
+    },
+    "mergedRecords": [
+      "role53-53"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role53-53",
+        "name": "三兄弟",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "三扩",
+        "version": "三扩",
+        "faction": "村民",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "三名玩家首夜互认，夜间协商投票目标。",
+        "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "wikiversity-roles",
+          "langrensha-roles-2021"
+        ],
+        "notes": "",
+        "confidence": "待核验",
+        "detail": {
+          "overview": "由三名玩家组成的身份组合。首夜彼此确认，之后每晚共同决定次日投票目标，白天只能投给前一晚确定的对象。",
+          "mechanism": "首夜主持人唤醒三名兄弟，使三人互相认识；此后每晚醒来确定次日的投票对象，次日三人只能投给该目标。",
+          "timing": "首夜互认；后续每夜决定次日的投票对象。",
+          "limits": "来源未说明三人意见不一致时如何决定目标、成员出局后其余成员是否继续受限，以及弃票如何结算。",
+          "winCondition": "社区资料将其列入三扩村民角色，但未单独说明胜利条件；具体按该板型的阵营与胜利规则核验。",
+          "versionNotes": "国内社区三扩的三人组合记录；与米勒山谷狼人《Personnages》三兄弟（role27-27）存在名称和机制对应线索，但不因此视为同一规则版本。",
+          "sourceIds": [
+            "langrensha-roles-2021",
+            "bilibili-roles"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "langrensha-roles-2021",
+              "bilibili-roles"
+            ],
+            "verifiedAt": "2026-12-05",
+            "note": "本档案依据玩家整理与社区角色汇编交叉整理，只记录相应社区板型的角色描述，不等同于出版方官方规则书核验。未被来源明确说明的发动条件、限制、胜利条件和特殊结算均保留待核验。"
+          }
+        }
+      }
+    ]
   },
   "role28-28": {
     "overview": "天使拥有独立的快速胜利目标。若它在游戏第一个淘汰节点被村民投票、狼人袭击或女巫毒药淘汰，就立即赢得本局。",
@@ -1310,7 +2018,52 @@
       ],
       "verifiedAt": "2026-12-05",
       "note": "有天使在场时，游戏先进行第一天讨论与投票，再进入第一夜；若天使在第一轮被投票、狼人袭击或女巫毒药淘汰，则立即获胜，否则转为普通村民。"
-    }
+    },
+    "mergedRecords": [
+      "role60-60"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role60-60",
+        "name": "天使",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "三扩",
+        "version": "三扩",
+        "faction": "第三方",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "首日/首夜被淘汰时可能独立获胜。",
+        "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "wikiversity-roles",
+          "langrensha-roles-2021"
+        ],
+        "notes": "",
+        "confidence": "待核验",
+        "detail": {
+          "overview": "国内社区三扩资料中的独立胜利角色。若在游戏第一个白天被投票出局，或第一个夜晚被狼人杀害，天使立即单独获胜。",
+          "mechanism": "加入天使时，游戏从第一个白天开始；若天使在第一个白天被投票淘汰，或第一个夜晚被狼人杀害，则达成单独胜利条件。若进入第二天仍未死亡，则按来源描述转为无技能村民。",
+          "timing": "第一个白天投票阶段及第一个夜晚的狼人袭击结算时检查；进入第二天时检查是否已触发。",
+          "limits": "独立获胜窗口限定在第一个白天被投票出局或第一个夜晚被狼人杀害；来源未说明其他死亡方式是否满足条件。",
+          "winCondition": "第一个白天被投票出局或第一个夜晚被狼人杀害时单独获胜；若进入第二天仍存活，则成为无技能村民，后续胜利条件需按对应板型核验。",
+          "versionNotes": "国内社区三扩天使记录；与米勒山谷狼人《Personnages》天使（role28-28）存在名称及独立胜利条件线索，但规则细节仍应按版本分别核对。",
+          "sourceIds": [
+            "langrensha-roles-2021",
+            "bilibili-roles"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "langrensha-roles-2021",
+              "bilibili-roles"
+            ],
+            "verifiedAt": "2026-12-05",
+            "note": "本档案依据玩家整理与社区角色汇编交叉整理，只记录相应社区板型的角色描述，不等同于出版方官方规则书核验。未被来源明确说明的发动条件、限制、胜利条件和特殊结算均保留待核验。"
+          }
+        }
+      }
+    ]
   },
   "role29-29": {
     "overview": "口吃法官可以在一次白天投票中启动第二轮连续投票，从而让村庄在同一天淘汰两名玩家。",
@@ -1368,7 +2121,52 @@
       ],
       "verifiedAt": "2026-12-05",
       "note": "法官第一夜向主持人展示特殊手势；之后某次白天投票时可用该手势要求进行第二次投票。第二次投票紧接第一次淘汰后进行，不再讨论。"
-    }
+    },
+    "mergedRecords": [
+      "role55-55"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role55-55",
+        "name": "口吃法官",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "三扩",
+        "version": "三扩",
+        "faction": "村民",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "可触发一次额外投票。",
+        "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "wikiversity-roles",
+          "langrensha-roles-2021"
+        ],
+        "notes": "",
+        "confidence": "待核验",
+        "detail": {
+          "overview": "国内社区三扩资料中的投票流程角色。首夜与主持人约定一个手势，之后可在一次白天投票结束后触发第二轮投票。",
+          "mechanism": "首夜主持人唤醒口吃法官，法官向主持人约定一个手势；白天完成一轮投票处决后，法官做出该手势即可立即发起第二轮投票。",
+          "timing": "首夜约定手势；白天第一轮投票处决结束后可触发第二轮投票。",
+          "limits": "能力只能使用一次。来源未说明第二轮投票是否沿用首轮候选限制、平票规则或第二轮是否仍可再次触发。",
+          "winCondition": "社区资料未单独列出胜利条件；具体按该板型的阵营与胜利规则核验。",
+          "versionNotes": "国内社区三扩口吃法官记录；与米勒山谷狼人《Personnages》口吃法官（role29-29）存在名称和机制对应线索，本站保留独立档案。",
+          "sourceIds": [
+            "langrensha-roles-2021",
+            "bilibili-roles"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "langrensha-roles-2021",
+              "bilibili-roles"
+            ],
+            "verifiedAt": "2026-12-05",
+            "note": "本档案依据玩家整理与社区角色汇编交叉整理，只记录相应社区板型的角色描述，不等同于出版方官方规则书核验。未被来源明确说明的发动条件、限制、胜利条件和特殊结算均保留待核验。"
+          }
+        }
+      }
+    ]
   },
   "role30-30": {
     "overview": "锈剑骑士被狼人袭击时，会让参与袭击的狼人感染锈病。距离骑士左侧最近的袭击狼人会在下一夜开始时因病出局。",
@@ -1423,7 +2221,52 @@
       ],
       "verifiedAt": "2026-12-05",
       "note": "骑士被狼人吞噬后，在参与此次袭击的狼人中，位于骑士左侧最近的一名狼人感染锈病，并于下一夜开始时出局；病亡在之后的清晨向村庄揭示。"
-    }
+    },
+    "mergedRecords": [
+      "role58-58"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role58-58",
+        "name": "锈剑骑士",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "三扩",
+        "version": "三扩",
+        "faction": "村民",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "死亡后可能使相邻狼人延迟死亡。",
+        "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "wikiversity-roles",
+          "langrensha-roles-2021"
+        ],
+        "notes": "",
+        "confidence": "待核验",
+        "detail": {
+          "overview": "国内社区三扩资料中的村民阵营角色。被狼人袭击后，其左侧第一个狼人会因锈剑感染，并在次日早晨死亡。",
+          "mechanism": "锈剑骑士被狼人杀害时，左侧第一个狼人受到感染；该狼人暂时存活，随后在锈剑骑士被宣布死亡后的下一个早晨因伤口感染死亡。",
+          "timing": "锈剑骑士遭狼人袭击时触发；目标狼人在之后的次日早晨结算死亡。",
+          "limits": "来源描述的触发条件是被狼人杀害；未说明被投票、毒杀或其他方式出局时是否触发，也未说明左侧没有存活狼人的处理方式。",
+          "winCondition": "社区资料未单独列出胜利条件；具体按该板型的阵营与终局规则核验。",
+          "versionNotes": "国内社区三扩锈剑骑士记录；与米勒山谷狼人《Personnages》锈剑骑士（role30-30）存在名称和机制对应线索，但需按各自来源区分。",
+          "sourceIds": [
+            "langrensha-roles-2021",
+            "bilibili-roles"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "langrensha-roles-2021",
+              "bilibili-roles"
+            ],
+            "verifiedAt": "2026-12-05",
+            "note": "本档案依据玩家整理与社区角色汇编交叉整理，只记录相应社区板型的角色描述，不等同于出版方官方规则书核验。未被来源明确说明的发动条件、限制、胜利条件和特殊结算均保留待核验。"
+          }
+        }
+      }
+    ]
   },
   "role31-31": {
     "overview": "狐狸通过检查相邻三名玩家的组合来寻找狼人。只要组合中存在狼人，它就可以在后续夜晚继续使用能力。",
@@ -1479,7 +2322,52 @@
       ],
       "verifiedAt": "2026-12-05",
       "note": "狐狸每夜可选择三名相邻且仍在游戏中的玩家，以中间玩家为指示；主持人只反馈三人中是否至少有一名狼人。若有狼人可后续继续使用；若没有则永久失去能力。"
-    }
+    },
+    "mergedRecords": [
+      "role54-54"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role54-54",
+        "name": "狐狸",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "三扩",
+        "version": "三扩",
+        "faction": "村民",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "检查相邻座位范围是否存在狼人。",
+        "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "wikiversity-roles",
+          "langrensha-roles-2021"
+        ],
+        "notes": "",
+        "confidence": "待核验",
+        "detail": {
+          "overview": "国内社区三扩资料中的信息型角色。每晚选择三个连续座位的玩家，确认其中是否至少有一名狼人。",
+          "mechanism": "夜间选择三个并排就座的玩家，由主持人告知该范围内是否至少有一名狼人；若结果为有狼人，下一晚仍可使用能力；若没有狼人，永久失去该能力。",
+          "timing": "每晚主持人唤醒后选择三名连续座位玩家；查验结果决定下一晚能否继续使用能力。",
+          "limits": "选择范围为三个并排座位；一次查验未发现狼人后，能力永久失效。来源未进一步说明边界座位、死亡座位或特殊座位的处理。",
+          "winCondition": "社区资料未单独列出胜利条件；应按该板型为其设定的阵营和终局规则核验。",
+          "versionNotes": "国内社区三扩狐狸记录；与米勒山谷狼人《Personnages》狐狸（role31-31）有名称及能力线索，但具体查验范围和失效条件须按各自来源区分。",
+          "sourceIds": [
+            "langrensha-roles-2021",
+            "bilibili-roles"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "langrensha-roles-2021",
+              "bilibili-roles"
+            ],
+            "verifiedAt": "2026-12-05",
+            "note": "本档案依据玩家整理与社区角色汇编交叉整理，只记录相应社区板型的角色描述，不等同于出版方官方规则书核验。未被来源明确说明的发动条件、限制、胜利条件和特殊结算均保留待核验。"
+          }
+        }
+      }
+    ]
   },
   "role32-32": {
     "overview": "驯熊人通过熊的反应向村庄提供邻座信息。只要其仍在场的两名邻居中至少有一名狼人，清晨主持人就会发出熊吼提示。",
@@ -1487,7 +2375,7 @@
     "timing": "每天清晨公布夜间受害者之后。",
     "limits": "只检查仍在游戏中的左右邻居；驯熊人若被感染，在未出局前可能每轮持续触发熊吼。",
     "winCondition": "与村民阵营共同消灭狼人。",
-    "versionNotes": "原版检查的是驯熊人两侧仍存活的邻居，不是任意座位范围。",
+    "versionNotes": "原版检查的是驯熊人两侧仍存活的邻居，不是任意座位范围。\n\n“熊／驯熊师”是驯熊人角色家族在国内扩展、网易手游与京城大师赛中的名称版本。米勒山谷版检查仍存活的左右邻居；其他版本的存活判定、空位顺延及死亡反馈按各自资料保留。",
     "sourceIds": [
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
@@ -1497,7 +2385,10 @@
       "zygomatic-personnages-official",
       "zygomatic-25-official",
       "zygomatic-25-rulebook",
-      "zygomatic-bestof-official"
+      "zygomatic-bestof-official",
+      "baidu-netease-game-roles",
+      "jingcheng-guide",
+      "jiuchiroulin-netease-role-catalog"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -1544,7 +2435,167 @@
       ],
       "verifiedAt": "2026-12-05",
       "note": "每天清晨公布夜间受害者后，若驯熊人仍在场的左右邻居中至少有一名狼人（或变为狼人），主持人发出熊吼；只计算仍在游戏中的邻居。"
-    }
+    },
+    "mergedRecords": [
+      "role57-57",
+      "role180-180",
+      "role203-203"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role57-57",
+        "name": "驯熊师",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "三扩",
+        "version": "三扩",
+        "faction": "村民",
+        "kind": "角色",
+        "aliases": [
+          "驯熊人"
+        ],
+        "summary": "通过相邻玩家情况提供狼人提示。",
+        "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "wikiversity-roles",
+          "downjoy-lrsgf-database",
+          "langrensha-roles-2021"
+        ],
+        "notes": "驯熊师是驯熊人／熊角色家族的社区名称版本；具体相邻判定和感染互动仍按该社区版型记录。",
+        "confidence": "待核验",
+        "detail": {
+          "imageLabel": "当乐数据库含角色图片入口（站外查看）",
+          "imageNote": "第三方数据库详情页含角色图片入口；图片原始来源与展示许可尚未核验，仅保留来源外链。",
+          "imageSourceIds": [
+            "downjoy-lrsgf-database"
+          ],
+          "overview": "国内社区三扩资料中的信息型角色。若驯熊师身边有狼人，主持人会在白天公布熊的咆哮提示。",
+          "mechanism": "每天早上公布死亡信息后，若驯熊师身边有狼人，主持人模仿熊吼叫；若驯熊师被种狼感染，来源称熊会每天咆哮。",
+          "timing": "白天公布被害人后检查相邻玩家；若满足条件，由主持人发出咆哮提示。",
+          "limits": "来源没有明确相邻范围的精确定义，也未说明驯熊师出局、感染状态变化或多个相邻狼人时如何处理。",
+          "winCondition": "社区资料未单独列出胜利条件；具体按该板型设定的阵营与终局规则核验。",
+          "versionNotes": "该条主要依据玩家整理资料中的三扩角色说明；与米勒山谷狼人《Personnages》驯熊人（role32-32）存在名称及能力线索，但来源规则未核实为同一版本。\n\n驯熊师是驯熊人／熊角色家族的社区名称版本；具体相邻判定和感染互动仍按该社区版型记录。",
+          "sourceIds": [
+            "bilibili-roles"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "bilibili-roles"
+            ],
+            "verifiedAt": "2026-12-05",
+            "note": "本档案依据玩家整理与社区角色汇编交叉整理，只记录相应社区板型的角色描述，不等同于出版方官方规则书核验。未被来源明确说明的发动条件、限制、胜利条件和特殊结算均保留待核验。"
+          }
+        }
+      },
+      {
+        "id": "role180-180",
+        "name": "熊",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份库",
+        "version": "京城大师赛：熊隐狼",
+        "faction": "村民",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "《熊隐狼》版型中的熊，根据相邻座位信息触发次日咆哮反馈；具体判定边界待核验。",
+        "status": "社区资料已补充；官方规则待核验",
+        "sourceIds": [
+          "jingcheng-guide"
+        ],
+        "notes": "熊是驯熊人角色家族的京城大师赛《熊隐狼》版本；咆哮反馈的判定边界仍按该版型保留。",
+        "confidence": "中低",
+        "detail": {
+          "overview": "本详情只对应京城大师赛《熊隐狼》版型中的熊。该版型通过熊相邻座位的信息向好人提供反馈。",
+          "mechanism": "入夜时，若熊身边相邻两名玩家存在狼人，次日法官宣布熊咆哮；否则宣布熊没有咆哮。若熊在夜间出局，无论相邻位置情况如何，法官均宣布熊没有咆哮。",
+          "timing": "夜间根据熊两侧相邻玩家进行判断，次日由法官公布是否咆哮。",
+          "limits": "来源原文使用“熊身边相邻两名玩家存在狼人时”的表述，没有进一步解释该判定边界；熊夜间出局时固定宣布没有咆哮。",
+          "winCondition": "指南将熊列为神职，按《熊隐狼》版型的好人阵营胜负条件结算；未记载独立胜利条件。",
+          "versionNotes": "严格绑定京城大师赛《熊隐狼》。本条只记录该指南所述的相邻座位反馈，不推广到其他游戏或同名熊角色。\n\n熊是驯熊人角色家族的京城大师赛《熊隐狼》版本；咆哮反馈的判定边界仍按该版型保留。",
+          "sourceIds": [
+            "jingcheng-guide"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "jingcheng-guide"
+            ],
+            "verifiedAt": "2026-12-06",
+            "note": "依据第三方《狼人杀入坑指南》的京城大师赛版型身份页。该页面自述收录京城大师赛版型、身份与扩展身份牌，并提示特殊房规以当局法官解释为准；它不是赛事官方规则书。本条只代表所列具体版型，标记为社区资料记载，不计入官方规则书核验。"
+          },
+          "mergedRecords": [
+            "role247-247"
+          ],
+          "mergedVersionDetails": [
+            {
+              "id": "role247-247",
+              "name": "熊",
+              "sourceGroup": "赛事与平台",
+              "sourcePack": "京城大师赛身份图鉴",
+              "version": "京城大师赛身份图鉴",
+              "faction": "村民阵营",
+              "kind": "角色",
+              "aliases": [],
+              "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+              "status": "赛事身份图鉴收录；技能与图片授权待核验",
+              "sourceIds": [
+                "zfyou-jcms-role-card-gallery"
+              ],
+              "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+              "confidence": "中低",
+              "detail": {
+                "imageLabel": "第三方指南含身份牌图像（站外查看）",
+                "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+                "imageSourceIds": [
+                  "zfyou-jcms-role-card-gallery"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "role203-203",
+        "name": "熊",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。\n\n熊是驯熊人角色家族的网易手游名称版本；邻座咆哮的具体判定按手游规则保留。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ],
+          "overview": "网易狼人杀手游中的“熊”属于驯熊人／熊角色家族。",
+          "mechanism": "天亮后，若熊存活且熊两侧存活玩家中存在狼人，法官宣布熊咆哮；否则宣布熊没有咆哮。",
+          "timing": "天亮后检查熊两侧存活玩家并公布咆哮结果。",
+          "limits": "此处记录网易手游版本的存活状态判定；空位顺延、感染及其他特殊狼人互动须按具体版本核验。",
+          "winCondition": "村民阵营，按网易手游对应板型的好人阵营胜利条件结算。",
+          "versionNotes": "网易手游角色表将“熊”列为独立卡牌名；其邻座咆哮机制与米勒山谷驯熊人属于同一角色家族，具体判定边界仍按手游版本。\n\n熊是驯熊人角色家族的网易手游名称版本；邻座咆哮的具体判定按手游规则保留。",
+          "sourceIds": [
+            "jiuchiroulin-netease-role-catalog",
+            "baidu-netease-game-roles"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "baidu-netease-game-roles"
+            ],
+            "verifiedAt": "2026-12-08",
+            "note": "百度百科网易手游角色表记载熊的相邻存活玩家咆哮规则；第三方资料，非出版方完整规则书。"
+          }
+        }
+      }
+    ]
   },
   "role33-33": {
     "overview": "演员在开局前由主持人准备三张具有特殊能力的角色牌。每夜演员可以选择其中一张，临时使用该角色的能力。",
@@ -1602,7 +2653,54 @@
       "verifiedAt": "2026-12-05",
       "note": "主持人开局前选出三张具有特殊能力的非狼人角色牌，正面放在桌面中央。每夜演员可选一张使用至下一夜，用过的牌移除；若盗贼也在场，先准备盗贼的两张备用牌。",
       "editionLabel": "2014《The Pact》法文规则书"
-    }
+    },
+    "mergedRecords": [
+      "role62-62"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role62-62",
+        "name": "变脸者",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "三扩",
+        "version": "三扩",
+        "faction": "可变",
+        "kind": "角色",
+        "aliases": [
+          "演员"
+        ],
+        "summary": "临时获得预先准备的角色能力。",
+        "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "wikiversity-roles",
+          "langrensha-roles-2021"
+        ],
+        "notes": "",
+        "confidence": "待核验",
+        "detail": {
+          "overview": "国内社区三扩资料中的能力复制型角色。游戏开始前准备三张具有特殊能力的角色牌，变脸者每晚选择其中一张，获得其能力一回合。",
+          "mechanism": "游戏开始前由主持人选出三张特殊角色牌放在桌面中央；每晚开始时唤醒变脸者，选择其中一张并获得该角色能力一回合；下一晚开始时将已选牌移出游戏。",
+          "timing": "游戏开始前准备三张角色牌；每晚开始时选择一张并获得该能力。",
+          "limits": "按来源描述，使用过的角色牌会在下一晚移出游戏，因此不能再次选择；来源没有说明变脸者是否保留原有能力或能否选择所有类型角色。",
+          "winCondition": "社区资料未单独列出胜利条件；具体阵营与终局规则须以该板型设定为准。",
+          "versionNotes": "国内社区三扩变脸者记录；与米勒山谷狼人《Personnages》演员/变脸者（role33-33）存在名称及机制线索，但可选角色池和能力持续时间应分别核对。",
+          "sourceIds": [
+            "langrensha-roles-2021",
+            "bilibili-roles"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "langrensha-roles-2021",
+              "bilibili-roles"
+            ],
+            "verifiedAt": "2026-12-05",
+            "note": "本档案依据玩家整理与社区角色汇编交叉整理，只记录相应社区板型的角色描述，不等同于出版方官方规则书核验。未被来源明确说明的发动条件、限制、胜利条件和特殊结算均保留待核验。"
+          }
+        }
+      }
+    ]
   },
   "role34-34": {
     "overview": "忠诚的仆人可以在村庄投票淘汰玩家、但其身份牌尚未公开的短暂窗口中，放弃自己的角色并接管被淘汰者的角色。",
@@ -1660,7 +2758,54 @@
       "verifiedAt": "2026-12-05",
       "note": "在村庄投票淘汰后、被淘汰者身份公开前可发动；若女仆本人是情侣则不能发动。接管角色后能力按新角色重新开始，感染、情侣、魅惑、队长、公告员等状态按规则书逐项处理。",
       "editionLabel": "2014《The Pact》法文规则书"
-    }
+    },
+    "mergedRecords": [
+      "role59-59"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role59-59",
+        "name": "顺从的女仆",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "三扩",
+        "version": "三扩",
+        "faction": "村民",
+        "kind": "角色",
+        "aliases": [
+          "忠诚的仆人"
+        ],
+        "summary": "可在特定投票结算节点继承出局角色。",
+        "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "wikiversity-roles",
+          "langrensha-roles-2021"
+        ],
+        "notes": "",
+        "confidence": "待核验",
+        "detail": {
+          "overview": "国内社区三扩资料中的继承型角色。投票处决结果揭晓前，女仆可以选择接替被处决玩家的身份继续游戏。",
+          "mechanism": "投票结束、被处决者身份尚未翻开前，女仆可翻开自己的身份牌，取得被投票出局玩家的角色牌并继续游戏；继承后的角色牌不能向其他玩家展示。",
+          "timing": "白天投票完成后、被处决玩家身份翻开之前。",
+          "limits": "若女仆是情侣之一，则来源明确说明不能发动该能力。来源未说明继承后是否保留原有阵营、身份相关状态或已使用技能。",
+          "winCondition": "来源没有明确说明继承身份后的阵营与胜利条件如何变化；需依据被继承身份及该板型的专门规则核验。",
+          "versionNotes": "国内社区三扩女仆记录；与米勒山谷狼人《Personnages》忠诚的仆人/女仆（role34-34）存在名称和机制对应线索，但不能据此直接合并。",
+          "sourceIds": [
+            "langrensha-roles-2021",
+            "bilibili-roles"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "langrensha-roles-2021",
+              "bilibili-roles"
+            ],
+            "verifiedAt": "2026-12-05",
+            "note": "本档案依据玩家整理与社区角色汇编交叉整理，只记录相应社区板型的角色描述，不等同于出版方官方规则书核验。未被来源明确说明的发动条件、限制、胜利条件和特殊结算均保留待核验。"
+          }
+        }
+      }
+    ]
   },
   "role35-35": {
     "overview": "心怀偏见的阴谋家是独立目标角色。开局前主持人按一个所有人都能理解的明显标准把村民分成两组，该角色需要消灭自己不属于的那一组。",
@@ -1709,7 +2854,54 @@
       ],
       "verifiedAt": "2026-12-05",
       "note": "开局前主持人按明显标准将村民分为两组；阴谋家必须淘汰自己不属于的那一组全部玩家，且只有完成该目标才独立获胜。若被狼教父感染则转为狼人。"
-    }
+    },
+    "mergedRecords": [
+      "role61-61"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role61-61",
+        "name": "可恶的宗教老爷爷",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "三扩",
+        "version": "三扩",
+        "faction": "第三方",
+        "kind": "角色",
+        "aliases": [
+          "心怀偏见的阴谋家"
+        ],
+        "summary": "依据开局划分的两组玩家完成独立胜利条件。",
+        "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "wikiversity-roles",
+          "langrensha-roles-2021"
+        ],
+        "notes": "",
+        "confidence": "待核验",
+        "detail": {
+          "overview": "国内社区三扩资料中的独立胜利角色。主持人按某一特征将玩家分成两组；当宗教老爷爷不在的那一组全部死亡时，其单独获胜。",
+          "mechanism": "开局由主持人依据某个特征将玩家分成两组；宗教老爷爷所在组与另一组形成胜利条件关系，当不包含宗教老爷爷的那一组全部出局时，宗教老爷爷单独获胜。",
+          "timing": "分组时点由来源描述为主持人安排，但没有进一步说明具体发生在发牌前还是游戏开始后；胜利条件在目标组全部死亡时检查。",
+          "limits": "来源没有说明分组所依据的具体特征、宗教老爷爷是否知晓分组方式，以及玩家状态变化是否影响分组。",
+          "winCondition": "当宗教老爷爷不在的那一组玩家全部死亡时，宗教老爷爷单独获胜。",
+          "versionNotes": "两份社区资料对名称使用“可恶的宗教老爷爷”和“邪恶的宗教老爷爷”等不同称呼；与米勒山谷狼人《Personnages》心怀偏见的阴谋家（role35-35）有概念对应线索，仍需原卡核对。",
+          "sourceIds": [
+            "langrensha-roles-2021",
+            "bilibili-roles"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "langrensha-roles-2021",
+              "bilibili-roles"
+            ],
+            "verifiedAt": "2026-12-05",
+            "note": "本档案依据玩家整理与社区角色汇编交叉整理，只记录相应社区板型的角色描述，不等同于出版方官方规则书核验。未被来源明确说明的发动条件、限制、胜利条件和特殊结算均保留待核验。"
+          }
+        }
+      }
+    ]
   },
   "role36-36": {
     "overview": "野孩子开局选择一名玩家作为自己的榜样。只要榜样存活，野孩子属于村民；榜样一旦出局，野孩子从下一夜开始转为狼人。",
@@ -1765,7 +2957,58 @@
       "verifiedAt": "2026-12-05",
       "note": "第一夜选择榜样；只要榜样存活，野孩子保持村民身份。榜样被淘汰后，野孩子从下一夜起加入狼人行动；榜样本身是否为狼人不影响这一规则。",
       "editionLabel": "2014《The Pact》法文规则书"
-    }
+    },
+    "mergedRecords": [
+      "role50-50"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role50-50",
+        "name": "野孩子",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "三扩",
+        "version": "三扩",
+        "faction": "可变",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "选择榜样；榜样死亡后可能转入狼人阵营。",
+        "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "wikiversity-roles",
+          "downjoy-lrsgf-database",
+          "langrensha-roles-2021"
+        ],
+        "notes": "",
+        "confidence": "待核验",
+        "detail": {
+          "imageLabel": "当乐数据库含角色图片入口（站外查看）",
+          "imageNote": "第三方数据库详情页含角色图片入口；图片原始来源与展示许可尚未核验，仅保留来源外链。",
+          "imageSourceIds": [
+            "downjoy-lrsgf-database"
+          ],
+          "overview": "首夜选择一名玩家作为榜样；榜样以任何方式死亡后，野孩子转入狼人阵营并与狼人共同夜间行动。",
+          "mechanism": "首夜由主持人唤醒并选择榜样；榜样死亡后，野孩子发生阵营转换，之后与狼人一起行动，胜利目标转为与狼人相同。",
+          "timing": "首夜选择榜样；在榜样死亡的结算后触发阵营转换。",
+          "limits": "社区来源未说明榜样能否选择自己、榜样被救回或复活的影响，以及阵营转换与当夜狼队行动的先后顺序。",
+          "winCondition": "榜样死亡后，来源明确描述野孩子的胜利目标转为与狼人相同；转换前的完整胜利条件未由该来源说明。",
+          "versionNotes": "国内社区三扩记录；与米勒山谷狼人《Personnages》野孩子（role36-36）存在同名和机制对应线索，但本站不据此合并两条档案。",
+          "sourceIds": [
+            "langrensha-roles-2021",
+            "bilibili-roles"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "langrensha-roles-2021",
+              "bilibili-roles"
+            ],
+            "verifiedAt": "2026-12-05",
+            "note": "本档案依据玩家整理与社区角色汇编交叉整理，只记录相应社区板型的角色描述，不等同于出版方官方规则书核验。未被来源明确说明的发动条件、限制、胜利条件和特殊结算均保留待核验。"
+          }
+        }
+      }
+    ]
   },
   "role37-37": {
     "overview": "狼犬在第一夜作出一次性选择：成为普通村民，或加入狼人阵营。选择之后不能改变。",
@@ -1821,7 +3064,52 @@
       "verifiedAt": "2026-12-05",
       "note": "第一夜在普通村民与狼人之间作出永久选择。选择狼人后每夜与狼队行动；选择村民则夜间闭眼，白天参与村民讨论和投票。",
       "editionLabel": "2014《The Pact》法文规则书"
-    }
+    },
+    "mergedRecords": [
+      "role47-47"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role47-47",
+        "name": "狼狗",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "三扩",
+        "version": "三扩",
+        "faction": "狼人/可变",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "首夜选择狼或村民形态。",
+        "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "wikiversity-roles",
+          "langrensha-roles-2021"
+        ],
+        "notes": "",
+        "confidence": "待核验",
+        "detail": {
+          "overview": "国内社区整理中的狼狗身份。首夜由主持人唤醒，在“狼”与“狗”两种形态中选择；两份社区资料对狗形态的能力描述并不一致。",
+          "mechanism": "两份资料均记载首夜选择狼或狗形态；其中一份将狗描述为普通村民，另一份称狗形态近似猎人、在多数板型中出局可带走一人，并称狼狗不会被预言家和狐狸查验为狼。",
+          "timing": "首夜选择形态；若采用猎人式狗形态版本，带人效果在出局时结算。",
+          "limits": "狗形态究竟是普通村民还是具有猎人式带人能力，来源之间存在冲突；查验免疫是否适用于所有板型也未统一，须以实际使用的原始卡牌或主持规则为准。",
+          "winCondition": "现有社区资料未给出两种形态各自的完整胜利条件；应先确定形态和该局阵营规则，再按对应板型判定。",
+          "versionNotes": "本站按国内社区资料所称三扩独立收录；与米勒山谷狼人官方狼犬/狼狗（role37-37）存在名称和概念对应线索，但来源对形态技能的描述不同，不能自动合并。",
+          "sourceIds": [
+            "langrensha-roles-2021",
+            "bilibili-roles"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "langrensha-roles-2021",
+              "bilibili-roles"
+            ],
+            "verifiedAt": "2026-12-05",
+            "note": "本档案依据玩家整理与社区角色汇编交叉整理，只记录相应社区板型的角色描述，不等同于出版方官方规则书核验。未被来源明确说明的发动条件、限制、胜利条件和特殊结算均保留待核验。"
+          }
+        }
+      }
+    ]
   },
   "role38-38": {
     "overview": "大野狼除了参与普通狼队袭击，还可能在同一夜单独发动第二次袭击。额外袭击能力取决于其他狼人阵营角色是否已经出局。",
@@ -1876,7 +3164,53 @@
       "verifiedAt": "2026-12-05",
       "note": "大野狼先参与普通狼队袭击；只要尚未有狼人、野孩子或狼犬被淘汰，便可在同一夜单独醒来再袭击一名非狼人目标。",
       "editionLabel": "2014《The Pact》法文规则书"
-    }
+    },
+    "mergedRecords": [
+      "role48-48"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role48-48",
+        "name": "大野狼",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "三扩",
+        "version": "三扩",
+        "faction": "狼人",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "普通狼刀之外可额外袭击，通常受狼人死亡条件限制。",
+        "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "wikiversity-roles",
+          "langrensha-roles-2021"
+        ],
+        "notes": "",
+        "confidence": "待核验",
+        "detail": {
+          "overview": "国内社区资料所称三扩角色。大野狼与狼人共同参与常规袭击，并可在狼队袭击结束后额外单独袭击一名玩家。",
+          "mechanism": "夜间先与狼人共同完成狼队袭击；随后大野狼单独醒来，额外选择一名玩家杀害。出现狼人死亡后，额外单独行动停止。",
+          "timing": "每晚狼队袭击结束后检查是否触发额外行动；场上出现狼人死亡后，额外单独行动不再发动。",
+          "limits": "社区资料未明确额外袭击的目标限制、是否可以放弃，以及同夜保护、免疫和其他死亡效果如何结算。",
+          "winCondition": "现有社区来源未单独描述胜利条件；角色档案的阵营字段为狼人，具体终局条件仍须按该社区板型规则核验。",
+          "versionNotes": "国内社区三扩记录；与米勒山谷狼人《Personnages》大野狼（role38-38）存在名称及机制对应线索，但版本来源不同，本站保留独立档案。",
+          "sourceIds": [
+            "bilibili-roles",
+            "wikiversity-roles",
+            "langrensha-roles-2021"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "langrensha-roles-2021",
+              "bilibili-roles"
+            ],
+            "verifiedAt": "2026-12-05",
+            "note": "本档案依据玩家整理与社区角色汇编交叉整理，只记录相应社区板型的角色描述，不等同于出版方官方规则书核验。未被来源明确说明的发动条件、限制、胜利条件和特殊结算均保留待核验。"
+          }
+        }
+      }
+    ]
   },
   "role39-39": {
     "overview": "狼教父除了参与普通狼队袭击，还拥有一次感染能力。感染目标不会在当夜直接出局，而是秘密转化为普通狼人。",
@@ -1884,7 +3218,7 @@
     "timing": "普通狼队袭击之后；特殊能力整局只能使用一次。",
     "limits": "感染不是普通狼刀；被感染玩家从此每夜加入狼人行动。若其原本拥有夜间能力，主持人之后仍须按原能力叫醒。",
     "winCondition": "与狼人阵营共同消灭其他居民。",
-    "versionNotes": "“感染狼教父”“种狼”等国内角色名称和感染时机可能不同，不能合并为一个技能版本。",
+    "versionNotes": "“感染狼教父”“种狼”等国内角色名称和感染时机可能不同，不能合并为一个技能版本。\n\n部分社区资料以“种狼”称呼感染型狼教父；本档案主条目仍按米勒山谷官方狼教父规则，社区版本的感染时机与结算不得直接套用。",
     "sourceIds": [
       "asmodee-pact-rulebook",
       "trictrac-characters-article",
@@ -1892,7 +3226,8 @@
       "asmodee-characters-rulebook-en",
       "playin-bestof-rulebook-mirror",
       "zygomatic-personnages-official",
-      "zygomatic-bestof-official"
+      "zygomatic-bestof-official",
+      "werewolf-community"
     ],
     "cardImage": {
       "src": "https://media.play-in.com/img/product/secondary/les-loups-garous-de-thiercelieux-extension-personnages-jeu-zygomatic-personnages-2.jpg",
@@ -1931,7 +3266,52 @@
       "verifiedAt": "2026-12-05",
       "note": "狼教父每夜参与狼队袭击；整局仅一次，可在狼队入睡后示意感染，使当晚目标不被吞噬而秘密转为普通狼人。目标原有夜间能力仍按规则继续。",
       "editionLabel": "2014《The Pact》法文规则书"
-    }
+    },
+    "mergedRecords": [
+      "role49-49"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role49-49",
+        "name": "种狼",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "三扩",
+        "version": "三扩",
+        "faction": "狼人",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "可在特定条件下感染被袭击目标，使其转为狼人。",
+        "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "wikiversity-roles",
+          "langrensha-roles-2021"
+        ],
+        "notes": "",
+        "confidence": "待核验",
+        "detail": {
+          "overview": "国内社区资料所称三扩狼人身份，具有一次性将当晚狼队袭击目标感染为狼人的能力。",
+          "mechanism": "种狼与狼人共同行动；可选择将当晚被袭击的目标改为感染。感染者保留原身份牌，但失去原有技能，由主持人秘密通知，之后与狼人一起行动；次日主持人宣布发生感染。",
+          "timing": "夜间狼队确定被袭击目标后选择是否发动；感染消息在次日公布。",
+          "limits": "感染能力只能发动一次，目标限定为当晚被袭击者。社区来源未说明感染与救药、守护、免疫或其他身份转换效果的完整交互。",
+          "winCondition": "来源明确描述被感染者此后与狼人一起行动并共享狼人胜利目标；种狼自身的完整终局条件未单独展开，仍待对应板型规则核验。",
+          "versionNotes": "此条是国内社区三扩中的种狼记录。名称相近的其他平台或游戏角色不能仅凭名称认定为同一身份。",
+          "sourceIds": [
+            "langrensha-roles-2021",
+            "bilibili-roles"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "langrensha-roles-2021",
+              "bilibili-roles"
+            ],
+            "verifiedAt": "2026-12-05",
+            "note": "本档案依据玩家整理与社区角色汇编交叉整理，只记录相应社区板型的角色描述，不等同于出版方官方规则书核验。未被来源明确说明的发动条件、限制、胜利条件和特殊结算均保留待核验。"
+          }
+        }
+      }
+    ]
   },
   "role40-40": {
     "overview": "吉普赛人是《新月》事件卡体系的奖励角色，必须配合灵媒（Spiritualism）事件卡使用；不是《Personnages》16个主角色之一。",
@@ -2039,7 +3419,54 @@
       ],
       "verifiedAt": "2026-12-05",
       "note": "公告员是由队长公开授予的额外荣誉职位，不是秘密身份。队长不能任命自己；公告员从任命次日清晨开始可公开发布一张非灵媒事件卡，队长可在投票前撤换；公告员出局由队长指定继任者，若其当选队长须把公告员职位交给他人。"
-    }
+    },
+    "mergedRecords": [
+      "role63-63"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role63-63",
+        "name": "执警",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "三扩",
+        "version": "三扩",
+        "faction": "村民/职位",
+        "kind": "角色",
+        "aliases": [
+          "公告员"
+        ],
+        "summary": "由警长任命，协助触发新月事件。",
+        "status": "社区资料收录；原资料称三扩，出版方版本归属及逐项技能待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "wikiversity-roles",
+          "langrensha-roles-2021"
+        ],
+        "notes": "",
+        "confidence": "待核验",
+        "detail": {
+          "overview": "国内社区资料记载的附加职位型身份。执警由警长任命并可被警长任免，在发生新月事件时可以选择一个事件发生。",
+          "mechanism": "执警被描述为类似警长的第二身份，由警长任命；警长可随时任免执警，但不能任命自己为执警。每次发生新月事件时，执警可选择一个新月事件发生。",
+          "timing": "任命与任免可在游戏过程中发生；新月事件结算时由执警选择事件。",
+          "limits": "来源未说明执警能否连续任职、被任免后是否保留已触发效果，以及事件选择是否受可用事件牌或其他限制。",
+          "winCondition": "该条目被描述为附加职位/第二身份，没有单独列出新的胜利条件；玩家原有秘密身份的胜利条件如何与职位互动仍待该板型规则确认。",
+          "versionNotes": "社区资料一处称其为“三代拓展角色”。它与米勒山谷狼人《新月》公告员（role41-41）均涉及新月事件，但任命关系、任免权和事件选择机制存在差异线索，本站保留独立档案，不自动合并。",
+          "sourceIds": [
+            "langrensha-roles-2021",
+            "bilibili-roles"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "langrensha-roles-2021",
+              "bilibili-roles"
+            ],
+            "verifiedAt": "2026-12-05",
+            "note": "本档案依据玩家整理与社区角色汇编交叉整理，只记录相应社区板型的角色描述，不等同于出版方官方规则书核验。未被来源明确说明的发动条件、限制、胜利条件和特殊结算均保留待核验。"
+          }
+        }
+      }
+    ]
   },
   "role42-42": {
     "overview": "白狼人（White Werewolf）与普通狼人共同参与夜间袭击，但隔一夜可以单独袭击一名狼人。它的目标不是帮助狼队获胜，而是成为唯一幸存者。",
@@ -2332,7 +3759,26 @@
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "overview": "网易狼人杀手游中的“觉醒隐狼”属于机械狼／觉醒隐狼角色家族，是不与普通狼队互认并可学习目标身份技能的版本。",
+    "mechanism": "不参与普通狼队讨论与行动，也不与普通狼人互相知晓身份；普通狼人出局后可获得刀权，并通过模仿目标获得其身份与技能。",
+    "timing": "按网易手游具体板型，在普通狼人出局后的夜间获得行动能力；模仿技能的生效时点以该版本规则为准。",
+    "limits": "模仿对象、技能获得时点、查验反馈及是否保留原技能依具体版本；不将其他机械狼版本的限制直接移植。",
+    "winCondition": "狼人阵营，按网易手游对应板型的狼人阵营胜利条件结算。",
+    "versionNotes": "社区百科将“机械狼／觉醒隐狼”归为同一类学习型狼人；此处保留网易手游觉醒隐狼版本，不与普通隐狼或雪狼混合。\n\n觉醒隐狼是机械狼角色家族的网易手游版本；不与普通隐狼混为一类。",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
+      "werewolf-community"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "werewolf-community",
+        "jiuchiroulin-netease-role-catalog"
+      ],
+      "verifiedAt": "2026-12-08",
+      "note": "社区百科明确以机械狼／觉醒隐狼并列归类；手游角色图鉴提供觉醒隐狼收录线索。"
+    }
   },
   "role185-185": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
@@ -2423,7 +3869,8 @@
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "versionNotes": "此网易手游隐狼条目已并入隐狼／雪狼角色家族；手游版本技能仍待核验。"
   },
   "role195-195": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
@@ -2451,12 +3898,37 @@
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "overview": "网易狼人杀手游称其为“恶夜骑士”，与社区资料中的恶灵骑士属于同一反伤型狼人角色家族。",
+    "mechanism": "夜间与狼人行动；不能自刀、自爆，通常不会死于夜间。被预言家查验或女巫毒药命中时，反伤对应的神职，使其次日出局。",
+    "timing": "被预言家查验或女巫毒药命中时触发；受反伤者通常于次日出局。",
+    "limits": "同验同毒的先后顺序、守卫保护及其他夜间伤害互动存在版本差异，不将某一社区结算推广到全部版本。",
+    "winCondition": "狼人阵营，按网易手游对应板型的狼人阵营胜利条件结算。",
+    "versionNotes": "网易手游百科使用“恶灵骑士／恶夜骑士”并列名称；另有社区资料记录该角色在部分板型中改称“恶夜骑士”。技能结算保留版本差异。\n\n恶夜骑士是恶灵骑士角色家族的网易手游名称版本；反伤细节按具体板型区分。",
+    "sourceIds": [
+      "baidu-netease-game-roles",
+      "jiuchiroulin-netease-role-catalog",
+      "werewolf-community"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "baidu-netease-game-roles",
+        "werewolf-community"
+      ],
+      "verifiedAt": "2026-12-08",
+      "note": "第三方百科和社区资料均将恶夜骑士与恶灵骑士作为同一反伤型角色名称；同验同毒等细节存在版本差异。"
+    }
   },
   "role199-199": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "versionNotes": "网易手游资料将“血月使徒／赤月使徒”并列为同一角色名称；目前保留名称别名，完整技能仍待按具体版本核验。",
+    "sourceIds": [
+      "baidu-netease-game-roles",
       "jiuchiroulin-netease-role-catalog"
     ]
   },
@@ -2486,7 +3958,25 @@
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "overview": "网易狼人杀手游中的“熊”属于驯熊人／熊角色家族。",
+    "mechanism": "天亮后，若熊存活且熊两侧存活玩家中存在狼人，法官宣布熊咆哮；否则宣布熊没有咆哮。",
+    "timing": "天亮后检查熊两侧存活玩家并公布咆哮结果。",
+    "limits": "此处记录网易手游版本的存活状态判定；空位顺延、感染及其他特殊狼人互动须按具体版本核验。",
+    "winCondition": "村民阵营，按网易手游对应板型的好人阵营胜利条件结算。",
+    "versionNotes": "网易手游角色表将“熊”列为独立卡牌名；其邻座咆哮机制与米勒山谷驯熊人属于同一角色家族，具体判定边界仍按手游版本。\n\n熊是驯熊人角色家族的网易手游名称版本；邻座咆哮的具体判定按手游规则保留。",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
+      "baidu-netease-game-roles"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "baidu-netease-game-roles"
+      ],
+      "verifiedAt": "2026-12-08",
+      "note": "百度百科网易手游角色表记载熊的相邻存活玩家咆哮规则；第三方资料，非出版方完整规则书。"
+    }
   },
   "role204-204": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
@@ -2618,7 +4108,25 @@
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "overview": "网易狼人杀手游将该角色称为“愚者”，与米勒山谷“白痴”属于同一翻牌免死角色家族。",
+    "mechanism": "被放逐时翻牌免除本次放逐；技能发动后本局剩余时间不能参与放逐投票，也不能被投票。",
+    "timing": "白天放逐投票结算时。",
+    "limits": "网易手游资料记载翻牌后不能投票，也不能被其他玩家投票；与米勒山谷版本的后续结算保留版本差异。",
+    "winCondition": "好人阵营，按网易手游对应板型的胜利条件结算。",
+    "versionNotes": "第三方百科将角色写作“白痴／愚者”；此版本归入白痴角色家族，翻牌后的投票和被投票状态按网易手游版本。\n\n愚者是白痴角色家族的网易手游名称版本；手游翻牌后的投票结算单独保留。",
+    "sourceIds": [
+      "baidu-netease-game-roles",
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "baidu-netease-game-roles"
+      ],
+      "verifiedAt": "2026-12-08",
+      "note": "百度百科网易手游角色表将其写作“白痴／愚者”；该来源是第三方百科，不是出版方完整规则书。"
+    }
   },
   "role217-217": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
@@ -2660,7 +4168,8 @@
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "versionNotes": "此网易手游守墓人条目已并入守墓人／灵媒师角色家族；手游版本具体反馈仍待核验。"
   },
   "role223-223": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
@@ -2674,14 +4183,54 @@
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "overview": "网易狼人杀手游中的“咒狐”属于妖狐／仓鼠／怨灵这一第三方免狼刀角色家族。",
+    "mechanism": "狼人夜间袭击不会使其出局；被预言家查验时出局。若好人或狼人任一方达到原本胜利条件时咒狐仍存活，则咒狐独立获胜。",
+    "timing": "狼刀免疫在夜间袭击结算时生效；预言家查验触发死亡；在原阵营达成胜利条件时检查其是否存活。",
+    "limits": "其他伤害方式是否能使其出局、具体查验角色范围及查验后的死亡时点依对应版本；不与九尾妖狐的尾巴计数技能合并。",
+    "winCondition": "第三方独立获胜：好人或狼人任一方达到原本胜利条件时，若咒狐仍存活则咒狐获胜。",
+    "versionNotes": "社区百科将“妖狐／怨灵／仓鼠／咒狐”列为同一角色家族；网易手游称“咒狐”。九尾妖狐是尾巴计数型角色，技能不同，继续独立保留。\n\n咒狐是妖狐／怨灵／仓鼠角色家族的网易手游名称版本；九尾妖狐不属于此家族。",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
+      "baidu-netease-game-roles",
+      "werewolf-community"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "werewolf-community",
+        "baidu-netease-game-roles"
+      ],
+      "verifiedAt": "2026-12-08",
+      "note": "社区百科将妖狐、怨灵、仓鼠、咒狐列为同一第三方角色家族；网易手游资料支持咒狐的免狼刀、查验死亡和存活独赢规则。"
+    }
   },
   "role225-225": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "overview": "网易狼人杀手游中的“孤独少女”是暗恋者角色家族的名称版本。",
+    "mechanism": "第一夜选择一名玩家成为暗恋对象；暗恋者的胜利条件通常跟随对象所在阵营，双方互不知道对方身份与关系。",
+    "timing": "第一夜选择一次暗恋对象。",
+    "limits": "暗恋者不能选择自己；预言家查验反馈、是否计入民牌及特殊情侣板型的胜负链条按具体版本处理。",
+    "winCondition": "通常跟随暗恋对象的胜利条件；特殊板型另有链条结算。",
+    "versionNotes": "网易手游百科及社区攻略明确使用“暗恋者／孤独少女”作为同一角色的两个名称；觉醒孤独少女是额外技能版本，不并入本条。\n\n孤独少女是暗恋者角色家族的网易手游名称版本；觉醒孤独少女仍为独立角色。",
+    "sourceIds": [
+      "baidu-netease-game-roles",
+      "jiuchiroulin-netease-role-catalog",
+      "baidu-netease-secret-admirer"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "baidu-netease-game-roles",
+        "baidu-netease-secret-admirer"
+      ],
+      "verifiedAt": "2026-12-08",
+      "note": "第三方手游角色资料将暗恋者与孤独少女并列为同一角色；觉醒孤独少女的变身/继承技能另作独立角色。"
+    }
   },
   "role226-226": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
@@ -2695,7 +4244,27 @@
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "overview": "网易狼人杀手游中的“千面人”也称“盗贼”，与米勒山谷盗贼属于同一开局选择备用身份的角色家族。",
+    "mechanism": "首夜先于其他玩家行动，从两张额外身份牌中选择一张作为自己的身份；若其中有狼人，必须选择狼人。",
+    "timing": "第一夜，正常身份发放后、其他角色行动前。",
+    "limits": "备用牌数量、牌池构成及是否强制选狼依具体游戏版本；米勒山谷规则书要求额外加入两张村民牌。",
+    "winCondition": "按最终选择的身份及其阵营胜利条件结算。",
+    "versionNotes": "网易手游角色表与玩家资料使用“千面人／盗贼”并列名称；与米勒山谷基础版盗贼属于同一角色家族，保留各版本的备用牌设置差异。\n\n千面人是盗贼角色家族的网易手游名称版本；备用身份牌的具体配置按版本区分。",
+    "sourceIds": [
+      "baidu-netease-game-roles",
+      "jiuchiroulin-netease-role-catalog",
+      "werewolf-community"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "baidu-netease-game-roles",
+        "werewolf-community"
+      ],
+      "verifiedAt": "2026-12-08",
+      "note": "第三方手游角色表将千面人标注为盗贼；社区百科亦以盗贼／千面人并列描述。"
+    }
   },
   "role228-228": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
@@ -2741,7 +4310,7 @@
     "timing": "白天公布被害人后检查相邻玩家；若满足条件，由主持人发出咆哮提示。",
     "limits": "来源没有明确相邻范围的精确定义，也未说明驯熊师出局、感染状态变化或多个相邻狼人时如何处理。",
     "winCondition": "社区资料未单独列出胜利条件；具体按该板型设定的阵营与终局规则核验。",
-    "versionNotes": "该条主要依据玩家整理资料中的三扩角色说明；与米勒山谷狼人《Personnages》驯熊人（role32-32）存在名称及能力线索，但来源规则未核实为同一版本。",
+    "versionNotes": "该条主要依据玩家整理资料中的三扩角色说明；与米勒山谷狼人《Personnages》驯熊人（role32-32）存在名称及能力线索，但来源规则未核实为同一版本。\n\n驯熊师是驯熊人／熊角色家族的社区名称版本；具体相邻判定和感染互动仍按该社区版型记录。",
     "sourceIds": [
       "bilibili-roles"
     ],
@@ -2780,7 +4349,61 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "2113文章将骑士列入四扩；2021年另一篇文章将骑士放在四扩清单之前的通用角色列表。保留归属争议。"
-    }
+    },
+    "mergedRecords": [
+      "role219-219",
+      "role244-244"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role219-219",
+        "name": "骑士",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ]
+        }
+      },
+      {
+        "id": "role244-244",
+        "name": "骑士",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role88-88": {
     "imageLabel": "当乐数据库含角色图片入口（站外查看）",
@@ -2806,7 +4429,61 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "维基学院角色页记录常见狼王在自刀、放逐或猎枪带走时可发动狼枪，并列出毒杀、殉情、决斗、摄梦等限制；另记凹呜狼人杀部分版本允许自爆或决斗时发动。此为社区规则归纳，不是出版方官方规则书核验。"
-    }
+    },
+    "mergedRecords": [
+      "role195-195",
+      "role253-253"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role195-195",
+        "name": "狼王",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ]
+        }
+      },
+      {
+        "id": "role253-253",
+        "name": "狼王",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role89-89": {
     "imageLabel": "当乐数据库含角色图片入口（站外查看）",
@@ -2834,7 +4511,61 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "社区角色汇编、维基学院与烂柯游艺社规则册均记录白狼王自爆带人；最后一狼及前夜中毒后的竞选阶段限制来自特定规则版本，未推广为所有板型通则。"
-    }
+    },
+    "mergedRecords": [
+      "role196-196",
+      "role258-258"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role196-196",
+        "name": "白狼王",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ]
+        }
+      },
+      {
+        "id": "role258-258",
+        "name": "白狼王",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role90-90": {
     "imageLabel": "当乐数据库含角色图片入口（站外查看）",
@@ -2862,7 +4593,61 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "维基学院记录狼美人参与狼队行动后单独魅惑，并在出局时令上一夜目标殉情；社区百科列出毒杀、投票、猎人枪杀等触发争议。不同板型结算不统一。"
-    }
+    },
+    "mergedRecords": [
+      "role193-193",
+      "role259-259"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role193-193",
+        "name": "狼美人",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ]
+        }
+      },
+      {
+        "id": "role259-259",
+        "name": "狼美人",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role92-92": {
     "imageLabel": "当乐数据库含角色图片入口（站外查看）",
@@ -2892,7 +4677,36 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "维基学院角色页明确区分禁言长老与禁票长老，并说明面杀、警长竞选时点及房规限制；2113和2021社区文章提供禁言效果的交叉描述。"
-    }
+    },
+    "mergedRecords": [
+      "role243-243"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role243-243",
+        "name": "禁言长老",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role93-93": {
     "imageLabel": "当乐数据库含角色图片入口（站外查看）",
@@ -2905,11 +4719,13 @@
     "timing": "无狼队夜间行动的版本中，隐狼没有常规夜间行动；若采用继承刀权的版本，则在其他狼人出局后按该版本的夜间顺序行动。",
     "limits": "“不参与狼队行动”“与狼队互不相认”“被查验为好人”“最后一狼时狼队失败”及“其他狼人死亡后继承刀权”并非所有版本同时具备。不得把这些条件拼成一张统一规则。",
     "winCondition": "属于狼人阵营。部分版本在隐狼成为场上最后一狼时判定狼队失败；另一些版本让隐狼继承刀权继续行动，须按实际板型确定。",
-    "versionNotes": "2113的LyingMan版本、维基学院的普通/官方版本和其他社区百科对隐狼的行动及终局处理不同。本档案将其作为同名异版角色，保留不同规则线索，不与雪狼（role97-97）合并。",
+    "versionNotes": "2113的LyingMan版本、维基学院的普通/官方版本和其他社区百科对隐狼的行动及终局处理不同。本档案将其作为同名异版角色，保留不同规则线索，不与雪狼（role97-97）合并。\n\n“雪狼”是隐狼角色家族中的一个版本。雪狼可随狼队行动而隐狼通常不与狼队互认；查验表现、终局刀权等差异按具体版本分别记录。",
     "sourceIds": [
       "wikiversity-hidden-wolf",
       "2113-role-catalog",
-      "werewolf-community"
+      "werewolf-community",
+      "jiuchiroulin-netease-role-catalog",
+      "zfyou-jcms-role-card-gallery"
     ],
     "communityVerification": {
       "status": "community-reported",
@@ -2920,7 +4736,106 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "维基学院隐狼角色页分别记录普通与官方版本；2113的LyingMan描述另有“无狼刀、最后隐狼时狼队失败”的处理。各版本机制不同，不能合并。"
-    }
+    },
+    "mergedRecords": [
+      "role194-194",
+      "role262-262",
+      "role97-97"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role194-194",
+        "name": "隐狼",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。\n\n此网易手游隐狼条目已并入隐狼／雪狼角色家族；手游版本技能仍待核验。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ],
+          "versionNotes": "此网易手游隐狼条目已并入隐狼／雪狼角色家族；手游版本技能仍待核验。"
+        }
+      },
+      {
+        "id": "role262-262",
+        "name": "隐狼",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。\n\n此京城大师赛隐狼条目已并入隐狼／雪狼角色家族；赛事版本技能仍待核验。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ],
+          "versionNotes": "此京城大师赛隐狼条目已并入隐狼／雪狼角色家族；赛事版本技能仍待核验。"
+        }
+      },
+      {
+        "id": "role97-97",
+        "name": "雪狼",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "平台/民间原创与后续扩展",
+        "version": "平台/民间原创与后续扩展",
+        "faction": "狼人",
+        "kind": "角色",
+        "aliases": [
+          "Snow Wolf"
+        ],
+        "summary": "具有特殊查验或夜间行动规则，平台版本差异较大。",
+        "status": "社区资料已整理；同名角色/平台版本差异待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "werewolf-community",
+          "lrs-fandom-wolf-faction"
+        ],
+        "notes": "凹呜雪狼是隐狼变体，但不等于所有隐狼版本。\n\n雪狼是隐狼角色家族中的一个版本；本条保留其随狼队行动、特殊查验与骑士决斗等差异，不作为所有隐狼的通用规则。",
+        "confidence": "中低",
+        "detail": {
+          "overview": "雪狼是凹呜狼人杀资料中与隐狼概念相关的一种变体。该版本会参与狼人夜间袭击，但部分查验角色不能将其识别为狼人。",
+          "mechanism": "凹呜狼人杀变体中，雪狼夜间与狼人一起睁眼并参与杀人；预言家、驯熊人、守墓人等查验不能将雪狼认定为狼人，骑士与雪狼决斗时雪狼会死亡。",
+          "timing": "每晚随狼队行动；被骑士决斗时在白天决斗结算中死亡。",
+          "limits": "这是特定凹呜狼人杀版本的雪狼描述。不能把其他平台的“雪狼”或隐狼技能自动套用到本条，也不能据此推断其是否具有其他隐狼版本的互认、继承刀权或最后一狼规则。",
+          "winCondition": "该变体被列为狼人阵营角色，按对应板型的狼人阵营胜利条件结算。",
+          "versionNotes": "社区玩家百科将雪狼描述为隐狼的改版，但其参与狼队袭击且查验表现不同；本站保留role97-97独立ID，不与隐狼role93-93合并。\n\n雪狼是隐狼角色家族中的一个版本；本条保留其随狼队行动、特殊查验与骑士决斗等差异，不作为所有隐狼的通用规则。",
+          "sourceIds": [
+            "lrs-fandom-wolf-faction",
+            "werewolf-community"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "lrs-fandom-wolf-faction",
+              "werewolf-community"
+            ],
+            "verifiedAt": "2026-12-06",
+            "note": "Fandom狼人阵营资料将雪狼列为凹呜狼人杀中隐狼的改版，并列出其狼队行动、查验和骑士决斗规则。此为特定社区板型记录。"
+          }
+        }
+      }
+    ]
   },
   "role109-109": {
     "imageLabel": "当乐数据库含角色图片入口（站外查看）",
@@ -3147,7 +5062,7 @@
     "timing": "夜间行动阶段，法官提供前一日白天被放逐玩家的阵营反馈。来源没有说明首夜无前一日放逐时的提示方式，也没有说明当日存在多名放逐者时如何处理。",
     "limits": "只明确提供前一日白天被放逐者的好人/狼人阵营信息，不是具体身份查验。混血儿在该版型中统一反馈为好人阵营。夜间死亡玩家是否会触发守墓人信息、首夜提示及多重放逐结算均未说明。",
     "winCondition": "该条目位于《全明星大乱斗》玩家整理的好人阵营配置中；该版型整体采用屠边规则。守墓人没有独立胜利条件，按该版型好人阵营条件结算。",
-    "versionNotes": "依据2025-01-21发布于京城大师赛超话的《全明星大乱斗》玩家版型说明。该说明明确写出守墓人只查前一日被放逐者的阵营，并对混血儿统一反馈为好人。另有《京城大师深圳公开赛第2赛季执行手册》上传件也记载了守墓人每夜获知前一日放逐玩家为好人或狼人，但该手册属于另一赛事名称、且为第三方上传件；本档案不将其并入京城大师赛版型证据。不同比赛/娱乐板型的反馈范围应分别核验。",
+    "versionNotes": "依据2025-01-21发布于京城大师赛超话的《全明星大乱斗》玩家版型说明。该说明明确写出守墓人只查前一日被放逐者的阵营，并对混血儿统一反馈为好人。另有《京城大师深圳公开赛第2赛季执行手册》上传件也记载了守墓人每夜获知前一日放逐玩家为好人或狼人，但该手册属于另一赛事名称、且为第三方上传件；本档案不将其并入京城大师赛版型证据。不同比赛/娱乐板型的反馈范围应分别核验。\n\n此《全明星大乱斗》守墓人版本已并入统一守墓人／灵媒师角色家族；混血儿反馈规则仅适用于该版型。",
     "sourceIds": [
       "zfyou-jcms-role-card-gallery",
       "jcms-allstar-brawl-gravekeeper"
@@ -3229,7 +5144,8 @@
     "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
     "imageSourceIds": [
       "zfyou-jcms-role-card-gallery"
-    ]
+    ],
+    "versionNotes": "此京城大师赛身份图鉴条目已并入机械狼／觉醒隐狼角色家族；赛事版本技能仍待按具体版型核验。"
   },
   "role251-251": {
     "imageLabel": "第三方指南含身份牌图像（站外查看）",
@@ -3313,7 +5229,8 @@
     "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
     "imageSourceIds": [
       "zfyou-jcms-role-card-gallery"
-    ]
+    ],
+    "versionNotes": "此京城大师赛隐狼条目已并入隐狼／雪狼角色家族；赛事版本技能仍待核验。"
   },
   "role263-263": {
     "imageLabel": "第三方指南含身份牌图像（站外查看）",
@@ -3376,7 +5293,8 @@
     "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
     "imageSourceIds": [
       "zfyou-jcms-role-card-gallery"
-    ]
+    ],
+    "versionNotes": "此京城大师赛身份图鉴条目已并入米勒山谷盗贼／千面人角色家族；赛事版本的具体底牌配置仍待核验。"
   },
   "role269-269": {
     "imageLabel": "第三方指南含身份牌图像（站外查看）",
@@ -3395,6 +5313,35 @@
   "role9-9": {
     "imageSourceIds": [
       "bgg-base-all-cards-user"
+    ],
+    "mergedRecords": [
+      "role228-228"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role228-228",
+        "name": "警长",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "特殊/附加身份",
+        "kind": "附加身份",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ]
+        }
+      }
     ]
   },
   "role47-47": {
@@ -4193,7 +6140,7 @@
     "timing": "第一夜选择支持对象或血亲；之后不再更改，胜利条件或阵营按该版本的选择结果确定。",
     "limits": "支持型与认父型的胜利判定不同，不能同时套用。若混血儿成为情侣之一，部分社区规则会将情侣判为第三方；情侣优先级与丘比特关系也存在房规差异。",
     "winCondition": "支持型版本跟随所选玩家的阵营胜利；认父型版本在第一夜确定自身所属阵营后，按该阵营胜利。情侣相关的第三方胜利条件仅适用于明确采用该房规的板型。",
-    "versionNotes": "2021年社区汇编描述“支持某位玩家、跟随其阵营胜利”；烂柯游艺社角色全册v2.0.1描述“认父、依血亲阵营决定自身阵营且预言家查验为好人”。两者是不同规则版本，本站并列保留。",
+    "versionNotes": "2021年社区汇编描述“支持某位玩家、跟随其阵营胜利”；烂柯游艺社角色全册v2.0.1描述“认父、依血亲阵营决定自身阵营且预言家查验为好人”。两者是不同规则版本，本站并列保留。\n\n混血儿是暗恋者／孤独少女角色家族的支持型或认父型名称版本；两种技能机制仍分别保留。",
     "sourceIds": [
       "langrensha-roles-2021",
       "lanke-classic-templates",
@@ -4208,7 +6155,36 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "2021年社区汇编与烂柯游艺社v2.0.1规则册对混血儿采用不同机制：前者跟随支持对象胜利，后者以血亲决定自身阵营。详情页分别说明，不混成统一规则。"
-    }
+    },
+    "mergedRecords": [
+      "role264-264"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role264-264",
+        "name": "混血儿",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "第三方阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role95-95": {
     "overview": "仓鼠（部分目录称仓鼠人）是第三方角色。社区资料记载其不会被狼人夜间袭击杀死，但被预言家查验后会在白天死亡。",
@@ -4216,7 +6192,7 @@
     "timing": "狼队夜间袭击时检查其免死效果；预言家查验后在白天结算死亡。",
     "limits": "来源明确的保护仅针对狼人夜间刀杀；不能据此推断仓鼠免疫女巫毒药、投票放逐、猎人枪杀或其他伤害。胜利条件描述限定在屠边规则。",
     "winCondition": "在屠边规则下，若仓鼠存活至好人或狼人任一阵营达成胜利条件，仓鼠单独获胜。",
-    "versionNotes": "2021年社区汇编称其为“仓鼠”，当前目录使用“仓鼠人”并以Hamster作别名；维基学院也将其列为第三方角色。不同规则对其他伤害方式的处理仍待具体板型核对。",
+    "versionNotes": "2021年社区汇编称其为“仓鼠”，当前目录使用“仓鼠人”并以Hamster作别名；维基学院也将其列为第三方角色。不同规则对其他伤害方式的处理仍待具体板型核对。\n\n仓鼠是妖狐／怨灵／咒狐角色家族的名称版本；狼刀免疫、查验死亡和独赢规则按该来源记录。",
     "sourceIds": [
       "langrensha-roles-2021",
       "wikiversity-roles"
@@ -4262,7 +6238,7 @@
     "timing": "每晚随狼队行动；被骑士决斗时在白天决斗结算中死亡。",
     "limits": "这是特定凹呜狼人杀版本的雪狼描述。不能把其他平台的“雪狼”或隐狼技能自动套用到本条，也不能据此推断其是否具有其他隐狼版本的互认、继承刀权或最后一狼规则。",
     "winCondition": "该变体被列为狼人阵营角色，按对应板型的狼人阵营胜利条件结算。",
-    "versionNotes": "社区玩家百科将雪狼描述为隐狼的改版，但其参与狼队袭击且查验表现不同；本站保留role97-97独立ID，不与隐狼role93-93合并。",
+    "versionNotes": "社区玩家百科将雪狼描述为隐狼的改版，但其参与狼队袭击且查验表现不同；本站保留role97-97独立ID，不与隐狼role93-93合并。\n\n雪狼是隐狼角色家族中的一个版本；本条保留其随狼队行动、特殊查验与骑士决斗等差异，不作为所有隐狼的通用规则。",
     "sourceIds": [
       "lrs-fandom-wolf-faction",
       "werewolf-community"
@@ -4307,10 +6283,11 @@
     "timing": "每次角色死亡时调整尾巴数量；夜间最后行动时获知更新后的尾巴数。若尾巴减至零，则九尾妖狐死亡。",
     "limits": "尾巴减少只按来源列出的神职与村民死亡数量计算；狼人死亡不减少尾巴。不同社区文章对计数信息和公开报尾战术的说明不同，本站只记录技能规则，不把战术约定写成角色能力。",
     "winCondition": "烂柯游艺社规则册将九尾妖狐标为神职，没有单独列出独立胜利条件；按采用版型的好人阵营胜利条件结算。",
-    "versionNotes": "烂柯游艺社《狼人杀角色全册》v2.0.1将九尾妖狐列为“神”；233乐园转载文章补充九尾计数与夜间报尾信息。此角色与网易狼人杀手游中的咒狐role224-224、国内目录中的妖狐role119-119均为不同档案，不因“狐”字相同而合并。",
+    "versionNotes": "烂柯游艺社《狼人杀角色全册》v2.0.1将九尾妖狐列为“神”；233乐园转载文章补充九尾计数与夜间报尾信息。此角色与网易狼人杀手游中的咒狐role224-224、国内目录中的妖狐role119-119均为不同档案，不因“狐”字相同而合并。\n\n部分社区资料将尾巴计数型九尾妖狐称为“九尾狐”或“金钱鼠”；此处保留金钱鼠作为别名。京城大师赛身份图鉴中的狼人阵营九尾狐是另一种角色，不作合并。",
     "sourceIds": [
       "lanke-classic-templates",
-      "233leyuan-nine-tailed-fox"
+      "233leyuan-nine-tailed-fox",
+      "werewolf-community"
     ],
     "communityVerification": {
       "status": "community-reported",
@@ -4424,7 +6401,6 @@
     ],
     "relatedRoleIds": [
       "role166-166",
-      "role266-266",
       "role267-267"
     ],
     "communityVerification": {
@@ -4434,7 +6410,39 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "烂柯游艺社规则页直接列出完整规则文本；京城大师赛二手整理及赛事对局仅作为独立交叉核对线索，不据此宣称赛事版已完成官方规则书核验。"
-    }
+    },
+    "mergedRecords": [
+      "role266-266"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role266-266",
+        "name": "鬼魂新娘",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "第三方阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery",
+          "jcms-ghost-bride-official-game-2026",
+          "jcms-ghost-bride-witness-game",
+          "jcms-ghost-bride-community-summary"
+        ],
+        "notes": "京城大师赛身份图鉴收录鬼魂新娘；官方频道于2025-11-05发布《版型规则：鬼魂新娘》视频，另有实战录屏记录新娘选择新郎和证婚人。可访问文本尚不足以确认该版型所有结算细节。同名角色与烂柯游艺社及其他平台版本不自动合并。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role111-111": {
     "overview": "梦魇是狼人阵营的恐惧型角色。每晚在普通狼人行动前单独选择一名玩家恐惧，使其当夜技能失效。",
@@ -4457,7 +6465,36 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "2021年社区汇编与玩家整理资料均记载梦魇夜间优先恐惧、不能连续恐惧同一目标及对技能的限制；恐惧狼人后的后续行动表述存在差异。"
-    }
+    },
+    "mergedRecords": [
+      "role255-255"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role255-255",
+        "name": "梦魇",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role112-112": {
     "overview": "禁票长老是好人阵营神职角色。每晚指定一名玩家，使其次日白天不能行使投票权。",
@@ -4488,11 +6525,13 @@
     "timing": "被预言家查验或女巫毒药命中时触发反伤，受反伤者通常在次日出局；同验同毒时按具体规则版本结算。",
     "limits": "社区来源对同验同毒的结果存在冲突：一类描述为女巫死亡；另一类描述为预言家死亡、女巫不死且毒药失效。是否能被夜间死亡的猎人带走也存在不同说法。不能自刀、自爆，且通常不会死于夜间。",
     "winCondition": "属于狼人阵营，按狼人阵营胜利条件结算。",
-    "versionNotes": "2021年社区汇编与Bilibili玩家整理对恶灵骑士的自刀、自爆、毒杀和反伤描述较简略；萌娘百科进一步记载同验同毒时预言家出局、女巫存活且毒药失效。本站保留同验同毒的来源冲突，不统一为单一结算。",
+    "versionNotes": "2021年社区汇编与Bilibili玩家整理对恶灵骑士的自刀、自爆、毒杀和反伤描述较简略；萌娘百科进一步记载同验同毒时预言家出局、女巫存活且毒药失效。本站保留同验同毒的来源冲突，不统一为单一结算。\n\n“恶夜骑士”是恶灵骑士在网易手游及部分社区板型中的名称版本。各版本的反伤对象、夜间免死范围及同验同毒结算仍须分别核验。",
     "sourceIds": [
       "langrensha-roles-2021",
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "baidu-netease-game-roles",
+      "jiuchiroulin-netease-role-catalog"
     ],
     "communityVerification": {
       "status": "community-reported",
@@ -4503,7 +6542,56 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "2021年社区汇编、玩家整理与萌娘百科均记录恶灵骑士反伤；同验同毒时的死亡对象存在来源差异，故不将某一版本推广为通则。"
-    }
+    },
+    "mergedRecords": [
+      "role198-198"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role198-198",
+        "name": "恶夜骑士",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。\n\n恶夜骑士是恶灵骑士角色家族的网易手游名称版本；反伤细节按具体板型区分。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ],
+          "overview": "网易狼人杀手游称其为“恶夜骑士”，与社区资料中的恶灵骑士属于同一反伤型狼人角色家族。",
+          "mechanism": "夜间与狼人行动；不能自刀、自爆，通常不会死于夜间。被预言家查验或女巫毒药命中时，反伤对应的神职，使其次日出局。",
+          "timing": "被预言家查验或女巫毒药命中时触发；受反伤者通常于次日出局。",
+          "limits": "同验同毒的先后顺序、守卫保护及其他夜间伤害互动存在版本差异，不将某一社区结算推广到全部版本。",
+          "winCondition": "狼人阵营，按网易手游对应板型的狼人阵营胜利条件结算。",
+          "versionNotes": "网易手游百科使用“恶灵骑士／恶夜骑士”并列名称；另有社区资料记录该角色在部分板型中改称“恶夜骑士”。技能结算保留版本差异。\n\n恶夜骑士是恶灵骑士角色家族的网易手游名称版本；反伤细节按具体板型区分。",
+          "sourceIds": [
+            "baidu-netease-game-roles",
+            "jiuchiroulin-netease-role-catalog",
+            "werewolf-community"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "baidu-netease-game-roles",
+              "werewolf-community"
+            ],
+            "verifiedAt": "2026-12-08",
+            "note": "第三方百科和社区资料均将恶夜骑士与恶灵骑士作为同一反伤型角色名称；同验同毒等细节存在版本差异。"
+          }
+        }
+      }
+    ]
   },
   "role117-117": {
     "overview": "硬汉是村民阵营的延迟死亡角色。2021年社区角色汇编记载，硬汉受到狼人袭击或女巫毒药后，当天不会立即出局，而是在第二天倒牌。",
@@ -4533,7 +6621,7 @@
     "timing": "每晚行动，查看前一日投票放逐的出局者。",
     "limits": "来源明确指向“前一天被投票出局”的玩家，不等于可以查验所有死亡者，也没有说明能否查看夜间死亡者。",
     "winCondition": "属于村民阵营，按所在板型的好人阵营胜利条件结算；社区来源未单列独立胜利条件。",
-    "versionNotes": "2021年社区汇编将其列为“灵媒师”，描述为夜间查看前一日被投票出局者是否为狼人。其功能与部分资料中的守墓人相近，但本站保留独立角色档案，不因功能相似自动合并。",
+    "versionNotes": "2021年社区汇编将其列为“灵媒师”，描述为夜间查看前一日被投票出局者是否为狼人。其功能与部分资料中的守墓人相近，但本站保留独立角色档案，不因功能相似自动合并。\n\n灵媒师是守墓人角色家族的名称版本；此条仅记录夜间获知前一日放逐者阵营的规则，不与通灵师混淆。",
     "sourceIds": [
       "langrensha-roles-2021",
       "bilibili-roles",
@@ -4558,15 +6646,16 @@
     "timing": "狼刀免疫在夜间袭击结算时生效；查验触发死亡；在好人或狼人达到原胜利条件时检查妖狐是否存活。",
     "limits": "来源只明确狼人夜间袭击免疫与查验死亡，没有说明是否免疫女巫毒药、猎人枪杀、投票或其他特殊伤害，不作推断。",
     "winCondition": "第三方独立获胜：好人或狼人任一方达到原本胜利条件时，若妖狐仍存活，则妖狐获胜。",
-    "versionNotes": "2021年社区汇编第98项记载妖狐的狼刀免疫、查验死亡及存活独赢条件。此条“妖狐”与role99九尾妖狐、网易手游role224咒狐均分开建档，不因名称含“狐”而合并。",
+    "versionNotes": "2021年社区汇编第98项记载妖狐的狼刀免疫、查验死亡及存活独赢条件。此条“妖狐”与role99九尾妖狐、网易手游role224咒狐均分开建档，不因名称含“狐”而合并。\n\n“妖狐／怨灵／仓鼠／咒狐”属于第三方免狼刀、查验死亡并在存活时独赢的角色家族。各版本对查验范围与伤害类型的处理按来源区分；九尾妖狐的尾巴计数技能不同，继续独立保留。",
     "sourceIds": [
       "langrensha-roles-2021",
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "baidu-netease-game-roles",
+      "jiuchiroulin-netease-role-catalog"
     ],
     "relatedRoleIds": [
-      "role99-99",
-      "role224-224"
+      "role99-99"
     ],
     "communityVerification": {
       "status": "community-reported",
@@ -4576,7 +6665,100 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "2021年社区汇编第98项及玩家整理记载妖狐不死于狼刀、被查验死亡且在好人或狼人达成胜利条件时存活则独赢。与九尾妖狐、咒狐保持独立档案。"
-    }
+    },
+    "mergedRecords": [
+      "role224-224",
+      "role95-95"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role224-224",
+        "name": "咒狐",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "第三方阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。\n\n咒狐是妖狐／怨灵／仓鼠角色家族的网易手游名称版本；九尾妖狐不属于此家族。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ],
+          "overview": "网易狼人杀手游中的“咒狐”属于妖狐／仓鼠／怨灵这一第三方免狼刀角色家族。",
+          "mechanism": "狼人夜间袭击不会使其出局；被预言家查验时出局。若好人或狼人任一方达到原本胜利条件时咒狐仍存活，则咒狐独立获胜。",
+          "timing": "狼刀免疫在夜间袭击结算时生效；预言家查验触发死亡；在原阵营达成胜利条件时检查其是否存活。",
+          "limits": "其他伤害方式是否能使其出局、具体查验角色范围及查验后的死亡时点依对应版本；不与九尾妖狐的尾巴计数技能合并。",
+          "winCondition": "第三方独立获胜：好人或狼人任一方达到原本胜利条件时，若咒狐仍存活则咒狐获胜。",
+          "versionNotes": "社区百科将“妖狐／怨灵／仓鼠／咒狐”列为同一角色家族；网易手游称“咒狐”。九尾妖狐是尾巴计数型角色，技能不同，继续独立保留。\n\n咒狐是妖狐／怨灵／仓鼠角色家族的网易手游名称版本；九尾妖狐不属于此家族。",
+          "sourceIds": [
+            "jiuchiroulin-netease-role-catalog",
+            "baidu-netease-game-roles",
+            "werewolf-community"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "werewolf-community",
+              "baidu-netease-game-roles"
+            ],
+            "verifiedAt": "2026-12-08",
+            "note": "社区百科将妖狐、怨灵、仓鼠、咒狐列为同一第三方角色家族；网易手游资料支持咒狐的免狼刀、查验死亡和存活独赢规则。"
+          }
+        }
+      },
+      {
+        "id": "role95-95",
+        "name": "仓鼠人",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "平台/民间原创与后续扩展",
+        "version": "平台/民间原创与后续扩展",
+        "faction": "第三方",
+        "kind": "角色",
+        "aliases": [
+          "Hamster"
+        ],
+        "summary": "对狼刀具有特殊抗性，但可能被特定查验击杀。",
+        "status": "社区资料已整理；同名角色/平台版本差异待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "werewolf-community",
+          "langrensha-roles-2021",
+          "wikiversity-roles"
+        ],
+        "notes": "仓鼠/仓鼠人是第三方角色；具体伤害免疫范围以来源为准。\n\n仓鼠是妖狐／怨灵／咒狐角色家族的名称版本；狼刀免疫、查验死亡和独赢规则按该来源记录。",
+        "confidence": "中低",
+        "detail": {
+          "overview": "仓鼠（部分目录称仓鼠人）是第三方角色。社区资料记载其不会被狼人夜间袭击杀死，但被预言家查验后会在白天死亡。",
+          "mechanism": "狼人夜间袭击仓鼠时，仓鼠不会因此出局；若预言家查验到仓鼠，则仓鼠会在白天死亡。该信息来自社区角色汇编，其他伤害方式的处理未由该来源说明。",
+          "timing": "狼队夜间袭击时检查其免死效果；预言家查验后在白天结算死亡。",
+          "limits": "来源明确的保护仅针对狼人夜间刀杀；不能据此推断仓鼠免疫女巫毒药、投票放逐、猎人枪杀或其他伤害。胜利条件描述限定在屠边规则。",
+          "winCondition": "在屠边规则下，若仓鼠存活至好人或狼人任一阵营达成胜利条件，仓鼠单独获胜。",
+          "versionNotes": "2021年社区汇编称其为“仓鼠”，当前目录使用“仓鼠人”并以Hamster作别名；维基学院也将其列为第三方角色。不同规则对其他伤害方式的处理仍待具体板型核对。\n\n仓鼠是妖狐／怨灵／咒狐角色家族的名称版本；狼刀免疫、查验死亡和独赢规则按该来源记录。",
+          "sourceIds": [
+            "langrensha-roles-2021",
+            "wikiversity-roles"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "langrensha-roles-2021",
+              "wikiversity-roles"
+            ],
+            "verifiedAt": "2026-12-06",
+            "note": "2021年社区汇编和维基学院均记录仓鼠的狼刀免疫、预言家查验死亡及屠边下独立胜利条件；未说明的伤害类型不作扩展。"
+          }
+        }
+      }
+    ]
   },
   "role120-120": {
     "overview": "网易代理手机游戏《狼人杀》中的暗恋者，在第一夜选择一名玩家作为暗恋对象；其胜利条件与暗恋对象一致。双方都不知道彼此的关系。",
@@ -4584,15 +6766,15 @@
     "timing": "仅在第一夜选择一次暗恋对象。",
     "limits": "该手游资料记载，预言家查验暗恋者始终反馈为好人；在所列暗恋者场中，暗恋者底牌按民角色计数。丘比特奇缘等特定板型还可能使暗恋者跟随丘比特链条的胜利关系，不能推广到所有玩法。",
     "winCondition": "通常跟随暗恋对象的胜利条件；若对象属于特殊情侣/丘比特关系，则按具体板型的链条规则结算。",
-    "versionNotes": "百度百科条目明确将其归于网易代理手机游戏《狼人杀》，并列出暗恋者场、丘比特奇缘等适用板型。它与role94混血儿在“选择支持对象、跟随胜利”上相似，但来源与部分结算不同，本站不合并两条档案。",
+    "versionNotes": "百度百科条目明确将其归于网易代理手机游戏《狼人杀》，并列出暗恋者场、丘比特奇缘等适用板型。它与role94混血儿在“选择支持对象、跟随胜利”上相似，但来源与部分结算不同，本站不合并两条档案。\n\n“暗恋者／孤独少女／混血儿”属于首夜选择支持对象、胜利条件随对象变化的角色家族。混血儿另有“认父”版本，支持型与认父型不拼接；觉醒孤独少女具有额外变身/继承技能，继续独立保留。",
     "sourceIds": [
       "baidu-netease-secret-admirer",
       "bilibili-roles",
-      "werewolf-community"
+      "werewolf-community",
+      "baidu-netease-game-roles",
+      "jiuchiroulin-netease-role-catalog"
     ],
-    "relatedRoleIds": [
-      "role94-94"
-    ],
+    "relatedRoleIds": [],
     "communityVerification": {
       "status": "community-reported",
       "sourceIds": [
@@ -4601,7 +6783,131 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "百度百科的网易手游角色条目提供了首夜选对象、胜利条件跟随、双方互不知情及特殊板型结算；该来源为第三方百科，不是官方规则书。与混血儿保持关联但不合并。"
-    }
+    },
+    "mergedRecords": [
+      "role225-225",
+      "role94-94"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role225-225",
+        "name": "孤独少女",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "第三方阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。\n\n孤独少女是暗恋者角色家族的网易手游名称版本；觉醒孤独少女仍为独立角色。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ],
+          "overview": "网易狼人杀手游中的“孤独少女”是暗恋者角色家族的名称版本。",
+          "mechanism": "第一夜选择一名玩家成为暗恋对象；暗恋者的胜利条件通常跟随对象所在阵营，双方互不知道对方身份与关系。",
+          "timing": "第一夜选择一次暗恋对象。",
+          "limits": "暗恋者不能选择自己；预言家查验反馈、是否计入民牌及特殊情侣板型的胜负链条按具体版本处理。",
+          "winCondition": "通常跟随暗恋对象的胜利条件；特殊板型另有链条结算。",
+          "versionNotes": "网易手游百科及社区攻略明确使用“暗恋者／孤独少女”作为同一角色的两个名称；觉醒孤独少女是额外技能版本，不并入本条。\n\n孤独少女是暗恋者角色家族的网易手游名称版本；觉醒孤独少女仍为独立角色。",
+          "sourceIds": [
+            "baidu-netease-game-roles",
+            "jiuchiroulin-netease-role-catalog",
+            "baidu-netease-secret-admirer"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "baidu-netease-game-roles",
+              "baidu-netease-secret-admirer"
+            ],
+            "verifiedAt": "2026-12-08",
+            "note": "第三方手游角色资料将暗恋者与孤独少女并列为同一角色；觉醒孤独少女的变身/继承技能另作独立角色。"
+          }
+        }
+      },
+      {
+        "id": "role94-94",
+        "name": "混血儿",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "平台/民间原创与后续扩展",
+        "version": "平台/民间原创与后续扩展",
+        "faction": "可变",
+        "kind": "角色",
+        "aliases": [
+          "Half-blood"
+        ],
+        "summary": "开局选择支持对象，胜利条件随其变化。",
+        "status": "社区资料已整理；同名角色/平台版本差异待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "werewolf-community",
+          "langrensha-roles-2021",
+          "lanke-classic-templates"
+        ],
+        "notes": "支持胜利条件与认父判定阵营为不同版本。\n\n混血儿是暗恋者／孤独少女角色家族的支持型或认父型名称版本；两种技能机制仍分别保留。",
+        "confidence": "中低",
+        "detail": {
+          "overview": "混血儿是可变阵营或支持型角色。常见社区描述是在第一夜选择一名支持对象，之后胜利条件跟随该玩家所在阵营。",
+          "mechanism": "支持型版本：第一夜选择一名玩家作为支持对象，选择后不能更改；只有混血儿本人知道支持对象是谁，但不知道其身份或阵营。若该玩家所属阵营获胜，混血儿也获胜。另一种“认父”版本则选择一名血亲：血亲为好人时混血儿归好人阵营，否则归狼人阵营；预言家查验混血儿时显示好人。",
+          "timing": "第一夜选择支持对象或血亲；之后不再更改，胜利条件或阵营按该版本的选择结果确定。",
+          "limits": "支持型与认父型的胜利判定不同，不能同时套用。若混血儿成为情侣之一，部分社区规则会将情侣判为第三方；情侣优先级与丘比特关系也存在房规差异。",
+          "winCondition": "支持型版本跟随所选玩家的阵营胜利；认父型版本在第一夜确定自身所属阵营后，按该阵营胜利。情侣相关的第三方胜利条件仅适用于明确采用该房规的板型。",
+          "versionNotes": "2021年社区汇编描述“支持某位玩家、跟随其阵营胜利”；烂柯游艺社角色全册v2.0.1描述“认父、依血亲阵营决定自身阵营且预言家查验为好人”。两者是不同规则版本，本站并列保留。\n\n混血儿是暗恋者／孤独少女角色家族的支持型或认父型名称版本；两种技能机制仍分别保留。",
+          "sourceIds": [
+            "langrensha-roles-2021",
+            "lanke-classic-templates",
+            "werewolf-community"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "langrensha-roles-2021",
+              "lanke-classic-templates",
+              "werewolf-community"
+            ],
+            "verifiedAt": "2026-12-06",
+            "note": "2021年社区汇编与烂柯游艺社v2.0.1规则册对混血儿采用不同机制：前者跟随支持对象胜利，后者以血亲决定自身阵营。详情页分别说明，不混成统一规则。"
+          },
+          "mergedRecords": [
+            "role264-264"
+          ],
+          "mergedVersionDetails": [
+            {
+              "id": "role264-264",
+              "name": "混血儿",
+              "sourceGroup": "赛事与平台",
+              "sourcePack": "京城大师赛身份图鉴",
+              "version": "京城大师赛身份图鉴",
+              "faction": "第三方阵营",
+              "kind": "角色",
+              "aliases": [],
+              "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+              "status": "赛事身份图鉴收录；技能与图片授权待核验",
+              "sourceIds": [
+                "zfyou-jcms-role-card-gallery"
+              ],
+              "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+              "confidence": "中低",
+              "detail": {
+                "imageLabel": "第三方指南含身份牌图像（站外查看）",
+                "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+                "imageSourceIds": [
+                  "zfyou-jcms-role-card-gallery"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
   },
   "role122-122": {
     "overview": "石像鬼是狼人阵营的特殊狼人牌，不与普通狼队互相认识。每晚单独查验一名玩家的具体身份；当其他狼人队友全部出局后，石像鬼获得狼刀。",
@@ -4616,9 +6922,7 @@
       "bilibili-roles",
       "werewolf-community"
     ],
-    "relatedRoleIds": [
-      "role197-197"
-    ],
+    "relatedRoleIds": [],
     "communityVerification": {
       "status": "community-reported",
       "sourceIds": [
@@ -4627,7 +6931,61 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "维基学院和游民岛资料均记载石像鬼不与狼队相认、夜间查验具体身份、其余狼人出局后获得刀权；自爆/自刀规则按维基学院所列版本记录。"
-    }
+    },
+    "mergedRecords": [
+      "role197-197",
+      "role260-260"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role197-197",
+        "name": "石像鬼",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ]
+        }
+      },
+      {
+        "id": "role260-260",
+        "name": "石像鬼",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role123-123": {
     "overview": "此条“魔女”采用民间规则中标注为“by未知”的狼人阵营版本，具有隐身与狂暴两项阶段能力；不是好人阵营的炼金魔女。",
@@ -4666,9 +7024,7 @@
       "bilibili-roles",
       "werewolf-community"
     ],
-    "relatedRoleIds": [
-      "role190-190"
-    ],
+    "relatedRoleIds": [],
     "communityVerification": {
       "status": "community-reported",
       "sourceIds": [
@@ -4677,7 +7033,36 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "社区资料用于交叉记录角色名称与玩法背景；技能核心另有《狼人杀官方》2020-11-05公告支持。但目前未取得完整规则书，故不标记为官方规则书核验，也不增加官方核验计数。"
-    }
+    },
+    "mergedRecords": [
+      "role190-190"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role190-190",
+        "name": "蚀时狼妃",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ]
+        }
+      }
+    ]
   },
   "role127-127": {
     "overview": "定序王子是好人阵营神职，能够在白天第一次放逐投票结束后翻牌，使本轮投票作废并重新投票。",
@@ -4692,10 +7077,7 @@
       "bilibili-roles",
       "werewolf-community"
     ],
-    "relatedRoleIds": [
-      "role209-209",
-      "role238-238"
-    ],
+    "relatedRoleIds": [],
     "communityVerification": {
       "status": "community-reported",
       "sourceIds": [
@@ -4705,7 +7087,61 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "官方活动资讯支持角色上线及核心技能；TapTap玩家问答补充发动窗口和警长/自爆细则。以上不是出版方完整规则书核验。"
-    }
+    },
+    "mergedRecords": [
+      "role209-209",
+      "role238-238"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role209-209",
+        "name": "定序王子",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ]
+        }
+      },
+      {
+        "id": "role238-238",
+        "name": "定序王子",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role128-128": {
     "overview": "机械狼是狼人阵营的非互认学习型狼人。它通常不与普通狼人一同行动，可学习一名玩家的身份技能，并在普通狼人全部出局后获得狼刀。",
@@ -4713,17 +7149,16 @@
     "timing": "夜间学习；多数资料记载学习技能从下一夜或下一夜之后开始生效。学习猎人等角色时，部分版本允许技能从当晚或满足猎人开枪条件时生效。普通狼人存活期间机械狼不参与狼刀，普通狼人全部出局后才获得刀权。",
     "limits": "通常每局只能学习一次；不与普通狼人互认或共同睁眼；部分版本明确不能自爆；学习平民不获得特殊技能。不同资料对技能生效时点、继承刀权和学习狼人后的双刀处理存在差异。",
     "winCondition": "狼人阵营，按采用板型的狼人阵营胜利条件结算。",
-    "versionNotes": "Bilibili玩家整理、维基学院机械狼角色页、口袋狼人杀2026年攻略及京城大师赛板型资料均记录学习身份与普通狼人出局后获得刀权。维基学院记录学习猎人可从当晚满足条件时开枪、学习守卫只能使用一次；Bilibili另记学习狼人后的双刀及穿盾穿药效果。不同板型细节不能拼成统一规则。京城大师赛身份图鉴中的机械狼另保留独立档案。",
+    "versionNotes": "Bilibili玩家整理、维基学院机械狼角色页、口袋狼人杀2026年攻略及京城大师赛板型资料均记录学习身份与普通狼人出局后获得刀权。维基学院记录学习猎人可从当晚满足条件时开枪、学习守卫只能使用一次；Bilibili另记学习狼人后的双刀及穿盾穿药效果。不同板型细节不能拼成统一规则。京城大师赛身份图鉴中的机械狼另保留独立档案。\n\n“觉醒隐狼”是机械狼角色家族在网易手游中的版本称谓。学习/模仿目标、技能生效时点、查验反馈与继承刀权均按版本分别记录；普通隐狼不并入此家族。",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
       "jingcheng-guide",
       "wikiversity-mechanical-wolf",
-      "langrensha-mechanical-wolf"
+      "langrensha-mechanical-wolf",
+      "jiuchiroulin-netease-role-catalog"
     ],
-    "relatedRoleIds": [
-      "role250-250"
-    ],
+    "relatedRoleIds": [],
     "communityVerification": {
       "status": "community-reported",
       "sourceIds": [
@@ -4735,7 +7170,81 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "多份社区、平台攻略及赛事板型资料支持机械狼的学习技能和非互认机制；学习对象、技能生效时点及刀权继承细节仍按各自版本区分。"
-    }
+    },
+    "mergedRecords": [
+      "role250-250",
+      "role184-184"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role250-250",
+        "name": "机械狼",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。\n\n此京城大师赛身份图鉴条目已并入机械狼／觉醒隐狼角色家族；赛事版本技能仍待按具体版型核验。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ],
+          "versionNotes": "此京城大师赛身份图鉴条目已并入机械狼／觉醒隐狼角色家族；赛事版本技能仍待按具体版型核验。"
+        }
+      },
+      {
+        "id": "role184-184",
+        "name": "觉醒隐狼",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。\n\n觉醒隐狼是机械狼角色家族的网易手游版本；不与普通隐狼混为一类。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ],
+          "overview": "网易狼人杀手游中的“觉醒隐狼”属于机械狼／觉醒隐狼角色家族，是不与普通狼队互认并可学习目标身份技能的版本。",
+          "mechanism": "不参与普通狼队讨论与行动，也不与普通狼人互相知晓身份；普通狼人出局后可获得刀权，并通过模仿目标获得其身份与技能。",
+          "timing": "按网易手游具体板型，在普通狼人出局后的夜间获得行动能力；模仿技能的生效时点以该版本规则为准。",
+          "limits": "模仿对象、技能获得时点、查验反馈及是否保留原技能依具体版本；不将其他机械狼版本的限制直接移植。",
+          "winCondition": "狼人阵营，按网易手游对应板型的狼人阵营胜利条件结算。",
+          "versionNotes": "社区百科将“机械狼／觉醒隐狼”归为同一类学习型狼人；此处保留网易手游觉醒隐狼版本，不与普通隐狼或雪狼混合。\n\n觉醒隐狼是机械狼角色家族的网易手游版本；不与普通隐狼混为一类。",
+          "sourceIds": [
+            "jiuchiroulin-netease-role-catalog",
+            "werewolf-community"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "werewolf-community",
+              "jiuchiroulin-netease-role-catalog"
+            ],
+            "verifiedAt": "2026-12-08",
+            "note": "社区百科明确以机械狼／觉醒隐狼并列归类；手游角色图鉴提供觉醒隐狼收录线索。"
+          }
+        }
+      }
+    ]
   },
   "role129-129": {
     "overview": "通灵师是好人阵营神职，夜间可以查验一名存活玩家的具体身份，而不只是判断其属于好人还是狼人。",
@@ -5067,9 +7576,7 @@
       "werewolf-community",
       "baidu-netease-game-roles"
     ],
-    "relatedRoleIds": [
-      "role207-207"
-    ],
+    "relatedRoleIds": [],
     "communityVerification": {
       "status": "community-reported",
       "sourceIds": [
@@ -5079,7 +7586,57 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "多份社区/第三方百科资料支持未明之雾与法老之蛇的核心效果；并非出版方完整规则书，药剂同夜使用边界未获来源说明。"
-    }
+    },
+    "mergedRecords": [
+      "role207-207"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role207-207",
+        "name": "炼金魔女",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易手游迷雾鸦影板型中的炼金魔女，拥有未明之雾与法老之蛇两种各限一次的药剂。",
+        "status": "第三方百科记载了迷雾鸦影板型技能；非出版方规则书核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog",
+          "baidu-netease-game-roles"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ],
+          "overview": "此条专指网易《狼人杀》手游迷雾鸦影板型中的炼金魔女，拥有未明之雾与法老之蛇两种各限一次的药剂。",
+          "mechanism": "未明之雾选择三名不同玩家，当夜狼队必须从三人中选择袭击目标。法老之蛇让炼金魔女获悉当夜狼队袭击目标，并可在次日公布出局信息前决定是否救活该玩家。若炼金魔女存活且未使用法老之蛇，白天流程为先进行放逐发言，再公布出局信息。",
+          "timing": "两种药剂在夜间使用；法老之蛇的救援决定在次日公布死亡信息前完成。炼金魔女未使用法老之蛇期间，白天流程顺序发生变化。",
+          "limits": "未明之雾与法老之蛇各使用一次；未明之雾须选三名不同玩家。资料未说明两种药剂能否同夜使用，不补充推测。",
+          "winCondition": "网易手游迷雾鸦影板型中的好人阵营神职；资料未列出独立胜利条件。",
+          "versionNotes": "百度百科对网易《狼人杀》手游迷雾鸦影板型的第三方整理记载了两种药剂的作用和使用次数。此条为role142-142同名角色的手游版本，保留独立ID，不将其与其他平台的炼金魔女自动合并。",
+          "sourceIds": [
+            "baidu-netease-game-roles"
+          ],
+          "relatedRoleIds": [
+            "role142-142"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "baidu-netease-game-roles"
+            ],
+            "verifiedAt": "2026-12-06",
+            "note": "第三方百科整理了网易手游迷雾鸦影板型炼金魔女技能；不是出版方完整规则书。"
+          }
+        }
+      }
+    ]
   },
   "role143-143": {
     "overview": "月灵狼是狼人阵营角色。每晚在狼人集体行动之前，检查自己两侧存活玩家的身份状态，并以公开嗥叫提示是否存在神职。",
@@ -5299,8 +7856,7 @@
       "baidu-netease-game-roles"
     ],
     "relatedRoleIds": [
-      "role149-149",
-      "role208-208"
+      "role149-149"
     ],
     "communityVerification": {
       "status": "community-reported",
@@ -5311,7 +7867,58 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "多份社区/第三方百科资料交叉支持纯白之女的具体身份查验及第二夜起验杀规则；并非出版方完整规则书。"
-    }
+    },
+    "mergedRecords": [
+      "role208-208"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role208-208",
+        "name": "纯白之女",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易手游纯白夜影板型中的纯白之女：每晚查验具体身份，从第二夜起查验到狼人时将其验杀。",
+        "status": "第三方百科记载了纯白夜影板型技能；非出版方规则书核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog",
+          "baidu-netease-game-roles"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ],
+          "overview": "此条专指网易《狼人杀》手游纯白夜影板型中的纯白之女，拥有具体身份查验与从第二夜起验杀狼人的能力。",
+          "mechanism": "每晚查验一名玩家的具体身份。从第二夜开始，若查验到狼人，该狼人被查验出局。",
+          "timing": "夜间查验；第一夜只获取具体身份信息，第二夜及之后查验到狼人时触发验杀。",
+          "limits": "首夜查验狼人不会触发验杀；现有资料未说明是否允许连续查验同一目标。",
+          "winCondition": "网易手游纯白夜影板型中的好人阵营神职；资料未列出独立胜利条件。",
+          "versionNotes": "百度百科对网易《狼人杀》手游纯白夜影板型的第三方整理记载纯白之女具体身份查验及第二夜起验杀狼人。此条为role150-150同名角色的手游版本，保留独立ID；与手游狼巫role189-189存在技能联动。",
+          "sourceIds": [
+            "baidu-netease-game-roles"
+          ],
+          "relatedRoleIds": [
+            "role150-150",
+            "role189-189"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "baidu-netease-game-roles"
+            ],
+            "verifiedAt": "2026-12-06",
+            "note": "第三方百科整理了网易手游纯白夜影板型纯白之女技能；不是出版方完整规则书。"
+          }
+        }
+      }
+    ]
   },
   "role151-151": {
     "overview": "瘟疫狼是狼人阵营角色，可以在夜间放弃当晚猎杀，改为感染一名玩家，使其转入狼人阵营并保留原有技能。",
@@ -5393,7 +8000,77 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "赛事官方视频、身份指南与玩家改版视频交叉支持假面舞会机制；连续查看限制存在来源表述差异，须按具体板型执行。"
-    }
+    },
+    "mergedRecords": [
+      "role170-170",
+      "role251-251"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role170-170",
+        "name": "假面（京城大师赛）",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份库",
+        "version": "京城大师赛：假面舞会",
+        "faction": "狼人",
+        "kind": "角色",
+        "aliases": [
+          "Masked Wolf"
+        ],
+        "summary": "《假面舞会》版型中的假面，与狼人互不见面，可验证舞池状态并改变玩家当夜舞池阵营。",
+        "status": "社区资料已补充；官方规则待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "werewolf-community",
+          "jingcheng-guide"
+        ],
+        "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+        "confidence": "待核验",
+        "detail": {
+          "overview": "本详情只对应京城大师赛《假面舞会》版型中的假面。该角色与狼人互不见面，夜间通过验证与面具改变舞池阵营；不将其他游戏中的同名假面机制并入。",
+          "mechanism": "每晚可验证一名玩家是否在舞池中，并可向一名玩家赐予面具，改变其当夜在舞池中的阵营。",
+          "timing": "夜间行动阶段。指南未说明验证与赐予面具的先后顺序，也未说明验证结果的具体反馈方式。",
+          "limits": "假面免疫女巫的毒；连续两晚不可验证同一名玩家，连续两晚不可向同一名玩家赐予面具。其他目标限制与技能结算顺序未见来源说明。",
+          "winCondition": "指南将假面列为大狼（带有特殊技能的狼人）。未记载独立胜利条件，按《假面舞会》版型的狼人阵营胜负条件结算。",
+          "versionNotes": "严格绑定京城大师赛《假面舞会》。面具改变的是目标当夜在舞池中的阵营；指南没有提供官方规则书或更细的裁判结算条款。不得与其他游戏中的同名假面合并。",
+          "sourceIds": [
+            "jingcheng-guide"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "jingcheng-guide"
+            ],
+            "verifiedAt": "2026-12-06",
+            "note": "依据第三方《狼人杀入坑指南》的京城大师赛版型身份页。该页面自述收录京城大师赛版型、身份与扩展身份牌，并提示特殊房规以当局法官解释为准；它不是赛事官方规则书。本条只代表所列具体版型，标记为社区资料记载，不计入官方规则书核验。"
+          }
+        }
+      },
+      {
+        "id": "role251-251",
+        "name": "假面",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role155-155": {
     "overview": "诡术师是狼人阵营的号码干扰角色，在诡术之境版型中通过交换两名玩家的号码，改变次日放逐结果所对应的实际出局者。",
@@ -5416,7 +8093,77 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "京城身份指南、独立社区规则库和玩家视频支持诡术之境换号/放逐结果置换；细节只绑定该版型。"
-    }
+    },
+    "mergedRecords": [
+      "role174-174",
+      "role252-252"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role174-174",
+        "name": "诡术师（京城大师赛）",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份库",
+        "version": "京城大师赛：诡术之境",
+        "faction": "狼人",
+        "kind": "角色",
+        "aliases": [
+          "Trickster"
+        ],
+        "summary": "《诡术之境》版型中的诡术师，夜间交换玩家号码并影响出局信息。",
+        "status": "社区资料已补充；官方规则待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "werewolf-community",
+          "jingcheng-guide"
+        ],
+        "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+        "confidence": "待核验",
+        "detail": {
+          "overview": "本详情只对应京城大师赛《诡术之境》版型中的诡术师。其换位机制不仅影响技能目标，还会置换被交换玩家的白天出局信息。",
+          "mechanism": "每夜可交换两名玩家的号码；被交换玩家白天出局时的信息随之置换。",
+          "timing": "夜间行动阶段。指南未明确诡术师与魔术师或其他夜间身份的完整先后顺序。",
+          "limits": "每名玩家只能被交换一次；可以选择不发动，但不能连续空换。指南未说明其他目标限制。",
+          "winCondition": "指南将诡术师列为大狼身份，按《诡术之境》版型的狼人阵营胜负条件结算；未记载独立胜利条件。",
+          "versionNotes": "严格绑定京城大师赛《诡术之境》。同一版型中的魔术师另有换位技能；诡术师的号码交换与出局信息置换不可与魔术师或狼术师的技能混为一谈。",
+          "sourceIds": [
+            "jingcheng-guide"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "jingcheng-guide"
+            ],
+            "verifiedAt": "2026-12-06",
+            "note": "依据第三方《狼人杀入坑指南》的京城大师赛版型身份页。该页面自述收录京城大师赛版型、身份与扩展身份牌，并提示特殊房规以当局法官解释为准；它不是赛事官方规则书。本条只代表所列具体版型，标记为社区资料记载，不计入官方规则书核验。"
+          }
+        }
+      },
+      {
+        "id": "role252-252",
+        "name": "诡术师",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role156-156": {
     "overview": "盗宝大师是具有身份牌/技能切换机制的特殊角色。同名版本至少存在“查看三张底牌并逐夜使用其技能”与“偷取其他玩家技能”两种机制，不能合并为一套规则。",
@@ -5442,7 +8189,77 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "京城身份指南、版型创作者FAQ和独立社区/第三方站点显示至少三种盗宝大师机制；本条以版本分栏方式保存，不能视为同一技能。"
-    }
+    },
+    "mergedRecords": [
+      "role171-171",
+      "role254-254"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role171-171",
+        "name": "盗宝大师（京城大师赛）",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份库",
+        "version": "京城大师赛：盗宝大师",
+        "faction": "狼人/特殊",
+        "kind": "角色",
+        "aliases": [
+          "Treasure Master"
+        ],
+        "summary": "《盗宝大师》版型中的特殊身份；阵营取决于首夜剩余牌堆身份，具体规则按该版型记录。",
+        "status": "社区资料已补充；官方规则待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "werewolf-community",
+          "jingcheng-guide"
+        ],
+        "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+        "confidence": "待核验",
+        "detail": {
+          "overview": "本详情只对应京城大师赛《盗宝大师》版型中的盗宝大师。其阵营取决于首夜获知的剩余三张身份牌，并在后续夜晚选择身份牌使用技能。",
+          "mechanism": "首夜获知剩余牌堆中的三张身份牌。若其中存在狼人阵营身份，盗宝大师本局归狼人阵营；否则归好人阵营。此后每夜选择一张身份牌并使用其技能。",
+          "timing": "首夜获知剩余三张身份牌；后续每夜选择一张身份牌使用其技能。指南未说明其与其他夜间角色的完整行动顺序。",
+          "limits": "连续两夜不可选择同一张身份牌。若盗宝大师判定为狼人阵营，须待其他狼人同伴全部出局后才可行使击杀技能。其他技能牌的使用边界未见来源说明。",
+          "winCondition": "阵营由剩余三张身份牌中是否包含狼人阵营身份决定。指南未展开该版型完整胜负条件，按《盗宝大师》版型对应阵营规则结算。",
+          "versionNotes": "严格绑定京城大师赛《盗宝大师》版型。不同平台或赛事中的同名盗宝大师不自动并入；本条不将其他版本的技能牌数量、行动窗口或胜利条件移植到此版。",
+          "sourceIds": [
+            "jingcheng-guide"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "jingcheng-guide"
+            ],
+            "verifiedAt": "2026-12-06",
+            "note": "依据第三方《狼人杀入坑指南》的京城大师赛版型身份页。该页面自述收录京城大师赛版型、身份与扩展身份牌，并提示特殊房规以当局法官解释为准；它不是赛事官方规则书。本条只代表所列具体版型，标记为社区资料记载，不计入官方规则书核验。"
+          }
+        }
+      },
+      {
+        "id": "role254-254",
+        "name": "盗宝大师",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role157-157": {
     "overview": "狼术师是狼人阵营的换位型角色。现有资料至少记录“魔幻赏金”与“魔幻对决”两种版本，名称也出现“狼术士”异写。",
@@ -5551,7 +8368,77 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "赛事身份目录确认收录该角色；详细技能来自Melbourne Masters黑白使者版型，不能直接推广至所有平台。"
-    }
+    },
+    "mergedRecords": [
+      "role172-172",
+      "role257-257"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role172-172",
+        "name": "黑夜使者（京城大师赛）",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份库",
+        "version": "京城大师赛：黑白使者",
+        "faction": "狼人",
+        "kind": "角色",
+        "aliases": [
+          "Night Herald"
+        ],
+        "summary": "《黑白使者》版型中的狼人身份，可庇护一名狼人并反制特定夜间技能。",
+        "status": "社区资料已补充；官方规则待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "werewolf-community",
+          "jingcheng-guide"
+        ],
+        "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+        "confidence": "待核验",
+        "detail": {
+          "overview": "本详情只对应京城大师赛《黑白使者》版型中的黑夜使者，是狼人侧的大狼身份。",
+          "mechanism": "每晚狼人睁眼后，选择一名狼人给予庇护。受庇护者免疫夜间伤害，并可对查验、毒杀或再次伤害自己的身份发动反杀；反杀的精确结算方式以当局裁判规则为准。",
+          "timing": "夜间狼人行动阶段，狼人睁眼后选择庇护对象。指南未给出庇护与其他夜间技能之间的完整结算顺序。",
+          "limits": "不能连续两晚庇护同一名玩家。反杀的具体触发条件、目标范围及结算顺序未在该指南中展开，不作推测。",
+          "winCondition": "指南将黑夜使者列为大狼身份，按《黑白使者》版型的狼人阵营胜负条件结算；未记载独立胜利条件。",
+          "versionNotes": "严格绑定京城大师赛《黑白使者》。不把“庇护/反杀”机制推广到其他游戏或同名角色；未取得赛事官方规则书，仍属社区资料记载。",
+          "sourceIds": [
+            "jingcheng-guide"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "jingcheng-guide"
+            ],
+            "verifiedAt": "2026-12-06",
+            "note": "依据第三方《狼人杀入坑指南》的京城大师赛版型身份页。该页面自述收录京城大师赛版型、身份与扩展身份牌，并提示特殊房规以当局法官解释为准；它不是赛事官方规则书。本条只代表所列具体版型，标记为社区资料记载，不计入官方规则书核验。"
+          }
+        }
+      },
+      {
+        "id": "role257-257",
+        "name": "黑夜使者",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role159-159": {
     "overview": "典狱长是狼人阵营角色。在Melbourne Masters的“孤注一掷”版本中，通过安排两名玩家进行夜间交易/背叛，制造免伤、技能命中或淘汰结果。",
@@ -5573,7 +8460,77 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "角色归档由赛事身份目录支持；交易与背叛机制目前仅由Melbourne Masters版本详细支持，京城大师赛版本待进一步核验。"
-    }
+    },
+    "mergedRecords": [
+      "role175-175",
+      "role261-261"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role175-175",
+        "name": "典狱长（京城大师赛）",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份库",
+        "version": "京城大师赛：孤注一掷",
+        "faction": "狼人/特殊",
+        "kind": "角色",
+        "aliases": [
+          "Jailer"
+        ],
+        "summary": "《孤注一掷》版型中的典狱长，通过交易与背叛机制改变夜间结算。",
+        "status": "社区资料已补充；官方规则待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "werewolf-community",
+          "jingcheng-guide"
+        ],
+        "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+        "confidence": "待核验",
+        "detail": {
+          "overview": "本详情只对应京城大师赛《孤注一掷》版型中的典狱长。其核心机制是让两名玩家选择交易或背叛，并据此改变当夜结算。",
+          "mechanism": "从第二夜起，每晚可选择两名玩家进行交易。双方知道交易对象但不知道对方身份，并分别选择交易或背叛：双方交易则免受夜间伤害；双方背叛则彼此成为当夜技能目标；一方交易、一方背叛时，选择交易的一方出局。若典狱长选择自己参与交易，双方选择相同则典狱长出局，选择不同则另一方出局。",
+          "timing": "第二夜起，每晚选择两名玩家；完成双方选择后，再与狼人行动。指南未提供交易与其他夜间技能的完整结算先后表。",
+          "limits": "每名玩家只能交易一次。典狱长选择自己作为交易对象时，按指南所列特殊结算处理。其他身份技能与交易冲突的边界未见来源说明。",
+          "winCondition": "指南将典狱长列为狼人侧身份，按《孤注一掷》版型的狼人阵营胜负条件结算；未记载独立胜利条件。",
+          "versionNotes": "严格绑定京城大师赛《孤注一掷》。交易/背叛结果及典狱长选择自己时的特殊结算均来自第三方指南；不推广到其他游戏中的典狱长同名角色。",
+          "sourceIds": [
+            "jingcheng-guide"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "jingcheng-guide"
+            ],
+            "verifiedAt": "2026-12-06",
+            "note": "依据第三方《狼人杀入坑指南》的京城大师赛版型身份页。该页面自述收录京城大师赛版型、身份与扩展身份牌，并提示特殊房规以当局法官解释为准；它不是赛事官方规则书。本条只代表所列具体版型，标记为社区资料记载，不计入官方规则书核验。"
+          }
+        }
+      },
+      {
+        "id": "role261-261",
+        "name": "典狱长",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "狼人阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role160-160": {
     "overview": "白夜使者是神职角色，在Melbourne Masters的黑白使者版型中拥有一次回溯能力，可使全体玩家重新执行前一夜的夜间流程。",
@@ -5594,7 +8551,77 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "赛事身份指南与Melbourne Masters角色图鉴支持白夜使者的回溯机制；回溯后消耗状态的恢复细则未完整说明。"
-    }
+    },
+    "mergedRecords": [
+      "role177-177",
+      "role242-242"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role177-177",
+        "name": "白夜使者",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份库",
+        "version": "京城大师赛：黑白使者",
+        "faction": "村民",
+        "kind": "角色",
+        "aliases": [
+          "White Night Herald"
+        ],
+        "summary": "《黑白使者》版型中的白夜使者，可在限定阶段发动一次性回溯。",
+        "status": "社区资料已补充；官方规则待核验",
+        "sourceIds": [
+          "bilibili-roles",
+          "werewolf-community",
+          "jingcheng-guide"
+        ],
+        "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+        "confidence": "待核验",
+        "detail": {
+          "overview": "本详情只对应京城大师赛《黑白使者》版型中的白夜使者。其技能是限定时点发动的一次性回溯。",
+          "mechanism": "两个夜晚后的任意一天，在放逐投票前可发动回溯，使游戏回到前一夜。",
+          "timing": "至少经过两个夜晚后，在某一天的放逐投票开始前发动。警上阶段和第一天不属于可发动时点。",
+          "limits": "整局限发动一次；警上和第一天不可回溯。指南没有说明回溯对已发生的死亡、已用技能、公开信息及投票记录如何恢复，均保持待核验。",
+          "winCondition": "指南将白夜使者列为神职，按《黑白使者》版型的好人阵营胜负条件结算；未记载独立胜利条件。",
+          "versionNotes": "严格绑定京城大师赛《黑白使者》。只记录回到前一夜这一明确描述，不推断回溯会撤销哪些具体事件或恢复哪些技能次数。",
+          "sourceIds": [
+            "jingcheng-guide"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "jingcheng-guide"
+            ],
+            "verifiedAt": "2026-12-06",
+            "note": "依据第三方《狼人杀入坑指南》的京城大师赛版型身份页。该页面自述收录京城大师赛版型、身份与扩展身份牌，并提示特殊房规以当局法官解释为准；它不是赛事官方规则书。本条只代表所列具体版型，标记为社区资料记载，不计入官方规则书核验。"
+          }
+        }
+      },
+      {
+        "id": "role242-242",
+        "name": "白夜使者",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role161-161": {
     "overview": "蒙面人是神职角色，在盗宝大师版型中拥有夜间延迟死亡的被动技能；当盗宝大师切换为蒙面人牌且成为最后一狼时，还可能触发主动抗推存活与额外狼刀。",
@@ -5618,7 +8645,36 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "京城大师赛官方微博与版型创作者澄清交叉支持蒙面人的技能与结算时点；后续改版身份与盗宝大师联动需保留。"
-    }
+    },
+    "mergedRecords": [
+      "role241-241"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role241-241",
+        "name": "蒙面人",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role162-162": {
     "overview": "白泽被京城大师赛身份指南列入神职身份目录；现有详细技能资料来自“青丘夜影”社区板型，不能直接认定为所有平台通用规则。",
@@ -5637,7 +8693,36 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "身份目录确认白泽被收录为神职；详细技能只见于青丘夜影板型说明，尚无第二来源或官方规则书核验。"
-    }
+    },
+    "mergedRecords": [
+      "role248-248"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role248-248",
+        "name": "白泽",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role163-163": {
     "overview": "舞者是神职角色，在假面舞会版型中通过让三名玩家共舞，按三人的阵营人数结算死亡，从而判断并影响场上阵营。",
@@ -5660,7 +8745,36 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "赛事官方视频与两个社区图鉴支持共舞核心机制；舞者免疫女巫毒药仅见于部分指南描述，需按具体版型确认。"
-    }
+    },
+    "mergedRecords": [
+      "role236-236"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role236-236",
+        "name": "舞者",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role102-102": {
     "overview": "牧师是一个以暗号触发重投的村民角色。首夜与法官约定一个动作、表情或手势暗号；白天已有玩家被投票处决后，牧师可通过暗号让法官宣布该轮投票无效并进行第二轮投票。",
@@ -5719,7 +8833,108 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "依据2023年个人整理中第73号摄梦人条目。只记录该社区版本；与网易手游及赛事同名角色不合并。"
-    }
+    },
+    "mergedRecords": [
+      "role214-214",
+      "role240-240",
+      "role100-100"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role214-214",
+        "name": "摄梦人",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ]
+        }
+      },
+      {
+        "id": "role240-240",
+        "name": "摄梦人",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      },
+      {
+        "id": "role100-100",
+        "name": "名媛",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "平台/民间原创与后续扩展",
+        "version": "平台/民间原创与后续扩展",
+        "faction": "村民/神职",
+        "kind": "角色",
+        "aliases": [
+          "Socialite",
+          "摄梦人"
+        ],
+        "summary": "通过指定目标形成特殊保护或死亡联动。",
+        "status": "同义别称记录：名媛已并入摄梦人主档案，保留原始来源与规则资料。",
+        "sourceIds": [
+          "bilibili-roles",
+          "werewolf-community",
+          "wikiversity-dreamwalker"
+        ],
+        "notes": "名媛在部分资料中是摄梦人的别称；与网易手游摄梦人保留独立来源记录。",
+        "confidence": "中低",
+        "detail": {
+          "overview": "名媛在部分社区资料中是摄梦人的别称，属于好人阵营神职。每晚必须选择一名其他玩家成为梦游者，梦游者获得夜间保护，但连续两晚被选中会死亡。",
+          "mechanism": "每晚必须选择一名其他玩家成为梦游者；梦游者通常免疫当晚其他角色的夜间伤害。若连续两晚选择同一名玩家，该玩家会死于梦中；若名媛在夜间死亡，当夜梦游者也会死亡。",
+          "timing": "每晚选择梦游者；保护效果在当夜生效，连续两夜选中同一目标或名媛夜间死亡时按相应条件结算。",
+          "limits": "梦游者不知道自己正在梦游。维基学院描述其免疫摄梦人以外的夜间技能；不同社区对免疫范围的表述有差异，不应扩大为白天伤害或所有来源的伤害免疫。",
+          "winCondition": "维基学院将摄梦人/名媛列为好人阵营神职；按该板型好人阵营胜利条件结算，社区资料未列出独立胜利条件。",
+          "versionNotes": "维基学院明确称摄梦人又称名媛；网易狼人杀手游的摄梦人role214-214保留独立平台来源记录。本站建立关联但不合并ID，以免把社区别称直接等同于网易手游具体版本。",
+          "relatedRoleIds": [
+            "role214-214"
+          ],
+          "sourceIds": [
+            "wikiversity-dreamwalker",
+            "werewolf-community"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "wikiversity-dreamwalker",
+              "werewolf-community"
+            ],
+            "verifiedAt": "2026-12-06",
+            "note": "维基学院摄梦人角色页明确注明“又称名媛”，并记录梦游保护、连续两晚同目标死亡及摄梦人夜间死亡连带效果。网易手游角色仍按独立来源保存。"
+          }
+        }
+      }
+    ]
   },
   "role108-108": {
     "overview": "祈求者在第0天向一名玩家祈求技能，并按对方身份获得对应能力。",
@@ -5872,8 +9087,7 @@
       "jcms-ghost-bride-community-summary"
     ],
     "relatedRoleIds": [
-      "role110-110",
-      "role267-267"
+      "role110-110"
     ],
     "communityVerification": {
       "status": "community-reported",
@@ -5882,7 +9096,41 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "完整技能依据烂柯游艺社规则原文；京城大师赛实战片段仅作赛事实例，不将其当作官方规则文本。"
-    }
+    },
+    "mergedRecords": [
+      "role267-267"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role267-267",
+        "name": "证婚人",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "第三方阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "官方规则视频与实战录像入口已补齐；证婚人完整机制仍待官方逐项核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery",
+          "jcms-ghost-bride-official-video",
+          "jcms-ghost-bride-game-clip",
+          "jcms-ghost-bride-official-game-2026",
+          "jcms-ghost-bride-witness-game",
+          "jcms-ghost-bride-community-summary"
+        ],
+        "notes": "京城大师赛官方频道存在《版型规则：鬼魂新娘》视频；另有2024-08-09赛事剪辑标题记录JY证婚人屠城、新郎新娘首日殉情，以及2026-08-19官方决赛鬼魂新娘对局录像。二手文字整理提到证婚人只获知情侣号码、情侣殉情及接刀机制，但尚未逐项对照官方规则视频，故不能标记为官方规则核验完成。",
+        "confidence": "中",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role170-170": {
     "overview": "本详情只对应京城大师赛《假面舞会》版型中的假面。该角色与狼人互不见面，夜间通过验证与面具改变舞池阵营；不将其他游戏中的同名假面机制并入。",
@@ -6053,7 +9301,61 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "依据第三方《狼人杀入坑指南》的京城大师赛版型身份页。该页面自述收录京城大师赛版型、身份与扩展身份牌，并提示特殊房规以当局法官解释为准；它不是赛事官方规则书。本条只代表所列具体版型，标记为社区资料记载，不计入官方规则书核验。"
-    }
+    },
+    "mergedRecords": [
+      "role213-213",
+      "role237-237"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role213-213",
+        "name": "魔术师",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ]
+        }
+      },
+      {
+        "id": "role237-237",
+        "name": "魔术师",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role180-180": {
     "overview": "本详情只对应京城大师赛《熊隐狼》版型中的熊。该版型通过熊相邻座位的信息向好人提供反馈。",
@@ -6061,7 +9363,7 @@
     "timing": "夜间根据熊两侧相邻玩家进行判断，次日由法官公布是否咆哮。",
     "limits": "来源原文使用“熊身边相邻两名玩家存在狼人时”的表述，没有进一步解释该判定边界；熊夜间出局时固定宣布没有咆哮。",
     "winCondition": "指南将熊列为神职，按《熊隐狼》版型的好人阵营胜负条件结算；未记载独立胜利条件。",
-    "versionNotes": "严格绑定京城大师赛《熊隐狼》。本条只记录该指南所述的相邻座位反馈，不推广到其他游戏或同名熊角色。",
+    "versionNotes": "严格绑定京城大师赛《熊隐狼》。本条只记录该指南所述的相邻座位反馈，不推广到其他游戏或同名熊角色。\n\n熊是驯熊人角色家族的京城大师赛《熊隐狼》版本；咆哮反馈的判定边界仍按该版型保留。",
     "sourceIds": [
       "jingcheng-guide"
     ],
@@ -6072,7 +9374,36 @@
       ],
       "verifiedAt": "2026-12-06",
       "note": "依据第三方《狼人杀入坑指南》的京城大师赛版型身份页。该页面自述收录京城大师赛版型、身份与扩展身份牌，并提示特殊房规以当局法官解释为准；它不是赛事官方规则书。本条只代表所列具体版型，标记为社区资料记载，不计入官方规则书核验。"
-    }
+    },
+    "mergedRecords": [
+      "role247-247"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role247-247",
+        "name": "熊",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
+    ]
   },
   "role164-164": {
     "overview": "毒师是跨平台、跨版型角色索引，技能必须按具体版型区分。现有资料记录《盗宝大师》与《奇侦妙探》两种用法。\n\n京城大师赛不同版型中的毒师不能视为一套统一技能。现有资料至少支持《盗宝大师》版型中的毒杀—梦游免伤交互，以及《奇侦妙探》版型中“狼队女巫、一瓶毒、第二天起发动”的版本；阵营、药剂数量与行动窗口须按具体版型读取。",
@@ -6205,11 +9536,13 @@
   },
   "role169-169": {
     "overview": "守墓人在《全明星大乱斗》这一具体娱乐版型中，每夜获得前一日白天被放逐玩家的阵营信息；若该玩家是混血儿，则无论其混血倾向如何，均反馈为好人阵营。不能把该特殊反馈推广为所有守墓人版本。\n\n守墓人在《全明星大乱斗》这一具体娱乐版型中，每夜获得前一日白天被放逐玩家的阵营信息；若该玩家是混血儿，则无论其混血倾向如何，均反馈为好人阵营。不能把该特殊反馈推广为所有守墓人版本。",
-    "versionNotes": "依据2025-01-21发布于京城大师赛超话的《全明星大乱斗》玩家版型说明。该说明明确写出守墓人只查前一日被放逐者的阵营，并对混血儿统一反馈为好人。另有《京城大师深圳公开赛第2赛季执行手册》上传件也记载了守墓人每夜获知前一日放逐玩家为好人或狼人，但该手册属于另一赛事名称、且为第三方上传件；本档案不将其并入京城大师赛版型证据。不同比赛/娱乐板型的反馈范围应分别核验。 原独立图鉴条目已并入本档案；其他平台版本仍按各自来源区分。\n\n依据2025-01-21发布于京城大师赛超话的《全明星大乱斗》玩家版型说明。该说明明确写出守墓人只查前一日被放逐者的阵营，并对混血儿统一反馈为好人。另有《京城大师深圳公开赛第2赛季执行手册》上传件也记载了守墓人每夜获知前一日放逐玩家为好人或狼人，但该手册属于另一赛事名称、且为第三方上传件；本档案不将其并入京城大师赛版型证据。不同比赛/娱乐板型的反馈范围应分别核验。",
+    "versionNotes": "依据2025-01-21发布于京城大师赛超话的《全明星大乱斗》玩家版型说明。该说明明确写出守墓人只查前一日被放逐者的阵营，并对混血儿统一反馈为好人。另有《京城大师深圳公开赛第2赛季执行手册》上传件也记载了守墓人每夜获知前一日放逐玩家为好人或狼人，但该手册属于另一赛事名称、且为第三方上传件；本档案不将其并入京城大师赛版型证据。不同比赛/娱乐板型的反馈范围应分别核验。 原独立图鉴条目已并入本档案；其他平台版本仍按各自来源区分。\n\n依据2025-01-21发布于京城大师赛超话的《全明星大乱斗》玩家版型说明。该说明明确写出守墓人只查前一日被放逐者的阵营，并对混血儿统一反馈为好人。另有《京城大师深圳公开赛第2赛季执行手册》上传件也记载了守墓人每夜获知前一日放逐玩家为好人或狼人，但该手册属于另一赛事名称、且为第三方上传件；本档案不将其并入京城大师赛版型证据。不同比赛/娱乐板型的反馈范围应分别核验。\n\n“灵媒师”是守墓人角色家族的名称版本，常见机制为夜间查看前一日被放逐者的阵营。京城大师赛《全明星大乱斗》版本另有混血儿统一反馈为好人的特殊处理。",
     "sourceIds": [
       "jingcheng-guide",
       "zfyou-jcms-role-card-gallery",
-      "jcms-allstar-brawl-gravekeeper"
+      "jcms-allstar-brawl-gravekeeper",
+      "jiuchiroulin-netease-role-catalog",
+      "werewolf-community"
     ],
     "mechanism": "《全明星大乱斗》版本：每夜法官告知守墓人前一日白天被投票放逐玩家属于好人阵营还是狼人阵营。若被放逐者为混血儿，无论是好人混还是狼人混，反馈一律为好人阵营。\n\n每夜法官告知守墓人前一日白天被投票放逐玩家属于好人阵营还是狼人阵营。若被放逐者为混血儿，无论是好人混还是狼人混，反馈一律为好人阵营。",
     "timing": "夜间行动阶段，法官提供前一日白天被放逐玩家的阵营反馈。来源没有说明首夜无前一日放逐时的提示方式，也没有说明当日存在多名放逐者时如何处理。\n\n夜间行动阶段，法官提供前一日白天被放逐玩家的阵营反馈。来源没有说明首夜无前一日放逐时的提示方式，也没有说明当日存在多名放逐者时如何处理。",
@@ -6220,7 +9553,9 @@
     ],
     "relatedRoleIds": [],
     "mergedRecords": [
-      "role245-245"
+      "role245-245",
+      "role222-222",
+      "role118-118"
     ],
     "mergedVersionDetails": [
       {
@@ -6261,6 +9596,77 @@
             ],
             "verifiedAt": "2026-12-06",
             "note": "依据京城大师赛超话中的玩家版型说明，属于《全明星大乱斗》特定娱乐版型，不是官方规则书；混血儿反馈规则仅限该版型。"
+          }
+        }
+      },
+      {
+        "id": "role222-222",
+        "name": "守墓人",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "网易狼人杀手游",
+        "version": "网易狼人杀手游",
+        "faction": "村民阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "网易狼人杀手游收录角色；技能资料待按具体游戏版本核验。",
+        "status": "社区图鉴收录；技能与图片版本待核验",
+        "sourceIds": [
+          "jiuchiroulin-netease-role-catalog"
+        ],
+        "notes": "独立记录网易狼人杀手游来源；同名角色不与米勒山谷狼人或其他平台版本自动合并。来源页面为玩家自发的非官方社区图鉴，并自述图片缓存自游戏卡牌展示；抽查图像属于角色立绘/展示图，不是完整实体卡面扫描。本站只保留来源页外链，不复制、下载、托管或直接嵌入图片；技能以具体游戏版本内规则为准。\n\n此网易手游守墓人条目已并入守墓人／灵媒师角色家族；手游版本具体反馈仍待核验。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
+          "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
+          "imageSourceIds": [
+            "jiuchiroulin-netease-role-catalog"
+          ],
+          "versionNotes": "此网易手游守墓人条目已并入守墓人／灵媒师角色家族；手游版本具体反馈仍待核验。"
+        }
+      },
+      {
+        "id": "role118-118",
+        "name": "灵媒师",
+        "sourceGroup": "国内狼人杀",
+        "sourcePack": "平台/民间原创与后续扩展",
+        "version": "平台/民间原创与后续扩展",
+        "faction": "村民",
+        "kind": "角色",
+        "aliases": [
+          "Medium"
+        ],
+        "summary": "每晚获知前一日被投票出局者是否为狼人。",
+        "status": "社区资料已整理；与相近信息角色保持区分",
+        "sourceIds": [
+          "langrensha-roles-2021",
+          "bilibili-roles",
+          "werewolf-community"
+        ],
+        "notes": "此处只指夜间获知前一日被投票出局者是否为狼人；与守墓人等相近角色分开建档，不因功能相似自动合并。\n\n灵媒师是守墓人角色家族的名称版本；此条仅记录夜间获知前一日放逐者阵营的规则，不与通灵师混淆。",
+        "confidence": "中低",
+        "detail": {
+          "overview": "灵媒师是村民阵营的信息型角色。每晚可以得知前一天被投票放逐的玩家是否为狼人。",
+          "mechanism": "夜间获取前一日被投票出局者的阵营信息，反馈其是否为狼人；该技能提供的是阵营判断，不是具体身份查验。",
+          "timing": "每晚行动，查看前一日投票放逐的出局者。",
+          "limits": "来源明确指向“前一天被投票出局”的玩家，不等于可以查验所有死亡者，也没有说明能否查看夜间死亡者。",
+          "winCondition": "属于村民阵营，按所在板型的好人阵营胜利条件结算；社区来源未单列独立胜利条件。",
+          "versionNotes": "2021年社区汇编将其列为“灵媒师”，描述为夜间查看前一日被投票出局者是否为狼人。其功能与部分资料中的守墓人相近，但本站保留独立角色档案，不因功能相似自动合并。\n\n灵媒师是守墓人角色家族的名称版本；此条仅记录夜间获知前一日放逐者阵营的规则，不与通灵师混淆。",
+          "sourceIds": [
+            "langrensha-roles-2021",
+            "bilibili-roles",
+            "werewolf-community"
+          ],
+          "relatedRoleIds": [
+            "role169-169"
+          ],
+          "communityVerification": {
+            "status": "community-reported",
+            "sourceIds": [
+              "langrensha-roles-2021",
+              "bilibili-roles"
+            ],
+            "verifiedAt": "2026-12-06",
+            "note": "2021年社区汇编第97项和玩家整理均记载灵媒师每晚查看前一日被投票出局者是否为狼人。与守墓人功能接近，但不据此合并身份。"
           }
         }
       }
@@ -6356,6 +9762,35 @@
       "jingcheng-guide",
       "bilibili-roles",
       "werewolf-community"
+    ],
+    "mergedRecords": [
+      "role270-270"
+    ],
+    "mergedVersionDetails": [
+      {
+        "id": "role270-270",
+        "name": "情侣",
+        "sourceGroup": "赛事与平台",
+        "sourcePack": "京城大师赛身份图鉴",
+        "version": "京城大师赛身份图鉴",
+        "faction": "第三方阵营",
+        "kind": "角色",
+        "aliases": [],
+        "summary": "京城大师赛身份图鉴收录角色；技能资料待按具体版型核验。",
+        "status": "赛事身份图鉴收录；技能与图片授权待核验",
+        "sourceIds": [
+          "zfyou-jcms-role-card-gallery"
+        ],
+        "notes": "独立记录京城大师赛身份图鉴来源；同名角色与米勒山谷狼人、网易狼人杀手游及其他平台版本不自动合并。外部指南展示该身份的卡牌式图像，但图片素材未提供可核验的开放许可；本站仅保留图鉴页面外链，不复制、下载、托管或直接嵌入。具体技能以对应赛事版型及当局法官解释为准。",
+        "confidence": "中低",
+        "detail": {
+          "imageLabel": "第三方指南含身份牌图像（站外查看）",
+          "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
+          "imageSourceIds": [
+            "zfyou-jcms-role-card-gallery"
+          ]
+        }
+      }
     ]
   }
 }

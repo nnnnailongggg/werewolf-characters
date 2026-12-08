@@ -373,8 +373,10 @@
       "wikiversity-roles",
       "wikimedia-miller"
     ],
-    "related": [],
-    "notes": "",
+    "related": [
+      "role90-90"
+    ],
+    "notes": "吹笛者魅惑玩家以达成独立胜利条件；狼美人魅惑一人并在自身出局时触发目标殉情。两者的阵营、目标和结算不同，不合并。",
     "confidence": "中",
     "millerLineage": {
       "firstAppearanceEditionId": "miller-new-moon-2006"
@@ -717,8 +719,10 @@
       "asmodee-pact-rulebook",
       "asmodee-ca-personnages-sample-grid"
     ],
-    "related": [],
-    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "related": [
+      "role27-27"
+    ],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。\n\n两姐妹与三兄弟是同类协作身份，但卡牌人数分别为两人和三人；官方规则分别列出，不合并。国内社区版的投票协商规则另作版本记录。",
     "confidence": "高",
     "millerLineage": {
       "firstAppearanceEditionId": "miller-personnages-2012"
@@ -746,8 +750,10 @@
       "asmodee-characters-rulebook-en",
       "asmodee-pact-rulebook"
     ],
-    "related": [],
-    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "related": [
+      "role26-26"
+    ],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。\n\n三兄弟与两姐妹是同类协作身份，但卡牌人数分别为三人和两人；官方规则分别列出，不合并。国内社区版的投票协商规则另作版本记录。",
     "confidence": "高",
     "millerLineage": {
       "firstAppearanceEditionId": "miller-personnages-2012"
@@ -806,8 +812,10 @@
       "asmodee-pact-rulebook",
       "asmodee-ca-personnages-sample-grid"
     ],
-    "related": [],
-    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "related": [
+      "role102-102"
+    ],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。\n\n口吃法官／游荡法官触发当天第二轮投票与第二次处决；牧师则让已完成的本轮投票作废并重新投票，触发方式和结算不同，不合并。",
     "confidence": "高",
     "millerLineage": {
       "firstAppearanceEditionId": "miller-personnages-2012"
@@ -1102,7 +1110,7 @@
     "version": "特殊身份扩展/角色扩展",
     "faction": "狼人阵营",
     "kind": "狼人",
-    "summary": "每夜参与狼队袭击，整局一次可将当夜狼刀目标感染为普通狼人；部分社区资料称“种狼”，具体规则依版本。",
+    "summary": "每夜与狼队共同袭击；整局一次可将当夜目标改为感染。被感染者转入狼人阵营并参加后续狼队行动，但保留原角色特殊能力。",
     "status": "2021版官方《Characters》规则书已核验；中文译名与其他地区变体另行标注",
     "sourceIds": [
       "asmodee-characters",
@@ -1113,8 +1121,10 @@
       "asmodee-pact-rulebook",
       "werewolf-community"
     ],
-    "related": [],
-    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。",
+    "related": [
+      "role151-151"
+    ],
+    "notes": "特殊身份扩展官方说明为24张卡、16个新角色；社区列表中的部分角色可能来自相邻扩展或整合版，暂不据此计算官方新增数量。\n\n技能相似性审查：与瘟疫狼同属感染机制，但狼教父感染的是当夜狼队选定的受害者，且官方规则明确被感染者保留原有特殊能力；瘟疫狼则放弃当晚狼刀另行感染，不能合并。\n\n狼教父与瘟疫狼都能感染玩家，但狼教父把当夜狼队受害者改为感染；瘟疫狼放弃当晚猎杀另行感染，且后续狼队行动细节不同。",
     "confidence": "高",
     "millerLineage": {
       "firstAppearanceEditionId": "miller-personnages-2012"
@@ -1143,8 +1153,10 @@
       "asmodee-pact-rulebook",
       "wikiversity-roles"
     ],
-    "related": [],
-    "notes": "这是《新月》配套的奖励角色，不计入《Personnages》16个主角色；《Personnages》盒装为新月持有者附赠此角色卡。不得与国内同名变体混用。实体奖励卡归入《Personnages》收录；其规则机制依赖《新月》事件卡体系，不代表该奖励卡本身装在《新月》五枚角色贴纸/角色卡组件内。",
+    "related": [
+      "role56-56"
+    ],
+    "notes": "这是《新月》配套的奖励角色，不计入《Personnages》16个主角色；《Personnages》盒装为新月持有者附赠此角色卡。不得与国内同名变体混用。实体奖励卡归入《Personnages》收录；其规则机制依赖《新月》事件卡体系，不代表该奖励卡本身装在《新月》五枚角色贴纸/角色卡组件内。\n\n米勒山谷吉普赛人使用《新月》灵媒卡选择问题并指定提问者；国内吉普赛娘用手势决定次日是否触发新月事件。名称相近但技能不同，不合并。",
     "confidence": "高",
     "millerLineage": {
       "firstAppearanceEditionId": "miller-personnages-2012",
@@ -1571,8 +1583,10 @@
       "wikiversity-roles",
       "langrensha-roles-2021"
     ],
-    "related": [],
-    "notes": " 与米勒山谷官方《新月》奖励角色“吉普赛人”（role40）名称相近，但现有资料所记技能不同：本条为国内社区三扩吉普赛娘，以手势告知次日是否触发新月事件；米勒山谷吉普赛人使用灵媒卡选择问题并指定提问者。证据不足以认定为同一角色，故保留独立档案。",
+    "related": [
+      "role40-40"
+    ],
+    "notes": "与米勒山谷官方《新月》奖励角色“吉普赛人”（role40）名称相近，但现有资料所记技能不同：本条为国内社区三扩吉普赛娘，以手势告知次日是否触发新月事件；米勒山谷吉普赛人使用灵媒卡选择问题并指定提问者。证据不足以认定为同一角色，故保留独立档案。\n\n国内吉普赛娘以手势决定次日是否触发新月事件；米勒山谷吉普赛人使用灵媒卡选择问题并指定提问者。名称相近但技能不同，不合并。",
     "confidence": "待核验",
     "originLabel": "社区资料所称三扩",
     "originClassification": "community-claimed-expansion",
@@ -1917,8 +1931,10 @@
       "langrensha-roles-2021",
       "2113-role-catalog"
     ],
-    "related": [],
-    "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
+    "related": [
+      "role70-70"
+    ],
+    "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。\n\n狼兄与狼弟是配对角色，狼弟有兄长出局后的觉醒击杀；二者技能与行动时序不同，不合并。",
     "confidence": "待核验",
     "originLabel": "节目/赛事板型",
     "originClassification": "program-format-role",
@@ -1946,8 +1962,10 @@
       "langrensha-roles-2021",
       "2113-role-catalog"
     ],
-    "related": [],
-    "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。",
+    "related": [
+      "role69-69"
+    ],
+    "notes": "狼兄与狼弟分别建档；不要与三兄弟混淆。\n\n狼弟与狼兄是配对角色，狼弟有独立觉醒击杀及加入狼队的时序；二者不同，不合并。",
     "confidence": "待核验",
     "originLabel": "节目/赛事板型",
     "originClassification": "program-format-role",
@@ -2110,8 +2128,10 @@
       "2113-role-catalog",
       "werewolf-community"
     ],
-    "related": [],
-    "notes": "警长可能是职位而非秘密身份牌。",
+    "related": [
+      "role148-148"
+    ],
+    "notes": "警长可能是职位而非秘密身份牌。\n\n公爵转移票数最多玩家的两票；吟游者只转移即将被处决玩家的一票，发动窗口与票数不同，不合并。",
     "confidence": "待核验",
     "originLabel": "社区资料所称五扩",
     "originClassification": "community-claimed-expansion",
@@ -2315,8 +2335,10 @@
       "langrensha-roles-2021",
       "2113-role-catalog"
     ],
-    "related": [],
-    "notes": "",
+    "related": [
+      "role85-85"
+    ],
+    "notes": "太阳与月亮都在出局后增加一个游戏阶段，但太阳增加白天、月亮增加夜晚；效果方向不同，不合并。",
     "confidence": "待核验",
     "originLabel": "社区资料所称六扩",
     "originClassification": "community-claimed-expansion",
@@ -2340,8 +2362,10 @@
       "langrensha-roles-2021",
       "2113-role-catalog"
     ],
-    "related": [],
-    "notes": "",
+    "related": [
+      "role84-84"
+    ],
+    "notes": "月亮与太阳都在出局后增加一个游戏阶段，但月亮增加夜晚、太阳增加白天；效果方向不同，不合并。",
     "confidence": "待核验",
     "originLabel": "社区资料所称六扩",
     "originClassification": "community-claimed-expansion",
@@ -2467,8 +2491,10 @@
       "wikiversity-wolf-beauty",
       "2113-role-catalog"
     ],
-    "related": [],
-    "notes": "狼美人夜间魅惑与出局殉情；毒杀、决斗、最后一狼等结算存在板型差异。",
+    "related": [
+      "role14-14"
+    ],
+    "notes": "狼美人夜间魅惑与出局殉情；毒杀、决斗、最后一狼等结算存在板型差异。\n\n狼美人的魅惑用于出局殉情联动；吹笛者的魅惑用于达成独立胜利条件。两者不同，不合并。",
     "confidence": "中低"
   },
   {
@@ -2748,8 +2774,10 @@
       "bilibili-roles",
       "werewolf-community"
     ],
-    "related": [],
-    "notes": "技能依据2023年Bilibili个人整理记录，尚无创作者或平台原始规则。牧师的暗号重投与米勒山谷原版口吃法官（role29-29）并非同一档案，不合并。",
+    "related": [
+      "role29-29"
+    ],
+    "notes": "技能依据2023年Bilibili个人整理记录，尚无创作者或平台原始规则。牧师的暗号重投与米勒山谷原版口吃法官（role29-29）并非同一档案，不合并。\n\n牧师以暗号使已完成的放逐投票作废并重投；口吃法官／游荡法官是在首次处决后追加第二轮投票，两者不同，不合并。",
     "confidence": "中低"
   },
   {
@@ -2931,7 +2959,7 @@
       "role166-166",
       "role267-267"
     ],
-    "notes": "烂柯游艺社规则明确：情侣任意一人以任何形式死亡，另一人立即殉情且不能发动技能；所有狼死亡后情侣带刀，情侣均死亡后证婚人接刀。京城大师赛有证婚人屠城实战剪辑与官方鬼魂新娘对局录像，但赛事版完整规则需逐项核对，不自动继承社区版本。",
+    "notes": "烂柯游艺社规则明确：情侣任意一人以任何形式死亡，另一人立即殉情且不能发动技能；所有狼死亡后情侣带刀，情侣均死亡后证婚人接刀。京城大师赛有证婚人屠城实战剪辑与官方鬼魂新娘对局录像，但赛事版完整规则需逐项核对，不自动继承社区版本。\n\n鬼魂新娘与证婚人是同一第三方组合中的不同成员：新娘选择新郎并参与建立组合，证婚人获知情侣号码并在特定版本接管刀权，不合并。",
     "confidence": "中低"
   },
   {
@@ -2997,8 +3025,10 @@
       "downjoy-lrsgf-database",
       "langrensha-roles-2021"
     ],
-    "related": [],
-    "notes": "老流氓/老酒鬼被毒或猎枪击中后延迟死亡；次日发言结束或投票结束的结算存在差异。",
+    "related": [
+      "role161-161"
+    ],
+    "notes": "老流氓/老酒鬼被毒或猎枪击中后延迟死亡；次日发言结束或投票结束的结算存在差异。\n\n老流氓主要对女巫毒药或猎人枪击延迟死亡；蒙面人版本还涉及狼人刀和摄梦，且有最后一狼的主动特殊效果。延迟死亡是相似机制，不是同一角色。",
     "confidence": "中低"
   },
   {
@@ -3351,8 +3381,10 @@
       "langrensha-mechanical-wolf",
       "jiuchiroulin-netease-role-catalog"
     ],
-    "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "related": [
+      "role129-129"
+    ],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。\n\n机械狼与通灵师存在查验反馈互动：机械狼可能显示为学习对象身份；这只是技能结算关系，不代表二者技能相同。",
     "confidence": "中"
   },
   {
@@ -3374,8 +3406,10 @@
       "jingcheng-guide",
       "zfyou-jcms-role-card-gallery"
     ],
-    "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。 同名的京城大师赛身份图鉴条目已并入本档案；技能以本档案的具体身份查验规则为准。",
+    "related": [
+      "role128-128"
+    ],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。 同名的京城大师赛身份图鉴条目已并入本档案；技能以本档案的具体身份查验规则为准。\n\n通灵师查验机械狼时可能显示其学习对象身份，这是两角色之间的互动，不代表二者技能相同。",
     "confidence": "中"
   },
   {
@@ -3773,8 +3807,10 @@
       "bilibili-roles",
       "sohu-werewolf-heroes-s7-rules"
     ],
-    "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "related": [
+      "role76-76"
+    ],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。\n\n吟游者转移一票并重算处决结果；公爵转移两票，发动对象与票数不同，不合并。",
     "confidence": "中"
   },
   {
@@ -3796,8 +3832,10 @@
       "baidu-netease-game-roles",
       "jiuchiroulin-netease-role-catalog"
     ],
-    "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。 网易手游同名狼巫条目已并入本档案；查验型与诅咒型属于不同版本，不能拼接技能。",
+    "related": [
+      "role150-150"
+    ],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。 网易手游同名狼巫条目已并入本档案；查验型与诅咒型属于不同版本，不能拼接技能。\n\n狼巫查验型与纯白之女存在相互验杀的对抗联动：狼巫从第二夜起查到纯白之女可将其验杀；纯白之女从第二夜起查到狼人可将其验杀。两者是不同阵营、不同角色，不合并。",
     "confidence": "中"
   },
   {
@@ -3818,8 +3856,10 @@
       "werewolf-community",
       "baidu-netease-game-roles"
     ],
-    "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "related": [
+      "role149-149"
+    ],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。\n\n纯白之女与狼巫查验型存在相互验杀的对抗联动，但触发目标和阵营不同，是两个独立角色。",
     "confidence": "中"
   },
   {
@@ -3838,8 +3878,10 @@
     "sourceIds": [
       "bilibili-roles"
     ],
-    "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。",
+    "related": [
+      "role39-39"
+    ],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。\n\n技能相似性审查：与狼教父同属感染机制，但瘟疫狼放弃当晚猎杀后另行感染目标；狼教父则把狼队当夜选定的受害者改为感染。目标选择、时点和后续狼队行动细节不同，不合并。\n\n瘟疫狼与狼教父都能感染玩家，但瘟疫狼放弃当晚猎杀另行感染；狼教父把狼队当夜受害者改为感染，不合并。",
     "confidence": "待核验"
   },
   {
@@ -3929,8 +3971,10 @@
       "melbourne-masters-role-catalog",
       "douyin-trickster-board-rules"
     ],
-    "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
+    "related": [
+      "role157-157"
+    ],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。\n\n诡术师置换次日放逐结果；狼术师的换位影响特定版型的技能目标或狼队行动，效果不同，不合并。",
     "confidence": "中"
   },
   {
@@ -3981,8 +4025,10 @@
       "melbourne-masters-role-catalog",
       "zfyou-jcms-role-card-gallery"
     ],
-    "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。 京城大师赛身份图鉴及《魔幻对决》同名条目已并入本档案；保留魔幻赏金与魔幻对决的版本区别。",
+    "related": [
+      "role155-155"
+    ],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。 京城大师赛身份图鉴及《魔幻对决》同名条目已并入本档案；保留魔幻赏金与魔幻对决的版本区别。\n\n狼术师的换位用于特定版型的座位/号码调整；诡术师的换号会置换次日放逐结果，不合并。",
     "confidence": "中高"
   },
   {
@@ -4076,8 +4122,10 @@
       "jcms-masked-man-rules-clarification",
       "melbourne-masters-role-catalog"
     ],
-    "related": [],
-    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。",
+    "related": [
+      "role113-113"
+    ],
+    "notes": "此条不是跨平台统一规则。录入技能前必须绑定具体平台、赛季或规则版本。；京城大师赛收录，技能以具体赛事版型为准。\n\n蒙面人特定版本对狼刀、毒药、摄梦延迟死亡，并有额外主动技能；老流氓主要对毒药和猎枪延迟死亡，两者不合并。",
     "confidence": "中高"
   },
   {
@@ -4200,7 +4248,7 @@
     "related": [
       "role110-110"
     ],
-    "notes": "烂柯游艺社版：证婚人只获知情侣号码；所有狼死亡且情侣双方均死亡后接管夜间刀权。京城大师赛2024-08-09实战剪辑标题记录JY证婚人屠城、新郎新娘首日殉情；这支持赛事中出现该局面，但不是官方规则文本。",
+    "notes": "烂柯游艺社版：证婚人只获知情侣号码；所有狼死亡且情侣双方均死亡后接管夜间刀权。京城大师赛2024-08-09实战剪辑标题记录JY证婚人屠城、新郎新娘首日殉情；这支持赛事中出现该局面，但不是官方规则文本。\n\n证婚人与鬼魂新娘属于同一第三方组合，但职责不同：新娘选择新郎，证婚人获知情侣号码并可能在特定版本接管刀权，不合并。",
     "confidence": "中"
   },
   {
@@ -4232,23 +4280,40 @@
       "Debater"
     ],
     "sourceGroup": "国内狼人杀",
-    "sourcePack": "平台/民间原创与后续扩展；京城大师赛身份库",
-    "version": "平台/民间原创与后续扩展",
-    "faction": "多版本／依版型",
+    "sourcePack": "Melbourne Masters；京城大师赛《针锋相杠》",
+    "version": "Melbourne Masters／京城大师赛《针锋相杠》",
+    "faction": "好人阵营（来源分类依版型）",
     "kind": "角色",
-    "summary": "杠精存在不同版型；本条补录Melbourne Masters三分钟辩论与匿名投票版本，不等同于京城大师赛《针锋相杠》。",
-    "status": "Melbourne Masters独立版型详情已补充；京城大师赛同名版本待核验",
+    "summary": "白天放逐发言环节可翻牌打断一名玩家，进行3分钟辩论后匿名投票；成功时限制目标，失败时杠精失去本轮投票权。具体结算依版型。",
+    "status": "同一核心角色已统一档案；Melbourne Masters与京城大师赛版本细节分别保留；京城大师赛官方规则仍待逐项核验",
     "sourceIds": [
       "bilibili-roles",
       "werewolf-community",
       "jingcheng-guide",
       "melbourne-masters-role-catalog",
-      "douyin-gangjing-unverified-variant"
+      "douyin-gangjing-unverified-variant",
+      "zfyou-jcms-role-card-gallery",
+      "jcms-gangjing-official-video",
+      "jcms-gangjing-game-clip",
+      "zfyou-jcms-gangjing-rules-text",
+      "jcms-s14-gangjing-game-archive",
+      "jcms-gangjing-s19-game",
+      "jcms-gangjing-official-video-2025-06",
+      "jcms-official-rule-roundup-2025-11",
+      "jcms-gangjing-s17-game",
+      "jcms-gangjing-s16-game",
+      "jcms-gangjing-s14-game-20240627",
+      "jcms-gangjing-s14-debate-cut",
+      "jcms-gangjing-2024-10-17-flip-clip",
+      "jcms-s16-full-season-bv1vjrs",
+      "jcms-s17-full-game-bv1vpxv",
+      "jcms-s19-clean-game-bv1myhoz",
+      "jcms-s14-20240626-game",
+      "jcms-s14-official-moment-flip",
+      "jcms-s14-official-cut-jy-flip"
     ],
-    "related": [
-      "role246-246"
-    ],
-    "notes": "Melbourne Masters杠精为三分钟辩论、匿名投票机制；京城大师赛《针锋相杠》虽有官方规则视频，但可访问文字尚未提供完整技能，不将Melbourne规则或抖音死后说没死的说法移植过去。",
+    "related": [],
+    "notes": "Melbourne Masters杠精为三分钟辩论、匿名投票机制；京城大师赛《针锋相杠》虽有官方规则视频，但可访问文字尚未提供完整技能，不将Melbourne规则或抖音死后说没死的说法移植过去。\n\n技能相似性审查：Melbourne Masters与京城大师赛《针锋相杠》两份资料均记载3分钟辩论、匿名投票、成功限制目标、失败时杠精失去本轮投票权的同一核心机制。现统一为一张角色卡，但保留两份独立来源版本；不据此宣称两来源存在直接传承关系。抖音所述被刀/毒后不出局异版仍未核验，不并入已确认技能。",
     "confidence": "中"
   },
   {
@@ -4491,8 +4556,10 @@
     "sourceIds": [
       "jingcheng-guide"
     ],
-    "related": [],
-    "notes": "",
+    "related": [
+      "role157-157"
+    ],
+    "notes": "魔术师改变技能目标；狼术师在特定版型中换位后与狼队行动，时序和阵营不同，不合并。",
     "confidence": "中低"
   },
   {
@@ -5744,7 +5811,7 @@
     "faction": "村民阵营",
     "kind": "角色",
     "summary": "京城大师赛《针锋相杠》版型：第三方指南记载白天翻牌开杠、3分钟辩论及不记名投票；成功时目标本轮发言中止并失去投票权，警长目标由杠精接任；失败时杠精失去本轮投票权。官方条款仍待核验。",
-    "status": "第三方技能文字已补充；两条官方规则视频和多赛季实战索引已定位；官方技能文本及实际结算仍待直接核验",
+    "status": "已并入杠精统一档案 role168-168；京城大师赛《针锋相杠》版本原始记录保留",
     "sourceIds": [
       "zfyou-jcms-role-card-gallery",
       "jcms-gangjing-official-video",
@@ -5770,7 +5837,7 @@
     "related": [
       "role168-168"
     ],
-    "notes": "技能文字目前来自第三方《狼人杀入坑指南》京城大师赛版型身份页，归为community-reported，不是赛事官方规则书。已区分官方频道2025-06-03（7WcsPGkvIHc）和2025-11-05（Urc5p7TC44A）两条同名规则视频；另登记官方微博规则介绍合集及S14/S16/S17/S19多赛季对局入口。Bilibili选集显示的是片段时长，不是技能发动时间戳。未直接核对官方视频画面/完整口播和对局裁判结算前，不把第三方指南提升为官方确认。Melbourne Masters版role168-168及抖音死后声称没死异版继续独立保存。 M1.25.7新增S16/S17/S19纯净版/S14完整对局与早期翻牌片段入口；目前均是待观看核验素材，不代表已提取实际发动节点。",
+    "notes": "技能文字目前来自第三方《狼人杀入坑指南》京城大师赛版型身份页，归为community-reported，不是赛事官方规则书。已区分官方频道2025-06-03（7WcsPGkvIHc）和2025-11-05（Urc5p7TC44A）两条同名规则视频；另登记官方微博规则介绍合集及S14/S16/S17/S19多赛季对局入口。Bilibili选集显示的是片段时长，不是技能发动时间戳。未直接核对官方视频画面/完整口播和对局裁判结算前，不把第三方指南提升为官方确认。Melbourne Masters版role168-168及抖音死后声称没死异版继续独立保存。 M1.25.7新增S16/S17/S19纯净版/S14完整对局与早期翻牌片段入口；目前均是待观看核验素材，不代表已提取实际发动节点。\n\n技能相似性审查：已并入统一角色档案“杠精”（role168-168），本记录作为京城大师赛《针锋相杠》版本保留；第三方指南证据等级不变，官方规则视频尚未逐项核验。",
     "confidence": "中"
   },
   {

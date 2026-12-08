@@ -239,7 +239,7 @@ $("clear-search").addEventListener("click",()=>{$("search").value="";state.page=
 $("reset").addEventListener("click",reset);
 async function init(){
  try{
-  const [r,d,m]=await Promise.all([fetch("data/roles.json"),fetch("data/role-details.json"),fetch("data/catalog-display.json?v=20").catch(()=>null)]);
+  const [r,d,m]=await Promise.all([fetch("data/roles.json"),fetch("data/role-details.json"),fetch("data/catalog-display.json?v=21").catch(()=>null)]);
   if(!r.ok||!d.ok)throw new Error("数据读取失败");
   const roles=await r.json(),details=await d.json();const media=m?.ok?await m.json():{};state.catalog=makeCatalog(roles,details,media);
   const id=new URLSearchParams(location.search).get("role");

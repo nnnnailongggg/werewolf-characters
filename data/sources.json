@@ -1374,5 +1374,61 @@
     "type": "玩家剪辑／翻牌实战片段",
     "url": "https://www.bilibili.com/video/BV1DGC2YYEXe/",
     "note": "页面发布于2024-10-18，简介标注京城大师赛241017第一局。片段可用于定位一次翻牌发动场景；剪辑没有覆盖完整投票与裁判结算，不能据此推断成功/失败条件。"
+  },
+  {
+    "id": "netease-awakened-wolfking-2023",
+    "name": "网易官方：觉醒狼王技能玩法详解",
+    "url": "https://langrensha.com/news/official/20231113/26904_1119723.html",
+    "type": "网易官方公告／赛事资料",
+    "note": "官方公开介绍，未列明的结算细节不作推断。"
+  },
+  {
+    "id": "netease-solar-eclipse-2022",
+    "name": "网易官方：猎日逐光上线",
+    "url": "https://langrensha.com/news/official/20220720/26904_1031764.html",
+    "type": "网易官方公告／赛事资料",
+    "note": "官方公开介绍，未列明的结算细节不作推断。"
+  },
+  {
+    "id": "netease-timewave-2022",
+    "name": "网易官方：时波之乱双角色技能",
+    "url": "https://langrensha.com/news/official/20220303/26904_1005183.html",
+    "type": "网易官方公告／赛事资料",
+    "note": "官方公开介绍，未列明的结算细节不作推断。"
+  },
+  {
+    "id": "netease-crow-claw-2021",
+    "name": "网易官方：迷雾鸦影上线",
+    "url": "https://langrensha.com/m/news/official/20210702/26904_957665.html",
+    "type": "网易官方公告／赛事资料",
+    "note": "官方公开介绍，未列明的结算细节不作推断。"
+  },
+  {
+    "id": "netease-animal-dream-2021",
+    "name": "网易官方：动物梦境五角色技能",
+    "url": "https://langrensha.com/m/news/official/20211021/26904_980676.html",
+    "type": "网易官方公告／赛事资料",
+    "note": "官方公开介绍，未列明的结算细节不作推断。"
+  },
+  {
+    "id": "netease-mirror-2023",
+    "name": "网易官方：镜隐迷踪角色技能",
+    "url": "https://langrensha.com/news/official/20231113/26904_1119726.html",
+    "type": "网易官方公告／赛事资料",
+    "note": "官方公开介绍，未列明的结算细节不作推断。"
+  },
+  {
+    "id": "netease-hero-league-2026",
+    "name": "网易官方：2026英雄联赛规则",
+    "url": "https://langrensha.com/20260710/31012_1307230.html",
+    "type": "网易官方公告／赛事资料",
+    "note": "官方公开介绍，未列明的结算细节不作推断。"
+  },
+  {
+    "id": "jcms-qingqiu-guide-2026",
+    "name": "狼人杀入坑指南：青丘夜影版型",
+    "url": "https://zf-you.github.io/werewolf-guide/pages/roles.html",
+    "type": "第三方赛事板型指南",
+    "note": "社区整理，非赛事官方规则全文；按青丘夜影具体版型使用。"
   }
 ]

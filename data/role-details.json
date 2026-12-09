@@ -3803,28 +3803,103 @@
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "overview": "觉醒狼王为狼人阵营角色，按网易狼人杀手游记录。",
+    "mechanism": "拥有两次狼王爪：夜间可将其中一次交给存活狼队友；持有者符合出局发动条件时，每次可带走一人。若不传给队友，觉醒狼王可在出局时带走两人。",
+    "timing": "夜间传递；符合条件的出局时发动。",
+    "limits": "总计两次；毒杀、殉情等特殊结算以当局规则为准。",
+    "winCondition": "随狼人阵营获胜，具体胜负结算按板型。",
+    "versionNotes": "仅记录网易手游版本。官方公告支持主要机制；补充资料如有差异以明确版本为准。",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
+      "netease-awakened-wolfking-2023"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "netease-awakened-wolfking-2023"
+      ],
+      "verifiedAt": "2026-12-09",
+      "note": "网易官方公开介绍与必要的社区补充；不计入米勒山谷官方规则书核验数量。"
+    }
   },
   "role186-186": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "overview": "蚀日侍女为狼人阵营角色，按网易狼人杀手游记录。",
+    "mechanism": "第二夜起，每夜可吞噬一名好人的原生技能并当夜使用，使目标暂时失去该技能；不能连续吞噬同一人。吞噬流光伯爵或其庇护对象会遭反噬。知道小狼身份，小狼不认识她；小狼全灭后接刀，不能自爆。",
+    "timing": "第二夜起行动。",
+    "limits": "不能连续两夜选择同一人；反噬的特殊免伤交互按具体板型结算。",
+    "winCondition": "随狼人阵营获胜，具体胜负结算按板型。",
+    "versionNotes": "仅记录网易手游版本。官方公告支持主要机制；补充资料如有差异以明确版本为准。",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
+      "netease-solar-eclipse-2022"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "netease-solar-eclipse-2022",
+        "jiuchiroulin-netease-role-catalog"
+      ],
+      "verifiedAt": "2026-12-09",
+      "note": "网易官方公开介绍与必要的社区补充；不计入米勒山谷官方规则书核验数量。"
+    }
   },
   "role187-187": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "overview": "寂夜导师为狼人阵营角色，按网易狼人杀手游记录。",
+    "mechanism": "第二夜起可增幅或削弱一名玩家：增幅使神职或狼人多一次行动，削弱使神职失去当夜技能，或使狼队无法袭击。各限一次，同夜择一。与白昼学者同夜作用于同一好人，双方技能失效且该好人出局；若双方目标均为狼人，则寂夜导师出局。小狼认识她，她不认识小狼；小狼全灭后接刀，不能自爆。",
+    "timing": "第二夜起；与白昼学者技能有冲突结算。",
+    "limits": "增幅与削弱各一次；不同板型细节以游戏内说明为准。",
+    "winCondition": "随狼人阵营获胜，具体胜负结算按板型。",
+    "versionNotes": "仅记录网易手游版本。官方公告支持主要机制；补充资料如有差异以明确版本为准。",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
+      "netease-timewave-2022"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "netease-timewave-2022",
+        "jiuchiroulin-netease-role-catalog"
+      ],
+      "verifiedAt": "2026-12-09",
+      "note": "网易官方公开介绍与必要的社区补充；不计入米勒山谷官方规则书核验数量。"
+    }
   },
   "role188-188": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "overview": "狼鸦之爪为狼人阵营角色，按网易狼人杀手游记录。",
+    "mechanism": "开局封印，不能参与狼队行动，也不知道队友身份，其他狼知道他。夜间存活狼人不足三人时解封并加入狼队，此后可在普通狼刀后额外击杀一人一次；社区图鉴记载该额外击杀无视保护。",
+    "timing": "狼队存活人数不足三人的夜间解封。",
+    "limits": "额外击杀整局一次；无视保护的详细范围以游戏内规则为准。",
+    "winCondition": "随狼人阵营获胜，具体胜负结算按板型。",
+    "versionNotes": "仅记录网易手游版本。官方公告支持主要机制；补充资料如有差异以明确版本为准。",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
+      "netease-crow-claw-2021"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "netease-crow-claw-2021",
+        "jiuchiroulin-netease-role-catalog"
+      ],
+      "verifiedAt": "2026-12-09",
+      "note": "网易官方公开介绍与必要的社区补充；不计入米勒山谷官方规则书核验数量。"
+    }
   },
   "role189-189": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
@@ -3866,7 +3941,26 @@
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "overview": "噩梦之影为狼人阵营角色，按网易狼人杀手游记录。",
+    "mechanism": "每夜率先恐惧一名玩家，使其当夜不能行动；恐惧到狼人时整个狼队当夜无法袭击。不可连续两夜恐惧同一人，首夜恐惧时尚未与狼队互认。",
+    "timing": "每夜其他角色之前。",
+    "limits": "不能连续两夜选同一人。",
+    "winCondition": "随狼人阵营获胜，具体胜负结算按板型。",
+    "versionNotes": "仅记录网易手游版本。社区图鉴支持核心技能；官方全文仍待核验。",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
+      "netease-hero-league-2026"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "jiuchiroulin-netease-role-catalog",
+        "netease-hero-league-2026"
+      ],
+      "verifiedAt": "2026-12-09",
+      "note": "第三方规则资料，官方赛事资料如有仅作交叉支持。"
+    }
   },
   "role192-192": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
@@ -3944,32 +4038,105 @@
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
     ],
-    "versionNotes": "网易手游资料将“血月使徒／赤月使徒”并列为同一角色名称；目前保留名称别名，完整技能仍待按具体版本核验。",
+    "versionNotes": "仅记录网易手游版本。社区图鉴支持核心技能；官方全文仍待核验。",
     "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
       "baidu-netease-game-roles",
-      "jiuchiroulin-netease-role-catalog"
-    ]
+      "netease-hero-league-2026"
+    ],
+    "overview": "赤月使徒为狼人阵营角色，按网易狼人杀手游记录。",
+    "mechanism": "赤月使徒（又称血月使徒）自爆后直接入夜，封印该夜所有好人技能；若作为最后一狼被放逐，可延迟到次日天亮出局，在符合板型条件时再行狼刀。",
+    "timing": "白天自爆或末狼被放逐时。",
+    "limits": "末狼自爆及特殊胜负优先结算以当局规则为准。",
+    "winCondition": "随狼人阵营获胜，具体胜负结算按板型。",
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "jiuchiroulin-netease-role-catalog",
+        "baidu-netease-game-roles",
+        "netease-hero-league-2026"
+      ],
+      "verifiedAt": "2026-12-09",
+      "note": "第三方规则资料，官方赛事资料如有仅作交叉支持。"
+    }
   },
   "role200-200": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "overview": "魔镜少女为村民/神职角色，按网易狼人杀手游记录。",
+    "mechanism": "每夜查验一名玩家的具体身份，而非仅查阵营；不可重复查验同一玩家。",
+    "timing": "每夜查验。",
+    "limits": "不能重复查验。",
+    "winCondition": "随好人阵营获胜，具体胜负结算按板型。",
+    "versionNotes": "仅记录网易手游版本。官方公告支持主要机制；补充资料如有差异以明确版本为准。",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
+      "netease-mirror-2023"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "netease-mirror-2023",
+        "jiuchiroulin-netease-role-catalog"
+      ],
+      "verifiedAt": "2026-12-09",
+      "note": "网易官方公开介绍与必要的社区补充；不计入米勒山谷官方规则书核验数量。"
+    }
   },
   "role201-201": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "overview": "流光伯爵为村民/神职角色，按网易狼人杀手游记录。",
+    "mechanism": "第二夜起，每夜庇护一名其他玩家，使其免受当夜伤害，包括毒药与梦游伤害；不能连续庇护同一人。蚀日侍女吞噬伯爵或其庇护对象会触发反噬。",
+    "timing": "第二夜起，每夜选择一人。",
+    "limits": "不能庇护自己；不能连续两夜庇护同一人。",
+    "winCondition": "随好人阵营获胜，具体胜负结算按板型。",
+    "versionNotes": "仅记录网易手游版本。官方公告支持主要机制；补充资料如有差异以明确版本为准。",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
+      "netease-solar-eclipse-2022"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "netease-solar-eclipse-2022",
+        "jiuchiroulin-netease-role-catalog"
+      ],
+      "verifiedAt": "2026-12-09",
+      "note": "网易官方公开介绍与必要的社区补充；不计入米勒山谷官方规则书核验数量。"
+    }
   },
   "role202-202": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "overview": "白昼学者为村民/神职角色，按网易狼人杀手游记录。",
+    "mechanism": "第二夜起可增幅或削弱一名玩家：增幅使神职或狼人多一次行动，削弱封锁神职技能或狼队袭击。两种能力各一次，同夜择一。与寂夜导师作用于同一好人时，该好人出局且双方技能失效；双方目标均为狼人时，寂夜导师出局。",
+    "timing": "第二夜起，夜间使用。",
+    "limits": "增幅、削弱各一次；同夜不能同时使用。",
+    "winCondition": "随好人阵营获胜，具体胜负结算按板型。",
+    "versionNotes": "仅记录网易手游版本。官方公告支持主要机制；补充资料如有差异以明确版本为准。",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
+      "netease-timewave-2022"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "netease-timewave-2022",
+        "jiuchiroulin-netease-role-catalog"
+      ],
+      "verifiedAt": "2026-12-09",
+      "note": "网易官方公开介绍与必要的社区补充；不计入米勒山谷官方规则书核验数量。"
+    }
   },
   "role203-203": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
@@ -4001,21 +4168,75 @@
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "overview": "子狐为村民/神职角色，按网易狼人杀手游记录。",
+    "mechanism": "第二夜起可迷惑一名玩家；若目标是狼人，该夜狼队不能袭击；若目标是狼美人，狼美人也不能发动魅惑。整局仅一次。",
+    "timing": "第二夜起。",
+    "limits": "整局一次。",
+    "winCondition": "随好人阵营获胜，具体胜负结算按板型。",
+    "versionNotes": "仅记录网易手游版本。官方公告支持主要机制；补充资料如有差异以明确版本为准。",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
+      "netease-animal-dream-2021"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "netease-animal-dream-2021"
+      ],
+      "verifiedAt": "2026-12-09",
+      "note": "网易官方公开介绍与必要的社区补充；不计入米勒山谷官方规则书核验数量。"
+    }
   },
   "role205-205": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "overview": "河豚为村民/神职角色，按网易狼人杀手游记录。",
+    "mechanism": "放逐投票结束后，可翻牌让所有投票给自己的人出局，整局一次。若夜间被狼刀出局，狼美人的技能在次日白天失效。",
+    "timing": "放逐投票后；被狼刀出局另有被动效果。",
+    "limits": "主动翻牌整局一次；胜负优先规则按动物梦境版本。",
+    "winCondition": "随好人阵营获胜，具体胜负结算按板型。",
+    "versionNotes": "仅记录网易手游版本。官方公告支持主要机制；补充资料如有差异以明确版本为准。",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
+      "netease-animal-dream-2021"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "netease-animal-dream-2021"
+      ],
+      "verifiedAt": "2026-12-09",
+      "note": "网易官方公开介绍与必要的社区补充；不计入米勒山谷官方规则书核验数量。"
+    }
   },
   "role206-206": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "overview": "白猫为村民/神职角色，按网易狼人杀手游记录。",
+    "mechanism": "因任何原因应当出局时，可亮明身份并延迟出局，直到下一次放逐投票结束。",
+    "timing": "应当出局时翻牌。",
+    "limits": "延迟至下一次放逐投票后。",
+    "winCondition": "随好人阵营获胜，具体胜负结算按板型。",
+    "versionNotes": "仅记录网易手游版本。官方公告支持主要机制；补充资料如有差异以明确版本为准。",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
+      "netease-animal-dream-2021"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "netease-animal-dream-2021"
+      ],
+      "verifiedAt": "2026-12-09",
+      "note": "网易官方公开介绍与必要的社区补充；不计入米勒山谷官方规则书核验数量。"
+    }
   },
   "role207-207": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
@@ -4084,7 +4305,24 @@
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "overview": "奇迹商人为村民/神职角色，按网易狼人杀手游记录。",
+    "mechanism": "夜间可选一名其他玩家为幸运儿，赠予一次性查验、毒杀或守护能力之一。若选中狼人，对方得不到能力，商人次日出局；整局仅一次。",
+    "timing": "夜间优先行动。",
+    "limits": "整局一次；不能选自己。",
+    "winCondition": "随好人阵营获胜，具体胜负结算按板型。",
+    "versionNotes": "仅记录网易手游版本。社区图鉴支持核心技能；官方全文仍待核验。",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "jiuchiroulin-netease-role-catalog"
+      ],
+      "verifiedAt": "2026-12-09",
+      "note": "第三方规则资料，官方赛事资料如有仅作交叉支持。"
+    }
   },
   "role211-211": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
@@ -4151,7 +4389,26 @@
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "overview": "羊驼为村民阵营角色，按网易狼人杀手游记录。",
+    "mechanism": "动物梦境中的普通村民替代身份，没有特殊技能，通过白天发言和投票参与游戏。",
+    "timing": "白天讨论与投票。",
+    "limits": "没有夜间主动技能。",
+    "winCondition": "随好人阵营获胜，具体胜负结算按板型。",
+    "versionNotes": "仅记录网易手游版本。官方公告支持主要机制；补充资料如有差异以明确版本为准。",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
+      "netease-animal-dream-2021"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "netease-animal-dream-2021",
+        "jiuchiroulin-netease-role-catalog"
+      ],
+      "verifiedAt": "2026-12-09",
+      "note": "网易官方公开介绍与必要的社区补充；不计入米勒山谷官方规则书核验数量。"
+    }
   },
   "role218-218": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
@@ -4194,7 +4451,26 @@
     "imageNote": "社区图鉴缓存的角色展示图线索；并非可直接嵌入的完整原版卡面。",
     "imageSourceIds": [
       "jiuchiroulin-netease-role-catalog"
-    ]
+    ],
+    "overview": "猎魔人为村民/神职角色，按网易狼人杀手游记录。",
+    "mechanism": "第二夜起每夜可狩猎一人；若目标是狼人，目标出局，若目标是好人，猎魔人自己出局。免疫女巫毒药。",
+    "timing": "第二夜起，每夜可选择狩猎。",
+    "limits": "误猎好人时自己出局；其他免伤交互按当局规则。",
+    "winCondition": "随好人阵营获胜，具体胜负结算按板型。",
+    "versionNotes": "仅记录网易手游版本。社区图鉴支持核心技能；官方全文仍待核验。",
+    "sourceIds": [
+      "jiuchiroulin-netease-role-catalog",
+      "netease-hero-league-2026"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "jiuchiroulin-netease-role-catalog",
+        "netease-hero-league-2026"
+      ],
+      "verifiedAt": "2026-12-09",
+      "note": "第三方规则资料，官方赛事资料如有仅作交叉支持。"
+    }
   },
   "role224-224": {
     "imageLabel": "非官方社区图鉴含角色展示图（站外查看）",
@@ -5261,7 +5537,25 @@
     "imageNote": "外部指南提供卡牌式身份图像参考；图片素材没有可核验的开放许可，仅保留来源外链。",
     "imageSourceIds": [
       "zfyou-jcms-role-card-gallery"
-    ]
+    ],
+    "overview": "九尾狐为狼人阵营角色，按京城大师赛青丘夜影社区版型记录。",
+    "mechanism": "青丘夜影版：与普通狼互不相认，免疫女巫毒药。每夜标记一人，警徽及放逐投票的目标也会被标记。白天本人发言时可发动猎杀：若自己和已标记存活者的总数超过其余存活者，未标记者全部出局；成功仅一次。普通狼全灭后接刀。",
+    "timing": "夜间标记；白天本人发言时发动猎杀。",
+    "limits": "重复标记无叠加；猎杀可多次尝试但全局仅成功一次。来源为第三方板型指南，赛事官方完整规则待核验。",
+    "winCondition": "随狼人阵营获胜，具体胜负结算按板型。",
+    "versionNotes": "仅据第三方青丘夜影板型指南，不能与九尾妖狐、咒狐等其他同名相近角色合并。",
+    "sourceIds": [
+      "zfyou-jcms-role-card-gallery",
+      "jcms-qingqiu-guide-2026"
+    ],
+    "communityVerification": {
+      "status": "community-reported",
+      "sourceIds": [
+        "jcms-qingqiu-guide-2026"
+      ],
+      "verifiedAt": "2026-12-09",
+      "note": "第三方规则资料，官方赛事资料如有仅作交叉支持。"
+    }
   },
   "role264-264": {
     "imageLabel": "第三方指南含身份牌图像（站外查看）",
